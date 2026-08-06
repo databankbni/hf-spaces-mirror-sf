@@ -1,0 +1,6 @@
+async deleteBooking(id) {
+        if (!this.hasPermission('delete_booking')) {
+            this.showToast('You do not have permission to delete bookings', 'error');
+            return;
+        }
+        if (confirm('Are you sure you want to delete this booking?')) {

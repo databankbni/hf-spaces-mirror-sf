@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:07:20Z",
+ "hf_metadata": {
+  "sha": "a6d11364438fea1145d5144f6a9bdb9e6b0ab34e"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "devbhangale/eximple-agent",
+ "repo_type": "spaces",
+ "sha": "a6d11364438fea1145d5144f6a9bdb9e6b0ab34e",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/devbhangale/eximple-agent"
+}

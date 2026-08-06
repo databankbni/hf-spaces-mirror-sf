@@ -1,0 +1,19 @@
+{
+    "model": "TiRex",
+    "api_model_id": "NX-AI/TiRex-1.1-gifteval",
+    "admitted_at": "2026-06-01T00:00:00Z",
+    "evaluation_protocol": "issue-now-score-later",
+    "metric_version": "livehouse-canonical-v1",
+    "evaluated_at": "2026-07-30T04:24:04.996318+00:00",
+    "resolved_tasks": [
+        {
+            "dataset": "data_gov_sg_singapore_taxi_availability_available_taxi_count/5min/short",
+            "task_id": "future-15266e5c29a057842130",
+            "issued_at": "2026-07-30T03:08:19.402283+00:00",
+            "resolved_at": "2026-07-30T04:21:30.499531+00:00",
+            "target_end": "2026-07-28T15:40:00+00:00",
+            "prediction_length": 12,
+            "metric_version": "livehouse-canonical-v1"
+        }
+    ]
+}

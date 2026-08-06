@@ -1,0 +1,9 @@
+gradio==6.10.*
+imbalanced-learn>=0.14
+joblib>=1.5
+lightgbm>=4.6
+numpy>=2.4
+pandas>=3.0
+pyyaml>=6.0
+scikit-learn==1.7.0
+onnxruntime

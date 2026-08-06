@@ -1,0 +1,129 @@
+\begin{table*}[!t]
+\centering
+\caption{Per-dataset RMSE ($\downarrow$) on the online benchmark. In each column the best available model is in \textcolor{red}{\textbf{red bold}} and the second best is in \textcolor{blue}{\underline{blue underline}}.}
+\label{tab_perdataset_rmse}
+\resizebox{0.8 \linewidth}{!}{%
+\begin{tabular}{l rrrrrrrrrr}
+\toprule
+Model & BTC & PM2.5 & Quake & Potomac & Water & Wave & T2M & KSFO & Temp2m & Wiki \\
+\midrule
+Chronos-2 & \textcolor{blue}{\underline{1.041}} & 0.722 & 0.770 & 1.122 & \textcolor{blue}{\underline{0.561}} & 1.582 & 0.550 & -- & 0.626 & \textcolor{red}{\textbf{0.262}} \\
+TiRex & 1.180 & \textcolor{red}{\textbf{0.667}} & 0.750 & \textcolor{red}{\textbf{0.868}} & 0.582 & 1.732 & 0.569 & -- & \textcolor{blue}{\underline{0.501}} & 0.304 \\
+TimesFM-2.5 & 1.227 & \textcolor{blue}{\underline{0.713}} & 0.753 & \textcolor{blue}{\underline{0.937}} & \textcolor{red}{\textbf{0.373}} & \textcolor{blue}{\underline{1.515}} & 0.575 & -- & 0.510 & 0.279 \\
+Toto-1.0 & -- & -- & -- & -- & -- & -- & 0.519 & -- & -- & 1.420 \\
+Moirai-2.0 & -- & -- & -- & -- & -- & -- & \textcolor{blue}{\underline{0.344}} & -- & -- & \textcolor{blue}{\underline{0.275}} \\
+Chronos-Bolt & -- & -- & -- & -- & -- & -- & \textcolor{red}{\textbf{0.291}} & -- & -- & 0.551 \\
+TabPFN-TS & \textcolor{red}{\textbf{0.959}} & 1.379 & 0.932 & -- & 1.592 & \textcolor{red}{\textbf{1.113}} & 0.417 & -- & \textcolor{red}{\textbf{0.370}} & 0.356 \\
+Sundial & 2.625 & 0.827 & 0.921 & -- & 0.686 & 1.616 & 0.531 & -- & 0.743 & 0.365 \\
+\midrule
+Moving-Average & 1.620 & 0.805 & 0.752 & 1.383 & 0.956 & 1.552 & 0.931 & -- & 0.601 & 0.847 \\
+ETS & 1.229 & 0.928 & \textcolor{red}{\textbf{0.734}} & 1.173 & 1.104 & 2.494 & 2.211 & -- & 3.985 & 0.968 \\
+ARIMA & 1.525 & 0.732 & \textcolor{blue}{\underline{0.746}} & 1.371 & 0.954 & 1.682 & 1.334 & -- & 1.202 & 0.927 \\
+Seasonal-Naive & 1.918 & 0.934 & 0.905 & 1.430 & 0.970 & 1.675 & 0.624 & -- & 0.562 & 1.558 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\caption{Per-dataset MAPE ($\downarrow$) on the online benchmark. In each column the best available model is in \textcolor{red}{\textbf{red bold}} and the second best is in \textcolor{blue}{\underline{blue underline}}.}
+\label{tab_perdataset_mape}
+\resizebox{0.8 \linewidth}{!}{%
+\begin{tabular}{l rrrrrrrrrr}
+\toprule
+Model & BTC & PM2.5 & Quake & Potomac & Water & Wave & T2M & KSFO & Temp2m & Wiki \\
+\midrule
+Chronos-2 & \textcolor{blue}{\underline{0.007}} & 0.264 & 0.598 & 0.011 & \textcolor{blue}{\underline{0.653}} & 0.176 & 0.041 & -- & 0.043 & \textcolor{blue}{\underline{0.050}} \\
+TiRex & 0.008 & 0.256 & 0.592 & \textcolor{red}{\textbf{0.008}} & 0.779 & 0.188 & 0.042 & -- & \textcolor{blue}{\underline{0.038}} & 0.054 \\
+TimesFM-2.5 & 0.007 & 0.272 & \textcolor{red}{\textbf{0.518}} & \textcolor{blue}{\underline{0.009}} & \textcolor{red}{\textbf{0.241}} & \textcolor{blue}{\underline{0.147}} & 0.045 & -- & 0.046 & 0.060 \\
+Toto-1.0 & -- & -- & -- & -- & -- & -- & 0.033 & -- & -- & 0.221 \\
+Moirai-2.0 & -- & -- & -- & -- & -- & -- & \textcolor{blue}{\underline{0.030}} & -- & -- & \textcolor{red}{\textbf{0.048}} \\
+Chronos-Bolt & -- & -- & -- & -- & -- & -- & \textcolor{red}{\textbf{0.024}} & -- & -- & 0.122 \\
+TabPFN-TS & \textcolor{red}{\textbf{0.006}} & \textcolor{blue}{\underline{0.250}} & 0.935 & -- & 1.657 & \textcolor{red}{\textbf{0.091}} & 0.033 & -- & \textcolor{red}{\textbf{0.025}} & 0.064 \\
+Sundial & 0.017 & \textcolor{red}{\textbf{0.200}} & 0.554 & -- & 2.437 & 0.175 & 0.040 & -- & 0.052 & 0.073 \\
+\midrule
+Moving-Average & 0.011 & 0.374 & 0.615 & 0.015 & 3.440 & 0.163 & 0.076 & -- & 0.049 & 0.200 \\
+ETS & 0.008 & 0.388 & \textcolor{blue}{\underline{0.537}} & 0.012 & 1.921 & 0.258 & 0.176 & -- & 0.330 & 0.205 \\
+ARIMA & 0.009 & 0.308 & 0.582 & 0.016 & 2.063 & 0.168 & 0.097 & -- & 0.102 & 0.201 \\
+Seasonal-Naive & 0.012 & 0.472 & 0.643 & 0.015 & 3.429 & 0.173 & 0.051 & -- & 0.040 & 0.365 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\caption{Per-dataset CRPS ($\downarrow$) on the online benchmark. In each column the best available model is in \textcolor{red}{\textbf{red bold}} and the second best is in \textcolor{blue}{\underline{blue underline}}.}
+\label{tab_perdataset_crps}
+\resizebox{0.8 \linewidth}{!}{%
+\begin{tabular}{l rrrrrrrrrr}
+\toprule
+Model & BTC & PM2.5 & Quake & Potomac & Water & Wave & T2M & KSFO & Temp2m & Wiki \\
+\midrule
+Chronos-2 & \textcolor{red}{\textbf{0.708}} & 0.474 & 0.503 & 0.870 & \textcolor{blue}{\underline{0.348}} & \textcolor{blue}{\underline{1.035}} & 0.357 & -- & 0.330 & 0.228 \\
+TiRex & \textcolor{blue}{\underline{0.816}} & \textcolor{red}{\textbf{0.454}} & 0.493 & \textcolor{red}{\textbf{0.695}} & 0.368 & 1.112 & 0.356 & -- & \textcolor{blue}{\underline{0.311}} & 0.271 \\
+TimesFM-2.5 & 1.045 & 0.509 & 0.597 & \textcolor{blue}{\underline{0.779}} & \textcolor{red}{\textbf{0.285}} & 1.256 & 0.413 & -- & 0.384 & 0.239 \\
+Toto-1.0 & -- & -- & -- & -- & -- & -- & \textcolor{blue}{\underline{0.247}} & -- & -- & 0.597 \\
+Moirai-2.0 & -- & -- & -- & -- & -- & -- & 0.258 & -- & -- & \textcolor{red}{\textbf{0.222}} \\
+Chronos-Bolt & -- & -- & -- & -- & -- & -- & \textcolor{red}{\textbf{0.209}} & -- & -- & 0.418 \\
+TabPFN-TS & 0.826 & 0.885 & 0.789 & -- & 1.248 & \textcolor{red}{\textbf{0.941}} & 0.338 & -- & \textcolor{red}{\textbf{0.253}} & 0.263 \\
+Sundial & 2.172 & \textcolor{blue}{\underline{0.471}} & 0.648 & -- & 0.435 & 1.240 & 0.333 & -- & 0.403 & \textcolor{blue}{\underline{0.223}} \\
+\midrule
+Moving-Average & 1.327 & 0.595 & 0.479 & 1.229 & 0.815 & 1.246 & 0.721 & -- & 0.441 & 0.547 \\
+ETS & 0.897 & 0.712 & \textcolor{red}{\textbf{0.465}} & 1.013 & 0.842 & 2.039 & 1.779 & -- & 3.329 & 0.655 \\
+ARIMA & 0.980 & 0.547 & \textcolor{blue}{\underline{0.467}} & 1.355 & 0.747 & 1.260 & 1.040 & -- & 0.988 & 0.579 \\
+Seasonal-Naive & 1.273 & 0.794 & 0.732 & 1.078 & 0.836 & 1.408 & 0.463 & -- & 0.359 & 1.372 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\caption{Per-dataset Temporal Stability ($\downarrow$) on the online benchmark, computed from release-level MSE histories. Cells with fewer than two releases are shown as --. In each column the best available model is in \textcolor{red}{\textbf{red bold}} and the second best is in \textcolor{blue}{\underline{blue underline}}.}
+\label{tab_perdataset_stability}
+\resizebox{0.8 \linewidth}{!}{%
+\begin{tabular}{l rrrrrrrrrr}
+\toprule
+Model & BTC & PM2.5 & Quake & Potomac & Water & Wave & T2M & KSFO & Temp2m & Wiki \\
+\midrule
+Chronos-2 & \textcolor{red}{\textbf{1.526}} & 0.504 & 0.242 & 8.140 & 0.511 & 2.156 & 0.332 & -- & 0.222 & 0.029 \\
+TiRex & 2.218 & \textcolor{blue}{\underline{0.375}} & 0.161 & \textcolor{red}{\textbf{6.414}} & 0.472 & 2.207 & 0.287 & -- & 0.119 & 0.023 \\
+TimesFM-2.5 & 2.631 & 0.584 & 0.155 & 7.571 & \textcolor{red}{\textbf{0.250}} & \textcolor{blue}{\underline{1.743}} & 0.370 & -- & \textcolor{blue}{\underline{0.104}} & 0.021 \\
+Toto-1.0 & -- & -- & -- & -- & -- & -- & \textcolor{blue}{\underline{0.037}} & -- & -- & -- \\
+Moirai-2.0 & -- & -- & -- & -- & -- & -- & 0.076 & -- & -- & -- \\
+Chronos-Bolt & -- & -- & -- & -- & -- & -- & \textcolor{red}{\textbf{4.965e-04}} & -- & -- & -- \\
+TabPFN-TS & -- & -- & -- & -- & -- & -- & 0.117 & -- & -- & 0.027 \\
+Sundial & 2.260 & 0.557 & \textcolor{red}{\textbf{0.053}} & -- & \textcolor{blue}{\underline{0.322}} & \textcolor{red}{\textbf{1.263}} & 0.126 & -- & \textcolor{red}{\textbf{0.082}} & \textcolor{red}{\textbf{0.008}} \\
+\midrule
+Moving-Average & 4.382 & 0.404 & 0.147 & 9.752 & 1.648 & 2.077 & 0.943 & -- & 0.279 & \textcolor{blue}{\underline{0.013}} \\
+ETS & \textcolor{blue}{\underline{1.981}} & 1.491 & \textcolor{blue}{\underline{0.140}} & \textcolor{blue}{\underline{6.772}} & 1.424 & 15.727 & 5.458 & -- & 24.142 & 0.555 \\
+ARIMA & 2.815 & 0.429 & 0.159 & 8.486 & 1.154 & 2.248 & 2.180 & -- & 2.042 & 0.055 \\
+Seasonal-Naive & 4.655 & \textcolor{red}{\textbf{0.318}} & 0.288 & 9.333 & 1.647 & 2.149 & 0.353 & -- & 0.218 & 0.016 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\caption{Per-dataset Improvement ($\downarrow$; more negative is better) on the online benchmark, computed as Kendall $\tau$ on release-level MSE histories. Cells with fewer than two releases are shown as --. In each column the best available model is in \textcolor{red}{\textbf{red bold}} and the second best is in \textcolor{blue}{\underline{blue underline}}.}
+\label{tab_perdataset_improvement}
+\resizebox{0.8 \linewidth}{!}{%
+\begin{tabular}{l rrrrrrrrrr}
+\toprule
+Model & BTC & PM2.5 & Quake & Potomac & Water & Wave & T2M & KSFO & Temp2m & Wiki \\
+\midrule
+Chronos-2 & 0.420 & 0.502 & 0.766 & 0.346 & 0.002 & 0.493 & -0.333 & -- & 0.660 & -0.333 \\
+TiRex & \textcolor{blue}{\underline{0.306}} & 0.359 & 0.724 & 0.320 & -0.012 & \textcolor{blue}{\underline{0.331}} & 0.067 & -- & 0.359 & 1.000 \\
+TimesFM-2.5 & 0.311 & 0.526 & 0.758 & 0.346 & 0.044 & 0.528 & -0.333 & -- & 0.431 & -0.333 \\
+Toto-1.0 & -- & -- & -- & -- & -- & -- & \textcolor{red}{\textbf{-1.000}} & -- & -- & -- \\
+Moirai-2.0 & -- & -- & -- & -- & -- & -- & \textcolor{blue}{\underline{-1.000}} & -- & -- & -- \\
+Chronos-Bolt & -- & -- & -- & -- & -- & -- & -1.000 & -- & -- & -- \\
+TabPFN-TS & -- & -- & -- & -- & -- & -- & -0.333 & -- & -- & \textcolor{red}{\textbf{-1.000}} \\
+Sundial & \textcolor{red}{\textbf{-0.905}} & 1.000 & \textcolor{red}{\textbf{-1.000}} & -- & 0.133 & 0.459 & -0.667 & -- & 0.400 & \textcolor{blue}{\underline{-1.000}} \\
+\midrule
+Moving-Average & 0.516 & \textcolor{blue}{\underline{0.039}} & 0.724 & 0.257 & 0.047 & 0.399 & -0.733 & -- & \textcolor{red}{\textbf{-0.853}} & -0.333 \\
+ETS & 0.533 & 0.541 & \textcolor{blue}{\underline{0.629}} & \textcolor{red}{\textbf{0.162}} & \textcolor{blue}{\underline{-0.048}} & \textcolor{red}{\textbf{0.166}} & -0.733 & -- & \textcolor{blue}{\underline{-0.463}} & -1.000 \\
+ARIMA & 0.476 & 0.385 & 0.743 & \textcolor{blue}{\underline{0.210}} & \textcolor{red}{\textbf{-0.053}} & 0.353 & -0.867 & -- & -0.351 & -1.000 \\
+Seasonal-Naive & 0.664 & \textcolor{red}{\textbf{-0.628}} & 0.792 & 0.383 & 0.065 & 0.400 & -0.333 & -- & -0.304 & -0.333 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

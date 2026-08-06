@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T17:15:09Z",
+ "hf_metadata": {
+  "sha": "eacc2cf8894bf469c26d235d22c0379dfd2a06d6"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "yousefkoriem/ieee-ai-chatbot",
+ "repo_type": "spaces",
+ "sha": "eacc2cf8894bf469c26d235d22c0379dfd2a06d6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/yousefkoriem/ieee-ai-chatbot"
+}

@@ -1,0 +1,76 @@
+{
+ "captured_at": "2026-08-04T15:20:07Z",
+ "hf_metadata": {
+  "_id": "6a4a7787db4dfde15d2d4a15",
+  "author": "Mahenoor",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🚀",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Tds Ga3"
+  },
+  "createdAt": "2026-07-05T15:25:59.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mahenoor-tds-ga3.hf.space",
+  "id": "Mahenoor/tds-ga3",
+  "lastModified": "2026-07-05T15:50:45.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mahenoor-tds-ga3.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "9590871650dd98283e8406996cf974e6061912de",
+  "siblings": [
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "__pycache__/config.cpython-314.pyc"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "mahenoor-tds-ga3",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [],
+ "renamed_gitattributes": [],
+ "repo_id": "Mahenoor/tds-ga3",
+ "repo_type": "spaces",
+ "sha": "9590871650dd98283e8406996cf974e6061912de",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Mahenoor/tds-ga3"
+}

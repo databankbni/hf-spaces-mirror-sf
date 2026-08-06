@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T16:45:07Z",
+ "hf_metadata": {
+  "sha": "264e585d9a19cde431e9a82a83223a15c00c22c0"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "prabodhahdev/sl-jobs",
+ "repo_type": "spaces",
+ "sha": "264e585d9a19cde431e9a82a83223a15c00c22c0",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/prabodhahdev/sl-jobs"
+}

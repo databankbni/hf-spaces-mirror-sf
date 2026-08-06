@@ -1,0 +1,153 @@
+import type { Request, Response, NextFunction } from 'express';
+import { ApiError } from '@utils/errors.js';
+import { sendError } from '@utils/response.js';
+import { HTTP_STATUS, ERROR_CODES } from '@utils/constants.js';
+import logger from '@utils/logger.js';
+import type { PrismaClientKnownRequestError, ZodError, ZodIssue, FormattedZodError } from '../types/common.js';
+
+/**
+ * Global error handling middleware
+ * Must be the last middleware in the chain
+ */
+export const errorHandler = (
+  err: Error | ApiError,
+  req: Request,
+  res: Response,
+  _next: NextFunction,
+): void => {
+  // Log error
+  logger.error('Error occurred:', {
+    error: err.message,
+    stack: err.stack,
+    path: req.path,
+    method: req.method,
+    body: req.body,
+  });
+
+  // Handle known ApiError
+  if (err instanceof ApiError) {
+    sendError(res, err.statusCode, err.message, err.code, err.details);
+    return;
+  }
+
+  // Handle Prisma errors with detailed mapping
+  if (err.name === 'PrismaClientKnownRequestError') {
+    const prismaError = err as PrismaClientKnownRequestError;
+
+    switch (prismaError.code) {
+      case 'P2002': // Unique constraint violation
+        const field = prismaError.meta?.target?.[0] || 'field';
+        sendError(
+          res,
+          HTTP_STATUS.CONFLICT,
+          `A record with this ${field} already exists`,
+          ERROR_CODES.DUPLICATE_ENTRY,
+          { field, value: prismaError.meta?.target }
+        );
+        return;
+
+      case 'P2025': // Record not found
+        sendError(
+          res,
+          HTTP_STATUS.NOT_FOUND,
+          'The requested record was not found',
+          ERROR_CODES.NOT_FOUND
+        );
+        return;
+
+      case 'P2003': // Foreign key constraint failed
+        sendError(
+          res,
+          HTTP_STATUS.BAD_REQUEST,
+          'Related record not found',
+          ERROR_CODES.INVALID_INPUT,
+          { field: prismaError.meta?.field_name }
+        );
+        return;
+
+      case 'P2014': // Invalid relation
+        sendError(
+          res,
+          HTTP_STATUS.BAD_REQUEST,
+          'Invalid relationship between records',
+          ERROR_CODES.INVALID_INPUT
+        );
+        return;
+
+      default:
+        sendError(
+          res,
+          HTTP_STATUS.BAD_REQUEST,
+          'Database operation failed',
+          ERROR_CODES.DATABASE_ERROR,
+          process.env.NODE_ENV === 'development' ? { code: prismaError.code } : undefined
+        );
+        return;
+    }
+  }
+
+  // Handle Prisma validation errors
+  if (err.name === 'PrismaClientValidationError') {
+    sendError(
+      res,
+      HTTP_STATUS.BAD_REQUEST,
+      'Invalid data provided',
+      ERROR_CODES.VALIDATION_ERROR
+    );
+    return;
+  }
+
+  // Handle validation errors (from Zod or other validators)
+  if (err.name === 'ZodError') {
+    const zodError = err as ZodError;
+    const formattedErrors: FormattedZodError[] = zodError.errors.map((e: ZodIssue) => ({
+      field: e.path.join('.'),
+      message: e.message,
+    }));
+
+    sendError(
+      res,
+      HTTP_STATUS.UNPROCESSABLE_ENTITY,
+      'Validation failed',
+      ERROR_CODES.VALIDATION_ERROR,
+      formattedErrors
+    );
+    return;
+  }
+
+  // Handle JWT errors
+  if (err.name === 'JsonWebTokenError') {
+    sendError(res, HTTP_STATUS.UNAUTHORIZED, 'Invalid token', ERROR_CODES.TOKEN_INVALID);
+    return;
+  }
+
+  if (err.name === 'TokenExpiredError') {
+    sendError(res, HTTP_STATUS.UNAUTHORIZED, 'Token expired', ERROR_CODES.TOKEN_EXPIRED);
+    return;
+  }
+
+  // Handle unknown errors
+  const message = process.env.NODE_ENV === 'production'
+    ? 'Internal server error'
+    : err.message;
+
+  sendError(
+    res,
+    HTTP_STATUS.INTERNAL_SERVER_ERROR,
+    message,
+    ERROR_CODES.INTERNAL_ERROR,
+    process.env.NODE_ENV === 'production' ? undefined : err.stack,
+  );
+};
+
+/**
+ * Handle 404 - Route not found
+ */
+export const notFoundHandler = (req: Request, res: Response): void => {
+  sendError(
+    res,
+    HTTP_STATUS.NOT_FOUND,
+    `Route ${req.method} ${req.path} not found`,
+    ERROR_CODES.NOT_FOUND,
+  );
+};

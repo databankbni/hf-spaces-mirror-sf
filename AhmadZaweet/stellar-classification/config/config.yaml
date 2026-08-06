@@ -1,0 +1,29 @@
+data:
+  raw_path: "data/sdss-18-classification.csv"
+  processed_path: "data/processed_sdss_18.csv"
+
+model:
+  path: "models/LGBMClassifier.bz2"
+  onnx_path: "models/LGBMClassifier.onnx"
+  engine: "onnx"
+  name: "LightGBM"
+
+preprocessing:
+  drop_columns_suffix: "_ID"
+  metadata_columns: ["plate", "MJD"]
+  target_column: "class"
+  numeric_mapping:
+    GALAXY: 0
+    STAR: 1
+    QSO: 2
+  outlier_threshold: -1.5
+  outlier_neighbors: 20
+  random_state: 42
+  test_size: 0.4
+
+features:
+  - g
+  - r
+  - i
+  - z
+  - redshift

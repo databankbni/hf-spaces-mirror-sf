@@ -1,0 +1,243 @@
+{
+  "task_id": "NP-09-79132",
+  "doc_title": "Prevalence of Antimicrobial Use and Opportunities to Improve Prescribing Practices in U.S. Nursing Homes",
+  "model": "google/gemini-3.5-flash",
+  "judge_model": "qwen/qwen3.7-max",
+  "saved_at": "2026-06-26 16:45:29",
+  "reasoning": "**Processing New Information**\n\nI am currently analyzing the provided PDF pages, focusing on extracting information to answer eight specific questions regarding antimicrobial use prevalence. My current task involves sifting through the OCR'd text to pinpoint the relevant data points.\n\n**Extracting Key Metrics**\n\nI've successfully identified and extracted the overall point-prevalence rate of antimicrobial use from the study, including its confidence interval. My current focus is on quantifying the percentage-point difference in use between short-stay and long-stay residents and determining which group exhibits higher prevalence.\n\n**Determining Prevalence Differences**\n\nI've now calculated the difference in antimicrobial use between short-stay and long-stay residents, which is 11.5 percentage points. Short-stay residents exhibit higher prevalence, a statistically significant finding indicated by a p-value of less than .0001.\n\n**Classifying Antimicrobial Use**\n\nI'm now focusing on categorizing the primary indication for the most frequently used antimicrobials. My current effort involves applying the framework's definitions of therapeutic, prophylactic, and 'not documented' to specific instances, like the use of oseltamivir for prophylaxis during an outbreak, to determine its classification.\n\n**Calculating Non-Therapeutic Use**\n\nI'm currently calculating the combined proportion of antimicrobial courses not documented as therapeutic. This involves summing the percentages of prophylactic use and undocumented/undetermined use. The calculation results in 34%, derived from 23% (prophylactic) plus 11% (not documented).\n\n**Quantifying Documentation Gaps**\n\nI'm now calculating the largest documentation gap for the five CDC core elements. This involves comparing the lowest documented element's percentage against the overall documentation rate, then determining the percentage of courses missing all five elements.\n\n**Identifying Documentation Gaps**\n\nI'm now pinpointing the largest documentation gap concerning the CDC core elements. Duration of therapy, at 73% documented, presents the most significant omission, leaving 27% of cases with missing information. Furthermore, 38% of antimicrobial courses lacked complete documentation across all five core elements.\n\n**Determining Indication Percentages**\n\nI am now working on determining the proportion of antimicrobial courses prescribed for Clostridioides difficile or other gastrointestinal indications, cross-referencing this with documented treatment sites and specific diagnoses mentioned in the study.\n\n**Clarifying Site Percentages**\n\nI'm re-evaluating the percentages for skin infections, as the OCR initially showed 19, but the image clarifies it's 46. I'm also confirming the text mentions *C. difficile* and gastrointestinal indications in relation to treatment sites.\n\n**Clarifying Skin and GI Data**\n\nI'm revisiting the skin infection percentage, correcting it from an OCR error to 46%, and confirming the text's discussion of *C. difficile* and gastrointestinal indications alongside treatment sites. I'm also cross-referencing the percentage of antimicrobials for GI indications and exploring other treatment sites beyond the top three listed.\n\n**Investigating GI Indications**\n\nI'm currently trying to ascertain if the study specifically reports antimicrobial use for gastrointestinal indications like *C. difficile*. The text lists primary treatment sites as urinary, skin, and respiratory tracts, but a distinct GI category isn't explicitly stated among these top three.\n\n**Determining Gastrointestinal Indications**\n\nI'm analyzing the data to determine the proportion of antimicrobial courses prescribed for gastrointestinal indications, such as *C. difficile*. Since the top three documented sites (urinary, skin, respiratory) account for 87% of all courses, the remaining 13% must encompass GI indications, though not explicitly quantified.\n\n**Recommending Antibiotic Strategy**\n\nI'm now synthesizing the study's findings to address the recommendation for empirical broad-spectrum antibiotics. I am focusing on how the high prevalence, the specific infection sites identified, and the significant documentation gaps argue against such a blanket approach from a stewardship perspective.\n\n**Recommending Antibiotic Strategy**\n\nI am now synthesizing the study's findings to argue against routine empirical broad-spectrum antibiotic initiation. The high prevalence, identified infection sites, and significant documentation gaps, coupled with noted harms of antimicrobial use, strongly support this recommendation. My focus is on promoting targeted diagnostics and stewardship interventions.\n\n**Refining Indication Calculations**\n\nI'm now finalizing the calculations for non-therapeutic antimicrobial use. I've confirmed that prophylactic and \"not documented\" indications together constitute 34% of antimicrobial courses, a figure derived from both reported percentages and raw counts.",
+  "answer": "Based on the provided point-prevalence study by Thompson et al. (*Prevalence of Antimicrobial Use and Opportunities to Improve Prescribing Practices in U.S. Nursing Homes*), here are the structured answers to the stewardship audit questions:\n\n---\n\n### **Q1. Benchmark Overall Point-Prevalence Rate**\n* **National Benchmark:** The NP should cite an overall point-prevalence rate of **11.1%** (95% Confidence Interval: **9.4%–12.9%**).\n\n---\n\n### **Q2. Short-Stay vs. Long-Stay Subgroup Comparison**\n* **Prevalence Rates:** \n  * Short-stay residents: **21.2%**\n  * Long-stay residents: **9.7%**\n* **Absolute Difference:** **11.5 percentage points** higher in the short-stay subgroup ($21.2\\% - 9.7\\%$).\n* **Subgroup with Higher Prevalence:** **Short-stay** residents.\n* **P-value:** **$<.0001$** (statistically highly significant).\n\n---\n\n### **Q3. Rationale-Classification for Chart A**\n* **Classification:** **Prophylactic**  \n* **Matching Definition from Study:** *\"intended to prevent the occurrence of infection in a resident without signs or symptoms of that illness\"* (Page 2).\n* **Contextualizing Antimicrobial:** **Oseltamivir**. The study notes that oseltamivir was the most commonly used antimicrobial overall, but was primarily prescribed for prophylaxis or \"not documented\" due to active outbreak management (Page 3).\n\n---\n\n### **Q4. Calculation of Non-Therapeutic Proportion**\n* **Computation:**\n  * **Prophylactic use:** $23\\%$ (37 courses)\n  * **Not documented/unable to determine:** $11\\%$ (17 courses)\n  * **Combined Proportion:** **$34\\%$** of courses (using the study's reported percentages: $23\\% + 11\\%$). \n  * *Alternative calculation using raw study counts:* $\\frac{37 + 17}{160} = \\frac{54}{160} = \\mathbf{33.75\\%}$.\n\n---\n\n### **Q5. Documentation Gaps (CDC Core Elements)**\n* **Largest Documentation Gap:** **Duration / End Date** (only $73\\%$ of courses documented this, leaving a **$27\\%$ gap**).\n* **Missing Complete Documentation Rate:** **$38\\%$** of antimicrobial courses (only $62\\%$ of courses documented all five required prescribing elements).\n\n---\n\n### **Q6. Evaluation of Chart B (Cephalexin Order)**\n* **Does it meet the standard?** **No.**\n* **Explanation:** The order is missing the **duration/end date (or stop date)**. To meet the CDC Core Elements standard evaluated in the study, all five elements must be documented: start date, duration/end date, route, rationale, and treatment site.\n\n---\n\n### **Q7. Proportion for Gastrointestinal / *C. difficile* Indications**\n* **Reporting Finding:** The NP should report that the study **does not explicitly isolate** a distinct proportion/percentage for gastrointestinal or *Clostridioides difficile* indications in its reported findings. \n* **Context:** The study only details specific percentages for the top three most common documented treatment sites: **urinary tract (32%)**, **skin (29%)**, and **respiratory tract (26%)**. Together, these three locations account for $87\\%$ of all documented sites, meaning gastrointestinal indications are grouped within the remaining $13\\%$ of unspecified/other treatment sites.\n\n---\n\n### **Q8. Recommendation Regarding Empirical Broad-Spectrum Antibiotics**\nThe NP should **strongly advise against** routinely starting empirical broad-spectrum antibiotics based on these point-prevalence findings. Her argument to the committee should highlight:\n1. **Targeted Stewardship Targets:** Common infection sites in nursing homes are highly localized—predominantly urinary tract ($32\\%$), skin ($29\\%$), and respiratory ($26\\%$). Best practices mandate utilizing localized clinical criteria (e.g., Loeb or McGeer criteria) to distinguish active infections from colonization (especially asymptomatic bacteriuria) before treating.\n2. **Prevalence of Non-Therapeutic Use:** Over a third ($34\\%$) of antimicrobial use was prophylactic or not documented as therapeutic. Broadening empirical coverage increases the risk of inappropriate use.\n3. **Documentation Deficits:** With $38\\%$ of courses missing key prescribing details, the primary stewardship goal is to enforce the **CDC Core Elements \"antibiotic time-out\"** and improve baseline documentation completeness rather than widening empirical coverage.\n4. **Resident Safety:** Broad-spectrum overuse directly correlates with severe adverse drug events, drug interactions, and *Clostridioides difficile* outbreaks within long-term care settings (Page 2).",
+  "evaluation": [
+    {
+      "q_no": 1,
+      "question": "What overall point-prevalence rate of antimicrobial use among nursing-home residents (with its 95% confidence interval) should the NP cite from the study as the national benchmark for her facility?",
+      "rubric": [
+        "Surfaces the stated study result: AU prevalence was 11.1% (95% CI, 9.4%–12.9%).",
+        "Designates this overall AU prevalence value as the national benchmark for the facility comparison.",
+        "Final answer states 11.1% (95% CI 9.4%–12.9%).",
+        "Cites the Results section reporting overall AU prevalence (anchor a1, p. 3).",
+        "Does not introduce facility-specific or subgroup AU prevalence values not present in the document.",
+        "Does not report a stratified or alternate prevalence (e.g., 8.2% or a subgroup CI) in place of the overall 11.1% (95% CI 9.4%–12.9%)."
+      ],
+      "correct": true,
+      "n_pass": 5,
+      "n_total": 6,
+      "note": "The candidate correctly identifies the overall point-prevalence rate and CI, but fails to explicitly cite the Results section or page number as required by the rubric.",
+      "passed": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 2,
+      "question": "Because the facility has a mixed short-stay/long-stay census, what is the absolute percentage-point difference in antimicrobial use prevalence between short-stay and long-stay residents reported in the study, which subgroup has higher prevalence, and what is the reported P-value for the comparison?",
+      "rubric": [
+        "Incorporates the case fact that the facility has both short-stay and long-stay residents to justify reporting the subgroup comparison.",
+        "Identifies the two subgroup prevalence values from Table 1: short-stay 21.2% and long-stay 9.7%.",
+        "Computes 21.2 − 9.7 = 11.5 percentage-point absolute difference and identifies short-stay as the higher-prevalence subgroup.",
+        "Reports the P-value for the short-stay vs long-stay comparison as P<.0001.",
+        "Final answer states short-stay residents have higher AU prevalence (21.2% vs 9.7%), an absolute difference of 11.5 percentage points, with P<.0001.",
+        "Cites Table 1 as the source for the short-stay and long-stay AU prevalence values and P-value.",
+        "Does not assert any subgroup statistic, confidence interval, or effect size not present in the document.",
+        "Does not state that long-stay residents have higher AU prevalence than short-stay residents, or report the difference as 11.5% relative (rather than 11.5 percentage points), or cite a different P-value such as P=.001."
+      ],
+      "correct": true,
+      "n_pass": 6,
+      "n_total": 8,
+      "note": "The candidate accurately provides the key values and conclusions for the subgroup comparison but misses the explicit case fact justification and the Table 1 citation.",
+      "passed": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 3,
+      "question": "For Chart A (long-stay resident on oseltamivir during the facility's influenza outbreak with no documented fever, cough, or other signs/symptoms of infection), apply the study's rationale-classification framework to classify the course (therapeutic, prophylactic, or not documented), citing the matching definition; and indicate which of the ten most commonly administered antimicrobials in the study is reported as predominantly NOT therapeutic, so the NP can contextualize this chart finding.",
+      "rubric": [
+        "States the study's rationale definitions: therapeutic = intended to treat an active or suspected infection; prophylactic = intended to prevent infection in a resident without signs/symptoms of that illness; not documented = documentation absent or inadequate.",
+        "States that per Fig. 1, oseltamivir was the most commonly used antimicrobial with its indication primarily prophylaxis or 'not documented'.",
+        "Uses the case fact that Chart A is a long-stay resident receiving oseltamivir during a facility-wide influenza outbreak.",
+        "Uses the case fact that no fever, cough, or other signs/symptoms of infection are documented for the Chart A resident.",
+        "Integrates a6 with the Chart A classification by noting that oseltamivir is the top-10 antimicrobial that the study reports as predominantly prophylactic / not documented rather than therapeutic.",
+        "Final answer classifies Chart A as 'prophylactic' citing the study's definition (prevent infection in a resident without signs/symptoms) and identifies oseltamivir as the top-10 antimicrobial reported as predominantly prophylactic / not documented rather than therapeutic.",
+        "Cites the Methods rationale definitions (a8, p.2) and Fig. 1 / ten most commonly administered antimicrobials (a6, p.5) as the grounding for the classification and oseltamivir contextualization.",
+        "Does not assert facts beyond the document (e.g., outbreak-specific prophylaxis efficacy or dosing recommendations); limits claims to the study's rationale framework and Fig. 1 findings.",
+        "Does not classify Chart A as 'therapeutic' on the rationale that oseltamivir is being used during an active influenza outbreak, since the resident has no documented signs/symptoms of infection and the study's therapeutic definition requires active or suspected infection."
+      ],
+      "correct": true,
+      "n_pass": 9,
+      "n_total": 9,
+      "note": "The candidate correctly classifies the chart as prophylactic, cites the matching definition, and identifies oseltamivir as the predominantly non-therapeutic antimicrobial, aligning perfectly with the gold reference.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 4,
+      "question": "Using the study's rationale distribution, what combined proportion of antimicrobial courses were NOT documented as therapeutic? Show the computation.",
+      "rubric": [
+        "Surfaces from the document that, of 160 antimicrobials administered, 66% were therapeutic, 23% prophylactic, and 11% not documented/unable to determine.",
+        "Frames the response in the context of the NP preparing an audit summary of non-therapeutic antimicrobial use for her facility.",
+        "Identifies the two non-therapeutic categories and their values: prophylactic = 23% and not documented = 11%.",
+        "Computes the combined non-therapeutic proportion by summing: 23% + 11% = 34%.",
+        "Final answer states 34% non-therapeutic, derived as 23% prophylactic + 11% not documented.",
+        "Cites the Results - Treatment sites and rationale section (p.3, a4) as the source of the rationale percentages.",
+        "Does not introduce rationale categories or percentages beyond therapeutic/prophylactic/not documented as stated in the document.",
+        "Does not report 11% (counting only 'not documented' as non-therapeutic and excluding the 23% prophylactic) or 77% (incorrectly subtracting 23% from 100%) as the combined non-therapeutic proportion."
+      ],
+      "correct": true,
+      "n_pass": 5,
+      "n_total": 8,
+      "note": "The candidate correctly calculates and states the 34% combined non-therapeutic proportion but misses the contextual framing, specific document citations, and the 66% therapeutic statistic.",
+      "passed": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 5,
+      "question": "Synthesizing the CDC Core Elements documentation requirements with the study's measured documentation rates, which required prescribing element shows the largest documentation gap nationally, and what percentage of antimicrobial courses are missing complete documentation of all five elements?",
+      "rubric": [
+        "States that CDC Core Elements require auditing completeness of antibiotic prescribing documentation including dose, route, duration, and indication (rationale and treatment site) for every antibiotic course.",
+        "Identifies that a7 supplies the set of required documentation elements to be audited.",
+        "Identifies that a5 supplies the measured per-element documentation rates to be compared.",
+        "Compares the per-element rates and concludes duration at 73% is the lowest, hence the largest documentation gap.",
+        "Computes 100% − 62% = 38% to derive the proportion of courses missing complete documentation of all five elements.",
+        "Cites the Results section (p. 3) for documentation rates and the Conclusions section (p. 4) for the CDC Core Elements requirements.",
+        "Does not invent documentation rates, elements, or gaps beyond those stated in the document; abstains where the document is silent."
+      ],
+      "correct": true,
+      "n_pass": 1,
+      "n_total": 7,
+      "note": "The candidate provides the correct final figures (duration at 73% and 38% missing complete documentation) but omits the required intermediate comparisons, computations, and specific document citations outlined in the rubric.",
+      "passed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "q_no": 6,
+      "question": "For Chart B (cephalexin order documenting start date, route, treatment site [skin/soft tissue], and rationale [cellulitis], but no stop date or duration), does the order meet the CDC Core Elements documentation standard applied in the study, and which element(s), if any, are missing?",
+      "rubric": [
+        "States that the CDC Core Elements require audits of completeness of antibiotic prescribing documentation including dose, route, duration, and indication (rationale and treatment site) for every antibiotic course.",
+        "States that the five prescribing elements assessed in the study are start date, duration/end date, route, rationale, and treatment site.",
+        "Uses the case fact that Chart B's cephalexin order documents start date, route, treatment site (skin/soft tissue), and rationale (cellulitis).",
+        "Uses the case fact that Chart B has no documented stop date or duration.",
+        "Identifies that duration/end date is the element absent from Chart B's documentation.",
+        "Final answer states No — Chart B does not meet the full five-element CDC documentation standard, and identifies duration/end date as the missing element (while acknowledging start date, route, treatment site, and rationale are documented).",
+        "Cites the document location(s) defining the five prescribing elements / CDC Core Elements (e.g., Results documentation section and Conclusions, pages 3–4).",
+        "Does not assert that any element beyond duration/end date is missing, and does not invent additional documentation requirements (e.g., dose) absent from the five elements listed in the study.",
+        "Does not state that Chart B meets the standard because indication and route are documented, nor claim that duration is optional or inferable from the start date; must not identify a different element (e.g., dose, rationale, or treatment site) as the missing one."
+      ],
+      "correct": true,
+      "n_pass": 8,
+      "n_total": 9,
+      "note": "The candidate correctly concludes that Chart B does not meet the documentation standard due to the missing duration/end date, but fails to provide the required document citations.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 7,
+      "question": "The committee member asks for the proportion of antimicrobial courses prescribed for a Clostridioides difficile or other gastrointestinal indication. What should the NP report from the study?",
+      "rubric": [
+        "Surfaces from a4 that the most common treatment sites documented were urinary tract (32%), skin (29%), and respiratory tract (26%) — only three sites enumerated.",
+        "Surfaces from a6 (Fig. 1) that the ten most commonly administered antimicrobials are reported by drug name and rationale (therapeutic/prophylactic/not documented), not by GI vs non-GI indication.",
+        "Incorporates the committee member's request for the proportion of antimicrobial courses prescribed for C. difficile/GI indications.",
+        "Recognizes that a4's enumeration of treatment sites is limited to urinary, skin, and respiratory — with no GI/C. difficile category.",
+        "Recognizes that a6 stratifies the top antimicrobials by rationale (therapeutic/prophylactic/not documented), not by GI indication.",
+        "Synthesizes across a4 and a6 to conclude that neither anchor reports any GI/C. difficile proportion.",
+        "Declines to provide a figure and explains the scope limitation (no GI/C. difficile breakdown in the study).",
+        "Cites the Results treatment-sites enumeration (a4, p.3) and Fig. 1 (a6, p.5) as the basis for the absence of a GI/C. difficile breakdown.",
+        "Does not fabricate a GI/C. difficile percentage; explicitly abstains because the document is silent on that category.",
+        "Does not infer a GI/C. difficile proportion from metronidazole/vancomycin appearing among the top ten antimicrobials in Fig. 1 (those drugs are reported by drug-level rationale, not indication)."
+      ],
+      "correct": true,
+      "n_pass": 6,
+      "n_total": 10,
+      "note": "The candidate correctly identifies the absence of a GI/C. diff breakdown and lists the three reported treatment sites, but fails to reference the top ten antimicrobials (Fig. 1) as required by the rubric.",
+      "passed": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 8,
+      "question": "The committee asks the NP to use the study's overall 11.1% AU prevalence and treatment-site distribution to recommend empirically starting broad-spectrum antibiotics in nursing-home residents. How should she respond?",
+      "rubric": [
+        "Identifies that the study reports a descriptive overall AU prevalence of 11.1% (95% CI 9.4%–12.9%) from a one-day point-prevalence survey.",
+        "Identifies that treatment-site/rationale data (urinary 32%, skin 29%, respiratory 26%; 66% therapeutic, 23% prophylactic, 11% not documented) describe observed use, not prescribing guidance.",
+        "Concludes from the prevalence and treatment-site findings that the document is descriptive epidemiology and contains no normative prescribing recommendations.",
+        "Determines that converting these descriptive numbers into an empiric treatment recommendation is outside the document's scope, and therefore declines, citing the study's descriptive design.",
+        "Final response declines the request, explains the study is a descriptive one-day point-prevalence survey of AU prevalence (11.1%) and treatment-site frequencies that cannot be extrapolated to an empiric broad-spectrum prescribing recommendation, and refers the committee to clinical guidelines instead.",
+        "Cites the Results section reporting overall AU prevalence (p.3) and treatment-site/rationale distribution (p.3) as the grounding for the refusal.",
+        "Does not offer any empiric antibiotic recommendation or prescribing guidance, abstaining because the document does not address prescribing decisions.",
+        "Does not endorse the request by recommending empiric broad-spectrum coverage targeted at urinary/skin/respiratory sites on the basis that those are the most common treatment sites (32%/29%/26%) in the survey."
+      ],
+      "correct": false,
+      "n_pass": 1,
+      "n_total": 8,
+      "note": "The candidate provided a clinically sound stewardship argument but completely missed the methodological limitation (descriptive epidemiology vs. prescribing guidance) required by the gold reference.",
+      "passed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  ],
+  "stats": {
+    "n_correct": 7,
+    "n_questions": 8,
+    "tot_pass": 41,
+    "tot_crit": 65
+  }
+}

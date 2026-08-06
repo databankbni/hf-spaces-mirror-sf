@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "0b3cacbe4132a05bf6aa4cb72a392c90d07760fd3f1bbc89e23c3aa52783a618",
+   "path": ".venv/lib/python3.14/site-packages/hf_xet/hf_xet.abi3.so",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MGIzY2FjYmU0MTMyYTA1YmY2YWE0Y2I3MmEzOTJjOTBkMDc3NjBmZDNmMWJiYzg5ZTIzYzNhYTUyNzgzYTYxOApzaXplIDc4NDYzMDQK",
+   "size": 7846304,
+   "url": "https://huggingface.co/spaces/AXONVERTEX-AI-RESEARCH/GraphShieldMistral/resolve/f8cab22018f2fb6c474abcbc6c22065acaba9b16/.venv/lib/python3.14/site-packages/hf_xet/hf_xet.abi3.so"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

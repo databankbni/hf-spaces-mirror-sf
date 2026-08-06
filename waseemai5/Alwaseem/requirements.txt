@@ -1,0 +1,14 @@
+torch
+torchvision
+torchaudio
+diffusers>=0.31.0
+transformers
+accelerate
+opencv-python
+Pillow
+gradio>=4.40.0
+spaces
+torchao
+tqdm
+sentencepiece
+protobuf

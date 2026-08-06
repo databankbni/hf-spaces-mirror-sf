@@ -1,0 +1,208 @@
+document.addEventListener('DOMContentLoaded', async () => {
+    const pathParts = window.location.pathname.split('/');
+    const wyscoutId = pathParts[pathParts.length - 1];
+
+    if (!wyscoutId || isNaN(wyscoutId)) {
+        document.getElementById('loader').innerHTML = '<p>Jogador InvÃ¡lido.</p>';
+        return;
+    }
+
+    // Tab Navigation
+    const navItems = document.querySelectorAll('.nav-item');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navItems.forEach(nav => nav.classList.remove('active'));
+            tabPanes.forEach(tab => tab.classList.remove('active'));
+            
+            item.classList.add('active');
+            const targetId = `tab-${item.getAttribute('data-tab')}`;
+            document.getElementById(targetId).classList.add('active');
+        });
+    });
+
+    let playerData = null;
+
+    // Load Player Data
+    try {
+        const response = await fetch(`/api/datascouting/player/${wyscoutId}`);
+        if (!response.ok) throw new Error("Player not found");
+        const respData = await response.json();
+        playerData = respData.player || respData; // Handle if it's wrapped in 'player' key
+        
+        document.getElementById('player-name').innerText = playerData.Player || 'Unknown Player';
+        document.getElementById('player-details').innerText = `${playerData['Primary position']} â¢ ${playerData.Team} â¢ ${playerData.Age} anos`;
+        
+        // Club logo logic: The user requested only club logos to avoid photo issues
+        const teamStr = playerData.Team.replace(/\s+/g, '-').toLowerCase();
+        document.getElementById('club-logo').src = `/api/data/logo/${playerData.Team}`;
+        
+        // Setup IFrames with player pre-selected using the CORRECT URL parameters for each module
+        const encodedPlayer = encodeURIComponent(playerData.Player);
+        const encodedTeam = encodeURIComponent(playerData.Team);
+        
+        // Easy Scout uses ?id= and ?team=
+        document.getElementById('cartao-content').innerHTML = `
+            <iframe src="/report.html?id=${wyscoutId}&team=${encodedTeam}&hide_sidebar=true&v=3"></iframe>
+        `;
+        
+        // SOM Engine uses ?id= and ?player=
+        document.getElementById('adn-content').innerHTML = `
+            <iframe src="/som_engine.html?id=${wyscoutId}&player=${encodedPlayer}&hide_sidebar=true&v=3"></iframe>
+        `;
+        
+        // H2H Showcase uses ?playerA=
+        document.getElementById('h2h-content').innerHTML = `
+            <iframe src="/h2h.html?playerA=${wyscoutId}&hide_sidebar=true&v=3"></iframe>
+        `;
+        loadRanks();
+        loadMoneyball();
+
+        document.getElementById('loader').style.display = 'none';
+        document.getElementById('app').style.display = 'flex';
+        
+    } catch (err) {
+        console.error(err);
+        document.getElementById('loader').innerHTML = '<p>Erro ao carregar os dados do jogador.</p>';
+    }
+
+    // Ranks Loading
+    async function loadRanks(ageFilter = '') {
+        const container = document.getElementById('ranks-content');
+        container.innerHTML = '<div style="text-align:center; padding: 2rem;"><i class="fas fa-spinner fa-spin fa-2x"></i><p>A calcular...</p></div>';
+        
+        try {
+            let url = `/api/scoring/player_rank?wyscout_id=${wyscoutId}`;
+            if (ageFilter) {
+                url += `&age_filter=${ageFilter}`;
+            }
+            const res = await fetch(url);
+            const data = await res.json();
+            
+            const results = data.results || [];
+            if (results.length === 0) {
+                container.innerHTML = '<p style="text-align:center; padding:2rem; color:var(--text-muted);">Sem dados de rank para este jogador.</p>';
+                return;
+            }
+            
+            // Sort by country rank raw ascending (best first)
+            results.sort((a, b) => (a.country_raw_rank || 9999) - (b.country_raw_rank || 9999));
+            
+            let html = '';
+            for (let r of results) {
+                // Formatting helper
+                const getRankDisplay = (rank, total) => {
+                    if (!rank || !total) return '-';
+                    const pct = rank / total;
+                    let colorClass = '';
+                    if (pct <= 0.1) colorClass = 'gold';
+                    else if (pct <= 0.3) colorClass = 'green';
+                    else if (pct <= 0.5) colorClass = 'blue';
+                    return `<strong class="${colorClass}">#${rank}</strong><span>de ${total}</span>`;
+                };
+
+                html += `
+                    <div class="rank-item">
+                        <div class="rank-header">
+                            <h3>${r.template}</h3>
+                            <span class="rank-badge">${r.league_score ? r.league_score.toFixed(1) : '-'} Score</span>
+                        </div>
+                        <div class="rank-stats">
+                            <div class="stat-box">
+                                <span>Liga (${data.competition})</span>
+                                ${getRankDisplay(r.league_rank, r.league_total)}
+                            </div>
+                            <div class="stat-box">
+                                <span>PaÃ­s (Sem Coef.)</span>
+                                ${getRankDisplay(r.country_raw_rank, r.country_raw_total)}
+                            </div>
+                            <div class="stat-box">
+                                <span>PaÃ­s (Ajustado)</span>
+                                ${getRankDisplay(r.country_rank, r.country_total)}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            console.log('Moneyball HTML length:', html.length); container.innerHTML = html;
+        } catch (err) {
+            console.error(err);
+            container.innerHTML = '<p style="text-align:center; color:red;">Erro ao carregar classificaÃ§Ãµes.</p>';
+        }
+    }
+
+    document.getElementById('apply-age-btn').addEventListener('click', () => {
+        const val = document.getElementById('rank-age-filter').value;
+        loadRanks(val);
+    });
+    
+    document.getElementById('rank-age-filter').addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            loadRanks(e.target.value);
+        }
+    });
+            
+// Moneyball Identities Loading
+    let moneyballLoaded = false;
+    async function loadMoneyball() {
+        if (moneyballLoaded) return;
+        const container = document.getElementById('moneyball-content');
+        container.innerHTML = '<div style="text-align:center; padding: 2rem;"><i class="fas fa-spinner fa-spin fa-2x"></i><p>A calcular...</p></div>';
+        
+        try {
+            const url = `/api/moneyball/player_tactical_identities?wyscout_id=` + wyscoutId + `&cb=` + new Date().getTime();
+            const res = await fetch(url);
+            const data = await res.json();
+            
+            const results = data.identities || [];
+            if (results.length === 0) {
+                container.innerHTML = '<p style="text-align:center; padding:2rem; color:var(--text-muted);">Sem perfis de jogo disponíveis para esta posição.</p>';
+                return;
+            }
+            
+            let html = '';
+            for (let r of results) {
+                const pct = r.league_rank / r.league_total;
+                let colorClass = '';
+                if (pct <= 0.1) colorClass = 'gold';
+                else if (pct <= 0.25) colorClass = 'green';
+                else if (pct <= 0.5) colorClass = 'blue';
+
+                html += `
+                    <div class="rank-item">
+                        <div class="rank-header">
+                            <h3>${r.name}</h3>
+                            <span class="rank-badge">${r.score ? r.score.toFixed(2) : '-'} Score</span>
+                        </div>
+                        <p style="color:var(--text-muted); font-size: 0.9rem; margin-top:-5px; margin-bottom:15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">${r.description}</p>
+                        <div class="rank-stats">
+                            <div class="stat-box">
+                                <span>Liga (${r.league})</span>
+                                <strong class="${colorClass}">#${r.league_rank}</strong><span>de ${r.league_total}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            console.log('Moneyball HTML length:', html.length); container.innerHTML = html;
+            moneyballLoaded = true; console.log('Moneyball loaded!');
+        } catch (err) {
+            console.error(err);
+            container.innerHTML = '<p style="text-align:center; color:red;">Erro ao carregar identidades.</p>';
+        }
+    }
+
+    document.getElementById('info-btn').addEventListener('click', () => {
+        Swal.fire({
+            title: 'Info do Perfil',
+            text: 'Este é o teu hub pessoal gerado pela Inteligência Artificial da Elemento. Aqui podes aceder ao teu cartão de época, comparar com outros e ver o teu rank.',
+            icon: 'info',
+            background: '#1e293b',
+            color: '#fff',
+            confirmButtonColor: '#00d2ff'
+        });
+    });
+});

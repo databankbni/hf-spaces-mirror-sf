@@ -1,0 +1,7 @@
+async generateInvoiceForBooking(bookingId) {
+        if (!this.hasPermission('create_invoice')) {
+            this.showToast('You do not have permission to create invoices', 'error');
+            return;
+        }
+        try {
+            const invoice = await db.generateInvoice(bookingId);

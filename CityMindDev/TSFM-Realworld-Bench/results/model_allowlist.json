@@ -1,0 +1,16 @@
+{
+  "models": [
+    "Chronos-2",
+    "TiRex",
+    "TimesFM-2.5",
+    "Toto-1.0",
+    "Moirai-2.0",
+    "Chronos-Bolt",
+    "TabPFN-TS",
+    "Sundial",
+    "Moving-Average",
+    "ETS",
+    "ARIMA",
+    "Seasonal-Naive"
+  ]
+}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Material Catalog — TestSupplier{% endblock %}
+{% block content %}
+<h1>Material Catalog</h1>
+<p style="margin:8px 0 4px">
+  <a href="/materials" {% if not family %}style="font-weight:700"{% endif %}>All</a> ·
+  <a href="/materials?family=precursor" {% if family == 'precursor' %}style="font-weight:700"{% endif %}>Precursors</a> ·
+  <a href="/materials?family=process_gas" {% if family == 'process_gas' %}style="font-weight:700"{% endif %}>Process gases</a> ·
+  <a href="/materials?family=wafer" {% if family == 'wafer' %}style="font-weight:700"{% endif %}>Wafers</a>
+  <span class="muted"> · spec conformance report: <a href="/api/v1/conformance">/api/v1/conformance</a></span>
+</p>
+<table id="materials">
+  <thead>
+  <tr><th>Material Code</th><th>Name</th><th>Family</th><th>CAS No.</th><th>UN No.</th>
+      <th>Base Unit</th><th>Hazard Class</th></tr>
+  </thead>
+  <tbody>
+  {% for m in materials %}
+  <tr>
+    <td><a href="/materials/{{ m.material_code }}">{{ m.material_code }}</a></td>
+    <td>{{ m.name or m.material_name }}</td>
+    <td><span class="pill">{{ m.family }}</span></td>
+    <td>{{ m.cas_number or m.cas_no or '' }}</td>
+    <td>{{ m.un_number or '' }}</td>
+    <td>{{ m.base_unit or m.uom or '' }}</td>
+    <td>{{ m.hazard_class or m.dg_class or '' }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

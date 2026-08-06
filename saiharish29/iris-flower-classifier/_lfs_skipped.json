@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "2456e3aa04ef3db057ee1564bf469c46c748d0a4802ea212c4c963b3da2adf89",
+   "path": "Iris_Flower_Demo_ML.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjQ1NmUzYWEwNGVmM2RiMDU3ZWUxNTY0YmY0NjljNDZjNzQ4ZDBhNDgwMmVhMjEyYzRjOTYzYjNkYTJhZGY4OQpzaXplIDEzMjc4NjQK",
+   "size": 1327864,
+   "url": "https://huggingface.co/spaces/saiharish29/iris-flower-classifier/resolve/52de91b6d59901d77c3a8becbf042232523fb508/Iris_Flower_Demo_ML.pdf"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

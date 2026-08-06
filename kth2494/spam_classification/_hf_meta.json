@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:30:07Z",
+ "hf_metadata": {
+  "sha": "22231e524ed13cfb2bddb00e1538e55449794f20"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "kth2494/spam_classification",
+ "repo_type": "spaces",
+ "sha": "22231e524ed13cfb2bddb00e1538e55449794f20",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/kth2494/spam_classification"
+}

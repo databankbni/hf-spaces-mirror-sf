@@ -1,0 +1,78 @@
+{
+  "top_ids": [
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "nvidia/nemotron-3-super-120b-a12b:free",
+    "google/gemma-4-31b-it:free",
+    "google/gemma-4-26b-a4b-it:free",
+    "poolside/laguna-xs-2.1:free",
+    "tencent/hy3:free"
+  ],
+  "top_models": [
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "created": 1780551208,
+      "context_length": 1000000,
+      "params_b": 550,
+      "content_pass": 2,
+      "reasoning_pass": 0,
+      "total_tests": 2,
+      "reliability": 1.00,
+      "avg_latency_ms": 866
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b:free",
+      "created": 1773245239,
+      "context_length": 1000000,
+      "params_b": 120,
+      "content_pass": 2,
+      "reasoning_pass": 0,
+      "total_tests": 2,
+      "reliability": 1.00,
+      "avg_latency_ms": 838
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "created": 1775148486,
+      "context_length": 262144,
+      "params_b": 31,
+      "content_pass": 2,
+      "reasoning_pass": 0,
+      "total_tests": 2,
+      "reliability": 1.00,
+      "avg_latency_ms": 891
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "created": 1775227989,
+      "context_length": 262144,
+      "params_b": 26,
+      "content_pass": 2,
+      "reasoning_pass": 0,
+      "total_tests": 2,
+      "reliability": 1.00,
+      "avg_latency_ms": 769
+    },
+    {
+      "id": "poolside/laguna-xs-2.1:free",
+      "created": 1783002429,
+      "context_length": 262144,
+      "params_b": 0,
+      "content_pass": 0,
+      "reasoning_pass": 2,
+      "total_tests": 2,
+      "reliability": 1.00,
+      "avg_latency_ms": 503
+    },
+    {
+      "id": "tencent/hy3:free",
+      "created": 1783344048,
+      "context_length": 262144,
+      "params_b": 0,
+      "content_pass": 0,
+      "reasoning_pass": 2,
+      "total_tests": 2,
+      "reliability": 1.00,
+      "avg_latency_ms": 1991
+    }
+  ]
+}

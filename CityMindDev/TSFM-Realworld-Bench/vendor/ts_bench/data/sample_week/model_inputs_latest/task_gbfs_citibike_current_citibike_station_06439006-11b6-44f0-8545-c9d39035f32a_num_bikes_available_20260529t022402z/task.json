@@ -1,0 +1,17 @@
+{
+  "task_id": "task_gbfs_citibike_current_citibike_station_06439006-11b6-44f0-8545-c9d39035f32a_num_bikes_available_20260529t022402z",
+  "dataset_id": "gbfs_citibike_current",
+  "target_entity_id": "citibike_station_06439006-11b6-44f0-8545-c9d39035f32a",
+  "target_variable_id": "num_bikes_available",
+  "forecast_issue_time": "2026-05-29T02:24:10.932854Z",
+  "context_start": "2026-05-29T02:24:02.136568Z",
+  "context_end": "2026-05-29T02:24:02.136568Z",
+  "horizon_start": "2026-05-29T03:24:02.136568Z",
+  "horizon_end": "2026-05-29T03:24:02.136568Z",
+  "input_length": "1",
+  "horizon_length": "1",
+  "frequency": "snapshot",
+  "covariate_variable_ids": "[\"num_docks_available\"]",
+  "task_split": "sample_week",
+  "created_at": "2026-05-29T02:24:10.932854Z"
+}

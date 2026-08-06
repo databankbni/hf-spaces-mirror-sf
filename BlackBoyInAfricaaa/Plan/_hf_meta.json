@@ -1,0 +1,74 @@
+{
+ "captured_at": "2026-08-06T02:53:22Z",
+ "hf_metadata": {
+  "_id": "6a718852e74f0eb4866c4242",
+  "author": "BlackBoyInAfricaaa",
+  "cardData": {
+   "colorFrom": "yellow",
+   "colorTo": "gray",
+   "emoji": "🎯",
+   "pinned": false,
+   "sdk": "static",
+   "title": "Trigger Comment System Roadmap"
+  },
+  "createdAt": "2026-08-04T06:36:02.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://blackboyinafricaaa-plan.static.hf.space",
+  "id": "BlackBoyInAfricaaa/Plan",
+  "lastModified": "2026-08-05T18:28:16.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "aba01c9559bac157daab6c2d1ee0e2410f8fc666",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "blackboyinafricaaa-plan",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "BlackBoyInAfricaaa/Plan",
+ "repo_type": "spaces",
+ "sha": "aba01c9559bac157daab6c2d1ee0e2410f8fc666",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/BlackBoyInAfricaaa/Plan"
+}

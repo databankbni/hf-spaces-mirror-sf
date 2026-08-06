@@ -1,0 +1,17 @@
+{
+  "task_id": "task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z",
+  "dataset_id": "binance_btcusdt_1h",
+  "target_entity_id": "crypto_btcusdt",
+  "target_variable_id": "close",
+  "forecast_issue_time": "2026-05-29T02:50:04.998727Z",
+  "context_start": "2026-05-24T03:00:00Z",
+  "context_end": "2026-05-28T02:00:00Z",
+  "horizon_start": "2026-05-28T03:00:00Z",
+  "horizon_end": "2026-05-29T02:00:00Z",
+  "input_length": "96",
+  "horizon_length": "24",
+  "frequency": "1h",
+  "covariate_variable_ids": "[\"high\", \"low\", \"open\", \"volume\"]",
+  "task_split": "sample_week",
+  "created_at": "2026-05-29T02:50:04.998727Z"
+}

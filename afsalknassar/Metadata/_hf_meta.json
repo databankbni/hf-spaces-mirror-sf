@@ -1,0 +1,108 @@
+{
+ "captured_at": "2026-08-04T15:34:55Z",
+ "hf_metadata": {
+  "_id": "6a1d65eb2dd08064199fc8da",
+  "author": "afsalknassar",
+  "cardData": {
+   "colorFrom": "indigo",
+   "colorTo": "gray",
+   "emoji": "💻",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Testserver"
+  },
+  "createdAt": "2026-06-01T10:58:51.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://afsalknassar-metadata.hf.space",
+  "id": "afsalknassar/Metadata",
+  "lastModified": "2026-07-14T13:57:44.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "abuse": {
+    "detector": "manual/hub",
+    "flaggedAt": "2026-07-31T20:13:45.068Z",
+    "reason": "[USER-LOCKED-OUT]Locked by abuse-handler by rule: cmdline match: 'wireproxy' in 'wireproxy -c /tmp/easyproxy-warp/wireproxy.conf'. socks5 proxy on :1080 (triggered by Space afsalknassar/cinepro-org)"
+   },
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "afsalknassar-metadata.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Flagged as abusive",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "PAUSED"
+  },
+  "sdk": "docker",
+  "sha": "9ac0baae80230ce6c0ecafa8c411c05cf10078df",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "Dockerfile1"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "addon.js"
+   },
+   {
+    "rfilename": "out.json"
+   },
+   {
+    "rfilename": "package-lock.json"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "temp.json"
+   }
+  ],
+  "subdomain": "afsalknassar-metadata",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "afsalknassar/Metadata",
+ "repo_type": "spaces",
+ "sha": "9ac0baae80230ce6c0ecafa8c411c05cf10078df",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/afsalknassar/Metadata"
+}

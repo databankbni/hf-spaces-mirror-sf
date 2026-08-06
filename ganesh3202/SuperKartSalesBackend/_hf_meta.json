@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:54Z",
+ "hf_metadata": {
+  "sha": "e75bde9ffc752388ec7ed76b4a85cc7158f70bd5"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ganesh3202/SuperKartSalesBackend",
+ "repo_type": "spaces",
+ "sha": "e75bde9ffc752388ec7ed76b4a85cc7158f70bd5",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/ganesh3202/SuperKartSalesBackend"
+}

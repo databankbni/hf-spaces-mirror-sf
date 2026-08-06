@@ -1,0 +1,82 @@
+{
+ "captured_at": "2026-08-04T13:08:11Z",
+ "hf_metadata": {
+  "_id": "6a4e0fc6cc14601aee6524fd",
+  "author": "24691A3267",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "green",
+   "emoji": "🔥",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Ai Jobs Market"
+  },
+  "createdAt": "2026-07-08T08:52:22.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://24691a3267-ai-jobs-market.hf.space",
+  "id": "24691A3267/ai-jobs-market",
+  "lastModified": "2026-07-08T08:56:55.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "24691a3267-ai-jobs-market.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "52ef4897733e891ef72fb4522d6be06e9c68fb08",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "ai_jobs_market_2025_2026.csv.xlsx"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "model.pkl"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "24691a3267-ai-jobs-market",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 15450381
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "24691A3267/ai-jobs-market",
+ "repo_type": "spaces",
+ "sha": "52ef4897733e891ef72fb4522d6be06e9c68fb08",
+ "web_url": "https://huggingface.co/spaces/24691A3267/ai-jobs-market"
+}

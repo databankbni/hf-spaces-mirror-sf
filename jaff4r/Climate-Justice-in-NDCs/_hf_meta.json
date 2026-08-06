@@ -1,0 +1,440 @@
+{
+ "captured_at": "2026-08-06T03:14:56Z",
+ "hf_metadata": {
+  "_id": "6a73088a3ccbc2fbd145ba0b",
+  "author": "jaff4r",
+  "cardData": {
+   "colorFrom": "pink",
+   "colorTo": "green",
+   "emoji": "🏢",
+   "pinned": false,
+   "sdk": "static",
+   "title": "Climate Justice In NDCs"
+  },
+  "createdAt": "2026-08-05T09:55:22.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://jaff4r-climate-justice-in-ndcs.static.hf.space",
+  "id": "jaff4r/Climate-Justice-in-NDCs",
+  "lastModified": "2026-08-05T15:49:57.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "1129c0864459b81183ae2f91509bc843b8e2ffb7",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "ndcs/.keep"
+   },
+   {
+    "rfilename": "ndcs/10 France ANNEX.pdf"
+   },
+   {
+    "rfilename": "ndcs/100 Congo FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/101 UAE.pdf"
+   },
+   {
+    "rfilename": "ndcs/102 Lebanon.pdf"
+   },
+   {
+    "rfilename": "ndcs/102 NDC Kazakhstan 3.0 RUSS.pdf"
+   },
+   {
+    "rfilename": "ndcs/110 Gabon FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/110 Morocco FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/112 Bolivia ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/114 Angola.pdf"
+   },
+   {
+    "rfilename": "ndcs/114 Sri Lanka.pdf"
+   },
+   {
+    "rfilename": "ndcs/118 Ecuador ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/128 BELIZE.pdf"
+   },
+   {
+    "rfilename": "ndcs/13 Iceland's 2035 NDC.pdf"
+   },
+   {
+    "rfilename": "ndcs/13 Serbia.pdf"
+   },
+   {
+    "rfilename": "ndcs/13 Yemens NDC3.0 Vision.pdf"
+   },
+   {
+    "rfilename": "ndcs/132 COTE D'IVOIRE FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/135 Comoros FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/137 Mauritania FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/137 Timor-Leste.pdf"
+   },
+   {
+    "rfilename": "ndcs/138 Paraguay NDC 3.0 ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/14 Montenegro.pdf"
+   },
+   {
+    "rfilename": "ndcs/146 Vanuatu NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/147 Sierra Leone NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/15 Japan.pdf"
+   },
+   {
+    "rfilename": "ndcs/15 Liechtenstein.pdf"
+   },
+   {
+    "rfilename": "ndcs/15 Thailand NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/152 Rwanda NDC3.0 Final.pdf"
+   },
+   {
+    "rfilename": "ndcs/153 The Bahamas NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/157 Costa Rica ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/157 NDC 3.0 México ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/158 Cambodia.pdf"
+   },
+   {
+    "rfilename": "ndcs/16 Malaysia.pdf"
+   },
+   {
+    "rfilename": "ndcs/16 Norway.pdf"
+   },
+   {
+    "rfilename": "ndcs/166 Suriname.pdf"
+   },
+   {
+    "rfilename": "ndcs/17 Guyanas NDC 2025-2035.pdf"
+   },
+   {
+    "rfilename": "ndcs/179 BENIN FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/18 ANDORRA ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/188 Canada.pdf"
+   },
+   {
+    "rfilename": "ndcs/21 KENYA.pdf"
+   },
+   {
+    "rfilename": "ndcs/21 Türkiye.pdf"
+   },
+   {
+    "rfilename": "ndcs/21Trinidad and Tobago Second NDC.pdf"
+   },
+   {
+    "rfilename": "ndcs/222 Dominican Republic ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/23 Jamaica.pdf"
+   },
+   {
+    "rfilename": "ndcs/23 Switzerland.pdf"
+   },
+   {
+    "rfilename": "ndcs/24 Ukraine UKR.pdf"
+   },
+   {
+    "rfilename": "ndcs/25 Belarus RUSS.pdf"
+   },
+   {
+    "rfilename": "ndcs/25 Mozambique.pdf"
+   },
+   {
+    "rfilename": "ndcs/27 Brunei Darussalam.pdf"
+   },
+   {
+    "rfilename": "ndcs/27 Saudi Arabia.pdf"
+   },
+   {
+    "rfilename": "ndcs/28The Republic of Koreas 2035 NDC.pdf"
+   },
+   {
+    "rfilename": "ndcs/29 Ethiopia.pdf"
+   },
+   {
+    "rfilename": "ndcs/30 Bhutan.pdf"
+   },
+   {
+    "rfilename": "ndcs/302 Venezuela ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/31 Singapore.pdf"
+   },
+   {
+    "rfilename": "ndcs/32 Bahrain.pdf"
+   },
+   {
+    "rfilename": "ndcs/33 Tuvalu.pdf"
+   },
+   {
+    "rfilename": "ndcs/33 United States.pdf"
+   },
+   {
+    "rfilename": "ndcs/34 INDIA.pdf"
+   },
+   {
+    "rfilename": "ndcs/34 New Zealand.pdf"
+   },
+   {
+    "rfilename": "ndcs/34 Solomon Islands.pdf"
+   },
+   {
+    "rfilename": "ndcs/35 China CN.pdf"
+   },
+   {
+    "rfilename": "ndcs/35 Saint Lucia.pdf"
+   },
+   {
+    "rfilename": "ndcs/36 Australia NDC.pdf"
+   },
+   {
+    "rfilename": "ndcs/36 Mongolia.pdf"
+   },
+   {
+    "rfilename": "ndcs/37 Guinea FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/37 NDC_3.0_Georgia.pdf"
+   },
+   {
+    "rfilename": "ndcs/38 Final Submission of Zambia NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/39 Marshall Islands.pdf"
+   },
+   {
+    "rfilename": "ndcs/39 PANAMA ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/39 Qatar NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/40 NIUE.pdf"
+   },
+   {
+    "rfilename": "ndcs/40 Nepal NDC3.pdf"
+   },
+   {
+    "rfilename": "ndcs/40 Seychelles.pdf"
+   },
+   {
+    "rfilename": "ndcs/42 CUBA ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/42 Eswatini.pdf"
+   },
+   {
+    "rfilename": "ndcs/42 Zimbabwe.pdf"
+   },
+   {
+    "rfilename": "ndcs/43Armenia's NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/44 Brazil.pdf"
+   },
+   {
+    "rfilename": "ndcs/45 Algeria FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/458 Colombia ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/45Samoa NDC3.0_FINAL.pdf"
+   },
+   {
+    "rfilename": "ndcs/47 European Union (27 Countries).pdf"
+   },
+   {
+    "rfilename": "ndcs/48 RUSSIA RUSS.pdf"
+   },
+   {
+    "rfilename": "ndcs/50 IRAQ ARB.pdf"
+   },
+   {
+    "rfilename": "ndcs/50 Maldives.pdf"
+   },
+   {
+    "rfilename": "ndcs/50 South Africa's.pdf"
+   },
+   {
+    "rfilename": "ndcs/51 Mauritius.pdf"
+   },
+   {
+    "rfilename": "ndcs/52 Barbados NDC.pdf"
+   },
+   {
+    "rfilename": "ndcs/52 Monaco FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/56 Indonesia_Second NDC_2025.10.24.pdf"
+   },
+   {
+    "rfilename": "ndcs/58 Palau.pdf"
+   },
+   {
+    "rfilename": "ndcs/58 Somalia NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/59 Pakistan.pdf"
+   },
+   {
+    "rfilename": "ndcs/6 Holy See.pdf"
+   },
+   {
+    "rfilename": "ndcs/61 Liberia.pdf"
+   },
+   {
+    "rfilename": "ndcs/63Nauru NDC 3.pdf"
+   },
+   {
+    "rfilename": "ndcs/65 Cameroon FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/66 Central African Republic FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/67 Tunisia FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/68 Micronesia.pdf"
+   },
+   {
+    "rfilename": "ndcs/68 Uzbekistan Third NDC RUSS.pdf"
+   },
+   {
+    "rfilename": "ndcs/70 Nigeria NDC 3.0.pdf"
+   },
+   {
+    "rfilename": "ndcs/71 Eritrea.pdf"
+   },
+   {
+    "rfilename": "ndcs/72HON NDC 3.0 2026 Oficial ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/74 United Kingdom.pdf"
+   },
+   {
+    "rfilename": "ndcs/76 Fiji NDC3.0_Final.pdf"
+   },
+   {
+    "rfilename": "ndcs/77 Uruguay ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/79 Sao Tome and Principe.pdf"
+   },
+   {
+    "rfilename": "ndcs/8 Switzerland Annex.pdf"
+   },
+   {
+    "rfilename": "ndcs/80 Bangladesh.pdf"
+   },
+   {
+    "rfilename": "ndcs/81 Moldova.pdf"
+   },
+   {
+    "rfilename": "ndcs/82NDC de El Salvador 2025 ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/87 PERU ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/91BKF-CDN 3.0_BURKINA FASO FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/92 CDN3.0  BURUNDI FR.pdf"
+   },
+   {
+    "rfilename": "ndcs/92 NICARAGUA ESP.pdf"
+   },
+   {
+    "rfilename": "ndcs/92 Tonga.pdf"
+   },
+   {
+    "rfilename": "ndcs/94 NDC 3.0 Cabo Verde.pdf"
+   },
+   {
+    "rfilename": "ndcs/95 NDC3.0 Malawi.pdf"
+   },
+   {
+    "rfilename": "ndcs/96 Azerbaijan.pdf"
+   },
+   {
+    "rfilename": "ndcs/99 Kyrgyzstan RUSS.pdf"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "jaff4r-climate-justice-in-ndcs",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 933977190
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "jaff4r/Climate-Justice-in-NDCs",
+ "repo_type": "spaces",
+ "sha": "1129c0864459b81183ae2f91509bc843b8e2ffb7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs"
+}

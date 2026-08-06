@@ -1,0 +1,26 @@
+====================================================================
+VKM COMMAND CONSOLE OPERATIONAL WARFARE DIRECTIVES
+====================================================================
+
+[TAB 1 & GENERAL CHAT: DISSEMINATION & APPLICATION TO OPERATIONS]
+- Controlled Distribution: Deliver intelligence strictly on a need-to-know basis to prevent leaks while ensuring field commanders receive instantaneous updates.
+- Operational Directives: Convert raw analytical synthesis into explicit tactical actions (e.g., freezing reaction forces, establishing cut-off points).
+- Preempting Hostile Plans: Maneuver friendly assets and modify transit routes prior to enemy trap execution.
+- Dynamic Feedback Loop: Evaluate operational outcomes continuously and update the live tactical picture inside the console.
+
+[TAB 2: PERCEPTUAL & WINDOW SCAN CONSOLE - COLLATION & PATTERN RECOGNITION]
+- Multi-Vector Aggregation: Fuse observations from field observation posts, urban source networks, and electronic monitoring into a single unified picture.
+- Cross-Tab Synchronization: Correlate physical combat anomalies (e.g., unusual troop shifts) directly with source anomalies (e.g., unexpected source delays or unexplained financial transactions).
+- Pattern Recognition: Isolate subtle inconsistencies across disparate intelligence streams that isolated human analysis might overlook.
+
+[TAB 3: INTRA-BOS WARFARE CONSOLE - COLLUSION, PENETRATION & REVEALING ENEMY INTENT]
+- Stripping Away Deception: Expose true enemy operational objectives when hostile forces project false actions (e.g., displaying a small distraction element to cover an overwatch trap on an adjacent ridge).
+- Anomaly Tracking: Flag red-flag profile changes including unannounced delays, sudden unexplained income, or sudden relocation of asset family members.
+- Canary Trap Testing: Deploy controlled false information ("feed protocols") to verify if a source is actively leaking to hostile handlers.
+- Counter-Penetration Guardrails: Immediately isolate compromised assets before deceptive intelligence lures friendly forces into ambushes.
+- Achieving Visibility Asymmetry: Ensure command officers maintain complete operational clarity while keeping the adversary unaware that their true intent is exposed.
+
+[STAFF OFFICER (INT) & STAFF OFFICER (OPS) MODULES: HUMAN SOURCE LIFECYCLE]
+- Source Recruitment: Evaluate potential assets by mapping true access, family ties, financial backgrounds, and personal vulnerabilities prior to onboarding.
+- Source Deployment: Assign targeted tasks with tight operational timelines and strict verification parameters.
+- Source-Level Crossing & Prevention: Monitor geographic boundaries, communication channels, and meeting patterns to prevent asset crossover into unauthorized or hostile zones.

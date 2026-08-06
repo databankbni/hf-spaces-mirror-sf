@@ -1,0 +1,137 @@
+#!/usr/bin/env bash
+# openrouter-fallback-verifier - Verify free models on OpenRouter and provide top 6 fallback list
+#
+# Usage: openrouter-fallback-verifier
+#
+# Requirements: curl, jq, xargs (GNU), OPENROUTER_API_KEY environment variable
+#
+# Output files (in current directory):
+#   free_models_verified.txt   - all verified models (model created_at)
+#   top6_free_models.txt       - top 6 models by creation date (newest first)
+#   fallback_models.json       - optional JSON with all verified model IDs
+#   top6_fallback_models.json  - optional JSON with top 6 model IDs
+
+set -euo pipefail
+
+# Configuration
+PARALLEL_JOBS=${PARALLEL_JOBS:-4}   # number of parallel requests
+OUTPUT_DIR="."                      # where to write files (current directory)
+VERIFIED_FILE="$OUTPUT_DIR/free_models_verified.txt"
+TOP6_FILE="$OUTPUT_DIR/top6_free_models.txt"
+ALL_JSON="$OUTPUT_DIR/fallback_models.json"
+TOP6_JSON="$OUTPUT_DIR/top6_fallback_models.json"
+LOG_FILE="$OUTPUT_DIR/openrouter_fallback.log"
+
+# Temporary files
+TMP_LIST=$(mktemp)
+TMP_RESULTS=$(mktemp)
+trap 'rm -f "$TMP_LIST" "$TMP_RESULTS"' EXIT
+
+# Logging function
+log() {
+    local msg="[$(date +'%Y-%m-%d %H:%M:%S')] $*"
+    echo "$msg" | tee -a "$LOG_FILE" >&2
+}
+
+# Check dependencies
+for cmd in curl jq xargs; do
+    if ! command -v $cmd &> /dev/null; then
+        log "Error: required command '$cmd' not found in PATH."
+        exit 1
+    fi
+done
+
+# Check API key
+if [[ -z "${OPENROUTER_API_KEY:-}" ]]; then
+    log "Error: OPENROUTER_API_KEY environment variable is not set."
+    exit 1
+fi
+
+log "Starting OpenRouter free model verification..."
+
+# Step 1: Get list of free models with creation date
+log "Fetching list of free models from OpenRouter..."
+curl -s https://openrouter.ai/api/v1/models \
+    -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+    | jq -r '.data[] | select(.pricing.prompt=="0" and .pricing.completion=="0") | .id + " " + (.created_at // "")' \
+    > "$TMP_LIST"
+
+if [[ ! -s "$TMP_LIST" ]]; then
+    log "Error: no models retrieved or empty list."
+    exit 1
+fi
+
+MODEL_COUNT=$(wc -l < "$TMP_LIST")
+log "Found $MODEL_COUNT free models to test."
+
+# Step 2: Test each model with parallel execution
+log "Testing models with up to $PARALLEL_JOBS parallel requests..."
+> "$TMP_RESULTS"  # clear results file
+
+# Define a function to test a single model line
+test_model() {
+    local line="$1"
+    local model date
+    model=$(echo "$line" | cut -d' ' -f1)
+    date=$(echo "$line" | cut -d' ' -f2-)
+    
+    local response
+    response=$(curl -s https://openrouter.ai/api/v1/chat/completions \
+        -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+        -H "Content-Type: application/json" \
+        -d "{
+                \"model\": \"$model\",
+                \"messages\": [{\"role\": \"user\", \"content\": \"Hola\"}],
+                \"max_tokens\": 1
+            }") || {
+        # curl failed (e.g., network error)
+        return 0
+    }
+    
+    # Check if response contains choices[0].message.content
+    if echo "$response" | jq -e '.choices[0].message.content' > /dev/null 2>&1; then
+        echo "$model $date" >> "$TMP_RESULTS"
+        return 0
+    else
+        # Model failed test (no content or error)
+        return 0
+    fi
+}
+export -f test_model
+export OPENROUTER_API_KEY
+
+# Use xargs to run tests in parallel
+# We pass each line as a single argument; use -d '\n' to treat newline as delimiter
+cat "$TMP_LIST" | xargs -d '\n' -P "$PARALLEL_JOBS" -I {} bash -c 'test_model "$@"'
+
+# Check if we got any results
+if [[ ! -s "$TMP_RESULTS" ]]; then
+    log "Warning: no models passed the test."
+    # Create empty output files to avoid downstream errors
+    touch "$TMP_RESULTS"
+fi
+
+VERIFIED_COUNT=$(wc -l < "$TMP_RESULTS")
+log "$VERIFIED_COUNT models passed the test."
+
+# Step 3: Save verified models
+cp "$TMP_RESULTS" "$VERIFIED_FILE"
+log "Saved verified models to $VERIFIED_FILE"
+
+# Step 4: Sort by date (second field) descending and take top 6 model IDs
+# If date is empty, treat as empty string; sorting descending places empties at the end.
+sort -k2 -r "$VERIFIED_FILE" | cut -d' ' -f1 | head -6 > "$TOP6_FILE"
+TOP6_COUNT=$(wc -l < "$TOP6_FILE")
+log "Selected top $TOP6_COUNT models by creation date (newest first) and saved to $TOP6_FILE"
+
+# Step 5: Optional JSON outputs
+# JSON with all verified model IDs (only model, not date)
+cut -d' ' -f1 "$VERIFIED_FILE" | jq -R . | jq -s '{fallback_models: .}' > "$ALL_JSON"
+log "Created JSON file with all verified models: $ALL_JSON"
+
+# JSON with top 6 model IDs
+cut -d' ' -f1 "$TOP6_FILE" | jq -R . | jq -s '{top6_fallback_models: .}' > "$TOP6_JSON"
+log "Created JSON file with top 6 models: $TOP6_JSON"
+
+log "Verification completed successfully."
+exit 0

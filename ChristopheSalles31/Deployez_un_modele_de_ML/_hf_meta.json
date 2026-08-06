@@ -1,0 +1,70 @@
+{
+ "captured_at": "2026-08-04T13:23:52Z",
+ "hf_metadata": {
+  "_id": "694041d4f670aa0dd3ce83af",
+  "author": "ChristopheSalles31",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "yellow",
+   "colorTo": "yellow",
+   "emoji": "🤖",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.2.0",
+   "title": "Deployez un modele de ML"
+  },
+  "createdAt": "2025-12-15T17:13:56.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://christophesalles31-deployez-un-modele-de-ml.hf.space",
+  "id": "ChristopheSalles31/Deployez_un_modele_de_ML",
+  "lastModified": "2026-07-14T09:14:55.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "christophesalles31-deployez-un-modele-de-ml.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "d3dca9fb55644c490a583be6b7440d540e08e377",
+  "siblings": [
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "model.joblib"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "christophesalles31-deployez-un-modele-de-ml",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [],
+ "repo_id": "ChristopheSalles31/Deployez_un_modele_de_ML",
+ "repo_type": "spaces",
+ "sha": "d3dca9fb55644c490a583be6b7440d540e08e377",
+ "web_url": "https://huggingface.co/spaces/ChristopheSalles31/Deployez_un_modele_de_ML"
+}

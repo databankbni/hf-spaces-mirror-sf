@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:30:27Z",
+ "hf_metadata": {
+  "sha": "58ccc763f55ef7efc9b2f7f84fdf542152fefee6"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "lynnctc/breastfeeding",
+ "repo_type": "spaces",
+ "sha": "58ccc763f55ef7efc9b2f7f84fdf542152fefee6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/lynnctc/breastfeeding"
+}

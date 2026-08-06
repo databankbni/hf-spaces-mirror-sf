@@ -1,0 +1,103 @@
+templates:
+  - id: youtube_to_mp3
+    name: YouTube to MP3
+    category: youtube
+    description: Download a supported YouTube URL and extract a 192 kbps MP3 through existing services.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, mp3, audio, ytdlp]
+    estimated_runtime: medium
+    supported_inputs: [ytdlp, url, video]
+    supported_outputs: [mp3]
+    parameters: {}
+    pipeline:
+      - {operation: extract_audio, format: mp3}
+    output: {format: mp3}
+    examples:
+      - input: {url: "https://www.youtube.com/watch?v=VIDEO_ID"}
+        parameters: {}
+
+  - id: youtube_to_audio
+    name: YouTube to Audio
+    category: youtube
+    description: Download a supported YouTube URL and convert its audio to a selected format.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, audio, conversion, ytdlp]
+    estimated_runtime: medium
+    supported_inputs: [ytdlp, url, video]
+    supported_outputs: [mp3, wav, aac, m4a, flac, ogg, opus]
+    parameters:
+      format:
+        type: string
+        default: m4a
+        enum: [mp3, wav, aac, m4a, flac, ogg, opus]
+    pipeline:
+      - {operation: extract_audio, format: "{{ format }}"}
+    output: {format: "{{ format }}"}
+    examples:
+      - input: {url: "https://www.youtube.com/watch?v=VIDEO_ID"}
+        parameters: {format: m4a}
+
+  - id: youtube_to_shorts
+    name: YouTube to Shorts
+    category: youtube
+    description: Download supported YouTube media and create a trimmed vertical Short.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, shorts, vertical, ytdlp]
+    estimated_runtime: slow
+    supported_inputs: [ytdlp, url, video]
+    supported_outputs: [mp4]
+    parameters:
+      start: {type: number, default: 0, minimum: 0, maximum: 86400}
+      duration: {type: number, default: 60, minimum: 1, maximum: 180}
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: trim, start: "{{ start }}", duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - {operation: fps, fps: 30}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://www.youtube.com/watch?v=VIDEO_ID"}
+        parameters: {start: 30, duration: 60}
+
+  - id: youtube_to_podcast
+    name: YouTube to Podcast Audio
+    category: youtube
+    description: Download supported YouTube media, extract speech audio, normalize loudness, and encode MP3.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, podcast, normalize, mp3]
+    estimated_runtime: slow
+    supported_inputs: [ytdlp, url, video]
+    supported_outputs: [mp3]
+    parameters:
+      target_lufs: {type: number, default: -16, minimum: -70, maximum: -5}
+    pipeline:
+      - {operation: extract_audio, format: wav}
+      - {operation: normalize_audio, target_lufs: "{{ target_lufs }}"}
+      - {operation: convert_audio, format: mp3}
+    output: {format: mp3}
+    examples:
+      - input: {url: "https://www.youtube.com/watch?v=VIDEO_ID"}
+        parameters: {target_lufs: -16}
+
+  - id: download_only
+    name: Download Only
+    category: youtube
+    description: Download supported yt-dlp media through the shared input resolver without re-encoding it.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, download, ytdlp, source]
+    estimated_runtime: fast
+    supported_inputs: [ytdlp, url]
+    supported_outputs: [source]
+    parameters: {}
+    pipeline:
+      - {operation: download}
+    output: {format: source}
+    examples:
+      - input: {url: "https://www.youtube.com/watch?v=VIDEO_ID"}
+        parameters: {}

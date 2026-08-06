@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "d6624050fb2127e17af953cf61e81270f3e440d2ff7f89d0ffb6a204057d3cd7",
+   "path": "model.safetensors",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDY2MjQwNTBmYjIxMjdlMTdhZjk1M2NmNjFlODEyNzBmM2U0NDBkMmZmN2Y4OWQwZmZiNmEyMDQwNTdkM2NkNwpzaXplIDQ1MTcxNTY3Mgo=",
+   "size": 451715672,
+   "url": "https://huggingface.co/spaces/kth2494/spam_classification/resolve/22231e524ed13cfb2bddb00e1538e55449794f20/model.safetensors"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

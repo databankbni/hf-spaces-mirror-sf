@@ -1,0 +1,79 @@
+{
+ "captured_at": "2026-08-04T13:22:12Z",
+ "hf_metadata": {
+  "_id": "6a59194073685243572d986f",
+  "author": "ArabicNewsAnalyzer",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "gray",
+   "colorTo": "red",
+   "emoji": "🛡️",
+   "license": "apache-2.0",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Arabic Propaganda Techniques Detector"
+  },
+  "createdAt": "2026-07-16T17:47:44.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://arabicnewsanalyzer-arabic-propaganda-detection.hf.space",
+  "id": "ArabicNewsAnalyzer/Arabic-Propaganda-Detection",
+  "lastModified": "2026-07-17T14:23:06.000Z",
+  "likes": 0,
+  "models": [
+   "ArabicNewsAnalyzer/marbert-arabic-propaganda"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "arabicnewsanalyzer-arabic-propaganda-detection.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "038d8a291b1bc3c7e8840cd23c564d8aba89eef5",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "arabicnewsanalyzer-arabic-propaganda-detection",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ArabicNewsAnalyzer/Arabic-Propaganda-Detection",
+ "repo_type": "spaces",
+ "sha": "038d8a291b1bc3c7e8840cd23c564d8aba89eef5",
+ "web_url": "https://huggingface.co/spaces/ArabicNewsAnalyzer/Arabic-Propaganda-Detection"
+}

@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T16:45:06Z",
+ "hf_metadata": {
+  "sha": "c43e2aba644663fd1e25d2a413f15170172dda71"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "pollen-robotics/reachy-mini-weather-tool",
+ "repo_type": "spaces",
+ "sha": "c43e2aba644663fd1e25d2a413f15170172dda71",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/pollen-robotics/reachy-mini-weather-tool"
+}

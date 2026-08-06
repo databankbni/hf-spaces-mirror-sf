@@ -1,0 +1,17 @@
+{
+  "task_id": "task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z",
+  "dataset_id": "coingecko_bitcoin_7d",
+  "target_entity_id": "coin_bitcoin",
+  "target_variable_id": "price_usd",
+  "forecast_issue_time": "2026-05-29T02:50:04.998727Z",
+  "context_start": "2026-05-24T04:00:01.276000Z",
+  "context_end": "2026-05-28T03:00:12.433000Z",
+  "horizon_start": "2026-05-28T04:00:16.008000Z",
+  "horizon_end": "2026-05-29T02:49:44Z",
+  "input_length": "96",
+  "horizon_length": "24",
+  "frequency": "1h",
+  "covariate_variable_ids": "[\"market_cap_usd\", \"total_volume_usd\"]",
+  "task_split": "sample_week",
+  "created_at": "2026-05-29T02:50:04.998727Z"
+}

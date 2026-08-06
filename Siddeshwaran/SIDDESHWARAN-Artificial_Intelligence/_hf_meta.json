@@ -1,0 +1,75 @@
+{
+ "captured_at": "2026-08-04T14:37:55Z",
+ "hf_metadata": {
+  "_id": "69d7a1a53eabc198d7a9d714",
+  "author": "Siddeshwaran",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "purple",
+   "colorTo": "pink",
+   "emoji": "📈",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.11.0",
+   "title": "SIDDESHWARAN-Artificial Intelligence"
+  },
+  "createdAt": "2026-04-09T12:55:01.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://siddeshwaran-siddeshwaran-artificial-intelligence.hf.space",
+  "id": "Siddeshwaran/SIDDESHWARAN-Artificial_Intelligence",
+  "lastModified": "2026-07-06T13:53:20.000Z",
+  "likes": 1,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "siddeshwaran-siddeshwaran-artificial-intelligence.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "06f66afa1d5309607eea0b94963debdf4420da0e",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "siddeshwaran-siddeshwaran-artificial-intelligence",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Siddeshwaran/SIDDESHWARAN-Artificial_Intelligence",
+ "repo_type": "spaces",
+ "sha": "06f66afa1d5309607eea0b94963debdf4420da0e",
+ "web_url": "https://huggingface.co/spaces/Siddeshwaran/SIDDESHWARAN-Artificial_Intelligence"
+}

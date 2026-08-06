@@ -1,0 +1,128 @@
+{
+ "captured_at": "2026-08-06T03:07:53Z",
+ "hf_metadata": {
+  "_id": "6a65f832bed39a206d107453",
+  "author": "Shirasami",
+  "cardData": {
+   "colorFrom": "pink",
+   "colorTo": "gray",
+   "emoji": "👁",
+   "pinned": false,
+   "sdk": "static",
+   "title": "Kurdova App"
+  },
+  "createdAt": "2026-07-26T12:06:10.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://shirasami-kurdova-app.static.hf.space",
+  "id": "Shirasami/kurdova-app",
+  "lastModified": "2026-08-05T19:25:49.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "05d940587a3ed1d8cf3896f6303f50ab55447b45",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "2FE2ED35-4636-4EE4-B893-FD79CAC46436.jpeg"
+   },
+   {
+    "rfilename": "5A5AB3DA-74B8-4CD0-899E-B6FB77044A31.png"
+   },
+   {
+    "rfilename": "78789DB6-2664-48EC-ACC2-A46BD634A430.png"
+   },
+   {
+    "rfilename": "A0FBC9AE-A445-4A55-927A-5DC420131713.png"
+   },
+   {
+    "rfilename": "A3F0BCF7-054F-4D84-889E-73BAFE47BC0A.png"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "cart.html"
+   },
+   {
+    "rfilename": "checkout.html"
+   },
+   {
+    "rfilename": "checkout.js"
+   },
+   {
+    "rfilename": "emerald.html"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "login.html"
+   },
+   {
+    "rfilename": "login.js"
+   },
+   {
+    "rfilename": "midnight.html"
+   },
+   {
+    "rfilename": "products.js"
+   },
+   {
+    "rfilename": "register.html"
+   },
+   {
+    "rfilename": "register.js"
+   },
+   {
+    "rfilename": "royal.html"
+   },
+   {
+    "rfilename": "script.js"
+   },
+   {
+    "rfilename": "style.css"
+   },
+   {
+    "rfilename": "wishlist.html"
+   }
+  ],
+  "subdomain": "shirasami-kurdova-app",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 12078580
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Shirasami/kurdova-app",
+ "repo_type": "spaces",
+ "sha": "05d940587a3ed1d8cf3896f6303f50ab55447b45",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Shirasami/kurdova-app"
+}

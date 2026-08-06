@@ -1,0 +1,62 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "febfe20211df00490648caa8d55b079f44e62ff83c623195d7fb4dfc66d29613",
+   "path": "assets/images/architecture_diagram.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmViZmUyMDIxMWRmMDA0OTA2NDhjYWE4ZDU1YjA3OWY0NGU2MmZmODNjNjIzMTk1ZDdmYjRkZmM2NmQyOTYxMwpzaXplIDU4OTM3MjEK",
+   "size": 5893721,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/assets/images/architecture_diagram.png"
+  },
+  {
+   "oid": "ac097ba9eaa7cd9721f19dd811bab25db79965890956be98137a3aa0690b13a4",
+   "path": "assets/images/banner.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YWMwOTdiYTllYWE3Y2Q5NzIxZjE5ZGQ4MTFiYWIyNWRiNzk5NjU4OTA5NTZiZTk4MTM3YTNhYTA2OTBiMTNhNApzaXplIDc3NDY3MzIK",
+   "size": 7746732,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/assets/images/banner.png"
+  },
+  {
+   "oid": "9b21f4d1d3f58a66853f1cd0bb08b8d612706b7a88fb11d4d616cdd87b05de28",
+   "path": "assets/images/custom_cnn_diagram.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWIyMWY0ZDFkM2Y1OGE2Njg1M2YxY2QwYmIwOGI4ZDYxMjcwNmI3YTg4ZmIxMWQ0ZDYxNmNkZDg3YjA1ZGUyOApzaXplIDY1MzY2MTAK",
+   "size": 6536610,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/assets/images/custom_cnn_diagram.png"
+  },
+  {
+   "oid": "c1371221bf9c4f78f1d17988921258cdab131fe8efefa1f3cf4b9a8ea600b6c1",
+   "path": "assets/images/system_flow.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YzEzNzEyMjFiZjljNGY3OGYxZDE3OTg4OTIxMjU4Y2RhYjEzMWZlOGVmZWZhMWYzY2Y0YjlhOGVhNjAwYjZjMQpzaXplIDY4ODQ1NzMK",
+   "size": 6884573,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/assets/images/system_flow.png"
+  },
+  {
+   "oid": "f3c81162025f6931af10e38f74dcdf1857d3f90e53989e7a32bedb06dd671999",
+   "path": "models/custom_cnn.pth",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjNjODExNjIwMjVmNjkzMWFmMTBlMzhmNzRkY2RmMTg1N2QzZjkwZTUzOTg5ZTdhMzJiZWRiMDZkZDY3MTk5OQpzaXplIDIxNzY2MTAK",
+   "size": 2176610,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/models/custom_cnn.pth"
+  },
+  {
+   "oid": "839589b7fbeb500ac7d577b46ba90fc6c092dc7aaa8d69a8cba774dd35e25302",
+   "path": "models/resnet50_plant.pth",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODM5NTg5YjdmYmViNTAwYWM3ZDU3N2I0NmJhOTBmYzZjMDkyZGM3YWFhOGQ2OWE4Y2JhNzc0ZGQzNWUyNTMwMgpzaXplIDk4NjI3MDMyCg==",
+   "size": 98627032,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/models/resnet50_plant.pth"
+  },
+  {
+   "oid": "ac097ba9eaa7cd9721f19dd811bab25db79965890956be98137a3aa0690b13a4",
+   "path": "static/assets/images/banner.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YWMwOTdiYTllYWE3Y2Q5NzIxZjE5ZGQ4MTFiYWIyNWRiNzk5NjU4OTA5NTZiZTk4MTM3YTNhYTA2OTBiMTNhNApzaXplIDc3NDY3MzIK",
+   "size": 7746732,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/static/assets/images/banner.png"
+  },
+  {
+   "oid": "363a581571f137c01010a696c33e403d571c01cc59ab6c40664810d17cd48d9e",
+   "path": "static/assets/images/yashXlogo.gif",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzYzYTU4MTU3MWYxMzdjMDEwMTBhNjk2YzMzZTQwM2Q1NzFjMDFjYzU5YWI2YzQwNjY0ODEwZDE3Y2Q0OGQ5ZQpzaXplIDEzMzM2MzcK",
+   "size": 1333637,
+   "url": "https://huggingface.co/spaces/Yash-77/LeafSense/resolve/aefa1bbd3620fe958b5af35a0f1be5683285230e/static/assets/images/yashXlogo.gif"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

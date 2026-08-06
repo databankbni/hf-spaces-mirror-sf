@@ -1,0 +1,217 @@
+{
+ "captured_at": "2026-08-04T15:51:29Z",
+ "hf_metadata": {
+  "_id": "6a474dac8fc8b71511fc2ebf",
+  "author": "akeno7594",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🚀",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "SRM Backend"
+  },
+  "createdAt": "2026-07-03T05:50:36.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://akeno7594-srm-backend.hf.space",
+  "id": "akeno7594/SRM-BACKEND",
+  "lastModified": "2026-07-17T08:27:40.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "akeno7594-srm-backend.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "c2107cfc7232522595900d27320001e4429040b7",
+  "siblings": [
+   {
+    "rfilename": ".DS_Store"
+   },
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".github/workflows/sync-to-hf.yml"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "Internship.xlsx"
+   },
+   {
+    "rfilename": "Jobs.xlsx"
+   },
+   {
+    "rfilename": "Proper_RegNo.xlsx"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "package-lock.json"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "src/config/supabase.ts"
+   },
+   {
+    "rfilename": "src/data/mock.ts"
+   },
+   {
+    "rfilename": "src/index.ts"
+   },
+   {
+    "rfilename": "src/middleware/auth.ts"
+   },
+   {
+    "rfilename": "src/routes/auth.ts"
+   },
+   {
+    "rfilename": "src/routes/communities.ts"
+   },
+   {
+    "rfilename": "src/routes/companies.ts"
+   },
+   {
+    "rfilename": "src/routes/events.ts"
+   },
+   {
+    "rfilename": "src/routes/mentorship.ts"
+   },
+   {
+    "rfilename": "src/routes/messages.ts"
+   },
+   {
+    "rfilename": "src/routes/opportunities.ts"
+   },
+   {
+    "rfilename": "src/routes/posts.ts"
+   },
+   {
+    "rfilename": "src/routes/users.ts"
+   },
+   {
+    "rfilename": "src/scripts/check_posts_schema.ts"
+   },
+   {
+    "rfilename": "src/scripts/debug_xlsx.ts"
+   },
+   {
+    "rfilename": "src/scripts/extract_logos.ts"
+   },
+   {
+    "rfilename": "src/scripts/importAlumni.ts"
+   },
+   {
+    "rfilename": "src/scripts/import_proper_regno.ts"
+   },
+   {
+    "rfilename": "src/scripts/query_db.ts"
+   },
+   {
+    "rfilename": "src/scripts/seed_opportunities_with_logos.ts"
+   },
+   {
+    "rfilename": "src/scripts/seed_opportunities_xlsx.ts"
+   },
+   {
+    "rfilename": "src/scripts/verify_auth_flow.ts"
+   },
+   {
+    "rfilename": "src/services/email.ts"
+   },
+   {
+    "rfilename": "src/services/otp.ts"
+   },
+   {
+    "rfilename": "src/types/index.ts"
+   },
+   {
+    "rfilename": "supabase/migrations/bypass_auth_setup.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_admin_records.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_alumni_records.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_events_and_logos.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_events_table.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_faculty_records.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_homepage_tables.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_opportunities_table.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_post_reports.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_posts_table.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/create_student_records.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/seed_mock_data.sql"
+   },
+   {
+    "rfilename": "supabase/migrations/update_alumni_records.sql"
+   },
+   {
+    "rfilename": "tsconfig.json"
+   }
+  ],
+  "subdomain": "akeno7594-srm-backend",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "akeno7594/SRM-BACKEND",
+ "repo_type": "spaces",
+ "sha": "c2107cfc7232522595900d27320001e4429040b7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/akeno7594/SRM-BACKEND"
+}

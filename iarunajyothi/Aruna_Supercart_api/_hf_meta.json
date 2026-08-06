@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:23:52Z",
+ "hf_metadata": {
+  "sha": "f8ebf61e27105f7189045159ded32cdffb3d6ab8"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "iarunajyothi/Aruna_Supercart_api",
+ "repo_type": "spaces",
+ "sha": "f8ebf61e27105f7189045159ded32cdffb3d6ab8",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/iarunajyothi/Aruna_Supercart_api"
+}

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:44:57Z",
+ "hf_metadata": {
+  "sha": "fde4b60cf2344ad4b6056da40908ebfdb41c9849"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ouex2232/superkart-backend",
+ "repo_type": "spaces",
+ "sha": "fde4b60cf2344ad4b6056da40908ebfdb41c9849",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/ouex2232/superkart-backend"
+}

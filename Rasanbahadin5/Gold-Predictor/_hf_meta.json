@@ -1,0 +1,78 @@
+{
+ "captured_at": "2026-08-04T14:32:58Z",
+ "hf_metadata": {
+  "_id": "6a4bac2ce2a40af7e28a8ae4",
+  "author": "Rasanbahadin5",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "indigo",
+   "emoji": "🐠",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "Predicting future trends for XAUUSD",
+   "title": "Gold Predictor"
+  },
+  "createdAt": "2026-07-06T13:22:52.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://rasanbahadin5-gold-predictor.hf.space",
+  "id": "Rasanbahadin5/Gold-Predictor",
+  "lastModified": "2026-07-07T14:19:02.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "rasanbahadin5-gold-predictor.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "749ef4e7328d9d79dae0e3f55ba3c8bf10bb0028",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "rasanbahadin5-gold-predictor",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Rasanbahadin5/Gold-Predictor",
+ "repo_type": "spaces",
+ "sha": "749ef4e7328d9d79dae0e3f55ba3c8bf10bb0028",
+ "web_url": "https://huggingface.co/spaces/Rasanbahadin5/Gold-Predictor"
+}

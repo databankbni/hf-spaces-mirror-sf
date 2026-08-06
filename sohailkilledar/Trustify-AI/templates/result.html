@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  try { document.documentElement.setAttribute('data-theme', localStorage.getItem('trustify_theme') || 'dark'); } catch (e) {}
+</script>
+<meta charset="UTF-8" />
+<title>Trustify AI | Analysis Report</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z' fill='%2321D4C4'/%3E%3Cpath d='M13 20L18 25L28 14' stroke='%230A0C10' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="result.css">
+</head>
+
+<body>
+
+<div class="sidebar-scrim" id="sidebarScrim" onclick="toggleSidebar()"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M13 20L18 25L28 14" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div><span class="brand-name">Trustify</span><span class="brand-tag">FORENSIC AI</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" class="nav-link"><i class="fas fa-magnifying-glass"></i> New Scan</a>
+    <a href="history.html" class="nav-link"><i class="fas fa-folder-open"></i> Case Files</a>
+    <a href="about.html" class="nav-link"><i class="fas fa-user-shield"></i> About</a>
+  </nav>
+  <p class="rail-label">Recent Scans</p>
+  <div class="history-rail"><div class="history-list" id="historyList"></div></div>
+  <div class="sidebar-footer">
+    <button class="theme-toggle" onclick="toggleTheme()"><i id="themeIcon" class="fas fa-moon"></i><span id="themeLabel">Dark mode</span></button>
+    <p class="credit">Built by <strong>Sohail Killedar</strong></p>
+  </div>
+</aside>
+
+<header class="topbar">
+  <button class="icon-btn" onclick="toggleSidebar()"><i class="fas fa-bars"></i></button>
+  <div class="topbar-brand">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M13 20L18 25L28 14" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Trustify
+  </div>
+  <button class="icon-btn" onclick="toggleTheme()"><i id="themeIconMini" class="fas fa-moon"></i></button>
+</header>
+
+<main class="main">
+<div class="report-container">
+
+{% set current_type = result.news_type %}
+{% if 'Hateful' in current_type or 'False' in current_type %}
+  {% set verdict_class = 'fake-text' %}
+  {% set glow_class = 'fake-glow' %}
+{% elif 'Partially' in current_type or 'Unverified' in current_type %}
+  {% set verdict_class = 'mixed-text' %}
+  {% set glow_class = 'mixed-glow' %}
+{% elif 'Real' in current_type %}
+  {% set verdict_class = 'real-text' %}
+  {% set glow_class = 'real-glow' %}
+{% else %}
+  {% set verdict_class = 'mixed-text' %}
+  {% set glow_class = 'mixed-glow' %}
+{% endif %}
+
+<p class="case-id"><i class="fas fa-hashtag"></i><span id="caseId">CASE #TR-000000-0000</span></p>
+
+<header class="status-header">
+  <div class="verdict-glow {{ glow_class }}"></div>
+
+  <div class="stamp {{ verdict_class }}">
+    <h1 class="stamp-title">{{ current_type }}</h1>
+  </div>
+
+  <p class="status-sub">Multi-engine hybrid verification completed using neural classification, global news similarity and linguistic toxicity analysis.</p>
+</header>
+
+<div class="metrics-grid">
+  <div class="metric-card">
+    <div class="confidence-ring" style="--percent: {{ result.confidence_score.replace('%', '') | float | round(2) }};">
+      <span>{{ "{:.2f}".format(result.confidence_score.replace('%', '') | float) }}%</span>
+    </div>
+    <div>
+      <p class="metric-label">Confidence Score</p>
+      <p class="metric-value">AI Reliability Index</p>
+    </div>
+  </div>
+
+  <div class="metric-card">
+    <div class="status-icon-ring"><i class="fas fa-shield-halved"></i></div>
+    <div>
+      <p class="metric-label">Analysis Status</p>
+      <p class="metric-value">Secured &amp; Verified</p>
+    </div>
+  </div>
+</div>
+
+<div class="evidence-trail">
+  <p class="evidence-heading">Chain of Evidence</p>
+
+  {% if result.local_scores %}
+  <div class="evidence-item">
+    <div class="evidence-num">01</div>
+    <div>
+      <div class="evidence-title">Neural Classification Engine</div>
+      <div class="evidence-desc">
+        Fake Probability: <strong>{{ (result.local_scores.fake_probability * 100) | round(2) }}%</strong><br>
+        Hate/Toxic Score: <strong>{{ (result.local_scores.toxicity * 100) | round(2) }}%</strong><br>
+        Propaganda Indicators: <strong>{{ result.local_scores.propaganda_keywords }}</strong>
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if result.evidence_headlines %}
+  <div class="evidence-item">
+    <div class="evidence-num">02</div>
+    <div>
+      <div class="evidence-title">Global News Similarity</div>
+      <div class="evidence-desc">
+        <ul>
+          {% for headline in result.evidence_headlines %}
+          <li>{{ headline }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if result.ai_reasoning %}
+  <div class="evidence-item">
+    <div class="evidence-num">03</div>
+    <div>
+      <div class="evidence-title">AI Reasoning Synthesis</div>
+      <div class="evidence-desc">{{ result.ai_reasoning }}</div>
+    </div>
+  </div>
+  {% endif %}
+</div>
+
+<footer class="report-footer">
+  <a href="index.html" class="btn-secondary"><i class="fas fa-arrow-left"></i> Run New Verification</a>
+  <a href="javascript:window.print()" class="btn-export"><i class="fas fa-file-pdf"></i> Export Report</a>
+</footer>
+
+</div>
+</main>
+
+<script src="result.js">
+</script>
+</body>
+</html>

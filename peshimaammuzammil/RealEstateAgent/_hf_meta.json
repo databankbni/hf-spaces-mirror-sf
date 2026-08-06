@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:45:00Z",
+ "hf_metadata": {
+  "sha": "d3ffc4fc78e3b78c3f10cb74d0f0187ad9d16200"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "peshimaammuzammil/RealEstateAgent",
+ "repo_type": "spaces",
+ "sha": "d3ffc4fc78e3b78c3f10cb74d0f0187ad9d16200",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/peshimaammuzammil/RealEstateAgent"
+}

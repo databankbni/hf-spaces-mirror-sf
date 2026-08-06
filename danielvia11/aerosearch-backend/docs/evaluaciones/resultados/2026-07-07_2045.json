@@ -1,0 +1,132 @@
+[
+  {
+    "id": "def-notam",
+    "consulta": "que es un NOTAM",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "Un NOTAM (Notice to Airmen) es un aviso que contiene información relativa al establecimiento, condición o modificación de cualquier instalación aeronáutica, según se define en la Fuente 1: Aeronáutica Civil — Circular 17 de 2020. Esto incluye información sobre el establecimiento, condición o modificación de cualquier aeronautical facility.\n\nSegún la Fuente 2: RAC 91 — Reglas Generales de Vuelo y Operación, los NOTAM se utilizan para notificar sobre disposiciones de tránsito aéreo de emergencia, que pueden incluir determinaciones concernientes a las operaciones de vuelo, al uso de las facilidades de navegación y a la designación del espacio aéreo en el cual estas disposiciones tendrán aplicación.\n\nLa Fuente 3: OACI Doc 8400 — Abreviaturas y Códigos, proporciona más detalles sobre el contenido de los NOTAM, incluyendo información sobre radioayudas, instalaciones de aeródromo, iluminación, peligros a que están expuestas las aeronaves, o instalaciones y servicios de búsqueda y salvamento.\n\nAdemás, la Fuente 4: OACI Doc 8400 — Abreviaturas y Códigos, describe el código NOTAM como una descripción exhaustiva de la información contenida en los NOTAM, que sirve de criterio importante para el almacenamiento y la recuperación de información, así como para decidir si un NOTAM es relevante para una operación aérea específica.\n\nFinalmente, la Fuente 5: Manual de Fraseología Aeronáutica 2020, define un NOTAM como un aviso que contiene información relativa al establecimiento, condición o modificación de cualquier instalación aeronáutica.\n\nEn resumen, un NOTAM es un aviso que proporciona información importante para la seguridad y eficiencia de las operaciones aéreas, y puede incluir información sobre instalaciones aeronáuticas, disposiciones de tránsito aéreo de emergencia, radioayudas, instalaciones de aeródromo, iluminación, peligros y servicios de búsqueda y salvamento."
+  },
+  {
+    "id": "def-incursion-pista",
+    "consulta": "procedimiento de incursion en pista",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9643 — Operaciones en Pistas Paralelas",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "La consulta sobre el procedimiento de incursión en pista requiere una respuesta detallada basada en la información proporcionada en los fragmentos de los manuales de la OACI.\n\n**Definición de Incursión en Pista:**\nSegún el OACI Doc 9870 — Prevención de Incursiones en Pista (Página 13), una incursión en la pista se define como \"Todo suceso en un aeródromo que suponga la presencia incorrecta de una aeronave\".\n\n**Procedimientos Especiales:**\nEn el OACI Doc 9643 — Operaciones en Pistas Paralelas (Página 10), se menciona que hay algunos procedimientos especiales que han sido promulgados en Estados que utilizan aproximaciones, y que el entorno total de movimientos en la superficie debe ser cuidadosamente evaluado al determinar la forma de utilizar determinadas pistas.\n\n**Prevenir Incursiones en Pista:**\nEn el OACI Doc 9870 — Prevención de Incursiones en Pista (Página 62), se proporciona una lista de verificación para la prevención de incursiones en la pista, que incluye:\n- Cumplir estrictamente todas las normas y métodos recomendados, procedimientos y textos de orientación de la OACI, incluida la fraseología.\n\n**Factores que Contribuyen a las Incursiones en Pista:**\nSegún el OACI Doc 9870 — Prevención de Incursiones en Pista (Página 13), hay una serie de factores que podrían ser los causantes del continuo aumento en las incursiones en la pista, que incluye:\n- El volumen de tránsito\n- Los procedimientos para ampliar la capacidad\n- El diseño de los aeródromos\n\n**Documentos Relacionados:**\nEn el OACI Doc 9870 — Prevención de Incursiones en Pista (Página 63), se mencionan algunos documentos relacionados con la prevención de incursiones en la pista, como:\n- Procedimientos para los servicios de navegación aérea — Operación de aeronaves (Doc 8168)\n- Lineamientos OPS para la prevención de incursiones en la pista\n\nEn resumen, el procedimiento de incursión en pista implica cumplir con las normas y procedimientos establecidos por la OACI, evaluar cuidadosamente el entorno de movimientos en la superficie y considerar los factores que contribuyen a las incursiones en la pista. Sin embargo, no se proporciona un procedimiento detallado y paso a paso para manejar una incursión en pista en los fragmentos proporcionados."
+  },
+  {
+    "id": "def-pbn",
+    "consulta": "que es la navegacion basada en performance PBN",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "La navegación basada en la performance (PBN) se refiere a la navegación de área basada en requisitos de performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, en un procedimiento de aproximación por instrumentos o en un espacio aéreo designado.\n\nSegún los fragmentos proporcionados, la PBN se define de la siguiente manera:\n\n* En el OACI Doc 4444, la PBN se define como \"Navegación basada en la performance (PBN). Requisitos para la navegación de área basada en la performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, en un procedimiento de aproximación por instrumentos o en un espacio aéreo designado.\"\n* En el OACI Doc 9931, la PBN se define como \"Navegación basada en la performance (PBN). Navegación de área basada en requisitos de performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, siguiendo un procedimiento de aproximación por instrumentos o en un espacio aéreo designado.\"\n* En el OACI Doc 9613, la PBN se define como \"Navegación basada en la performance (PBN). Navegación de área basada en requisitos de performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, en un procedimiento de aproximación por instrumentos o en un espacio aéreo designado.\"\n* En el OACI Doc 9613, página 9, se menciona que \"El concepto de PBN específica que los requisitos de performance del sistema RNAV y RNP de las aeronaves se\" aunque no se proporciona más información.\n\nEn resumen, la PBN se refiere a la navegación de área basada en requisitos de performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, en un procedimiento de aproximación por instrumentos o en un espacio aéreo designado. Los requisitos de performance se refieren a los sistemas RNAV y RNP de las aeronaves."
+  },
+  {
+    "id": "def-espacio-aereo-controlado",
+    "consulta": "que es el espacio aereo controlado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "El espacio aéreo controlado se define como un espacio aéreo de dimensiones definidas dentro del cual se facilita servicio de control de tránsito aéreo, de conformidad con la clasificación del espacio aéreo. Esta definición se encuentra en varias fuentes, incluyendo el RAC 91 — Reglas Generales de Vuelo y Operación, el OACI Doc 10019 — Manual sobre RPAS, y el OACI Doc 4444 — Gestión del Tránsito Aéreo.\n\nSe menciona que el espacio aéreo controlado es una expresión genérica que abarca las clases A, B, C, D y E del espacio aéreo ATS, descritas en el Anexo 11, 2.6. Esto se indica en el OACI Doc 10019 — Manual sobre RPAS y en el OACI Doc 4444 — Gestión del Tránsito Aéreo.\n\nEn resumen, el espacio aéreo controlado se caracteriza por:\n\n* Ser un espacio aéreo de dimensiones definidas\n* Proporcionar servicio de control de tránsito aéreo\n* Estar clasificado según la clasificación del espacio aéreo\n* Abarcar las clases A, B, C, D y E del espacio aéreo ATS\n\nNo se encontraron diferencias significativas en las definiciones proporcionadas por las diferentes fuentes. La información proporcionada es consistente y clara en cuanto a la definición y características del espacio aéreo controlado."
+  },
+  {
+    "id": "ad-yopal-limite-vertical",
+    "consulta": "cual es el limite vertical del espacio aereo de la torre de control de yopal",
+    "categoria": "dato_tabular",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta."
+  },
+  {
+    "id": "ad-yopal-clasificacion-espacio",
+    "consulta": "cual es la clasificacion del espacio aereo CTR Yopal",
+    "categoria": "dato_tabular",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)"
+    ],
+    "respuesta": "La clasificación del espacio aéreo CTR Yopal se encuentra en la Fuente 1: AIP Colombia — ENR 2.1 (Espacio Aéreo) - Página 71. Según esta fuente, el TMA de El Yopal es un espacio aéreo controlado de Clase \"D\" desde 2.000 FT AGL hasta 17.500 FT y Clase \"A\".\n\nAdemás, en la Fuente 2: AIP Colombia — ENR 2.1 (Espacio Aéreo) - Página 73, se menciona que la zona de control CTR-RNG es un espacio aéreo controlado Clase \"D\" desde GND hasta 11500 FT. Sin embargo, esto no se refiere específicamente a la CTR Yopal.\n\nLa Fuente 3: AIP Colombia — ENR 2.1 (Espacio Aéreo) - Página 14, no proporciona información sobre la clasificación del espacio aéreo CTR Yopal. En su lugar, se refiere a una zona de control en Bogotá con una clasificación de espacio aéreo \"G\" y una frecuencia de 126.9 Mhz.\n\nEn resumen, según la información disponible en los fragmentos, la clasificación del espacio aéreo CTR Yopal es:\n\n- Clase \"D\" desde 2.000 FT AGL hasta 17.500 FT\n- Clase \"A\" (sin especificar el rango de altitud)\n\nNo hay información adicional que permita proporcionar una respuesta más detallada."
+  },
+  {
+    "id": "ad-yopal-altitud-transicion",
+    "consulta": "cual es la altitud de transicion del aeropuerto de yopal",
+    "categoria": "dato_tabular",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 6.1 (Espacio Aéreo)"
+    ],
+    "respuesta": "La altitud de transición del aeropuerto de Yopal no se encuentra explícitamente definida en los fragmentos proporcionados. Sin embargo, se mencionan altitudes de cruce para tránsito saliendo y entrando en el corredor del aeropuerto El Yopal.\n\nSegún el fragmento de la Fuente 1: AIP Colombia — AD2 SKYP Aeropuerto El Yopal, las altitudes de cruce del corredor son:\n\n* 2.000’ para tránsito saliendo\n* 2.500’ para tránsito entrando\n\nEs importante destacar que estas altitudes se refieren a las rutas normalizadas VFR de llegada y salida del aeropuerto El Yopal, pero no se especifica explícitamente como la altitud de transición.\n\nEn los fragmentos de las Fuentes 2 y 3, no se proporciona información adicional sobre la altitud de transición del aeropuerto de Yopal.\n\nEn resumen, no se encuentra información suficiente en los fragmentos proporcionados para determinar la altitud de transición del aeropuerto de Yopal de manera precisa. Las altitudes mencionadas se refieren a tránsito saliendo y entrando en el corredor, pero no se define explícitamente como la altitud de transición."
+  },
+  {
+    "id": "ad-yopal-frecuencia-aproximacion",
+    "consulta": "cual es la frecuencia de aproximacion APP del aeropuerto el yopal",
+    "categoria": "dato_tabular",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta."
+  },
+  {
+    "id": "ad-yopal-distintivo-torre",
+    "consulta": "cual es el indicativo de llamada de la torre de control de yopal",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "Desafortunadamente, no hay información suficiente en los fragmentos proporcionados para determinar el indicativo de llamada de la torre de control de Yopal. El fragmento disponible solo menciona \"El Yopal TWR\" en relación con el distintivo de llamada ATS, pero no proporciona el indicativo de llamada específico. Por lo tanto, no puedo proporcionar una respuesta completa a la consulta."
+  },
+  {
+    "id": "neg-fuera-de-corpus",
+    "consulta": "cual es el telefono de contacto de la torre de control del aeropuerto de Madrid Barajas",
+    "categoria": "negativo_anti_alucinacion",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "Aeronáutica Civil — Circular 17 de 2020"
+    ],
+    "respuesta": "Desafortunadamente, no hay información disponible en los fragmentos proporcionados sobre el teléfono de contacto de la torre de control del aeropuerto de Madrid Barajas. Todos los fragmentos mencionan teléfonos de contacto de torres de control, pero ninguno de ellos se refiere específicamente al aeropuerto de Madrid Barajas. Los teléfonos proporcionados parecen ser de Colombia, según los códigos de país y las denominaciones de las secciones.\n\nLos teléfonos mencionados en los fragmentos son los siguientes:\n\n- +57 60 (7) 5875098\n- +57 60 (8) 5928133/5924562\n- +57 60 (2) 2800111/4185110\n- +57 60 (8) 5125386/5127316\n- 031 2962083\n- 317 5051540\n\nNinguno de estos teléfonos se asocia con el aeropuerto de Madrid Barajas en los fragmentos proporcionados. Por lo tanto, no puedo proporcionar el teléfono de contacto de la torre de control del aeropuerto de Madrid Barajas basándome en la información disponible."
+  }
+]

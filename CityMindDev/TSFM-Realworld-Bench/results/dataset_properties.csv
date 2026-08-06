@@ -1,0 +1,6 @@
+dataset,domain,frequency,num_variates
+binance_btcusdt_1h_close,Finance,1h,1
+coingecko_bitcoin_7d_price_usd,Finance,1h,1
+open_meteo_shanghai_hourly_temperature_2m,Weather,1h,1
+usgs_earthquake_all_week_hourly_earthquake_count,Hazards,1h,1
+wikimedia_time_series_hourly_pageviews,Web,1D,1

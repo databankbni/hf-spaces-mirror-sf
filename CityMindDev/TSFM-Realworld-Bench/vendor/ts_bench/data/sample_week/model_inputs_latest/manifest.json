@@ -1,0 +1,72 @@
+[
+  {
+    "task_id": "task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z",
+    "dataset_id": "binance_btcusdt_1h",
+    "entity_id": "crypto_btcusdt",
+    "target_variable_id": "close",
+    "context_rows": 96,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z/future_target.csv"
+  },
+  {
+    "task_id": "task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z",
+    "dataset_id": "coingecko_bitcoin_7d",
+    "entity_id": "coin_bitcoin",
+    "target_variable_id": "price_usd",
+    "context_rows": 96,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z/future_target.csv"
+  },
+  {
+    "task_id": "task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z",
+    "dataset_id": "nasa_power_shanghai_hourly",
+    "entity_id": "point_shanghai_31.2304_121.4737",
+    "target_variable_id": "T2M",
+    "context_rows": 69,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z/future_target.csv"
+  },
+  {
+    "task_id": "task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001800z",
+    "dataset_id": "noaa_coops_sf_water_level",
+    "entity_id": "coops_station_9414290",
+    "target_variable_id": "water_level",
+    "context_rows": 96,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001800z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001800z/future_target.csv"
+  },
+  {
+    "task_id": "task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t004500z",
+    "dataset_id": "nws_ksfo_observations",
+    "entity_id": "nws_station_ksfo",
+    "target_variable_id": "temperature",
+    "context_rows": 96,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t004500z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t004500z/future_target.csv"
+  },
+  {
+    "task_id": "task_open_meteo_shanghai_air_quality_hourly_grid_shanghai_31.2304_121.4737_pm2_5_20260528t020000z",
+    "dataset_id": "open_meteo_shanghai_air_quality_hourly",
+    "entity_id": "grid_shanghai_31.2304_121.4737",
+    "target_variable_id": "pm2_5",
+    "context_rows": 96,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_open_meteo_shanghai_air_quality_hourly_grid_shanghai_31.2304_121.4737_pm2_5_20260528t020000z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_open_meteo_shanghai_air_quality_hourly_grid_shanghai_31.2304_121.4737_pm2_5_20260528t020000z/future_target.csv"
+  },
+  {
+    "task_id": "task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260528t235000z",
+    "dataset_id": "usgs_potomac_iv",
+    "entity_id": "usgs_site_01646500",
+    "target_variable_id": "usgs_00060",
+    "context_rows": 96,
+    "future_target_rows": 24,
+    "context_csv": "data/sample_week/model_inputs_latest/task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260528t235000z/context.csv",
+    "future_target_csv": "data/sample_week/model_inputs_latest/task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260528t235000z/future_target.csv"
+  }
+]

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:02:01Z",
+ "hf_metadata": {
+  "sha": "d90b5b0495a81a489422c079ab673d3dd8489ace"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "cgy20140502/captcha-bot",
+ "repo_type": "spaces",
+ "sha": "d90b5b0495a81a489422c079ab673d3dd8489ace",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/cgy20140502/captcha-bot"
+}

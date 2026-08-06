@@ -1,0 +1,2440 @@
+{
+ "captured_at": "2026-08-05T02:52:23Z",
+ "hf_metadata": {
+  "_id": "6a1576e747e1d2a44eddabb8",
+  "author": "CityMindDev",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "📈",
+   "license": "apache-2.0",
+   "pinned": false,
+   "python_version": "3.11.9",
+   "sdk": "gradio",
+   "sdk_version": "4.44.0",
+   "title": "TSFM Realworld Bench"
+  },
+  "createdAt": "2026-05-26T10:33:11.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://cityminddev-livehouse-ts.hf.space",
+  "id": "CityMindDev/LiveHouse-TS",
+  "lastModified": "2026-08-04T20:46:05.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "cityminddev-tsfm-realworld-bench.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "cityminddev-livehouse-ts.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "9274003874b6cfbf80dde3d8c6d02f81809db1e9",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "9274003874b6cfbf80dde3d8c6d02f81809db1e9",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "configs/datasets/ts_bench.yaml"
+   },
+   {
+    "rfilename": "configs/models/online_tsfm.yaml"
+   },
+   {
+    "rfilename": "paper/livehouse_up_to_now_tables.tex"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "results/aggregates/.DS_Store"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/coverage_by_dataset.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/coverage_by_model.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/live_overall.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/live_rank.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/live_release_metrics.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/live_results_by_dataset.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/livehouse_tables.tex"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/metadata.json"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/rank_metrics_by_domain.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/rank_metrics_by_frequency.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/rank_metrics_by_horizon.csv"
+   },
+   {
+    "rfilename": "results/aggregates/canonical_20260601_20260701/rank_metrics_overall.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_metadata.json"
+   },
+   {
+    "rfilename": "results/aggregates/live_overall_1d.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_overall_30d.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_overall_7d.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_overall_up_to_now.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_rank_1d.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_rank_30d.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_rank_7d.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_rank_up_to_now.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_release_metrics.csv"
+   },
+   {
+    "rfilename": "results/aggregates/live_results_by_dataset.csv"
+   },
+   {
+    "rfilename": "results/aggregates/metadata.json"
+   },
+   {
+    "rfilename": "results/aggregates/results_by_domain.csv"
+   },
+   {
+    "rfilename": "results/aggregates/results_by_frequency.csv"
+   },
+   {
+    "rfilename": "results/aggregates/results_by_prediction_length.csv"
+   },
+   {
+    "rfilename": "results/aggregates/results_overall.csv"
+   },
+   {
+    "rfilename": "results/arima/all_results.csv"
+   },
+   {
+    "rfilename": "results/arima/config.json"
+   },
+   {
+    "rfilename": "results/arima/online_meta.json"
+   },
+   {
+    "rfilename": "results/baseline_rank_history.csv"
+   },
+   {
+    "rfilename": "results/baseline_rank_history_daily.csv"
+   },
+   {
+    "rfilename": "results/baseline_rank_history_weekly.csv"
+   },
+   {
+    "rfilename": "results/chronos_2/all_results.csv"
+   },
+   {
+    "rfilename": "results/chronos_2/config.json"
+   },
+   {
+    "rfilename": "results/chronos_2/online_meta.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt/all_results.csv"
+   },
+   {
+    "rfilename": "results/chronos_bolt/config.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt/online_meta.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt_base/all_results.csv"
+   },
+   {
+    "rfilename": "results/chronos_bolt_base/config.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt_base/online_meta.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt_mini/all_results.csv"
+   },
+   {
+    "rfilename": "results/chronos_bolt_mini/config.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt_mini/online_meta.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt_tiny/all_results.csv"
+   },
+   {
+    "rfilename": "results/chronos_bolt_tiny/config.json"
+   },
+   {
+    "rfilename": "results/chronos_bolt_tiny/online_meta.json"
+   },
+   {
+    "rfilename": "results/dataset_eval_intervals.json"
+   },
+   {
+    "rfilename": "results/dataset_properties.csv"
+   },
+   {
+    "rfilename": "results/ets/all_results.csv"
+   },
+   {
+    "rfilename": "results/ets/config.json"
+   },
+   {
+    "rfilename": "results/ets/online_meta.json"
+   },
+   {
+    "rfilename": "results/eval_history.jsonl"
+   },
+   {
+    "rfilename": "results/eval_state.json"
+   },
+   {
+    "rfilename": "results/model_allowlist.json"
+   },
+   {
+    "rfilename": "results/moirai_1_1_large/all_results.csv"
+   },
+   {
+    "rfilename": "results/moirai_1_1_large/config.json"
+   },
+   {
+    "rfilename": "results/moirai_1_1_large/online_meta.json"
+   },
+   {
+    "rfilename": "results/moirai_1_1_small/all_results.csv"
+   },
+   {
+    "rfilename": "results/moirai_1_1_small/config.json"
+   },
+   {
+    "rfilename": "results/moirai_1_1_small/online_meta.json"
+   },
+   {
+    "rfilename": "results/moirai_2_0/all_results.csv"
+   },
+   {
+    "rfilename": "results/moirai_2_0/config.json"
+   },
+   {
+    "rfilename": "results/moirai_2_0/online_meta.json"
+   },
+   {
+    "rfilename": "results/moving_average/all_results.csv"
+   },
+   {
+    "rfilename": "results/moving_average/config.json"
+   },
+   {
+    "rfilename": "results/moving_average/online_meta.json"
+   },
+   {
+    "rfilename": "results/online_status.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-002589aed75f39073c47.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-00c669f2f9cf84bcf7cf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-011b45da7bf0bca1725a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0135bc45236204a9220d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0175285e7e20e806f971.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-01e8e08cdc31debb5c43.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0235ef5dfb1fa93f5ae0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-031a09a47da92ca9c31d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-03252c76e4f3de03102b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-04a47df836260a91f48b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-04da4cde3499a48ab554.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0511239e24bffabb6acc.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-05538e8a30a7a08dfbe3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-06759ad3a4272091b3a6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-088f9d2c37390578e7cb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0966d0694d1dce207062.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-09b91fd421fe579f0a8f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-09f5a9921579e8d0abdd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0ad15afe5e38fa01c179.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0b89c566e28702b08191.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0bfa9f6a146709aba2cf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0c15576039036796d45b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0c2242725d6e3ca6c5e3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0d91bb331f2b76934945.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0db978111893f9ab7ecd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0f42482e5d99417616f1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0fbad1f57007f37b49fb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-0fd8f6490c8546bcd951.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-10a00d569bf21d639023.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-10c309e0c6bd8c7bc4e0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-1181e9f911508e00b965.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-11a4cfc38ecb272f5f2d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-139a65bc2c084866b2d3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-13ceabab1062d680945f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-149e386010b2561f1d07.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-15266e5c29a057842130.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-162c5d588c33ce9246a2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-16dd60637d63c2d6c9d1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-176481bb8032642d1a3f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-180c03ecd0e822e64126.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-183fc7918cc35a2081cf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-189debc7878a53c8feee.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-191a14f941722ee1ad63.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-1a25858e06cea4bbb043.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-1a808582e2091917f421.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-1cf8a69c46ddfd207dc4.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-20414997ee0bbc7c99e2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-20cbd464d63914ad37b9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-21306e9d61395d086657.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-218114827bbec336664a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-22502ecae11878ad9d46.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2305d38e0f5fdecc82df.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-236537fa97e376a986fb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-23e21dc792e2b2b937f6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2424401f44d8369900e6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-24d0491a0f81cdf6a9c1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-24e21bc17fd4e52a4421.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-25496531fc6732f7126f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2551cf4e2e8df1faa93b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-25e76a656746f56a556a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-261c1843fbb3c84e4c30.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-265a708d6e97f5d3b0db.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-269e6c871697e68a8b0f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-26c16e63028ab3282552.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-26ce9d02be764961278e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2709905645eee7629c18.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-274d9a4e15a0298f1936.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2758de7ce505dbcfdc82.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2787d2e804574b0b7115.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2a26726f36b040bc9fb1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2b13ddc93b383081e266.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2c55d88ea05a63ced837.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2d0f37c5b3b61d6ac15c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2d26ca91d43603f16531.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2e880ca2a218afa9afe1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-2fd818cb21f4344a6fa9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3033030b48d7b7457fc2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3081e4eacef45b31a582.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-30a223edbc03b1eaa2fb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-30e6132b59c140d72e6e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-310a1218f889ce0ac3b7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-31476a6abda03dbd0a24.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-32b8342f2fc23d74b0fe.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-332a0a07c6d144c1beb9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-33b78b6ba499c984e630.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-33df35a330c8e82025c1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-33fa6ec63a94d1f22ed0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-34c75d351dbbe2af8e97.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-35f066ac3c1bc2d0f12c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-362f589ec227ba9a0a7b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-36f227800ba53e7a0588.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-37845a2481817315aa46.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-38fbf697b6a3396bc559.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-395cfdc2c23238d2666d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-39e95b8fcdf4ed49cab4.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3a64c64a5ae0a03e1c1b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3a74af9ce80c719c739c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3ab4f6a07426f0bd3a23.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3b7e45ee82a384a3c143.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3b8c54426179ee6eb412.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3c03e79f60877be33855.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3c0c924c6cae9ef950c9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3c12335553fea2468d98.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3c40e2b7bc25e042c001.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3cb79c30077d318a522b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3cc0ed3feef0068bd5b9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3d9077a45ae67704fac7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3daa34c5d1a968065925.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3ddc00a436ca654305af.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3e1d2767605c760dfe01.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-3eca09229aa7baa49732.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4002f3f98fc60e9bd276.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4076d1dd7390d4fc24ca.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-40e2c96e691c321e5637.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4125a8a1962e7c0854e8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4133450e000fe02d2b53.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-43148c168c3dea81d865.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-44a30bab6f85eaa4c099.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4501e4c151bec19c7587.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4532a6bafae7a704c95f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-453ac222c6deb8134094.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-45f17e73bb57bbf4f5b2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-461d33436c0bfcf6a3d1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-468838bf17f4ab3260a9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-479d62fca0f1790c31e7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-487c3a801d5926f8eac0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-48cd6c99a9ffcddbf31a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4915de7f5636da288e62.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4952ace598625ba41530.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-49721ac3bb2907d71124.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-49d5ed1036d8be656477.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4a12d5ce2148dc2a095c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4c0ce7f41f031ea6806f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4cb45581b8d81d8ac8e5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4d0da42f511122567220.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4d784e07b7407b7ecea5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4da7fb25d09be4aa5d8a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-4fe5ea381ecd9adb3a45.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-51072fc4de1c6ce28a56.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5160832220bb49a6c1a5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5216a66c2c0ec7b6bde6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-52b687507aa2377d8860.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5343e0a7561c92001ba7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-534dda962f632e15ce02.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-535e3ecaff279dadf430.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-53abd65838f159f6c797.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-545b99d65e60d1185d8c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-54de3374dc491633dbc9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-55774d7a894affa7f9a9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-55cb3e9f3a9fdb0bb89c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-576ff7263ca50e36c067.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-58118837bba955c5bf70.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-58602696c2173a2c7cdf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5912083bc114f01ca3a8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5918aa99d04982ec9bcf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-59ca93529f4b28c154a6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5a969dfea5f193fb61ee.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5b70cf7390858e93f069.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5bb372e3530aa74e8165.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5bc431a5f87bc345cceb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5bf37d3fa5fc10f045a0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5c6548b14a82b94e5b64.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5c7cdb2913796c97396d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5dc4fcec2745782ca036.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5ecd745a8653f4a48f2c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5ed527a746de5a1ecf46.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5f1ca870c3e02b8d31a8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-5f7edf47515cb7657a83.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-60709966a4394ea2024d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-60deb21db8df91fdcd43.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-615af7a2c35060bdcc0e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6280b3957f7fbce74b65.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-635e43387cab8988992e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-638016e051e71dc2fe4f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-64049e3591a2fbc9768e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-649ca229858505efb65a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6567e33c1474e1c425c6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-659b7ac0a98d383a59c1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-66078fd05e902391e1af.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-677604f2cce61fb047c5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-688d8925c887b0204f1f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-692f16662a187ea02494.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-69b8484b87bbf29879c7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-69c248eadadae508101b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6a02909cca32cf9a0c80.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6a9cf50a48064649031e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6b5d8f9f61f0986b218a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6c0e626b9c4dfac75395.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6d48a5aac4ec3cccc538.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6e0aa42d2c9f1df07195.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6e227156b5c3915f3f70.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6eaab6577c015132ac03.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6eb675671624da71a6ea.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6f08a6d0d0c22fbf4e2e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-6f9aecc00dd72ae03a61.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7080da353fcd83d3a24b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-70e489f1a86132518747.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-711180bfda2ca4a307ab.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7237e33c1788bdd8410b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-726670e0c79eb66cf01a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-73617af5c3b8ccb19343.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-73a035a608b14e596977.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-73a914a36bcf7da65490.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-74d6212c9576c1e92191.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-756e234e9c906b40418d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7658e7c0988c6f0d19f1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-76d0cd6b9255315b0d5a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-76df105169da5d061fdc.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-779d817e04d91192cf42.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-788a88a53b2d85cc8599.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-789fd35292d128828c3a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7abb6866a0104468b498.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7bdb8902f664d624f6c3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7c75cc1bdeb71e2f72ad.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7c85bed9cab8436b71f3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7cc452972d78f3833816.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7cda1dcb0f2ede3d56af.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7cf15642ebedce11035a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7cf69162e94e644620d1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7cfe96ecd7a20d713af3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7d4917128f8a0deb3529.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-7fd2deb2806ad32e65c2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-803223f71a97542b0af4.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-80a5487cc01316c551d2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-80a59bc78493335558ad.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-80ad274d3d3bd84112a7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-80c55d7595b5eb6c33ce.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8374d3c17ff540c09b94.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-83864f395c86e9482f66.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-83b403b2e5c751c178ba.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-83b75a87949a79888c11.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8459d9d38c0c7f6b2d78.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-84cc2e894da4b085c823.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-85316cce268a7ee1a1fd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-85887e8c1ad090f0d26d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-880c2e650b2cce023afc.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-88e98fd91f1559c32bee.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-88f80a8800d7dd2431c7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-89113a425bb8b401f299.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-89201d2707746863d3e8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-892e31cc5b645af9d71e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8957db0e66f0c457010f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8b03aa07f5a636178bdf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8b64b198329cec1da97a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8bb3ef7c68b47f72f7f0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8bba4c3f6b76098d77aa.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8bfa5a0bfe124cecfcb6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8c0366116e16bb498905.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8c374978c934b6b22b1e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8c43f9447029462a0f36.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8c45ae9866538dd26952.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8c89eb1979179c22b7e2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8cb97d78cc20b5e3b902.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8cbdea75bc68c2b138f9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8cc2b54ec2ad2ec93c8a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8d916b02ad8af0e9f5cd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8eaf87c02bb04e3784bb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8f0dd89c2daa53783fa6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-8fe07672dffe5bac814d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-904417614caa4efe3d50.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-904f9ca15f8b24329dab.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-912c102b5341de113b00.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-913ac11b7730a1148f67.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-914c1847b18935593d9b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-915c3cd2da3f0a7f5bda.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-92998901d787210aa76e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-946e63b744a10438a5ed.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-94ef11c10a62683f09fe.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9506f4c8310acdcde4ba.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-953b836090f5bec1d436.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-95ca46621c0c8e967220.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-97ab85d0684e7238bf38.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9921f6ff2b74dee2d418.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-995d4a4dd6000afe80f8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9986252df81fb0646ba9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-99d61dda773857617099.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-99ed71da79a924ff6450.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9a621992e09fe0af76dd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9b8af5aeccb86bb71124.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9c1cfa8d202d44df5de3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9c654a71c7a71b8a0944.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9c7e503936f8475f5d68.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9d7348afd70fb47bdf55.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9dbac58a74e55536ef09.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9dc509284b7e840c9d67.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9e27750023baa2a61fb2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9f0a77a1edc9a1c492a8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-9f482bb771aea23c7065.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a007334074536dc223c1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a0ff9b06a931cb61671b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a100e9a2cb4afac05592.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a1d3406852a028f6b50b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a1eac4857d4e6892eff5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a1f93d17acf5a0dff23d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a2004d1e40950d24fedb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a2347eef9f77f9e4ae7e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a328fea13da1361e0128.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a378da744357008aedcd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a40846c48fb426e67d4e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a4ab2abc8d6f1193e26c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a50c25cc6f3e47f3cbc1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a62c5ccf520ed30e3453.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a69ff9bbcded26f0e955.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a6bf8754e2a7e7d08515.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a775b23e3b281ee535bd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a7d3e40b5ca641baf8a1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a803f87b5355393329eb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a8d3ee51ebd160916301.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a8d491c69a49d43c6a33.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a8d7e349f102c19bcdff.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a95461afb21a1e85dca9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-a9a53e0a6ca8a202e182.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ab26bd5099d0470414ff.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-abac7883f6b3b2e14252.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ac4a13cff82387e43706.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-addbeedcf507ae729c7f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ae5a814705b52c68a02b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-af718b49df9484c232b9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b079c791f8d9dd61d93a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b2149b12910ff3ab1930.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b252fc0ad233f93b277c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b332593dc36d55108c24.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b34b6b23537ad04333e5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b35c1ae12da9b5034dc2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b3b9c8c2cf1d20efcf96.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b3e35db94c07ae965197.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b3f80c189731272dc28c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b40adb3737e0c1723deb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b4b3f874449e047912f8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b50cb7bc4f0cbe17685e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b555334a1e06f02fb2b3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b577b243c344011ea131.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b63ad70022a5442a620a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b66ea9cd1cd7f3b53c8e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b6cf228c85015c42b88a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-b73f08a09505ab32f36e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ba7b94cbce31e20f4807.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bb5b20404dd8fde0ee6b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bba4969a3fe5e88048b7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bbad8080b63351089494.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bd5805ed25d9fb82172a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bd61f6b2335cdf74027f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bf700d86180d82ef1ef9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-bff681b20a69258d0370.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c056385aaaf66931e9d4.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c0e6fef38a0e06c40843.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c1105fe5be8271ac8733.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c19303daf5a6d4125b33.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c1bf869e84206cc82d16.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c1c4f881e5d94b7ac0f9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c26206b8216ee41406b9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c32b5bc57b2a5538f458.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c470fe96a750f6288ea6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c5ec1d76b761ee79efb2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c63570be020ad80e6e0f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c66a79c14473ea4e0b95.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c6b12f4d8493a49950be.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c79c95d578faa818605b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c84d881543d56bebb12c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c88625e66c964a9a0896.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-c9c98587a2361b45d83d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ca258c14d5a71f47b0ee.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ca44b41bc2d89bf3fd53.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-cb2e09962b26b1f7d3ba.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-cbf59c4d37c3bf1fc215.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-cc274f5a172368a876b9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ccde8d8349ff57f2fd4e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ce950bb8d835c9ca0a46.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ce98ba47b5f8f392ecab.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-cf2bb7ff6d84b133c0ce.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-cf583392d81626c6000f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d0b217a5bcb7911f9db5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d1113282e77a22300b3a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d173e7b1bb6f73b4afa2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d1b20f6a46146ed991bb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d1e00fb07f2338755d73.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d1e08d6660ddd8fe56be.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d21162b9d75f1bee8bd1.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d2a6e0b58d8015ddf42f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d2f99fe53de0f569250e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d3b4f460b38fd9fac012.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d4b59d884a20fbf8afd2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d514790e360241689b20.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d55a282752d88834fd19.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d58860088411ec938c06.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d5ca073221198d0ae2a3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d6081e135cb01178d783.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d669556dd24d6496d885.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d69436f06f2eb8b7b61e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d7635aa6f54d159faa30.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d78570c1d7398388a8fd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d79073b209998f8377f8.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d7d73813a06a2cc0858b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-d9b78c2309e07ba374de.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-da1a861bb4761905daf9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-da4109ea3c605213c0b2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-da89c042d6eee7806429.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-daaebee5c368c36ed549.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dcabb819024f48cd32e2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dcd61d8b50b272cc3e02.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dd1ee7a7b62d6ef8fa2a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-de06b82aecb3e03fdc12.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-debe5464228c2074bd4b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-def70342b7d2e8435a59.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-df50db58a93dae06e098.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dfc69a577a179042c27e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dfd43e7f55a5183e4eb0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dfe459610da03ba6f44a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-dfe90c804f6ffa9d0ef5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e0cc6d7655670c1e5765.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e1d75b7b9a7cc56bc26a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e2359490c2f5982f6ecc.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e2c02df350d60e1c8726.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e3b39ff2342ddb4a4c26.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e4d97ff59f2a2ae3cd89.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e4f2ddc47fb7998c2f47.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e551ba4c961748b72cb3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e55bfb163e63e7e54de9.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e7828738b8c750d2dfca.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e78e99883a191e3e55ab.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e821c2966bfe81124f6f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e8abf1d4955932c3217f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e8aeabb894407018f973.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e8fcf9ad3f75074adde5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e956d49743f2c36e6a02.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-e98152c4b697e7380d5b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ea5c4c3c3e711514748f.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-eacaecef7aebe5660536.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ebcbfed083ba771a9fde.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ece5cf88824a40fc93ff.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ed1e95c0f7a26c4a5b70.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ed289ca3b47a7d02aa2b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ee70b6b47b8d536bd767.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-eeba7a6acdcc05a16c9a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-eef0eda9d223f9815221.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ef76faf61067af3b6c13.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-eff2c9739f921c457330.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f0a2712007dd368cc86d.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f0d2f81e55d054ecb595.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f11c2d2253a3731c4f29.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f2430ed7faef072bedaf.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f32b27ebf0637c016ca5.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f3542874767d87f1e8c2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f3aaa1bfc2cd11a8bed2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f42f5f3c2ea702bea052.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f53574d6faad5c9b2b64.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f5c91889c616d2692f14.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f5dc1560f77efe524144.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f62bf1c75151e228c6d4.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f67ce30360d1759f241c.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f71fed977f7d4c70a691.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f7da1d9656cf81a98ede.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f85e9debc66965cbb2e2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f8becaca14a71caa05fb.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f904621a7205abf77a32.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-f9a10b971d713f420a74.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-faa157e1d885c1c9c1da.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-fae8aebefe4abca8d3d3.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-fb366c96683719cf8dcd.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-fb9ae2851f8b7e2517f6.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-fcf59b15b08b710c47d2.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-fd63f4e4b383f8356a9e.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ff13d7be68f502a5ac9b.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ffa114912aa2bfb869a0.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ffde05d30f6b265005a7.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-ffe889cccb2e303a383a.json"
+   },
+   {
+    "rfilename": "results/prequential/tasks/future-fff73ebc9fa9f0372904.json"
+   },
+   {
+    "rfilename": "results/seasonal_naive/all_results.csv"
+   },
+   {
+    "rfilename": "results/seasonal_naive/config.json"
+   },
+   {
+    "rfilename": "results/seasonal_naive/online_meta.json"
+   },
+   {
+    "rfilename": "results/sundial/all_results.csv"
+   },
+   {
+    "rfilename": "results/sundial/config.json"
+   },
+   {
+    "rfilename": "results/sundial/online_meta.json"
+   },
+   {
+    "rfilename": "results/sundial_base_128m/all_results.csv"
+   },
+   {
+    "rfilename": "results/sundial_base_128m/config.json"
+   },
+   {
+    "rfilename": "results/sundial_base_128m/online_meta.json"
+   },
+   {
+    "rfilename": "results/tabpfn_ts/all_results.csv"
+   },
+   {
+    "rfilename": "results/tabpfn_ts/config.json"
+   },
+   {
+    "rfilename": "results/tabpfn_ts/online_meta.json"
+   },
+   {
+    "rfilename": "results/timer_s1/all_results.csv"
+   },
+   {
+    "rfilename": "results/timer_s1/config.json"
+   },
+   {
+    "rfilename": "results/timer_s1/online_meta.json"
+   },
+   {
+    "rfilename": "results/timesfm_2_5/all_results.csv"
+   },
+   {
+    "rfilename": "results/timesfm_2_5/config.json"
+   },
+   {
+    "rfilename": "results/timesfm_2_5/online_meta.json"
+   },
+   {
+    "rfilename": "results/tirex/all_results.csv"
+   },
+   {
+    "rfilename": "results/tirex/config.json"
+   },
+   {
+    "rfilename": "results/tirex/online_meta.json"
+   },
+   {
+    "rfilename": "results/toto_1_0/all_results.csv"
+   },
+   {
+    "rfilename": "results/toto_1_0/config.json"
+   },
+   {
+    "rfilename": "results/toto_1_0/online_meta.json"
+   },
+   {
+    "rfilename": "results/toto_2_0_1b/all_results.csv"
+   },
+   {
+    "rfilename": "results/toto_2_0_1b/config.json"
+   },
+   {
+    "rfilename": "results/toto_2_0_1b/online_meta.json"
+   },
+   {
+    "rfilename": "scripts/push_results_to_hf.py"
+   },
+   {
+    "rfilename": "scripts/run_online_daemon.py"
+   },
+   {
+    "rfilename": "scripts/run_space_eval.py"
+   },
+   {
+    "rfilename": "src/__init__.py"
+   },
+   {
+    "rfilename": "src/__pycache__/__init__.cpython-310.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/__init__.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/about.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/benchmark_config.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/eval_schedule.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/populate.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/rank_based_metric.cpython-310.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/utils.cpython-310.pyc"
+   },
+   {
+    "rfilename": "src/__pycache__/utils.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/about.py"
+   },
+   {
+    "rfilename": "src/benchmark_config.py"
+   },
+   {
+    "rfilename": "src/display/__init__.py"
+   },
+   {
+    "rfilename": "src/display/__pycache__/__init__.cpython-310.pyc"
+   },
+   {
+    "rfilename": "src/display/__pycache__/__init__.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/display/__pycache__/css_html_js.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/display/__pycache__/formatting.cpython-310.pyc"
+   },
+   {
+    "rfilename": "src/display/__pycache__/formatting.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/display/__pycache__/utils.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/display/css_html_js.py"
+   },
+   {
+    "rfilename": "src/display/formatting.py"
+   },
+   {
+    "rfilename": "src/display/utils.py"
+   },
+   {
+    "rfilename": "src/eval_schedule.py"
+   },
+   {
+    "rfilename": "src/eval_scheduler.py"
+   },
+   {
+    "rfilename": "src/leaderboard/__init__.py"
+   },
+   {
+    "rfilename": "src/leaderboard/__pycache__/__init__.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/leaderboard/__pycache__/read_evals.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/leaderboard/read_evals.py"
+   },
+   {
+    "rfilename": "src/populate.py"
+   },
+   {
+    "rfilename": "src/rank_based_metric.py"
+   },
+   {
+    "rfilename": "src/utils.py"
+   },
+   {
+    "rfilename": "tsfm_bench/__about__.py"
+   },
+   {
+    "rfilename": "tsfm_bench/__init__.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/__init__.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/dataset.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/interface.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/open_meteo.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/registry.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/synthetic.py"
+   },
+   {
+    "rfilename": "tsfm_bench/data/ts_bench.py"
+   },
+   {
+    "rfilename": "tsfm_bench/eval/__init__.py"
+   },
+   {
+    "rfilename": "tsfm_bench/eval/api_predictor.py"
+   },
+   {
+    "rfilename": "tsfm_bench/eval/metrics.py"
+   },
+   {
+    "rfilename": "tsfm_bench/eval/online_eval.py"
+   },
+   {
+    "rfilename": "tsfm_bench/eval/predictors.py"
+   },
+   {
+    "rfilename": "vendor/ts_bench/collect_weekly_data.py"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/manifest.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/manifest.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260527t230000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260527t230000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260527t230000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_binance_btcusdt_1h_crypto_btcusdt_close_20260528t020000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t020022z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t020022z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t020022z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260528t030012z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_gbfs_citibike_current_citibike_station_06439006-11b6-44f0-8545-c9d39035f32a_num_bikes_available_20260529t022402z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_gbfs_citibike_current_citibike_station_06439006-11b6-44f0-8545-c9d39035f32a_num_bikes_available_20260529t022402z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_gbfs_citibike_current_citibike_station_06439006-11b6-44f0-8545-c9d39035f32a_num_bikes_available_20260529t022402z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260528t235400z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260528t235400z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260528t235400z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t000000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t000000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t000000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001200z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001200z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001200z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001800z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001800z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_coops_sf_water_level_coops_station_9414290_water_level_20260529t001800z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_ndbc_46013_realtime_ndbc_station_46013_wave_height_20260528t182000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_ndbc_46013_realtime_ndbc_station_46013_wave_height_20260528t182000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_noaa_ndbc_46013_realtime_ndbc_station_46013_wave_height_20260528t182000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t001500z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t001500z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t001500z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t002000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t002000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t002000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t003000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t003000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t003000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t004500z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t004500z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_nws_ksfo_observations_nws_station_ksfo_temperature_20260529t004500z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_open_meteo_shanghai_air_quality_hourly_grid_shanghai_31.2304_121.4737_pm2_5_20260528t020000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_open_meteo_shanghai_air_quality_hourly_grid_shanghai_31.2304_121.4737_pm2_5_20260528t020000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_open_meteo_shanghai_air_quality_hourly_grid_shanghai_31.2304_121.4737_pm2_5_20260528t020000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_open_meteo_shanghai_hourly_grid_shanghai_31.2304_121.4737_temperature_2m_20260528t020000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_open_meteo_shanghai_hourly_grid_shanghai_31.2304_121.4737_temperature_2m_20260528t020000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_open_meteo_shanghai_hourly_grid_shanghai_31.2304_121.4737_temperature_2m_20260528t020000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_usgs_earthquake_all_week_hourly_earth_global_earthquake_count_20260528t020000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_usgs_earthquake_all_week_hourly_earth_global_earthquake_count_20260528t020000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_usgs_earthquake_all_week_hourly_earth_global_earthquake_count_20260528t020000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260528t235000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260528t235000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260528t235000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_wikimedia_time_series_hourly_enwiki_article_time_series_pageviews_20260525t000000z/context.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_wikimedia_time_series_hourly_enwiki_article_time_series_pageviews_20260525t000000z/future_target.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/model_inputs_latest/task_wikimedia_time_series_hourly_enwiki_article_time_series_pageviews_20260525t000000z/task.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/entities.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/forecast_tasks.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/observations.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/quality_reports.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/raw_snapshots.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/run_log.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/normalized/variables.csv"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022404Z_c6eeb0b8ea26.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022707Z_3ffe102e8b84.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022707Z_8a14d16a45e1.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022707Z_d3a9d8c3d3f1.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022708Z_16b28d7173aa.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022708Z_1a94f80e3d48.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022708Z_2c652ba966a0.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022708Z_a3dee7e30a4c.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022709Z_3113bb6c12cf.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T022709Z_933e58f3f9d5.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023354Z_34b6fc78b1b3.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023354Z_3ffe102e8b84.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023354Z_98413e78ca93.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023355Z_16b28d7173aa.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023355Z_1a94f80e3d48.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023355Z_2c652ba966a0.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023355Z_933e58f3f9d5.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023355Z_a3dee7e30a4c.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023356Z_50fc7aa89a02.zip"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T023418Z_f1431d974e3e.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T024346Z_6dd1e7f68cce.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/binance/binance_20260529T024959Z_eeeecab0b17e.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/coingecko/coingecko_20260529T022404Z_b15397e3c438.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/coingecko/coingecko_20260529T022709Z_4e0dc070ba59.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/coingecko/coingecko_20260529T023356Z_4e0dc070ba59.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/coingecko/coingecko_20260529T023418Z_6d40106c7728.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/coingecko/coingecko_20260529T024347Z_470145ff3a27.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/coingecko/coingecko_20260529T025000Z_0b92001d2952.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T022359Z_dc887208eb7d.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T022402Z_689c00cae9dc.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T022706Z_50353a146c52.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T023354Z_50353a146c52.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T023417Z_50353a146c52.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T024346Z_50353a146c52.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/gbfs_citibike/gbfs_citibike_20260529T024959Z_50353a146c52.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nasa_power/nasa_power_20260529T022355Z_548ed2efb9dd.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nasa_power/nasa_power_20260529T022701Z_ae48aa7e04e4.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nasa_power/nasa_power_20260529T023352Z_dae34e5c0d98.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nasa_power/nasa_power_20260529T023414Z_db164df313ed.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nasa_power/nasa_power_20260529T024342Z_c53112a5b771.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nasa_power/nasa_power_20260529T024954Z_21acffe85805.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_coops/noaa_coops_20260529T022357Z_d046a61ba0bb.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_coops/noaa_coops_20260529T022704Z_d046a61ba0bb.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_coops/noaa_coops_20260529T023352Z_0e0d7c5e6ba6.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_coops/noaa_coops_20260529T023417Z_4d6f8a0de7a9.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_coops/noaa_coops_20260529T024344Z_a21f61dfeb87.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_coops/noaa_coops_20260529T024957Z_f27f37ac7ec8.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ncei/noaa_ncei_20260529T022408Z_06c40f4f8090.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ncei/noaa_ncei_20260529T022717Z_06c40f4f8090.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ncei/noaa_ncei_20260529T023359Z_06c40f4f8090.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ncei/noaa_ncei_20260529T023419Z_06c40f4f8090.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ncei/noaa_ncei_20260529T024350Z_06c40f4f8090.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ncei/noaa_ncei_20260529T025003Z_06c40f4f8090.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ndbc/noaa_ndbc_20260529T022359Z_90ae9f2958c5.txt"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ndbc/noaa_ndbc_20260529T022705Z_76005889e650.txt"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ndbc/noaa_ndbc_20260529T023353Z_90ae9f2958c5.txt"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ndbc/noaa_ndbc_20260529T023417Z_76005889e650.txt"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ndbc/noaa_ndbc_20260529T024345Z_90ae9f2958c5.txt"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/noaa_ndbc/noaa_ndbc_20260529T024959Z_90ae9f2958c5.txt"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nws_observations/nws_observations_20260529T022406Z_877257caf61d.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nws_observations/nws_observations_20260529T022715Z_96069f9e012e.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nws_observations/nws_observations_20260529T023356Z_ac7e49e374f9.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nws_observations/nws_observations_20260529T023419Z_4acdd4e774d8.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nws_observations/nws_observations_20260529T024348Z_ae89283aeeb2.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/nws_observations/nws_observations_20260529T025001Z_3f9260f942aa.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_air_quality/open_meteo_air_quality_20260529T022354Z_1bd22e49d0dd.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_air_quality/open_meteo_air_quality_20260529T022700Z_1bd22e49d0dd.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_air_quality/open_meteo_air_quality_20260529T023351Z_1bd22e49d0dd.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_air_quality/open_meteo_air_quality_20260529T023413Z_14effc7515d6.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_air_quality/open_meteo_air_quality_20260529T024340Z_0cf9e03ce053.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_air_quality/open_meteo_air_quality_20260529T024953Z_8c684d76f77e.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_weather/open_meteo_weather_20260529T022354Z_3f1dfa8760da.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_weather/open_meteo_weather_20260529T022700Z_3f1dfa8760da.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_weather/open_meteo_weather_20260529T023350Z_f1ac4e044f2d.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_weather/open_meteo_weather_20260529T023413Z_3f1dfa8760da.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_weather/open_meteo_weather_20260529T024339Z_0ea14566ded8.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/open_meteo_weather/open_meteo_weather_20260529T024953Z_3f1dfa8760da.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_earthquake/usgs_earthquake_20260529T022407Z_ba51e7aa3e2b.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_earthquake/usgs_earthquake_20260529T022716Z_4b208ae4bfce.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_earthquake/usgs_earthquake_20260529T023358Z_1e88a3441b60.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_earthquake/usgs_earthquake_20260529T023419Z_33a336e130a3.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_earthquake/usgs_earthquake_20260529T024348Z_7bda5785ea13.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_earthquake/usgs_earthquake_20260529T025003Z_33a336e130a3.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_water/usgs_water_20260529T022356Z_32a21ae6d194.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_water/usgs_water_20260529T022702Z_20cc0139a8d6.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_water/usgs_water_20260529T023352Z_32a21ae6d194.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_water/usgs_water_20260529T023416Z_65539e31dd91.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_water/usgs_water_20260529T024344Z_32a21ae6d194.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/usgs_water/usgs_water_20260529T024956Z_e393cbe23348.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/wikimedia_pageviews/wikimedia_pageviews_20260529T022405Z_2141c162c623.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/wikimedia_pageviews/wikimedia_pageviews_20260529T022714Z_2141c162c623.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/wikimedia_pageviews/wikimedia_pageviews_20260529T023356Z_0bcc4a856782.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/wikimedia_pageviews/wikimedia_pageviews_20260529T023418Z_0bcc4a856782.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/wikimedia_pageviews/wikimedia_pageviews_20260529T024347Z_2141c162c623.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/raw/wikimedia_pageviews/wikimedia_pageviews_20260529T025001Z_0bcc4a856782.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/data/sample_week/summary.json"
+   },
+   {
+    "rfilename": "vendor/ts_bench/export_model_inputs.py"
+   }
+  ],
+  "subdomain": "cityminddev-livehouse-ts",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 997812774
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "CityMindDev/TSFM-Realworld-Bench",
+ "repo_type": "spaces",
+ "sha": "9274003874b6cfbf80dde3d8c6d02f81809db1e9",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/CityMindDev/TSFM-Realworld-Bench"
+}

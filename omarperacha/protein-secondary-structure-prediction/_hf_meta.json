@@ -1,0 +1,31 @@
+{
+ "captured_at": "2026-08-04T16:44:55Z",
+ "hf_metadata": {
+  "sha": "9e23c5feb600f87a5a20923a21314bdb032bc2b9"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": ".gitmodules",
+   "stored_as": "_gitmodules"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "omarperacha/protein-secondary-structure-prediction",
+ "repo_type": "spaces",
+ "sha": "9e23c5feb600f87a5a20923a21314bdb032bc2b9",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/omarperacha/protein-secondary-structure-prediction"
+}

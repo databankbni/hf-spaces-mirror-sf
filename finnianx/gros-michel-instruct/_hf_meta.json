@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:50Z",
+ "hf_metadata": {
+  "sha": "9cb4c47bf864191da77254d4930af10edfe1bfa0"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "finnianx/gros-michel-instruct",
+ "repo_type": "spaces",
+ "sha": "9cb4c47bf864191da77254d4930af10edfe1bfa0",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/finnianx/gros-michel-instruct"
+}

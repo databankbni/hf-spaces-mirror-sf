@@ -1,0 +1,154 @@
+templates:
+  - id: lyrics_basic
+    name: Basic Lyrics Video
+    category: lyrics
+    description: Burn supplied timed lyrics into a clean HD music video.
+    author: Enterprise Media API
+    version: 1
+    tags: [lyrics, music, subtitles, hd]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles]
+    supported_outputs: [mp4]
+    parameters:
+      font_size: {type: integer, default: 20, minimum: 8, maximum: 72}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize={{ font_size }},Outline=2,Alignment=2,MarginV=55"
+      - {operation: compress, crf: 22, preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/song.mp4"}
+          - {url: "https://example.com/lyrics.srt"}
+        parameters: {font_size: 20}
+
+  - id: karaoke
+    name: Karaoke Video
+    category: lyrics
+    description: Burn supplied word-timed ASS or subtitle lyrics into a karaoke-ready video.
+    author: Enterprise Media API
+    version: 1
+    tags: [karaoke, lyrics, ass, music]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles]
+    supported_outputs: [mp4]
+    parameters:
+      font_size: {type: integer, default: 22, minimum: 8, maximum: 72}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize={{ font_size }},Bold=1,Outline=2,Alignment=2,MarginV=60"
+      - {operation: normalize_video}
+      - {operation: compress, crf: 21, preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/instrumental.mp4"}
+          - {url: "https://example.com/karaoke.ass"}
+        parameters: {font_size: 22}
+
+  - id: spotify_style
+    name: Spotify Style Lyrics
+    category: lyrics
+    description: Render supplied timed lyrics with centered, bold styling for a Spotify-inspired layout.
+    author: Enterprise Media API
+    version: 1
+    tags: [spotify, lyrics, centered, music]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles]
+    supported_outputs: [mp4]
+    parameters:
+      font_size: {type: integer, default: 24, minimum: 8, maximum: 72}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize={{ font_size }},Bold=1,Outline=1,Alignment=5"
+      - {operation: compress, crf: 22, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/vertical-song.mp4"}
+          - {url: "https://example.com/lyrics.vtt"}
+        parameters: {font_size: 24}
+
+  - id: cinematic_lyrics
+    name: Cinematic Lyrics
+    category: lyrics
+    description: Produce widescreen lyrics with restrained cinematic subtitle styling.
+    author: Enterprise Media API
+    version: 1
+    tags: [cinematic, lyrics, widescreen, music]
+    estimated_runtime: slow
+    supported_inputs: [video, subtitles]
+    supported_outputs: [mp4]
+    parameters:
+      font_size: {type: integer, default: 21, minimum: 8, maximum: 72}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: cover}
+      - operation: burn_subtitles
+        inputs: [current, original:1]
+        style: "FontName=Serif,FontSize={{ font_size }},Outline=1,Shadow=1,Alignment=2,MarginV=70"
+      - {operation: normalize_video}
+      - {operation: compress, crf: 20, preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/cinematic.mp4"}
+          - {url: "https://example.com/lyrics.srt"}
+        parameters: {font_size: 21}
+
+  - id: neon_lyrics
+    name: Neon Lyrics
+    category: lyrics
+    description: Burn supplied lyrics with a bright neon-style centered treatment.
+    author: Enterprise Media API
+    version: 1
+    tags: [neon, lyrics, vertical, music]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles]
+    supported_outputs: [mp4]
+    parameters:
+      font_size: {type: integer, default: 23, minimum: 8, maximum: 72}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize={{ font_size }},Bold=1,PrimaryColour=&H00FFFF&,Outline=3,Alignment=5"
+      - {operation: sharpen, amount: 0.5}
+      - {operation: compress, crf: 22, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/neon.mp4"}
+          - {url: "https://example.com/lyrics.ass"}
+        parameters: {font_size: 23}
+
+  - id: music_video
+    name: Music Video Master
+    category: lyrics
+    description: Normalize and encode a completed music video with optional supplied timed lyrics.
+    author: Enterprise Media API
+    version: 1
+    tags: [music-video, lyrics, master, hd]
+    estimated_runtime: slow
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_lyrics: {type: boolean, default: false}
+      crf: {type: integer, default: 20, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_lyrics }}"
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize=20,Outline=2,Alignment=2,MarginV=55"
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/music-video.mov"}
+        parameters: {burn_lyrics: false, crf: 20}

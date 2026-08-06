@@ -1,0 +1,75 @@
+{
+ "captured_at": "2026-08-04T13:22:23Z",
+ "hf_metadata": {
+  "_id": "6a6ec53d6384b036f9971334",
+  "author": "BhavyaBhandary",
+  "cardData": {
+   "app_port": 8080,
+   "colorFrom": "blue",
+   "colorTo": "purple",
+   "emoji": "💳",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "FinBuddy"
+  },
+  "createdAt": "2026-08-02T04:19:09.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://bhavyabhandary-finbuddy-customer-ui.hf.space",
+  "id": "BhavyaBhandary/finbuddy-customer-ui",
+  "lastModified": "2026-08-03T08:01:58.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "bhavyabhandary-finbuddy-customer-ui.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "0b3062142251de884e132625f8da62637a28dc97",
+  "siblings": [
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "icon.svg"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "manifest.json"
+   },
+   {
+    "rfilename": "sw.js"
+   }
+  ],
+  "subdomain": "bhavyabhandary-finbuddy-customer-ui",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [],
+ "repo_id": "BhavyaBhandary/finbuddy-customer-ui",
+ "repo_type": "spaces",
+ "sha": "0b3062142251de884e132625f8da62637a28dc97",
+ "web_url": "https://huggingface.co/spaces/BhavyaBhandary/finbuddy-customer-ui"
+}

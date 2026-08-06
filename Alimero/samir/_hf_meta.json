@@ -1,0 +1,84 @@
+{
+ "captured_at": "2026-08-04T13:17:16Z",
+ "hf_metadata": {
+  "_id": "6a3e90ed3928f71f9bbf2b47",
+  "author": "Alimero",
+  "cardData": {
+   "colorFrom": "yellow",
+   "colorTo": "gray",
+   "emoji": "🏢",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "short_description": "nothing here",
+   "title": "Samir"
+  },
+  "createdAt": "2026-06-26T14:47:09.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://alimero-samir.hf.space",
+  "id": "Alimero/samir",
+  "lastModified": "2026-07-28T22:55:23.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "abuse": {
+    "detector": "manual/hub",
+    "flaggedAt": "2026-07-31T11:39:27.763Z",
+    "reason": "[USER-LOCKED-OUT]proxy abuse"
+   },
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "alimero-samir.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Flagged as abusive",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "PAUSED"
+  },
+  "sdk": "docker",
+  "sha": "1f4db6ea55a04baf976556cd619d9e2b09b0e023",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "nginx.conf"
+   },
+   {
+    "rfilename": "start.sh"
+   }
+  ],
+  "subdomain": "alimero-samir",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Alimero/samir",
+ "repo_type": "spaces",
+ "sha": "1f4db6ea55a04baf976556cd619d9e2b09b0e023",
+ "web_url": "https://huggingface.co/spaces/Alimero/samir"
+}

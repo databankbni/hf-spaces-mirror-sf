@@ -1,0 +1,13 @@
+<!-- Admin Section -->
+                <div class="pt-4 mt-4 border-t border-safari-700">
+                    <p class="px-4 text-xs text-safari-400 uppercase tracking-wider mb-2">Administration</p>
+                    <button onclick="app.verifyAccessAndNavigate('admin','access_admin')" data-perm="access_admin" class="nav-item perm-item w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-safari-800 transition-colors text-left border-2 border-savanna-500/30">
+                        <i data-lucide="shield" class="w-5 h-5 text-savanna-500"></i>
+                        <span class="font-semibold text-savanna-500">Admin</span>
+                        <i data-lucide="lock" class="w-4 h-4 ml-auto text-savanna-500"></i>
+                    </button>
+                    <button onclick="app.verifyAccessAndNavigate('roles','manage_roles')" data-perm="manage_roles" class="nav-item perm-item w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-safari-800 transition-colors text-left border-2 border-savanna-500/30 mt-1">
+                        <i data-lucide="user-cog" class="w-5 h-5 text-savanna-500"></i>
+                        <span class="font-semibold text-savanna-500">Roles</span>
+                    </button>
+                </div>

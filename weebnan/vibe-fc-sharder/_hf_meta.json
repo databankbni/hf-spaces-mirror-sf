@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:53Z",
+ "hf_metadata": {
+  "sha": "4c62a33611524f03f2dc4dbac51df007f04021cd"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "weebnan/vibe-fc-sharder",
+ "repo_type": "spaces",
+ "sha": "4c62a33611524f03f2dc4dbac51df007f04021cd",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/weebnan/vibe-fc-sharder"
+}

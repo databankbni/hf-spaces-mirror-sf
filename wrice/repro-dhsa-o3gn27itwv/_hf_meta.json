@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:56Z",
+ "hf_metadata": {
+  "sha": "2784475631ff0c53b4f0b5ea747ae120b85e25c7"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "wrice/repro-dhsa-o3gn27itwv",
+ "repo_type": "spaces",
+ "sha": "2784475631ff0c53b4f0b5ea747ae120b85e25c7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/wrice/repro-dhsa-o3gn27itwv"
+}

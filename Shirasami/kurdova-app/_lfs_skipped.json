@@ -1,0 +1,34 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "0a600403426c7ca13d41e5a9db393dc305a0b3371516b546423346289557da06",
+   "path": "5A5AB3DA-74B8-4CD0-899E-B6FB77044A31.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MGE2MDA0MDM0MjZjN2NhMTNkNDFlNWE5ZGIzOTNkYzMwNWEwYjMzNzE1MTZiNTQ2NDIzMzQ2Mjg5NTU3ZGEwNgpzaXplIDI1NDEyNTYK",
+   "size": 2541256,
+   "url": "https://huggingface.co/spaces/Shirasami/kurdova-app/resolve/05d940587a3ed1d8cf3896f6303f50ab55447b45/5A5AB3DA-74B8-4CD0-899E-B6FB77044A31.png"
+  },
+  {
+   "oid": "3bc6665e2e71fabea37782b7d88b92a5d0df50435109118cfcd68e4294a69751",
+   "path": "78789DB6-2664-48EC-ACC2-A46BD634A430.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6M2JjNjY2NWUyZTcxZmFiZWEzNzc4MmI3ZDg4YjkyYTVkMGRmNTA0MzUxMDkxMThjZmNkNjhlNDI5NGE2OTc1MQpzaXplIDIyMzY3MjcK",
+   "size": 2236727,
+   "url": "https://huggingface.co/spaces/Shirasami/kurdova-app/resolve/05d940587a3ed1d8cf3896f6303f50ab55447b45/78789DB6-2664-48EC-ACC2-A46BD634A430.png"
+  },
+  {
+   "oid": "b25347b943d8be59e82f55ced6bf73ec5fadcfb479f539a0fc8982310c961edd",
+   "path": "A0FBC9AE-A445-4A55-927A-5DC420131713.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjI1MzQ3Yjk0M2Q4YmU1OWU4MmY1NWNlZDZiZjczZWM1ZmFkY2ZiNDc5ZjUzOWEwZmM4OTgyMzEwYzk2MWVkZApzaXplIDI2NjM0NTQK",
+   "size": 2663454,
+   "url": "https://huggingface.co/spaces/Shirasami/kurdova-app/resolve/05d940587a3ed1d8cf3896f6303f50ab55447b45/A0FBC9AE-A445-4A55-927A-5DC420131713.png"
+  },
+  {
+   "oid": "5d9eed6d1cea40176daf520cc1bad8c247b9d6cb8a08acff6d4657140e0e6080",
+   "path": "A3F0BCF7-054F-4D84-889E-73BAFE47BC0A.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NWQ5ZWVkNmQxY2VhNDAxNzZkYWY1MjBjYzFiYWQ4YzI0N2I5ZDZjYjhhMDhhY2ZmNmQ0NjU3MTQwZTBlNjA4MApzaXplIDE4NzQ0MjIK",
+   "size": 1874422,
+   "url": "https://huggingface.co/spaces/Shirasami/kurdova-app/resolve/05d940587a3ed1d8cf3896f6303f50ab55447b45/A3F0BCF7-054F-4D84-889E-73BAFE47BC0A.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

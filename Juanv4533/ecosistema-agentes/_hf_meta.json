@@ -1,0 +1,380 @@
+{
+ "captured_at": "2026-08-06T02:53:37Z",
+ "hf_metadata": {
+  "_id": "6a3ad9361491b2a7dbccebfe",
+  "author": "Juanv4533",
+  "cardData": {
+   "app_file": "entrypoint.sh",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🔍",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Ecosistema Agentes - Claude Code + Hermes + OpenRouter"
+  },
+  "createdAt": "2026-06-23T19:06:30.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://juanv4533-ecosistema-agentes.hf.space",
+  "id": "Juanv4533/ecosistema-agentes",
+  "lastModified": "2026-08-06T02:40:33.000Z",
+  "likes": 0,
+  "models": [
+   "tencent/Hy3"
+  ],
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "juanv4533-ecosistema-agentes.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "0fcd92299771a050c089537f9230e520ec97cbe2",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "0fcd92299771a050c089537f9230e520ec97cbe2",
+  "siblings": [
+   {
+    "rfilename": ".clawhub/lock.json"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": ".headroom/memory.db"
+   },
+   {
+    "rfilename": "AGENTS.md"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "Dockerfile.backup"
+   },
+   {
+    "rfilename": "GUIA-ACCESO-REMOTO.md"
+   },
+   {
+    "rfilename": "HEARTBEAT.md"
+   },
+   {
+    "rfilename": "IDENTITY.md"
+   },
+   {
+    "rfilename": "MEMORY.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "REFERENCIAS.md"
+   },
+   {
+    "rfilename": "SOUL.md"
+   },
+   {
+    "rfilename": "TEAM.md"
+   },
+   {
+    "rfilename": "TOOLS.md"
+   },
+   {
+    "rfilename": "USER.md"
+   },
+   {
+    "rfilename": "anthropic_proxy.py"
+   },
+   {
+    "rfilename": "anthropic_proxy.py.backup"
+   },
+   {
+    "rfilename": "anthropic_proxy.py.bak"
+   },
+   {
+    "rfilename": "bulk_migration.py"
+   },
+   {
+    "rfilename": "claude_settings.json"
+   },
+   {
+    "rfilename": "config/Dockerfile"
+   },
+   {
+    "rfilename": "config/entrypoint.sh"
+   },
+   {
+    "rfilename": "config/health_server.py"
+   },
+   {
+    "rfilename": "config/hermes_config.yaml"
+   },
+   {
+    "rfilename": "config/litellm_config.yaml"
+   },
+   {
+    "rfilename": "config/supervisord.conf"
+   },
+   {
+    "rfilename": "database_client.py"
+   },
+   {
+    "rfilename": "delegate.sh"
+   },
+   {
+    "rfilename": "entrypoint.sh"
+   },
+   {
+    "rfilename": "entrypoint_v3.sh"
+   },
+   {
+    "rfilename": "fallback_models.json"
+   },
+   {
+    "rfilename": "fix_entrypoint.py"
+   },
+   {
+    "rfilename": "fix_hermes_start.py"
+   },
+   {
+    "rfilename": "fix_monitor_loop.py"
+   },
+   {
+    "rfilename": "fix_worker.py"
+   },
+   {
+    "rfilename": "fix_worker2.py"
+   },
+   {
+    "rfilename": "guias/acceso-webui.md"
+   },
+   {
+    "rfilename": "health_server.py"
+   },
+   {
+    "rfilename": "health_server.py.bak"
+   },
+   {
+    "rfilename": "hermes_config.yaml"
+   },
+   {
+    "rfilename": "hf-space-bridge.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/Dockerfile"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/README.md"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/anthropic_proxy.py"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/claude_settings.json"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/diagnose_remote.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/entrypoint.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/entrypoint_v3.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/health_server.py"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/hermes_config.yaml"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/install_runtime.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/omniroute_bootstrap.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/shared-memory.json"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/start_hermes.sh"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/test_integration.py"
+   },
+   {
+    "rfilename": "hf-space-claude-openrouter/update_memory.py"
+   },
+   {
+    "rfilename": "hf_space_wake.py"
+   },
+   {
+    "rfilename": "insert_worker.py"
+   },
+   {
+    "rfilename": "insert_worker2.py"
+   },
+   {
+    "rfilename": "install_agents.sh"
+   },
+   {
+    "rfilename": "install_claude.sh"
+   },
+   {
+    "rfilename": "install_runtime.sh"
+   },
+   {
+    "rfilename": "memory/2026-06-24.md"
+   },
+   {
+    "rfilename": "memory/2026-06-25.md"
+   },
+   {
+    "rfilename": "memory/2026-06-26.md"
+   },
+   {
+    "rfilename": "memory/2026-06-27.md"
+   },
+   {
+    "rfilename": "memory/2026-07-04.md"
+   },
+   {
+    "rfilename": "memory/2026-07-14.md"
+   },
+   {
+    "rfilename": "memory/anthropic_proxy_code.md"
+   },
+   {
+    "rfilename": "paperclip_bridge.py"
+   },
+   {
+    "rfilename": "patch_hermes.py"
+   },
+   {
+    "rfilename": "quick_migration.py"
+   },
+   {
+    "rfilename": "replace_hermes_and_wait.py"
+   },
+   {
+    "rfilename": "replace_hermes_block.py"
+   },
+   {
+    "rfilename": "reporte_universidades_mecatronica.md"
+   },
+   {
+    "rfilename": "research-hermes-test.txt"
+   },
+   {
+    "rfilename": "scripts/hf_space_wake.py"
+   },
+   {
+    "rfilename": "scripts/openrouter-fallback-verifier"
+   },
+   {
+    "rfilename": "scripts/test_integration.py"
+   },
+   {
+    "rfilename": "semantic_memory.py"
+   },
+   {
+    "rfilename": "shared-memory.json"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/SKILL.md"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/fallback_models.json"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/free_models_failed.txt"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/free_models_verified.txt"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/scripts/apply_fallbacks.sh"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/scripts/openrouter-fallback-verifier"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/top_fallback_models.json"
+   },
+   {
+    "rfilename": "skills/openrouter-fallback-verifier/top_free_models.txt"
+   },
+   {
+    "rfilename": "skills/tavily/.clawhub/origin.json"
+   },
+   {
+    "rfilename": "skills/tavily/SKILL.md"
+   },
+   {
+    "rfilename": "skills/tavily/_meta.json"
+   },
+   {
+    "rfilename": "skills/tavily/references/api-reference.md"
+   },
+   {
+    "rfilename": "skills/tavily/scripts/tavily_search.py"
+   },
+   {
+    "rfilename": "skills/tavily/skill-card.md"
+   },
+   {
+    "rfilename": "start_hermes.sh"
+   },
+   {
+    "rfilename": "test_integration.py"
+   },
+   {
+    "rfilename": "test_supabase.py"
+   },
+   {
+    "rfilename": "tmp/hermes_config.yaml"
+   },
+   {
+    "rfilename": "tmp/litellm_config.yaml"
+   },
+   {
+    "rfilename": "top_fallback_models.json"
+   },
+   {
+    "rfilename": "update_memory.py"
+   }
+  ],
+  "subdomain": "juanv4533-ecosistema-agentes",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "Juanv4533/ecosistema-agentes",
+ "repo_type": "spaces",
+ "sha": "0fcd92299771a050c089537f9230e520ec97cbe2",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Juanv4533/ecosistema-agentes"
+}

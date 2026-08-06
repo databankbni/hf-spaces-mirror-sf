@@ -1,0 +1,205 @@
+templates:
+  - id: motivational_video
+    name: Motivational Video
+    category: motivation
+    description: Polish an assembled motivational video with normalized audio and optional supplied captions.
+    author: Enterprise Media API
+    version: 1
+    tags: [motivation, inspiration, captions, video]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      vertical: {type: boolean, default: true}
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover, when: "{{ vertical }}"}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize=18,Bold=1,Outline=2,Alignment=2,MarginV=100"
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/motivation.mp4"}
+        parameters: {vertical: true, burn_captions: false}
+
+  - id: morning_motivation
+    name: Morning Motivation
+    category: motivation
+    description: Prepare a short vertical morning-motivation edit for daily publishing.
+    author: Enterprise Media API
+    version: 1
+    tags: [morning, motivation, daily, vertical]
+    estimated_runtime: fast
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 60, minimum: 1, maximum: 180}
+      burn_captions: {type: boolean, default: false}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: 24, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/morning.mp4"}
+        parameters: {duration: 60}
+
+  - id: business_motivation
+    name: Business Motivation
+    category: motivation
+    description: Encode an edited business-motivation presentation for professional feeds.
+    author: Enterprise Media API
+    version: 1
+    tags: [business, motivation, linkedin, landscape]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/business.mp4"}
+        parameters: {crf: 23}
+
+  - id: gym_motivation
+    name: Gym Motivation
+    category: motivation
+    description: Create a sharp, high-motion vertical gym edit with normalized audio.
+    author: Enterprise Media API
+    version: 1
+    tags: [gym, fitness, motivation, vertical]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 21, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - {operation: fps, fps: 30}
+      - {operation: sharpen, amount: 0.8}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: fast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/workout.mp4"}
+        parameters: {crf: 21}
+
+  - id: success_quotes
+    name: Success Quotes
+    category: motivation
+    description: Format a produced success-quote montage as a concise vertical video.
+    author: Enterprise Media API
+    version: 1
+    tags: [success, quotes, motivation, vertical]
+    estimated_runtime: fast
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 45, minimum: 1, maximum: 120}
+      burn_captions: {type: boolean, default: false}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: compress, crf: 24, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/success-quotes.mp4"}
+        parameters: {duration: 45}
+
+  - id: stoic_quotes
+    name: Stoic Quotes
+    category: motivation
+    description: Prepare a subdued stoic-quote montage with optional caption burning.
+    author: Enterprise Media API
+    version: 1
+    tags: [stoic, philosophy, quotes, motivation]
+    estimated_runtime: fast
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+        style: "FontName=Serif,FontSize=18,Outline=1,Alignment=2,MarginV=110"
+      - {operation: normalize_video}
+      - {operation: compress, crf: 25, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/stoic.mp4"}
+        parameters: {burn_captions: false}
+
+  - id: daily_quotes
+    name: Daily Quotes
+    category: motivation
+    description: Generate a publishing-ready vertical encode from a daily-quote video edit.
+    author: Enterprise Media API
+    version: 1
+    tags: [daily, quotes, motivation, social]
+    estimated_runtime: fast
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 30, minimum: 1, maximum: 90}
+      burn_captions: {type: boolean, default: false}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: compress, crf: 25, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/daily-quote.mp4"}
+        parameters: {duration: 30}
+
+  - id: affirmations
+    name: Affirmations Video
+    category: motivation
+    description: Normalize and encode an assembled affirmations video for calm daily playback.
+    author: Enterprise Media API
+    version: 1
+    tags: [affirmations, wellness, daily, motivation]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/affirmations.mp4"}
+        parameters: {crf: 24}

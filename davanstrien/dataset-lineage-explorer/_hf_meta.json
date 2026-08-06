@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:07:18Z",
+ "hf_metadata": {
+  "sha": "089679bf5cbcfec200906cfb2fc2f29d36c7ddb9"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "davanstrien/dataset-lineage-explorer",
+ "repo_type": "spaces",
+ "sha": "089679bf5cbcfec200906cfb2fc2f29d36c7ddb9",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/davanstrien/dataset-lineage-explorer"
+}

@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}TestSupplier-Advanced-Materials — Source ERP Console{% endblock %}
+{% block content %}
+<h1>Source ERP Console — {{ supplier }}</h1>
+<p class="muted">Supplier ID {{ supplier_id }} · ALD/CVD precursors, process gases and silicon
+wafers for semiconductor equipment OEMs. Single customer: ASM.</p>
+{% if msg %}<div class="flash">{{ msg }}</div>{% endif %}
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0">
+  <div class="card" style="margin:0;padding:14px 18px">
+    <div class="muted" style="font-size:11px;letter-spacing:1px;text-transform:uppercase">Orders</div>
+    <div style="font-size:26px;font-weight:700">{{ n_orders }}</div>
+    <div class="muted">{% for k, v in by_status.items() %}{{ v }} {{ k }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+  </div>
+  <div class="card" style="margin:0;padding:14px 18px">
+    <div class="muted" style="font-size:11px;letter-spacing:1px;text-transform:uppercase">Materials</div>
+    <div style="font-size:26px;font-weight:700">{{ n_materials }}</div>
+    <div class="muted">precursors · gases · wafers</div>
+  </div>
+  <div class="card" style="margin:0;padding:14px 18px">
+    <div class="muted" style="font-size:11px;letter-spacing:1px;text-transform:uppercase">Lots</div>
+    <div style="font-size:26px;font-weight:700">{{ n_lots }}</div>
+    <div class="muted">{{ n_lots_fail }} out of spec</div>
+  </div>
+  <div class="card" style="margin:0;padding:14px 18px">
+    <div class="muted" style="font-size:11px;letter-spacing:1px;text-transform:uppercase">Documents</div>
+    <div style="font-size:26px;font-weight:700">{{ n_documents }}</div>
+    <div class="muted">PDF · XLSX · manifest</div>
+  </div>
+  <div class="card" style="margin:0;padding:14px 18px">
+    <div class="muted" style="font-size:11px;letter-spacing:1px;text-transform:uppercase">Change events</div>
+    <div style="font-size:26px;font-weight:700">{{ n_changes }}</div>
+    <div class="muted"><a href="/changes">change feed</a></div>
+  </div>
+</div>
+
+<table>
+  <tr><th>Section</th><th>Description</th><th>Records</th></tr>
+  <tr><td><a href="/orders">Order Confirmations</a></td>
+      <td>TestSupplier's acknowledgements of ASM purchase orders, with line items and documents.
+          Filterable by status / plant / free text; CSV export at
+          <a href="/api/v1/orders.csv">/api/v1/orders.csv</a></td>
+      <td>{{ n_orders }}</td></tr>
+  <tr><td><a href="/materials">Material Catalog</a></td>
+      <td>Precursors, process gases and wafers with specification ranges</td>
+      <td>{{ n_materials }}</td></tr>
+  <tr><td><a href="/documents">Document Library</a></td>
+      <td>All downloadable files: OC PDFs, CoAs, quality sheets, datasheets</td>
+      <td>{{ n_documents }}</td></tr>
+  <tr><td><a href="/generator">Data Generator</a></td>
+      <td>Generate new order confirmations or materials on demand, with an optional
+          Data Drift mode; simulate supplier activity</td>
+      <td>—</td></tr>
+  <tr><td><a href="/changes">Change Feed</a></td>
+      <td>Every runtime mutation, pollable at <a href="/api/v1/changes">/api/v1/changes</a></td>
+      <td>{{ n_changes }}</td></tr>
+</table>
+
+<div class="card">
+  <h2 style="margin-top:0">Restart Sandbox</h2>
+  <p class="muted">Deletes everything created via the Data Generator (records and files on disk),
+  reverts re-issued documents to their pristine copies, clears the change feed, and restores the
+  initial seeded baseline: 16 orders, 12 materials, 43 documents. Works the same when hosted online.</p>
+  <form method="post" action="/reset"
+        onsubmit="return confirm('Restore the sandbox to the initial seeded state? All generated data and files will be deleted.');">
+    <button class="btn warn" type="submit">Restart Sandbox</button>
+  </form>
+</div>
+
+<h2>Machine interfaces</h2>
+<p class="muted">REST API under <a href="/docs">/api/v1 (Swagger UI)</a> ·
+OpenAPI spec at <a href="/api/v1/openapi.json">/api/v1/openapi.json</a> ·
+file manifest at <a href="/api/v1/documents">/api/v1/documents</a> ·
+spec conformance at <a href="/api/v1/conformance">/api/v1/conformance</a> ·
+change feed at <a href="/api/v1/changes">/api/v1/changes</a> ·
+<a href="/robots.txt">robots.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+{% endblock %}

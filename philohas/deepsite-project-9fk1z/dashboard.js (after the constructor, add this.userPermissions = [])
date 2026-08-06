@@ -1,0 +1,3 @@
+this.userPermissions = [];
+        this.analysisMonth = new Date().getMonth();
+        this.analysisYear = new Date().getFullYear();

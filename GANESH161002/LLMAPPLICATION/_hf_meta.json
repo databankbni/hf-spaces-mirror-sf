@@ -1,0 +1,76 @@
+{
+ "captured_at": "2026-08-04T13:34:31Z",
+ "hf_metadata": {
+  "_id": "6a5b18c0e57da8a33641ab8d",
+  "author": "GANESH161002",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "yellow",
+   "colorTo": "indigo",
+   "emoji": "🌍",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "LLMAPPLICATION"
+  },
+  "createdAt": "2026-07-18T06:10:08.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://ganesh161002-llmapplication.hf.space",
+  "id": "GANESH161002/LLMAPPLICATION",
+  "lastModified": "2026-07-18T06:15:22.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "ganesh161002-llmapplication.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "36f79be88b6894f2273ae35c0e02e9a280f490c7",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "ganesh161002-llmapplication",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "GANESH161002/LLMAPPLICATION",
+ "repo_type": "spaces",
+ "sha": "36f79be88b6894f2273ae35c0e02e9a280f490c7",
+ "web_url": "https://huggingface.co/spaces/GANESH161002/LLMAPPLICATION"
+}

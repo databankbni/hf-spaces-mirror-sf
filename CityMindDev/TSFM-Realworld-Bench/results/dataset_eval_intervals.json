@@ -1,0 +1,15 @@
+{
+    "binance_btcusdt_1h_close": 300,
+    "data_gov_sg_sgx_equities_turnover_monthly_turnover_value_million_sgd": 2592000,
+    "data_gov_sg_singapore_rainfall_5min_rainfall_5min_total": 900,
+    "data_gov_sg_singapore_taxi_availability_available_taxi_count": 300,
+    "nasa_power_shanghai_hourly_T2M": 3600,
+    "noaa_coops_sf_water_level_water_level": 360,
+    "noaa_ndbc_46013_realtime_wave_height": 600,
+    "nws_ksfo_observations_temperature": 3600,
+    "open_meteo_shanghai_air_quality_hourly_pm2_5": 3600,
+    "open_meteo_shanghai_hourly_temperature_2m": 3600,
+    "usgs_earthquake_all_week_hourly_earthquake_count": 3600,
+    "usgs_potomac_iv_usgs_00060": 900,
+    "wikimedia_time_series_hourly_pageviews": 86400
+}

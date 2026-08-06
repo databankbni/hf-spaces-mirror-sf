@@ -1,0 +1,10 @@
+dataset,rows,models,releases,first_target_end,last_target_end
+binance_btcusdt_1h_close/1h/short,246,9,38,2026-06-29T09:00:00+00:00,2026-07-01T23:00:00+00:00
+nasa_power_shanghai_hourly_T2M/1h/short,55,12,6,2026-06-26T23:00:00+00:00,2026-07-01T23:00:00+00:00
+noaa_coops_sf_water_level_water_level/6min/short,557,9,83,2026-06-29T09:30:00+00:00,2026-07-01T14:24:00+00:00
+noaa_ndbc_46013_realtime_wave_height/10min/short,622,9,88,2026-06-28T11:00:00+00:00,2026-07-01T16:00:00+00:00
+open_meteo_shanghai_air_quality_hourly_pm2_5/1h/short,163,9,25,2026-06-29T09:00:00+00:00,2026-07-01T16:00:00+00:00
+open_meteo_shanghai_hourly_temperature_2m/1h/short,163,9,25,2026-06-29T09:00:00+00:00,2026-07-01T16:00:00+00:00
+usgs_earthquake_all_week_hourly_earthquake_count/1h/short,156,9,24,2026-06-29T09:00:00+00:00,2026-07-01T16:00:00+00:00
+usgs_potomac_iv_usgs_00060/15min/short,139,7,23,2026-06-30T04:40:00+00:00,2026-07-01T23:40:00+00:00
+wikimedia_time_series_hourly_pageviews/1D/short,28,12,3,2026-06-28T00:00:00+00:00,2026-07-01T00:00:00+00:00

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:07:27Z",
+ "hf_metadata": {
+  "sha": "3cd8ed7250a5aa77673ff7bff012d97c85c39b55"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "dumpsterdirectory/ycllq",
+ "repo_type": "spaces",
+ "sha": "3cd8ed7250a5aa77673ff7bff012d97c85c39b55",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/dumpsterdirectory/ycllq"
+}

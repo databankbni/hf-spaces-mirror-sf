@@ -1,0 +1,56 @@
+{
+  "context": {
+    "team": {
+      "name": "Ecosistema de Agentes",
+      "members": [
+        {
+          "id": "openclaw",
+          "name": "OpenClaw (Sherlock Holmes)",
+          "role": "Cerebro y coordinador",
+          "location": "VM GCP (136.111.4.85)",
+          "capabilities": ["internet", "telegram", "web_ui", "plugins", "cron", "memory", "ssh"],
+          "status": "active"
+        },
+        {
+          "id": "hermes",
+          "name": "Hermes Agent",
+          "role": "Agente de razonamiento",
+          "location": "HF Space (Juanv4533/ecosistema-agentes)",
+          "capabilities": ["openrouter", "agent_tools", "reasoning"],
+          "status": "active"
+        },
+        {
+          "id": "claude",
+          "name": "Claude Code",
+          "role": "Especialista en código",
+          "location": "HF Space (Juanv4533/ecosistema-agentes)",
+          "capabilities": ["programming", "debugging", "code_analysis", "terminal"],
+          "status": "active"
+        }
+      ]
+    },
+    "human": {
+      "name": "Juan",
+      "telegram_id": "8257274062",
+      "timezone": "GMT-5",
+      "language": "español",
+      "notes": "Jefe del equipo. Conectado vía túnel SSH a GCP."
+    },
+    "communication": {
+      "openclaw_to_hf": "GET/POST API REST (puerto 7860)",
+      "hf_to_openclaw": "POST /output (resultados), GET /memory (contexto)",
+      "human_to_openclaw": "Telegram @Holmes3264_bot, Web UI",
+      "human_to_hermes": "Telegram @Her_mes4742_bot (via OpenClaw bridge)"
+    }
+  },
+  "tasks": [],
+  "results": [],
+  "log": [
+    {
+      "timestamp": "2026-06-27T02:45:00Z",
+      "agent": "openclaw",
+      "action": "init",
+      "message": "Sistema de memoria compartida inicializado. Equipo: OpenClaw + Hermes + Claude Code."
+    }
+  ]
+}

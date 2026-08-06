@@ -1,0 +1,118 @@
+{
+ "captured_at": "2026-08-04T14:32:16Z",
+ "hf_metadata": {
+  "_id": "6a4e11f0b57af468764d7e08",
+  "author": "Nordhangs",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "blue",
+   "emoji": "🚀",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Cot Agent Lab"
+  },
+  "createdAt": "2026-07-08T09:01:36.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://nordhangs-cot-agent-lab.hf.space",
+  "id": "Nordhangs/cot-agent-lab",
+  "lastModified": "2026-07-10T10:17:26.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "nordhangs-cot-agent-lab.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "81c197293d8e4e88a2ac1a399f851287bc5f16f0",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "agents/backtest_agent.py"
+   },
+   {
+    "rfilename": "agents/cot_agent.py"
+   },
+   {
+    "rfilename": "agents/data_agent.py"
+   },
+   {
+    "rfilename": "agents/signal_agent.py"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "data/test.txt"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "utils/cache.py"
+   },
+   {
+    "rfilename": "utils/cot_api.py"
+   },
+   {
+    "rfilename": "utils/cot_index.py"
+   },
+   {
+    "rfilename": "utils/cot_raw.py"
+   },
+   {
+    "rfilename": "utils/merge.py"
+   },
+   {
+    "rfilename": "utils/price_data.py"
+   },
+   {
+    "rfilename": "utils/url_test.py"
+   }
+  ],
+  "subdomain": "nordhangs-cot-agent-lab",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Nordhangs/cot-agent-lab",
+ "repo_type": "spaces",
+ "sha": "81c197293d8e4e88a2ac1a399f851287bc5f16f0",
+ "web_url": "https://huggingface.co/spaces/Nordhangs/cot-agent-lab"
+}

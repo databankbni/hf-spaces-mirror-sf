@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='gbfs.citibikenyc.com', port=443): Max retries exceeded with url: /gbfs/en/station_information.json (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

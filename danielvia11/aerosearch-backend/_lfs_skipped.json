@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "fa8a48051dd2ffd98d545fa9304a59880d128bdd126118278f705a5cdedecacd",
+   "path": "app/data/chunks_v2.json.gz",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmE4YTQ4MDUxZGQyZmZkOThkNTQ1ZmE5MzA0YTU5ODgwZDEyOGJkZDEyNjExODI3OGY3MDVhNWNkZWRlY2FjZApzaXplIDI5MTY0OTEK",
+   "size": 2916491,
+   "url": "https://huggingface.co/spaces/danielvia11/aerosearch-backend/resolve/a7ee61dda4b250db8d91b7e81c42260967bf6061/app/data/chunks_v2.json.gz"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

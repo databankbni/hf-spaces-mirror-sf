@@ -1,0 +1,110 @@
+{
+ "captured_at": "2026-08-04T13:34:32Z",
+ "hf_metadata": {
+  "_id": "6a4be2fc6f126cfd700120d6",
+  "author": "Gdsingh1421",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "indigo",
+   "colorTo": "purple",
+   "emoji": "🎯",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "JobHunter AI Backend"
+  },
+  "createdAt": "2026-07-06T17:16:44.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://gdsingh1421-jobhunterai2.hf.space",
+  "id": "Gdsingh1421/Jobhunterai2",
+  "lastModified": "2026-07-06T17:21:26.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "gdsingh1421-jobhunterai2.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "eceb130bc4195e9e8cefc2af55d0ba73143d9986",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "ai/__init__.py"
+   },
+   {
+    "rfilename": "ai/ats.py"
+   },
+   {
+    "rfilename": "ai/groq_client.py"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "latex/__init__.py"
+   },
+   {
+    "rfilename": "latex/compiler.py"
+   },
+   {
+    "rfilename": "parsers/__init__.py"
+   },
+   {
+    "rfilename": "parsers/docx_parser.py"
+   },
+   {
+    "rfilename": "parsers/pdf_parser.py"
+   },
+   {
+    "rfilename": "parsers/resume_structurer.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "scraper/__init__.py"
+   },
+   {
+    "rfilename": "scraper/scraper.py"
+   }
+  ],
+  "subdomain": "gdsingh1421-jobhunterai2",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Gdsingh1421/Jobhunterai2",
+ "repo_type": "spaces",
+ "sha": "eceb130bc4195e9e8cefc2af55d0ba73143d9986",
+ "web_url": "https://huggingface.co/spaces/Gdsingh1421/Jobhunterai2"
+}

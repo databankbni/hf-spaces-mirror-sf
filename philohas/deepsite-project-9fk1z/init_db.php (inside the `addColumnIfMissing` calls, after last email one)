@@ -1,0 +1,9 @@
+// Add EmailJS / OTP columns to settings for upgrades
+    addColumnIfMissing($pdo, 'settings', 'emailjs_public_key', "VARCHAR(255) DEFAULT ''");
+    addColumnIfMissing($pdo, 'settings', 'emailjs_service_id', "VARCHAR(255) DEFAULT ''");
+    addColumnIfMissing($pdo, 'settings', 'emailjs_template_id', "VARCHAR(255) DEFAULT ''");
+    addColumnIfMissing($pdo, 'settings', 'otp_recipient_email', "VARCHAR(255) DEFAULT ''");
+    
+    // Add AI Assistant columns
+    addColumnIfMissing($pdo, 'settings', 'ai_api_key', "VARCHAR(255) DEFAULT ''");
+    addColumnIfMissing($pdo, 'settings', 'ai_model', "VARCHAR(100) DEFAULT 'gpt-3.5-turbo'");

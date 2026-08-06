@@ -1,0 +1,89 @@
+{
+ "captured_at": "2026-08-04T13:24:01Z",
+ "hf_metadata": {
+  "_id": "6a6c2e84fde8af7b4c86bbed",
+  "author": "D1emetrios",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "📊",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.21.0",
+   "title": "IBM HR Attrition Segmentation"
+  },
+  "createdAt": "2026-07-31T05:11:32.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://d1emetrios-ibm-attrition-segmentation.hf.space",
+  "id": "D1emetrios/ibm-attrition-segmentation",
+  "lastModified": "2026-07-31T05:46:02.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "d1emetrios-ibm-attrition-segmentation.static.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "d1emetrios-ibm-attrition-segmentation.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "bffd36c1017a2c7fef9825d73b162fa139cd5fc0",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "IBM_Dataset.csv"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "d1emetrios-ibm-attrition-segmentation",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "D1emetrios/ibm-attrition-segmentation",
+ "repo_type": "spaces",
+ "sha": "bffd36c1017a2c7fef9825d73b162fa139cd5fc0",
+ "web_url": "https://huggingface.co/spaces/D1emetrios/ibm-attrition-segmentation"
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}TestSupplier-Advanced-Materials{% endblock %}</title>
+<style>
+  :root{
+    --bg:#f2f5fa; --surface:#ffffff; --ink:#101b2b; --muted:#5d6b7e;
+    --line:#e3e9f1; --brand1:#4f46e5; --brand2:#06b6d4;
+    --header:#0b1220; --shadow:0 1px 2px rgba(16,27,43,.05),0 6px 18px -8px rgba(16,27,43,.12);
+  }
+  *{box-sizing:border-box}
+  body{font-family:Inter,"Segoe UI Variable","Segoe UI",system-ui,Arial,sans-serif;
+       margin:0;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.55}
+  header{position:sticky;top:0;z-index:10;background:linear-gradient(90deg,#0b1220 0%,#101b33 60%,#0b2030 100%);
+         color:#fff;padding:0 28px;display:flex;align-items:center;gap:26px;height:62px;
+         box-shadow:0 2px 14px rgba(2,8,20,.35)}
+  header .logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+  header .logo svg{display:block}
+  header .brand{font-size:15.5px;font-weight:650;letter-spacing:.2px;line-height:1.15}
+  header .brand small{display:block;font-weight:400;font-size:10.5px;color:#93a6c4;
+                      letter-spacing:1.6px;text-transform:uppercase}
+  header nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+  header nav a{color:#c4d2e8;text-decoration:none;font-size:13.5px;padding:7px 12px;
+               border-radius:8px;transition:background .15s,color .15s}
+  header nav a:hover{background:rgba(255,255,255,.09);color:#fff}
+  header nav a.active{background:linear-gradient(90deg,var(--brand1),var(--brand2));
+                      color:#fff;font-weight:600}
+  main{max-width:1120px;margin:30px auto;padding:0 22px}
+  h1{font-size:24px;font-weight:700;letter-spacing:-.3px;margin:6px 0 10px}
+  h2{font-size:16.5px;font-weight:650;margin:26px 0 6px}
+  a{color:#3b52d4}
+  table{border-collapse:separate;border-spacing:0;width:100%;background:var(--surface);
+        font-size:13.5px;margin:12px 0 26px;border:1px solid var(--line);
+        border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+  th,td{padding:10px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  th{background:#f7f9fd;font-size:11px;letter-spacing:.9px;text-transform:uppercase;
+     color:var(--muted);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  tbody tr:hover td{background:#f4f7ff}
+  .pill{display:inline-block;padding:2px 11px;border-radius:999px;font-size:12px;font-weight:550;
+        background:#e9edfb;color:#3746a8;border:1px solid #dbe1f7}
+  .muted{color:var(--muted);font-size:13.5px}
+  footer{margin:48px 0 28px;text-align:center;color:#8a97a8;font-size:12px}
+  nav.pg{margin:6px 0 20px}
+  nav.pg a,nav.pg strong{margin-right:6px;padding:5px 11px;border-radius:8px;text-decoration:none}
+  nav.pg a{background:var(--surface);border:1px solid var(--line)}
+  nav.pg a:hover{border-color:var(--brand2)}
+  nav.pg strong{background:linear-gradient(90deg,var(--brand1),var(--brand2));color:#fff}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+        padding:20px 24px;margin:18px 0;box-shadow:var(--shadow)}
+  .btn{display:inline-block;background:linear-gradient(90deg,var(--brand1),var(--brand2));
+       color:#fff;border:none;padding:10px 20px;border-radius:10px;font-size:14px;
+       font-weight:600;cursor:pointer;font-family:inherit;
+       transition:transform .12s,box-shadow .12s;box-shadow:0 4px 14px -4px rgba(79,70,229,.5)}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px -6px rgba(79,70,229,.55)}
+  .btn.warn{background:linear-gradient(90deg,#b91c1c,#f97316);
+            box-shadow:0 4px 14px -4px rgba(185,28,28,.45)}
+  .btn.warn:hover{box-shadow:0 8px 20px -6px rgba(185,28,28,.5)}
+  .flash{background:linear-gradient(90deg,#ecfdf5,#f0fdfa);border:1px solid #a7dcc8;
+         border-radius:10px;padding:12px 16px;font-size:13px;margin:14px 0;word-break:break-word}
+  .toggle{font-size:13.5px;margin:12px 0;display:block}
+  .toggle input{transform:scale(1.25);margin-right:9px;vertical-align:middle;accent-color:var(--brand1)}
+  code{background:#eef1f8;border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12.5px}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">
+    <svg width="38" height="38" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-label="TestSupplier logo">
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient>
+      </defs>
+      <path d="M24 3 42 13.5v21L24 45 6 34.5v-21z" fill="url(#lg)"/>
+      <path d="M24 10.5 35.5 17v13L24 36.5 12.5 30V17z" fill="rgba(255,255,255,.16)"/>
+      <circle cx="24" cy="23.5" r="4.6" fill="#fff"/>
+      <circle cx="33.5" cy="18" r="2.3" fill="#e0f2fe"/>
+      <circle cx="15" cy="29.5" r="2.3" fill="#e0f2fe"/>
+      <path d="M24 23.5 33.5 18M24 23.5 15 29.5" stroke="#e0f2fe" stroke-width="1.6"/>
+    </svg>
+    <span class="brand">TestSupplier<small>Advanced Materials Pte Ltd</small></span>
+  </a>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/orders">Order Confirmations</a>
+    <a href="/materials">Material Catalog</a>
+    <a href="/documents">Document Library</a>
+    <a href="/generator">Data Generator</a>
+    <a href="/changes">Change Feed</a>
+    <a href="/docs">API</a>
+  </nav>
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>TestSupplier-Advanced-Materials Pte Ltd · 12 Tuas View Circuit, Singapore 637575 ·
+Source ERP Console (dummy data)</footer>
+<script>
+  (function(){
+    var p = location.pathname;
+    document.querySelectorAll("header nav a").forEach(function(a){
+      var h = a.getAttribute("href");
+      if (h === p || (h !== "/" && p.indexOf(h) === 0)) a.classList.add("active");
+      else if (h === "/" && p === "/") a.classList.add("active");
+    });
+  })();
+</script>
+</body>
+</html>

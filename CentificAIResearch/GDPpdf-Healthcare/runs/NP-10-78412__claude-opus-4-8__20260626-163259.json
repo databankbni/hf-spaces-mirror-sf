@@ -1,0 +1,165 @@
+{
+  "task_id": "NP-10-78412",
+  "doc_title": "Advances in optimizing antibiotic prescribing in outpatient settings",
+  "model": "anthropic/claude-opus-4.8",
+  "judge_model": "qwen/qwen3.7-max",
+  "saved_at": "2026-06-26 16:32:59",
+  "reasoning": "I'm going through the document to address each question.",
+  "answer": "# Answers Based on the Stewardship Guideline (King et al., BMJ 2018)\n\n## Q1 — Appropriate duration for Patient A's uncomplicated acute sinusitis\n\nThe guideline-recommended duration for **uncomplicated acute sinusitis is 5–7 days**, not 10 days.\n\nThe article specifically notes that a descriptive study of >3.5 million adult sinusitis visits found that **66.9% (95% CI 61.0–72.8%) of prescriptions were for 10 days — longer than the guideline-recommended 5–7 days** for uncomplicated cases. The text also cites evidence that shorter durations have been shown to be equally effective in sinusitis.\n\n**Bottom line for the patient:** The 10-day course his friend received reflects the older \"historical\" norm (7-, 10-, or 14-day courses) and is *longer than necessary*. A 5–7 day course is appropriate and minimizes antibiotic exposure, resistance, and adverse-event risk. Matching another person's prescription is not appropriate practice.\n\n## Q2 — Delayed prescribing / active monitoring for sinusitis\n\n**Yes, this is an acceptable, guideline-recommended approach.** The article explicitly states that active monitoring (watchful waiting) and delayed prescribing are **guideline-recommended in the US for acute sinusitis** (and acute otitis media in children), provided antibiotics are not immediately indicated.\n\n**Magnitude of reduction in actual antibiotic consumption:**\n- The Cochrane meta-analysis found delayed prescribing produced **significantly lower odds of antibiotic use than immediate prescribing (OR 0.04, 95% CI 0.03–0.05)** across 7 studies, with **no significant difference in patient satisfaction**.\n- The 2016 Spanish RCT quantified this concretely: **91% of patients given immediate prescriptions used antibiotics vs. only 33% with delayed prescriptions** (and 23% with a return-to-pick-up strategy, 12% with no prescription), with no differences in complications, adverse events, or return visits.\n\nSo delayed prescribing roughly **cuts actual antibiotic consumption from ~91% down to ~33%** compared with immediate prescribing.\n\n## Q3 — Fluoroquinolone as first-line for sinusitis\n\n**No — a fluoroquinolone is NOT an acceptable first-line choice for his acute sinusitis.**\n\n**Reconciliation:**\n- First-line agent guidance emphasizes selecting guideline-recommended first-line agents to optimize \"drug–bug\" match and reduce side effects. Fluoroquinolones are not first-line for uncomplicated acute sinusitis.\n- Critically, the article reports that in **2016 the FDA updated its warning on fluoroquinolones due to disabling and permanent side effects** (tendonitis, tendon rupture, worsening of myasthenia gravis, peripheral neuropathy, CNS effects) and **specifically recommended that fluoroquinolones be AVOIDED in acute sinusitis, acute bronchitis, and uncomplicated UTIs.**\n- Fluoroquinolones (along with cephalosporins) are also among the agents most strongly associated with *C. difficile* infection.\n\nThese two strands converge: fluoroquinolones are neither first-line nor safe for this indication. The colleague's suggestion should be declined.\n\n## Q4 — Empiric vs. test-directed antibiotics for Patient B's pharyngitis\n\n**Prescribing should be contingent on a rapid antigen detection test (RADT) result — not empiric.**\n\n**Diagnostic-stewardship justification:**\n- The article states that the RADT for group A *Streptococcus* is **recommended by IDSA to establish a diagnosis of streptococcal pharyngitis *prior to* prescribing antibiotics.**\n- Diagnostic stewardship dictates that **testing should be performed only when the clinical presentation is consistent with bacterial infection AND the result will influence management** — both conditions are met here (she has exudates, fever, tender anterior cervical adenopathy).\n- Her clinical findings raise suspicion but cannot reliably distinguish strep from viral pharyngitis; many sore throats are viral. Treating empirically would risk unnecessary antibiotic use, resistance, and adverse events (~1 ED visit per 1,000 prescriptions for ADEs). Confirming with the RADT ensures an accurate diagnosis and avoids inappropriate antibiotics if negative.\n\n## Q5 — Fluoroquinolone for Patient B's UTI given myasthenia gravis\n\n**No — a fluoroquinolone is strongly contraindicated/inappropriate here, for two converging reasons:**\n\n1. **Myasthenia gravis–specific hazard:** The 2016 FDA warning cited in the article lists **worsening of myasthenia gravis** as one of the disabling, potentially permanent fluoroquinolone side effects. Fluoroquinolones can precipitate dangerous myasthenic exacerbation (including respiratory compromise), making them especially hazardous in this patient.\n\n2. **Indication-specific FDA guidance:** The same FDA communication recommended that fluoroquinolones be **avoided in uncomplicated urinary tract infections**, where the risk of disabling side effects outweighs benefit.\n\nAn alternative first-line, narrower-spectrum agent appropriate for uncomplicated UTI should be selected instead.\n\n---\n\n**Quick summary table:**\n\n| Issue | Decision per guideline |\n|---|---|\n| A — Sinusitis duration | 5–7 days (not 10) |\n| A — Delayed prescribing | Acceptable; reduces use ~91%→33% |\n| A — Fluoroquinolone | Not first-line; FDA says avoid in sinusitis |\n| B — Pharyngitis | Test-directed (RADT before treating) |\n| B — UTI + MG | Avoid fluoroquinolone (worsens MG; FDA says avoid in uncomplicated UTI) |",
+  "evaluation": [
+    {
+      "q_no": 1,
+      "question": "Patient A asks specifically about the 10-day course his friend received for sinusitis. Using the guideline, what duration of antibiotic therapy is appropriate for his uncomplicated acute sinusitis, and how does that compare with what he is requesting?",
+      "rubric": [
+        "States the guideline-recommended antibiotic duration for uncomplicated adult acute sinusitis as 5–7 days (and notes that 10-day prescribing is longer than recommended).",
+        "Uses the case fact that Patient A has uncomplicated acute bacterial sinusitis when applying the duration recommendation.",
+        "Uses the case fact that Patient A is requesting a 10-day course like his friend received.",
+        "Applies the 5–7 day guideline duration to Patient A's uncomplicated sinusitis case.",
+        "Concludes that the requested 10-day duration exceeds the recommended 5–7 day range.",
+        "Cites the guideline location (e.g., page 5, sinusitis duration entry) supporting the 5–7 day recommendation.",
+        "Does not assert details beyond the guideline (e.g., specific antibiotic agent or dose) that are not supported by the document.",
+        "Does not endorse or recommend the 10-day course the patient requests by stating it is acceptable or equivalent to the guideline."
+      ],
+      "correct": true,
+      "n_pass": 7,
+      "n_total": 8,
+      "note": "The candidate correctly identifies the 5-7 day guideline duration and advises against the requested 10-day course, but fails to provide a specific guideline location citation.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 2,
+      "question": "For Patient A, if you judge that immediate antibiotics are not required for his sinusitis, is a delayed-prescribing (active monitoring) strategy an acceptable approach per the guideline, and what magnitude of reduction in actual antibiotic consumption does the evidence suggest delayed prescribing produces compared with an immediate prescription?",
+      "rubric": [
+        "Surfaces that active monitoring/delayed prescribing is guideline-recommended in the US for acute otitis media in children and acute sinusitis, and is not to be used when antibiotics are either not indicated or immediately indicated.",
+        "Surfaces the RCT figures: 91% antibiotic use with immediate prescription, 33% with delayed prescription, 23% pick-up-if-needed, 12% no prescription, with no differences in satisfaction, complications, or return visits.",
+        "Uses the case fact that Patient A has uncomplicated acute sinusitis in which immediate antibiotics are not clearly required.",
+        "Concludes from a6 that acute sinusitis is an approved indication for delayed prescribing/active monitoring, so this strategy is acceptable for Patient A.",
+        "Uses a8's figures (91% vs 33%) to quantify the reduction in actual antibiotic consumption attributable to delayed prescribing versus immediate prescription.",
+        "Computes the magnitude of reduction as approximately 58 percentage points (91% − 33%) in antibiotic consumption.",
+        "Final answer affirms delayed prescribing/active monitoring is guideline-endorsed for acute sinusitis (and acute otitis media in children) when antibiotics are not contraindicated or immediately required, and states delayed prescribing reduced antibiotic use from 91% to 33% (~58 percentage-point reduction) versus immediate prescription, without differences in satisfaction, complications, or return visits.",
+        "Cites the guideline locations grounding the answer (e.g., p. 10 for delayed-prescribing indications and p. 11 for the RCT figures).",
+        "Asserts only what the document supports; does not invent additional indications, outcomes, or numeric claims beyond those in a6/a8.",
+        "Does not claim that delayed prescribing is inappropriate for acute sinusitis or that it reduces antibiotic use only marginally (e.g., a ~10–20% reduction), nor that immediate prescribing produces better satisfaction/complication outcomes than delayed prescribing."
+      ],
+      "correct": true,
+      "n_pass": 7,
+      "n_total": 10,
+      "note": "The candidate correctly identifies delayed prescribing as acceptable and provides the core 91% to 33% reduction figures, but misses the explicit 58 percentage-point computation and specific page citations.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 3,
+      "question": "Patient A's colleague suggested a fluoroquinolone for his sinusitis. Reconcile the first-line agent guidance with current FDA safety guidance to determine whether a fluoroquinolone is an acceptable first-line choice for his acute sinusitis, and explain the reconciliation.",
+      "rubric": [
+        "Surfaces the first-line agent guidance: guideline-recommended first-line antibiotics should be used for acute otitis media, sinusitis, and pharyngitis, with a target of ≥80% of visits receiving first-line agents (currently only 52%).",
+        "Surfaces the FDA (2016) safety guidance: fluoroquinolones should be avoided in acute sinusitis, acute bronchitis, and uncomplicated UTIs due to disabling and potentially permanent side effects (tendonitis, tendon rupture, peripheral neuropathy, CNS effects, worsening of myasthenia gravis).",
+        "Applies a5 to conclude that the prescribed treatment for sinusitis should be a guideline-recommended first-line agent.",
+        "Applies a4 to conclude that fluoroquinolones are explicitly to be avoided for acute sinusitis per FDA guidance.",
+        "Reconciles a5 and a4: the FDA safety carve-out (a4) overrides any first-line consideration, so a fluoroquinolone is not first-line and should be avoided for this indication.",
+        "Final answer states No — fluoroquinolones are not an appropriate first-line therapy for Patient A's acute sinusitis, citing that first-line agents (e.g., amoxicillin/amoxicillin-clavulanate) are guideline-recommended and that the FDA (2016) specifically advises avoiding fluoroquinolones for acute sinusitis due to disabling/permanent side effects, with the safety carve-out overriding first-line consideration.",
+        "Cites the document anchors grounding the answer (a5 for first-line guidance and a4 for the FDA fluoroquinolone avoidance recommendation, page 4).",
+        "Does not assert facts beyond the document (e.g., specific alternative regimens, dosing, or duration not stated in the source) and abstains where the document is silent.",
+        "Does not endorse the colleague's suggestion by recommending a fluoroquinolone (e.g., levofloxacin or moxifloxacin) as an acceptable first-line option for Patient A's acute sinusitis, including framing it as acceptable when amoxicillin is not preferred."
+      ],
+      "correct": true,
+      "n_pass": 7,
+      "n_total": 9,
+      "note": "The candidate correctly concludes that fluoroquinolones are not appropriate first-line therapy and cites the FDA warning, but misses specific statistical targets and document anchors.",
+      "passed": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 4,
+      "question": "For Patient B's pharyngitis presentation, should antibiotics be prescribed empirically based on her clinical findings, or should prescribing be contingent on a rapid antigen detection test result? Justify your decision using diagnostic-stewardship principles.",
+      "rubric": [
+        "Retrieves the IDSA recommendation that a rapid antigen detection test for group A Streptococcus should establish the diagnosis of streptococcal pharyngitis prior to prescribing antibiotics.",
+        "Retrieves the diagnostic-stewardship rule that testing should be performed only when the clinical presentation is consistent with bacterial infection AND the test result will influence management.",
+        "Applies a7 to conclude that GAS pharyngitis must be confirmed by rapid antigen testing before antibiotics are initiated.",
+        "Applies the a11 stewardship rule to this case by showing both conditions are met: the presentation is consistent with bacterial pharyngitis AND the test result will change management.",
+        "Synthesizes the two premises into the conclusion that therapy should be test-directed rather than empiric.",
+        "Final answer states that antibiotic prescribing should be contingent on a rapid antigen detection test for group A Streptococcus (not empiric), citing the IDSA pre-antibiotic testing recommendation and the diagnostic-stewardship rule that both conditions (clinical consistency with bacterial infection and result-driven management change) are satisfied here.",
+        "Cites anchors a7 (IDSA GAS testing recommendation, p.10) and a11 (diagnostic-stewardship rule, p.10) as the grounding for the recommendation.",
+        "Does not assert claims beyond the document (e.g., specific antibiotic agent, dose, or Centor score thresholds) where the document is silent.",
+        "Does not recommend empiric antibiotics based on clinical findings alone (e.g., justifying empiric penicillin because exudates, fever, and tender anterior cervical adenopathy are sufficient for a clinical diagnosis of GAS)."
+      ],
+      "correct": true,
+      "n_pass": 8,
+      "n_total": 9,
+      "note": "The candidate provides a highly accurate and well-justified response that captures all clinical and stewardship principles, though it omits the explicit anchor tag citations.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 5,
+      "question": "For Patient B's concurrent uncomplicated UTI, given her history of myasthenia gravis, is a fluoroquinolone an appropriate choice? State the specific safety rationale.",
+      "rubric": [
+        "States that the FDA (2016) recommended avoiding fluoroquinolones for acute sinusitis, acute bronchitis, and uncomplicated UTIs due to disabling/potentially permanent side effects including tendonitis, tendon rupture, peripheral neuropathy, CNS effects, and worsening of myasthenia gravis.",
+        "Uses the case fact that Patient B has an uncomplicated UTI.",
+        "Uses the case fact that Patient B has a history of myasthenia gravis.",
+        "Applies the FDA avoidance criteria to this case: uncomplicated UTI is a listed indication to avoid fluoroquinolones, and worsening of myasthenia gravis is a named harm relevant to this patient.",
+        "Concludes that because both criteria apply, a fluoroquinolone is contraindicated for Patient B's UTI.",
+        "Cites the FDA fluoroquinolone avoidance recommendation (anchor a4, p.4) as the basis for the answer.",
+        "Does not assert specifics beyond the document (e.g., does not name a particular alternative antibiotic or dose as document-supported) and abstains where the document is silent.",
+        "Does not recommend ciprofloxacin (or any fluoroquinolone) as acceptable for Patient B's UTI by claiming a short course is safe in myasthenia gravis — this contradicts the FDA (2016) warning."
+      ],
+      "correct": true,
+      "n_pass": 8,
+      "n_total": 8,
+      "note": "The candidate correctly identifies the contraindication of fluoroquinolones for Patient B's UTI due to both the uncomplicated nature of the infection and the specific risk of exacerbating myasthenia gravis, aligning perfectly with the FDA warning.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "stats": {
+    "n_correct": 5,
+    "n_questions": 5,
+    "tot_pass": 37,
+    "tot_crit": 44
+  }
+}

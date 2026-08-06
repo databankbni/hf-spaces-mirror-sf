@@ -1,0 +1,78 @@
+{
+ "captured_at": "2026-08-04T13:34:33Z",
+ "hf_metadata": {
+  "_id": "69f333755eab08cb12c2287a",
+  "author": "Geraldine",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "green",
+   "emoji": "🌍",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.13.0",
+   "title": "Idref Qualinka Alignement"
+  },
+  "createdAt": "2026-04-30T10:48:21.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://geraldine-idref-qualinka-alignement.hf.space",
+  "id": "Geraldine/Idref-Qualinka-alignement",
+  "lastModified": "2026-07-09T08:18:32.000Z",
+  "likes": 0,
+  "models": [
+   "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "geraldine-idref-qualinka-alignement.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "8340ce9e18c9b16c3539b124858fbe24f5f5f8f6",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requitements.txt"
+   }
+  ],
+  "subdomain": "geraldine-idref-qualinka-alignement",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Geraldine/Idref-Qualinka-alignement",
+ "repo_type": "spaces",
+ "sha": "8340ce9e18c9b16c3539b124858fbe24f5f5f8f6",
+ "web_url": "https://huggingface.co/spaces/Geraldine/Idref-Qualinka-alignement"
+}

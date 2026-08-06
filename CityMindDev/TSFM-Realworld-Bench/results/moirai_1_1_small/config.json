@@ -1,0 +1,11 @@
+{
+    "model": "Moirai-1.1-Small",
+    "model_type": "zero-shot",
+    "model_dtype": "float32",
+    "model_link": "https://tsfm.ai/models/Salesforce/moirai-1.1-R-small",
+    "code_link": "https://github.com/zhouziyu02/TSFM_Bench/blob/main/scripts/run_online_eval.py",
+    "org": "Salesforce / TSFM.ai",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "Salesforce/moirai-1.1-R-small"
+}

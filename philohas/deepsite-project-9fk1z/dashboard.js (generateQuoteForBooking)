@@ -1,0 +1,7 @@
+async generateQuoteForBooking(bookingId) {
+        if (!this.hasPermission('create_quote')) {
+            this.showToast('You do not have permission to create quotes', 'error');
+            return;
+        }
+        try {
+            const quote = await db.generateQuote(bookingId);

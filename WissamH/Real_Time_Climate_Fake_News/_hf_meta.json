@@ -1,0 +1,87 @@
+{
+ "captured_at": "2026-08-04T15:34:22Z",
+ "hf_metadata": {
+  "_id": "6981f232467009f899e41a5e",
+  "author": "WissamH",
+  "cardData": {
+   "colorFrom": "yellow",
+   "colorTo": "yellow",
+   "emoji": "🔥",
+   "pinned": false,
+   "sdk": "docker",
+   "short_description": "Generate a random news about climate",
+   "title": "Real Time Climate Fake News"
+  },
+  "createdAt": "2026-02-03T13:03:46.000Z",
+  "datasets": [
+   "readerbench/fakenews-climate-fr"
+  ],
+  "disabled": false,
+  "gated": false,
+  "host": "https://wissamh-real-time-climate-fake-news.hf.space",
+  "id": "WissamH/Real_Time_Climate_Fake_News",
+  "lastModified": "2026-07-06T11:48:55.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "wissamh-real-time-climate-fake-news.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "ba25997d7eb13fdd4f94f1b9423f0c0aadbdee96",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "wissamh-real-time-climate-fake-news",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "WissamH/Real_Time_Climate_Fake_News",
+ "repo_type": "spaces",
+ "sha": "ba25997d7eb13fdd4f94f1b9423f0c0aadbdee96",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/WissamH/Real_Time_Climate_Fake_News"
+}

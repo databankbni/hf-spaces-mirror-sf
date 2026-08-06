@@ -1,0 +1,45 @@
+name: Keep Supabase awake
+
+# Supabase pauses FREE-tier projects after 7 days with no activity, which takes
+# the whole app down (auth, history, shared reports all need the database). This
+# job makes a tiny REST read a couple of times a week so the inactivity timer
+# never reaches 7 days. A read counts as activity — that's all it takes.
+#
+# SUPABASE_URL and SUPABASE_ANON_KEY are PUBLIC values (they already ship inside
+# the browser bundle and are protected by Row Level Security, not by secrecy).
+# They live here as repo secrets only for tidiness — see the setup note below.
+
+on:
+  schedule:
+    # 07:00 UTC every Monday and Thursday → longest gap is 4 days, well under 7.
+    - cron: '0 7 * * 1,4'
+  # Lets you trigger it by hand from the Actions tab (e.g. right after restoring).
+  workflow_dispatch: {}
+
+jobs:
+  ping:
+    name: Ping Supabase to reset the inactivity timer
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read a public table over the REST API
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "::error::Missing secrets. Add SUPABASE_URL and SUPABASE_ANON_KEY under Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+          # shared_reports is anon-readable (RLS policy "shared_select_public"),
+          # so the public anon key can SELECT from it. select=id&limit=1 keeps the
+          # response tiny; an empty table still returns 200 and still counts.
+          code=$(curl -sS -o /dev/null -w '%{http_code}' \
+            "$SUPABASE_URL/rest/v1/shared_reports?select=id&limit=1" \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            -H "Authorization: Bearer $SUPABASE_ANON_KEY")
+          echo "Supabase responded with HTTP $code"
+          if [ "$code" -lt 200 ] || [ "$code" -ge 300 ]; then
+            echo "::error::Keep-alive ping failed (HTTP $code). If the project is already paused, restore it once from the Supabase dashboard — future pings will then keep it awake."
+            exit 1
+          fi
+          echo "Project is awake; inactivity timer reset."

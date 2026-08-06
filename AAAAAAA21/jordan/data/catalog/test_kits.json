@@ -1,0 +1,62 @@
+[
+  {
+    "id": "comprehensive-panels",
+    "type": "test_kit",
+    "name": "Comprehensive Panels",
+    "status": "active",
+    "url": "https://aryvv-staging.web.app/shop/test-kits",
+    "turnaround": "3-5 days",
+    "orderable": false,
+    "fs_id": null,
+    "description": "Expanded hormone, thyroid, and metabolic panels. A panel category — the specific panel is selected with a physician, not ordered directly from the shop.",
+    "keywords": [
+      "comprehensive panels",
+      "lab",
+      "test kit",
+      "biomarkers",
+      "diagnostics"
+    ],
+    "price_from": "From $199",
+    "price_status": "fixed"
+  },
+  {
+    "id": "home-test-lab-kit",
+    "type": "test_kit",
+    "name": "Home Test Lab Kit",
+    "status": "active",
+    "url": "https://aryvv-staging.web.app/shop/test-kits",
+    "turnaround": "3-5 days",
+    "orderable": true,
+    "fs_id": "4WYNRGeWyrbQ9iBSwaNi",
+    "description": "At-home diagnostic lab kit with CLIA-certified processing.",
+    "keywords": [
+      "home test lab kit",
+      "lab",
+      "test kit",
+      "biomarkers",
+      "diagnostics"
+    ],
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation"
+  },
+  {
+    "id": "semaglutide-tablets",
+    "type": "test_kit",
+    "name": "Semaglutide Tablets",
+    "status": "active",
+    "url": "https://aryvv-staging.web.app/shop/test-kits",
+    "turnaround": "3-5 days",
+    "orderable": true,
+    "fs_id": "3gQTVyXJiY6kpNucIoZn",
+    "description": "At-home test kit for semaglutide protocol monitoring.",
+    "keywords": [
+      "semaglutide tablets",
+      "lab",
+      "test kit",
+      "biomarkers",
+      "diagnostics"
+    ],
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation"
+  }
+]

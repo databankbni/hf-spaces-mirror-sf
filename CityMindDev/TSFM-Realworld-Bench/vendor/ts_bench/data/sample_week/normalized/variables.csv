@@ -1,0 +1,32 @@
+dataset_id,source_id,variable_id,variable_name,unit,value_type,frequency_hint,aggregation,is_target_default,metadata_json
+open_meteo_shanghai_air_quality_hourly,open_meteo_air_quality,pm10,pm10,μg/m³,numeric,1h,instantaneous,false,{}
+open_meteo_shanghai_air_quality_hourly,open_meteo_air_quality,pm2_5,pm2_5,μg/m³,numeric,1h,instantaneous,true,{}
+open_meteo_shanghai_air_quality_hourly,open_meteo_air_quality,nitrogen_dioxide,nitrogen_dioxide,μg/m³,numeric,1h,instantaneous,false,{}
+open_meteo_shanghai_air_quality_hourly,open_meteo_air_quality,carbon_monoxide,carbon_monoxide,μg/m³,numeric,1h,instantaneous,false,{}
+nasa_power_shanghai_hourly,nasa_power,T2M,temperature_2m,celsius,numeric,1h,instantaneous,true,{}
+nasa_power_shanghai_hourly,nasa_power,RH2M,relative_humidity_2m,%,numeric,1h,instantaneous,false,{}
+nasa_power_shanghai_hourly,nasa_power,WS10M,wind_speed_10m,m/s,numeric,1h,instantaneous,false,{}
+nasa_power_shanghai_hourly,nasa_power,PRECTOTCORR,precipitation_corrected,mm/hour,numeric,1h,instantaneous,false,{}
+usgs_potomac_iv,usgs_water,usgs_00060,"Streamflow, ft&#179;/s",ft3/s,numeric,15min,instantaneous,true,{}
+usgs_potomac_iv,usgs_water,usgs_00065,"Gage height, ft",ft,numeric,15min,instantaneous,false,{}
+noaa_coops_sf_water_level,noaa_coops,water_level,water_level,m,numeric,6min,instantaneous,true,{}
+binance_btcusdt_1h,binance,open,open,USD,numeric,1h,ohlcv,false,{}
+binance_btcusdt_1h,binance,high,high,USD,numeric,1h,ohlcv,false,{}
+binance_btcusdt_1h,binance,low,low,USD,numeric,1h,ohlcv,false,{}
+binance_btcusdt_1h,binance,close,close,USD,numeric,1h,ohlcv,true,{}
+binance_btcusdt_1h,binance,volume,volume,BTC,numeric,1h,ohlcv,false,{}
+coingecko_bitcoin_7d,coingecko,price_usd,price_usd,USD,numeric,1h,instantaneous,true,{}
+coingecko_bitcoin_7d,coingecko,market_cap_usd,market_cap_usd,USD,numeric,1h,instantaneous,false,{}
+coingecko_bitcoin_7d,coingecko,total_volume_usd,total_volume_usd,USD,numeric,1h,instantaneous,false,{}
+wikimedia_time_series_hourly,wikimedia_pageviews,pageviews,pageviews,views,numeric,1d,sum,true,{}
+nws_ksfo_observations,nws_observations,temperature,temperature,celsius,numeric,1h,instantaneous,true,{}
+nws_ksfo_observations,nws_observations,wind_speed,wind_speed,km/h,numeric,1h,instantaneous,false,{}
+nws_ksfo_observations,nws_observations,relative_humidity,relative_humidity,%,numeric,1h,instantaneous,false,{}
+nws_ksfo_observations,nws_observations,barometric_pressure,barometric_pressure,Pa,numeric,1h,instantaneous,false,{}
+usgs_earthquake_all_week_hourly,usgs_earthquake,earthquake_count,earthquake_count,events,numeric,1h,aggregate,true,{}
+usgs_earthquake_all_week_hourly,usgs_earthquake,earthquake_avg_magnitude,earthquake_avg_magnitude,magnitude,numeric,1h,aggregate,false,{}
+usgs_earthquake_all_week_hourly,usgs_earthquake,earthquake_max_magnitude,earthquake_max_magnitude,magnitude,numeric,1h,aggregate,false,{}
+noaa_ncei_nyc_daily_summaries,noaa_ncei,daily_avg_temperature,daily_avg_temperature,celsius,numeric,1d,daily,true,{}
+noaa_ncei_nyc_daily_summaries,noaa_ncei,daily_max_temperature,daily_max_temperature,celsius,numeric,1d,daily,false,{}
+noaa_ncei_nyc_daily_summaries,noaa_ncei,daily_min_temperature,daily_min_temperature,celsius,numeric,1d,daily,false,{}
+noaa_ncei_nyc_daily_summaries,noaa_ncei,daily_precipitation,daily_precipitation,mm,numeric,1d,daily,false,{}

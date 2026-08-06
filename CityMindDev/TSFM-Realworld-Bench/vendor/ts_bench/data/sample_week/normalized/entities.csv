@@ -1,0 +1,13 @@
+dataset_id,source_id,entity_id,entity_type,entity_name,lat,lon,region,country,timezone,metadata_json
+open_meteo_shanghai_hourly,open_meteo_weather,grid_shanghai_31.2304_121.4737,grid,Shanghai grid point,31.2304,121.4737,Shanghai,CN,UTC,{}
+open_meteo_shanghai_air_quality_hourly,open_meteo_air_quality,grid_shanghai_31.2304_121.4737,grid,Shanghai air quality grid point,31.2304,121.4737,Shanghai,CN,UTC,{}
+nasa_power_shanghai_hourly,nasa_power,point_shanghai_31.2304_121.4737,grid,NASA POWER Shanghai point,31.2304,121.4737,Shanghai,CN,UTC,{}
+usgs_potomac_iv,usgs_water,usgs_site_01646500,station,"POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA",38.94977778,-77.12763889,US,US,UTC,"{""site_code"": ""01646500""}"
+noaa_coops_sf_water_level,noaa_coops,coops_station_9414290,station,NOAA CO-OPS San Francisco,37.8063,-122.4659,CA,US,UTC,"{""station"": ""9414290""}"
+noaa_ndbc_46013_realtime,noaa_ndbc,ndbc_station_46013,station,NDBC station 46013,38.235,-123.317,CA offshore,US,UTC,"{""station"": ""46013""}"
+binance_btcusdt_1h,binance,crypto_btcusdt,asset,BTCUSDT,,,global,,UTC,{}
+coingecko_bitcoin_7d,coingecko,coin_bitcoin,asset,bitcoin,,,global,,UTC,{}
+wikimedia_time_series_hourly,wikimedia_pageviews,enwiki_article_time_series,page,en.wikipedia/Time_series,,,global,,UTC,{}
+nws_ksfo_observations,nws_observations,nws_station_ksfo,station,NWS KSFO observations,37.619,-122.365,CA,US,UTC,"{""station"": ""KSFO""}"
+usgs_earthquake_all_week_hourly,usgs_earthquake,earth_global,global_region,Global earthquakes,,,global,,UTC,{}
+noaa_ncei_nyc_daily_summaries,noaa_ncei,ncei_station_USW00014732,station,NCEI daily summaries USW00014732,40.779,-73.88,NY,US,UTC,"{""station"": ""USW00014732""}"

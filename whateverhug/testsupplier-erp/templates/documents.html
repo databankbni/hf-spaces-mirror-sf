@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Document Library — TestSupplier{% endblock %}
+{% block content %}
+<h1>Document Library</h1>
+<p class="muted">{{ items | length }} files · machine-readable manifest at
+<a href="/api/v1/documents">/api/v1/documents</a> (includes sha256 + last_modified)</p>
+<table id="documents">
+  <thead>
+  <tr><th>Document ID</th><th>Type</th><th>Related PO</th><th>Material</th><th>Lot</th>
+      <th>File</th><th>MIME</th><th>Size (bytes)</th></tr>
+  </thead>
+  <tbody>
+  {% for it in items %}
+  <tr>
+    <td>{{ it.document_id }}</td>
+    <td><span class="pill">{{ it.type }}</span></td>
+    <td>{% if it.related_po %}<a href="/orders/{{ it.related_po }}">{{ it.related_po }}</a>{% endif %}</td>
+    <td>{% if it.related_material %}<a href="/materials/{{ it.related_material }}">{{ it.related_material }}</a>{% endif %}</td>
+    <td>{{ it.related_lot or '' }}</td>
+    <td><a href="{{ it.url }}">{{ it.filename }}</a></td>
+    <td>{{ it.mime_type }}</td>
+    <td>{{ it.size_bytes }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

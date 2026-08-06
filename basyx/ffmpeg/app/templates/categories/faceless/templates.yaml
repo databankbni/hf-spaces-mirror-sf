@@ -1,0 +1,307 @@
+templates:
+  - id: reddit_story
+    name: Reddit Story Video
+    category: faceless
+    description: Format an assembled Reddit narration video with optional supplied captions for vertical feeds.
+    author: Enterprise Media API
+    version: 1
+    tags: [reddit, story, faceless, captions]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize=18,Outline=2,Alignment=2,MarginV=90"
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/reddit-story.mp4"}
+        parameters: {burn_captions: false}
+
+  - id: ai_story
+    name: AI Story Video
+    category: faceless
+    description: Prepare an assembled AI-narrated story as a polished vertical video.
+    author: Enterprise Media API
+    version: 1
+    tags: [ai, story, faceless, vertical]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize=18,Outline=2,Alignment=2,MarginV=100"
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/ai-story.mp4"}
+        parameters: {crf: 23}
+
+  - id: movie_recap
+    name: Movie Recap
+    category: faceless
+    description: Encode an edited movie recap in a caption-ready widescreen presentation.
+    author: Enterprise Media API
+    version: 1
+    tags: [movie, recap, faceless, widescreen]
+    estimated_runtime: slow
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 22, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize=20,Outline=2,Alignment=2,MarginV=50"
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/movie-recap.mov"}
+        parameters: {crf: 22}
+
+  - id: history_short
+    name: History Short
+    category: faceless
+    description: Convert an edited history narration into a compact vertical short.
+    author: Enterprise Media API
+    version: 1
+    tags: [history, education, short, faceless]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 60, minimum: 1, maximum: 180}
+      burn_captions: {type: boolean, default: false}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: 24, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/history.mp4"}
+        parameters: {duration: 60}
+
+  - id: true_crime
+    name: True Crime Story
+    category: faceless
+    description: Prepare a narrated true-crime edit with normalized audio and optional captions.
+    author: Enterprise Media API
+    version: 1
+    tags: [true-crime, documentary, faceless, captions]
+    estimated_runtime: slow
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+        style: "FontName=Arial,FontSize=19,Outline=2,Alignment=2,MarginV=55"
+      - {operation: normalize_video}
+      - {operation: denoise}
+      - {operation: compress, crf: "{{ crf }}", preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/true-crime.mp4"}
+        parameters: {burn_captions: false}
+
+  - id: did_you_know
+    name: Did You Know
+    category: faceless
+    description: Produce a fast vertical fact video from an assembled narrated source.
+    author: Enterprise Media API
+    version: 1
+    tags: [facts, education, short, faceless]
+    estimated_runtime: fast
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 45, minimum: 1, maximum: 120}
+      burn_captions: {type: boolean, default: false}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: fps, fps: 30}
+      - {operation: compress, crf: 25, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/fact.mp4"}
+        parameters: {duration: 45}
+
+  - id: top10_video
+    name: Top 10 Video
+    category: faceless
+    description: Normalize a completed ranked-list video for reliable widescreen publishing.
+    author: Enterprise Media API
+    version: 1
+    tags: [top10, listicle, faceless, youtube]
+    estimated_runtime: slow
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/top-ten.mp4"}
+        parameters: {crf: 23}
+
+  - id: facts_video
+    name: Facts Video
+    category: faceless
+    description: Format an assembled facts compilation for high-retention vertical viewing.
+    author: Enterprise Media API
+    version: 1
+    tags: [facts, listicle, faceless, vertical]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/facts.mp4"}
+        parameters: {crf: 24}
+
+  - id: book_summary
+    name: Book Summary
+    category: faceless
+    description: Prepare an edited book-summary narration for widescreen educational delivery.
+    author: Enterprise Media API
+    version: 1
+    tags: [books, summary, education, faceless]
+    estimated_runtime: slow
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/book-summary.mp4"}
+        parameters: {crf: 23}
+
+  - id: finance_short
+    name: Finance Short
+    category: faceless
+    description: Create a clean vertical finance explainer from an edited source.
+    author: Enterprise Media API
+    version: 1
+    tags: [finance, business, short, faceless]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/finance.mp4"}
+        parameters: {burn_captions: false}
+
+  - id: crypto_news
+    name: Crypto News
+    category: faceless
+    description: Format a produced crypto-news segment for vertical social distribution.
+    author: Enterprise Media API
+    version: 1
+    tags: [crypto, news, finance, vertical]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/crypto-news.mp4"}
+        parameters: {crf: 24}
+
+  - id: tech_news
+    name: Tech News
+    category: faceless
+    description: Prepare an edited technology news segment for clear HD playback.
+    author: Enterprise Media API
+    version: 1
+    tags: [technology, news, faceless, hd]
+    estimated_runtime: medium
+    supported_inputs: [video, subtitles, url]
+    supported_outputs: [mp4]
+    parameters:
+      burn_captions: {type: boolean, default: false}
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: burn_subtitles
+        when: "{{ burn_captions }}"
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/tech-news.mp4"}
+        parameters: {crf: 23}

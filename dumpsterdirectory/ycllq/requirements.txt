@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+eltdx
+pandas
+openpyxl
+akshare

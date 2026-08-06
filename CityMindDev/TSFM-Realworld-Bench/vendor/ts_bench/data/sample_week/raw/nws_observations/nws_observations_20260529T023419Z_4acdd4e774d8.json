@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='api.weather.gov', port=443): Max retries exceeded with url: /stations/KSFO/observations?start=2026-05-22T02%3A34%3A13.143406Z&end=2026-05-29T02%3A34%3A13.143406Z (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

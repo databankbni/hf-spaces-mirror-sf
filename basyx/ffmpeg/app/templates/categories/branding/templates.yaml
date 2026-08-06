@@ -1,0 +1,147 @@
+templates:
+  - id: company_branding
+    name: Company Branding
+    category: branding
+    description: Resize a company video, apply a supplied logo watermark, normalize audio, and encode MP4.
+    author: Enterprise Media API
+    version: 1
+    tags: [company, branding, logo, watermark]
+    estimated_runtime: slow
+    supported_inputs: [video, image, url]
+    supported_outputs: [mp4]
+    parameters:
+      position:
+        type: string
+        default: bottom-right
+        enum: [top-left, top-right, bottom-left, bottom-right, center]
+      opacity: {type: number, default: 0.85, minimum: 0, maximum: 1}
+      logo_scale: {type: number, default: 0.2, minimum: 0.01, maximum: 10}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - operation: watermark_video
+        inputs: [current, original:1]
+        position: "{{ position }}"
+        opacity: "{{ opacity }}"
+        watermark_scale: "{{ logo_scale }}"
+      - {operation: normalize_video}
+      - {operation: compress, crf: 22, preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/company-video.mp4"}
+          - {url: "https://example.com/company-logo.png"}
+        parameters: {position: bottom-right, opacity: 0.85}
+
+  - id: creator_branding
+    name: Creator Branding
+    category: branding
+    description: Apply a supplied creator logo to a vertical social video and produce a compact MP4.
+    author: Enterprise Media API
+    version: 1
+    tags: [creator, branding, logo, vertical]
+    estimated_runtime: medium
+    supported_inputs: [video, image, url]
+    supported_outputs: [mp4]
+    parameters:
+      position:
+        type: string
+        default: top-right
+        enum: [top-left, top-right, bottom-left, bottom-right, center]
+      opacity: {type: number, default: 0.8, minimum: 0, maximum: 1}
+      logo_scale: {type: number, default: 0.15, minimum: 0.01, maximum: 10}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - operation: watermark_video
+        inputs: [current, original:1]
+        position: "{{ position }}"
+        opacity: "{{ opacity }}"
+        watermark_scale: "{{ logo_scale }}"
+      - {operation: compress, crf: 24, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/creator-video.mp4"}
+          - {url: "https://example.com/creator-logo.png"}
+        parameters: {position: top-right}
+
+  - id: watermark
+    name: Video Watermark
+    category: branding
+    description: Apply a supplied image watermark to video using configurable placement, scale, and opacity.
+    author: Enterprise Media API
+    version: 1
+    tags: [watermark, logo, overlay, branding]
+    estimated_runtime: medium
+    supported_inputs: [video, image, url]
+    supported_outputs: [mp4]
+    parameters:
+      position:
+        type: string
+        default: bottom-right
+        enum: [top-left, top-right, bottom-left, bottom-right, center]
+      opacity: {type: number, default: 1, minimum: 0, maximum: 1}
+      scale: {type: number, default: 0.25, minimum: 0.01, maximum: 10}
+    pipeline:
+      - operation: watermark_video
+        inputs: [original:0, original:1]
+        position: "{{ position }}"
+        opacity: "{{ opacity }}"
+        watermark_scale: "{{ scale }}"
+      - {operation: compress, crf: 23, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/video.mp4"}
+          - {url: "https://example.com/logo.png"}
+        parameters: {position: bottom-right, opacity: 0.8, scale: 0.2}
+
+  - id: intro_outro
+    name: Intro Main Outro
+    category: branding
+    description: Normalize and concatenate supplied intro, main, and outro videos in order.
+    author: Enterprise Media API
+    version: 1
+    tags: [intro, outro, concat, branding]
+    estimated_runtime: slow
+    supported_inputs: [video, multiple]
+    supported_outputs: [mp4]
+    parameters:
+      width: {type: integer, default: 1920, minimum: 2, maximum: 7680}
+      height: {type: integer, default: 1080, minimum: 2, maximum: 4320}
+    pipeline:
+      - operation: concat_videos
+        inputs: [originals]
+        width: "{{ width }}"
+        height: "{{ height }}"
+        stream_copy: false
+      - {operation: normalize_video}
+      - {operation: compress, crf: 22, preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/intro.mp4"}
+          - {url: "https://example.com/main.mp4"}
+          - {url: "https://example.com/outro.mp4"}
+        parameters: {width: 1920, height: 1080}
+
+  - id: logo_animation
+    name: Logo Animation Clip
+    category: branding
+    description: Turn a supplied logo artwork into a duration-controlled H.264 branding clip.
+    author: Enterprise Media API
+    version: 1
+    tags: [logo, animation, image-to-video, branding]
+    estimated_runtime: fast
+    supported_inputs: [image, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 3, minimum: 0.1, maximum: 30}
+      fps: {type: integer, default: 30, minimum: 1, maximum: 60}
+    pipeline:
+      - {operation: resize_image, width: 1920, height: 1080, fit: contain, format: png}
+      - {operation: image_to_video, duration: "{{ duration }}", fps: "{{ fps }}"}
+      - {operation: compress, crf: 20, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/logo.png"}
+        parameters: {duration: 3, fps: 30}

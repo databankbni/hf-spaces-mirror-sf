@@ -1,0 +1,8 @@
+Flask
+Flask-CORS
+Werkzeug
+groq
+python-dotenv
+PyJWT
+gunicorn
+requests

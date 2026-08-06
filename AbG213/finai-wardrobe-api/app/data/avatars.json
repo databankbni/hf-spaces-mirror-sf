@@ -1,0 +1,38 @@
+{
+  "license": "FinAI-Original-Avatars-1.0",
+  "notice": "Original stylized avatars — no real-person likenesses.",
+  "avatars": [
+    {
+      "id": "avatar_alpha",
+      "name": "Alpha Base",
+      "body_type": "athletic",
+      "skin_tone": "tone_03",
+      "gender_neutral": true,
+      "model_url": "https://cdn.example.com/finai/avatars/alpha_lod0.glb",
+      "model_lod_urls": {
+        "lod0": "https://cdn.example.com/finai/avatars/alpha_lod0.glb",
+        "lod1": "https://cdn.example.com/finai/avatars/alpha_lod1.glb",
+        "lod2": "https://cdn.example.com/finai/avatars/alpha_lod2.glb"
+      },
+      "thumbnail_url": "https://cdn.example.com/finai/avatars/alpha_thumb.webp",
+      "polycount": 12000,
+      "license": "FinAI-Original-1.0"
+    },
+    {
+      "id": "avatar_beta",
+      "name": "Beta Base",
+      "body_type": "slim",
+      "skin_tone": "tone_05",
+      "gender_neutral": true,
+      "model_url": "https://cdn.example.com/finai/avatars/beta_lod0.glb",
+      "model_lod_urls": {
+        "lod0": "https://cdn.example.com/finai/avatars/beta_lod0.glb",
+        "lod1": "https://cdn.example.com/finai/avatars/beta_lod1.glb",
+        "lod2": "https://cdn.example.com/finai/avatars/beta_lod2.glb"
+      },
+      "thumbnail_url": "https://cdn.example.com/finai/avatars/beta_thumb.webp",
+      "polycount": 11500,
+      "license": "FinAI-Original-1.0"
+    }
+  ]
+}

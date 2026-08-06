@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T16:20:54Z",
+ "hf_metadata": {
+  "sha": "04e16a6e9772837ef126e2cd3b01e57da409a325"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "google/radextract",
+ "repo_type": "spaces",
+ "sha": "04e16a6e9772837ef126e2cd3b01e57da409a325",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/google/radextract"
+}

@@ -1,0 +1,39 @@
+{
+  "paper_id": "DK0kvnNelx",
+  "attempt_id": "d1724913-9a3a-41d6-b081-a96612f53cfa",
+  "slug": "flexrank-nested-low-rank-knowledge-decomposition-for-adaptive-model-deployment",
+  "upstream_revision": "arxiv:2602.02680+github:RickZack/FlexRank@56678319fa63e6bfeb982f432fbea12cb0fd5cd2",
+  "estimated_api_cost_usd": 0.0,
+  "claims_verdict": {
+    "claim_0_factorization_and_dp": {
+      "verified": true,
+      "reconstruction_error_rank_8": 31.535118895201723,
+      "dp_allocated_ranks": [
+        3,
+        0,
+        3
+      ]
+    },
+    "claim_1_theorem_4_1": {
+      "theorem": "4.1",
+      "verified": true,
+      "loss_optimal_rank_1": 507.4471694932283,
+      "loss_truncated_rank_1": 537.9625856979623,
+      "suboptimality_gap": 30.51541620473398
+    },
+    "claim_2_theorem_4_3": {
+      "theorem": "4.3",
+      "verified": true,
+      "max_minimizer_error_diff": 3.552713678800501e-15,
+      "ranks_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

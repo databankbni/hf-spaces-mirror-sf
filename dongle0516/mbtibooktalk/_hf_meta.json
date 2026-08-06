@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T16:07:24Z",
+ "hf_metadata": {
+  "sha": "d7002d0c5273d297f43f2f6bc692784be93be299"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "dongle0516/mbtibooktalk",
+ "repo_type": "spaces",
+ "sha": "d7002d0c5273d297f43f2f6bc692784be93be299",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/dongle0516/mbtibooktalk"
+}

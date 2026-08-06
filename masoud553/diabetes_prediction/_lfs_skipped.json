@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "f720b14761ffa01a4cb7e92a545cdff98101d280a24a5955b7fa484e27c92e72",
+   "path": "diabetes_rf_pipeline.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjcyMGIxNDc2MWZmYTAxYTRjYjdlOTJhNTQ1Y2RmZjk4MTAxZDI4MGEyNGE1OTU1YjdmYTQ4NGUyN2M5MmU3MgpzaXplIDc5NDE4MzAK",
+   "size": 7941830,
+   "url": "https://huggingface.co/spaces/masoud553/diabetes_prediction/resolve/9a39ae6d1cc4d46a2fe632b7f8d3273ac26575c4/diabetes_rf_pipeline.pkl"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

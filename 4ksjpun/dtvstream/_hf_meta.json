@@ -1,0 +1,77 @@
+{
+ "captured_at": "2026-08-04T13:08:11Z",
+ "hf_metadata": {
+  "_id": "6a4c0ffb57d28e4b4c8e8bec",
+  "author": "4ksjpun",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "pink",
+   "emoji": "🚀",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Dtvstream"
+  },
+  "createdAt": "2026-07-06T20:28:43.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://4ksjpun-dtvstream.hf.space",
+  "id": "4ksjpun/dtvstream",
+  "lastModified": "2026-07-06T21:09:14.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "4ksjpun-dtvstream.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Scheduling failure: unable to schedule",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR"
+  },
+  "sdk": "docker",
+  "sha": "6850faf370151201b12cfa139352c1d3dbf03bd3",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "4ksjpun-dtvstream",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "4ksjpun/dtvstream",
+ "repo_type": "spaces",
+ "sha": "6850faf370151201b12cfa139352c1d3dbf03bd3",
+ "web_url": "https://huggingface.co/spaces/4ksjpun/dtvstream"
+}

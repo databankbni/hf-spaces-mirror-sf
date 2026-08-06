@@ -1,0 +1,91 @@
+{
+ "captured_at": "2026-08-04T15:34:48Z",
+ "hf_metadata": {
+  "_id": "6a4d45106f54a54df5dc7537",
+  "author": "adanpiracha",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "yellow",
+   "colorTo": "gray",
+   "emoji": "🌖",
+   "license": "apache-2.0",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Spam Classification App"
+  },
+  "createdAt": "2026-07-07T18:27:28.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://adanpiracha-ai-emotion-detection.hf.space",
+  "id": "adanpiracha/ai-emotion-detection",
+  "lastModified": "2026-07-30T16:15:57.000Z",
+  "likes": 0,
+  "models": [
+   "j-hartmann/emotion-english-distilroberta-base"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "adanpiracha-spam-classification-app.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "adanpiracha-ai-emotion-detection.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "aa27da9f810f81d27e9b2e85a39ca2ce7aadbdf5",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "adanpiracha-ai-emotion-detection",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "adanpiracha/spam-classification-app",
+ "repo_type": "spaces",
+ "sha": "aa27da9f810f81d27e9b2e85a39ca2ce7aadbdf5",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/adanpiracha/spam-classification-app"
+}

@@ -1,0 +1,9 @@
+setuptools<70.0.0
+numpy<2.0.0
+ChatTTS
+gradio
+torch
+torchaudio
+soundfile
+edge-tts
+pydub

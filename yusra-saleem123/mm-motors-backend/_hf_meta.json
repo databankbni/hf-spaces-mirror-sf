@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T17:15:11Z",
+ "hf_metadata": {
+  "sha": "fabdac72642e46ee566bb9c6bdc936e02c8df36e"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "yusra-saleem123/mm-motors-backend",
+ "repo_type": "spaces",
+ "sha": "fabdac72642e46ee566bb9c6bdc936e02c8df36e",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/yusra-saleem123/mm-motors-backend"
+}

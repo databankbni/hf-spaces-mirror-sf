@@ -1,0 +1,14 @@
+# Secrets — ne JAMAIS versionner la clé API
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Outils
+.qodo/
+.claude/
+
+# Sorties générées
+*.docx

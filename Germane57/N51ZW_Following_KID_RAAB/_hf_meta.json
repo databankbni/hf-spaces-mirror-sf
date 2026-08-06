@@ -1,0 +1,117 @@
+{
+ "captured_at": "2026-08-04T15:15:13Z",
+ "hf_metadata": {
+  "_id": "6a0ac8324804592ac355ed11",
+  "author": "Germane57",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "gray",
+   "emoji": "🛩️",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "N51ZW Following KID RAAB"
+  },
+  "createdAt": "2026-05-18T08:05:06.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://germane57-n51zw-following-kid-raab.hf.space",
+  "id": "Germane57/N51ZW_Following_KID_RAAB",
+  "lastModified": "2026-07-26T16:24:56.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "germane57-n51zw-following-kid-raab.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "3c1e72b0059efacb3eb0094e66847126c6dd0eb8",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "3c1e72b0059efacb3eb0094e66847126c6dd0eb8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "backend/__init__.py"
+   },
+   {
+    "rfilename": "backend/__pycache__/__init__.cpython-314.pyc"
+   },
+   {
+    "rfilename": "backend/__pycache__/main.cpython-314.pyc"
+   },
+   {
+    "rfilename": "backend/main.py"
+   },
+   {
+    "rfilename": "backend/requirements.txt"
+   },
+   {
+    "rfilename": "francesdell"
+   },
+   {
+    "rfilename": "frontend/app.js"
+   },
+   {
+    "rfilename": "frontend/francesdell.JPG"
+   },
+   {
+    "rfilename": "frontend/index.html"
+   },
+   {
+    "rfilename": "frontend/style.css"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "server.py"
+   }
+  ],
+  "subdomain": "germane57-n51zw-following-kid-raab",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Germane57/N51ZW_Following_KID_RAAB",
+ "repo_type": "spaces",
+ "sha": "3c1e72b0059efacb3eb0094e66847126c6dd0eb8",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Germane57/N51ZW_Following_KID_RAAB"
+}

@@ -1,0 +1,868 @@
+{
+ "captured_at": "2026-08-04T16:01:00Z",
+ "hf_metadata": {
+  "_id": "69f39ddba82cdf0f120d0bb7",
+  "author": "basyx",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "purple",
+   "emoji": "🎬",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "MediaRouter"
+  },
+  "createdAt": "2026-04-30T18:22:19.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://basyx-mediarouter.hf.space",
+  "id": "basyx/MediaRouter",
+  "lastModified": "2026-08-02T16:20:09.000Z",
+  "likes": 1,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "basyx-ffmpeg.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "basyx-mediaforge.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "basyx-mediarouter.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Exit code: 1. Reason: py\", line 435, in load\n    self.loaded_app = import_from_string(self.app)\n  File \"/usr/local/lib/python3.10/site-packages/uvicorn/importer.py\", line 22, in import_from_string\n    raise exc from None\n  File \"/usr/local/lib/python3.10/site-packages/uvicorn/importer.py\", line 19, in import_from_string\n    module = importlib.import_module(module_str)\n  File \"/usr/local/lib/python3.10/importlib/__init__.py\", line 126, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n  File \"<frozen importlib._bootstrap>\", line 1050, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1027, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1006, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 688, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 883, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\n  File \"/app/main.py\", line 227, in <module>\n    app = create_app()\n  File \"/app/main.py\", line 42, in create_app\n    container = build_container(active_settings)\n  File \"/app/app/container.py\", line 79, in build_container\n    social_database = SocialDatabase(settings)\n  File \"/app/app/social/database.py\", line 45, in __init__\n    self.engine: AsyncEngine = create_async_engine(self.database_url, pool_pre_ping=True)\n  File \"/usr/local/lib/python3.10/site-packages/sqlalchemy/ext/asyncio/engine.py\", line 120, in create_async_engine\n    sync_engine = _create_engine(url, **kw)\n  File \"<string>\", line 2, in create_engine\n  File \"/usr/local/lib/python3.10/site-packages/sqlalchemy/util/deprecations.py\", line 281, in warned\n    return fn(*args, **kwargs)  # type: ignore[no-any-return]\n  File \"/usr/local/lib/python3.10/site-packages/sqlalchemy/engine/create.py\", line 617, in create_engine\n    dbapi = dbapi_meth(**dbapi_args)\n  File \"/usr/local/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/psycopg2.py\", line 696, in import_dbapi\n    import psycopg2\nModuleNotFoundError: No module named 'psycopg2'\n",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR",
+   "volumes": [
+    {
+     "configuredByUserId": "69482fae26b5ab673f9809fe",
+     "mountPath": "/data",
+     "readOnly": false,
+     "source": "basyx/MediaRouter-storage",
+     "type": "bucket"
+    }
+   ]
+  },
+  "sdk": "docker",
+  "sha": "a44271f7194879dea70a31501960e90380c86631",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "api/__init__.py"
+   },
+   {
+    "rfilename": "api/audio.py"
+   },
+   {
+    "rfilename": "api/health.py"
+   },
+   {
+    "rfilename": "api/image.py"
+   },
+   {
+    "rfilename": "api/media.py"
+   },
+   {
+    "rfilename": "api/probe.py"
+   },
+   {
+    "rfilename": "api/video.py"
+   },
+   {
+    "rfilename": "api/whisper.py"
+   },
+   {
+    "rfilename": "api/ytdlp.py"
+   },
+   {
+    "rfilename": "app/__init__.py"
+   },
+   {
+    "rfilename": "app/api/__init__.py"
+   },
+   {
+    "rfilename": "app/api/api_keys.py"
+   },
+   {
+    "rfilename": "app/api/audio.py"
+   },
+   {
+    "rfilename": "app/api/health.py"
+   },
+   {
+    "rfilename": "app/api/image.py"
+   },
+   {
+    "rfilename": "app/api/media.py"
+   },
+   {
+    "rfilename": "app/api/probe.py"
+   },
+   {
+    "rfilename": "app/api/social.py"
+   },
+   {
+    "rfilename": "app/api/templates.py"
+   },
+   {
+    "rfilename": "app/api/video.py"
+   },
+   {
+    "rfilename": "app/api/whisper.py"
+   },
+   {
+    "rfilename": "app/api/ytdlp.py"
+   },
+   {
+    "rfilename": "app/container.py"
+   },
+   {
+    "rfilename": "app/core/__init__.py"
+   },
+   {
+    "rfilename": "app/core/config.py"
+   },
+   {
+    "rfilename": "app/core/enums.py"
+   },
+   {
+    "rfilename": "app/core/exceptions.py"
+   },
+   {
+    "rfilename": "app/core/logger.py"
+   },
+   {
+    "rfilename": "app/core/response.py"
+   },
+   {
+    "rfilename": "app/mcp/__init__.py"
+   },
+   {
+    "rfilename": "app/mcp/prompts.py"
+   },
+   {
+    "rfilename": "app/mcp/registry.py"
+   },
+   {
+    "rfilename": "app/mcp/resources.py"
+   },
+   {
+    "rfilename": "app/mcp/server.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/__init__.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/audio.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/image.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/probe.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/social.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/system.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/templates.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/video.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/whisper.py"
+   },
+   {
+    "rfilename": "app/mcp/tools/ytdlp.py"
+   },
+   {
+    "rfilename": "app/models/__init__.py"
+   },
+   {
+    "rfilename": "app/models/media.py"
+   },
+   {
+    "rfilename": "app/models/requests.py"
+   },
+   {
+    "rfilename": "app/operations/__init__.py"
+   },
+   {
+    "rfilename": "app/operations/common.py"
+   },
+   {
+    "rfilename": "app/operations/compress.py"
+   },
+   {
+    "rfilename": "app/operations/concat.py"
+   },
+   {
+    "rfilename": "app/operations/convert.py"
+   },
+   {
+    "rfilename": "app/operations/crop.py"
+   },
+   {
+    "rfilename": "app/operations/extract_audio.py"
+   },
+   {
+    "rfilename": "app/operations/merge.py"
+   },
+   {
+    "rfilename": "app/operations/resize.py"
+   },
+   {
+    "rfilename": "app/operations/rotate.py"
+   },
+   {
+    "rfilename": "app/operations/subtitles.py"
+   },
+   {
+    "rfilename": "app/operations/thumbnails.py"
+   },
+   {
+    "rfilename": "app/operations/trim.py"
+   },
+   {
+    "rfilename": "app/operations/watermark.py"
+   },
+   {
+    "rfilename": "app/security/__init__.py"
+   },
+   {
+    "rfilename": "app/security/audit.py"
+   },
+   {
+    "rfilename": "app/security/cli.py"
+   },
+   {
+    "rfilename": "app/security/context.py"
+   },
+   {
+    "rfilename": "app/security/database.py"
+   },
+   {
+    "rfilename": "app/security/errors.py"
+   },
+   {
+    "rfilename": "app/security/middleware.py"
+   },
+   {
+    "rfilename": "app/security/migrations/0001_api_key_security.sql"
+   },
+   {
+    "rfilename": "app/security/models.py"
+   },
+   {
+    "rfilename": "app/security/policy.py"
+   },
+   {
+    "rfilename": "app/security/rate_limit.py"
+   },
+   {
+    "rfilename": "app/security/schemas.py"
+   },
+   {
+    "rfilename": "app/security/scopes.py"
+   },
+   {
+    "rfilename": "app/security/service.py"
+   },
+   {
+    "rfilename": "app/services/__init__.py"
+   },
+   {
+    "rfilename": "app/services/cleanup.py"
+   },
+   {
+    "rfilename": "app/services/downloader.py"
+   },
+   {
+    "rfilename": "app/services/ffmpeg_service.py"
+   },
+   {
+    "rfilename": "app/services/ffprobe_service.py"
+   },
+   {
+    "rfilename": "app/services/input_resolver.py"
+   },
+   {
+    "rfilename": "app/services/media_service.py"
+   },
+   {
+    "rfilename": "app/services/validator.py"
+   },
+   {
+    "rfilename": "app/services/whisper_service.py"
+   },
+   {
+    "rfilename": "app/services/ytdlp_service.py"
+   },
+   {
+    "rfilename": "app/social/__init__.py"
+   },
+   {
+    "rfilename": "app/social/database.py"
+   },
+   {
+    "rfilename": "app/social/domain/__init__.py"
+   },
+   {
+    "rfilename": "app/social/domain/capabilities.py"
+   },
+   {
+    "rfilename": "app/social/domain/enums.py"
+   },
+   {
+    "rfilename": "app/social/domain/errors.py"
+   },
+   {
+    "rfilename": "app/social/domain/models.py"
+   },
+   {
+    "rfilename": "app/social/domain/retry.py"
+   },
+   {
+    "rfilename": "app/social/domain/state_machine.py"
+   },
+   {
+    "rfilename": "app/social/migrations/0001_social_foundation_postgres.sql"
+   },
+   {
+    "rfilename": "app/social/migrations/0002_social_rls.sql"
+   },
+   {
+    "rfilename": "app/social/migrations/0003_social_integrity_postgres.sql"
+   },
+   {
+    "rfilename": "app/social/migrations/0004_youtube_media_assets.sql"
+   },
+   {
+    "rfilename": "app/social/migrations/0005_x_text_posts.sql"
+   },
+   {
+    "rfilename": "app/social/migrations/0006_linkedin_oauth_account_type.sql"
+   },
+   {
+    "rfilename": "app/social/models.py"
+   },
+   {
+    "rfilename": "app/social/oauth/__init__.py"
+   },
+   {
+    "rfilename": "app/social/oauth/base.py"
+   },
+   {
+    "rfilename": "app/social/oauth/encryption.py"
+   },
+   {
+    "rfilename": "app/social/oauth/state.py"
+   },
+   {
+    "rfilename": "app/social/providers/__init__.py"
+   },
+   {
+    "rfilename": "app/social/providers/base.py"
+   },
+   {
+    "rfilename": "app/social/providers/facebook.py"
+   },
+   {
+    "rfilename": "app/social/providers/instagram.py"
+   },
+   {
+    "rfilename": "app/social/providers/linkedin.py"
+   },
+   {
+    "rfilename": "app/social/providers/meta.py"
+   },
+   {
+    "rfilename": "app/social/providers/meta_graph.py"
+   },
+   {
+    "rfilename": "app/social/providers/oauth.py"
+   },
+   {
+    "rfilename": "app/social/providers/registry.py"
+   },
+   {
+    "rfilename": "app/social/providers/telegram.py"
+   },
+   {
+    "rfilename": "app/social/providers/tiktok.py"
+   },
+   {
+    "rfilename": "app/social/providers/whatsapp.py"
+   },
+   {
+    "rfilename": "app/social/providers/x.py"
+   },
+   {
+    "rfilename": "app/social/providers/youtube.py"
+   },
+   {
+    "rfilename": "app/social/repositories/__init__.py"
+   },
+   {
+    "rfilename": "app/social/repositories/accounts.py"
+   },
+   {
+    "rfilename": "app/social/repositories/assets.py"
+   },
+   {
+    "rfilename": "app/social/repositories/jobs.py"
+   },
+   {
+    "rfilename": "app/social/repositories/posts.py"
+   },
+   {
+    "rfilename": "app/social/repositories/tokens.py"
+   },
+   {
+    "rfilename": "app/social/schemas/__init__.py"
+   },
+   {
+    "rfilename": "app/social/schemas/accounts.py"
+   },
+   {
+    "rfilename": "app/social/schemas/assets.py"
+   },
+   {
+    "rfilename": "app/social/schemas/jobs.py"
+   },
+   {
+    "rfilename": "app/social/schemas/linkedin.py"
+   },
+   {
+    "rfilename": "app/social/schemas/posts.py"
+   },
+   {
+    "rfilename": "app/social/schemas/scheduling.py"
+   },
+   {
+    "rfilename": "app/social/schemas/tiktok.py"
+   },
+   {
+    "rfilename": "app/social/schemas/x.py"
+   },
+   {
+    "rfilename": "app/social/schemas/youtube.py"
+   },
+   {
+    "rfilename": "app/social/security.py"
+   },
+   {
+    "rfilename": "app/social/services/account_service.py"
+   },
+   {
+    "rfilename": "app/social/services/analytics_service.py"
+   },
+   {
+    "rfilename": "app/social/services/audit_service.py"
+   },
+   {
+    "rfilename": "app/social/services/job_service.py"
+   },
+   {
+    "rfilename": "app/social/services/media_asset_service.py"
+   },
+   {
+    "rfilename": "app/social/services/oauth_service.py"
+   },
+   {
+    "rfilename": "app/social/services/publishing_service.py"
+   },
+   {
+    "rfilename": "app/social/services/scheduling_service.py"
+   },
+   {
+    "rfilename": "app/social/services/social_service.py"
+   },
+   {
+    "rfilename": "app/social/services/token_service.py"
+   },
+   {
+    "rfilename": "app/social/webhooks/__init__.py"
+   },
+   {
+    "rfilename": "app/social/webhooks/base.py"
+   },
+   {
+    "rfilename": "app/social/webhooks/registry.py"
+   },
+   {
+    "rfilename": "app/social/workers/__init__.py"
+   },
+   {
+    "rfilename": "app/social/workers/publisher.py"
+   },
+   {
+    "rfilename": "app/social/workers/scheduler.py"
+   },
+   {
+    "rfilename": "app/templates/__init__.py"
+   },
+   {
+    "rfilename": "app/templates/categories/branding/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/conversion/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/custom/.gitkeep"
+   },
+   {
+    "rfilename": "app/templates/categories/faceless/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/lyrics/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/motivation/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/podcast/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/social/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/subtitles/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/utility/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/categories/youtube/templates.yaml"
+   },
+   {
+    "rfilename": "app/templates/executor.py"
+   },
+   {
+    "rfilename": "app/templates/loader.py"
+   },
+   {
+    "rfilename": "app/templates/models.py"
+   },
+   {
+    "rfilename": "app/templates/registry.py"
+   },
+   {
+    "rfilename": "app/templates/schema.py"
+   },
+   {
+    "rfilename": "app/templates/validator.py"
+   },
+   {
+    "rfilename": "app/workers/__init__.py"
+   },
+   {
+    "rfilename": "app/workers/cleanup_worker.py"
+   },
+   {
+    "rfilename": "core/__init__.py"
+   },
+   {
+    "rfilename": "core/config.py"
+   },
+   {
+    "rfilename": "core/exceptions.py"
+   },
+   {
+    "rfilename": "core/logger.py"
+   },
+   {
+    "rfilename": "core/response.py"
+   },
+   {
+    "rfilename": "docs/social-automation.md"
+   },
+   {
+    "rfilename": "docs/social-linkedin-foundation.md"
+   },
+   {
+    "rfilename": "docs/social-linkedin-production-readiness.md"
+   },
+   {
+    "rfilename": "docs/social-linkedin-publishing.md"
+   },
+   {
+    "rfilename": "docs/social-meta-production-readiness.md"
+   },
+   {
+    "rfilename": "docs/social-production-readiness-audit.md"
+   },
+   {
+    "rfilename": "docs/social-tiktok-foundation.md"
+   },
+   {
+    "rfilename": "docs/social-tiktok-production-readiness.md"
+   },
+   {
+    "rfilename": "docs/social-tiktok-publishing.md"
+   },
+   {
+    "rfilename": "docs/social-x-foundation.md"
+   },
+   {
+    "rfilename": "docs/social-x-production-readiness.md"
+   },
+   {
+    "rfilename": "docs/social-x-publishing.md"
+   },
+   {
+    "rfilename": "docs/social-youtube-production-readiness.md"
+   },
+   {
+    "rfilename": "docs/social-youtube.md"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "models/__init__.py"
+   },
+   {
+    "rfilename": "models/media.py"
+   },
+   {
+    "rfilename": "models/requests.py"
+   },
+   {
+    "rfilename": "operations/__init__.py"
+   },
+   {
+    "rfilename": "operations/compress.py"
+   },
+   {
+    "rfilename": "operations/concat.py"
+   },
+   {
+    "rfilename": "operations/convert.py"
+   },
+   {
+    "rfilename": "operations/crop.py"
+   },
+   {
+    "rfilename": "operations/extract_audio.py"
+   },
+   {
+    "rfilename": "operations/merge.py"
+   },
+   {
+    "rfilename": "operations/resize.py"
+   },
+   {
+    "rfilename": "operations/rotate.py"
+   },
+   {
+    "rfilename": "operations/subtitles.py"
+   },
+   {
+    "rfilename": "operations/thumbnails.py"
+   },
+   {
+    "rfilename": "operations/trim.py"
+   },
+   {
+    "rfilename": "operations/watermark.py"
+   },
+   {
+    "rfilename": "outputs/.gitkeep"
+   },
+   {
+    "rfilename": "pyproject.toml"
+   },
+   {
+    "rfilename": "requirements-dev.txt"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "services/__init__.py"
+   },
+   {
+    "rfilename": "services/cleanup.py"
+   },
+   {
+    "rfilename": "services/downloader.py"
+   },
+   {
+    "rfilename": "services/ffmpeg_service.py"
+   },
+   {
+    "rfilename": "services/ffprobe_service.py"
+   },
+   {
+    "rfilename": "services/input_resolver.py"
+   },
+   {
+    "rfilename": "services/media_service.py"
+   },
+   {
+    "rfilename": "services/validator.py"
+   },
+   {
+    "rfilename": "services/whisper_service.py"
+   },
+   {
+    "rfilename": "services/ytdlp_service.py"
+   },
+   {
+    "rfilename": "temp/.gitkeep"
+   },
+   {
+    "rfilename": "tests/conftest.py"
+   },
+   {
+    "rfilename": "tests/test_authentication.py"
+   },
+   {
+    "rfilename": "tests/test_cleanup_worker.py"
+   },
+   {
+    "rfilename": "tests/test_downloader.py"
+   },
+   {
+    "rfilename": "tests/test_error_handling.py"
+   },
+   {
+    "rfilename": "tests/test_ffmpeg_operations.py"
+   },
+   {
+    "rfilename": "tests/test_ffprobe.py"
+   },
+   {
+    "rfilename": "tests/test_health.py"
+   },
+   {
+    "rfilename": "tests/test_input_resolver.py"
+   },
+   {
+    "rfilename": "tests/test_linkedin_foundation.py"
+   },
+   {
+    "rfilename": "tests/test_linkedin_live.py"
+   },
+   {
+    "rfilename": "tests/test_linkedin_production.py"
+   },
+   {
+    "rfilename": "tests/test_linkedin_publishing.py"
+   },
+   {
+    "rfilename": "tests/test_mcp_server.py"
+   },
+   {
+    "rfilename": "tests/test_meta_production.py"
+   },
+   {
+    "rfilename": "tests/test_python310_compat.py"
+   },
+   {
+    "rfilename": "tests/test_social_foundation.py"
+   },
+   {
+    "rfilename": "tests/test_templates.py"
+   },
+   {
+    "rfilename": "tests/test_tiktok_foundation.py"
+   },
+   {
+    "rfilename": "tests/test_tiktok_production.py"
+   },
+   {
+    "rfilename": "tests/test_tiktok_publishing.py"
+   },
+   {
+    "rfilename": "tests/test_whisper_service.py"
+   },
+   {
+    "rfilename": "tests/test_x_foundation.py"
+   },
+   {
+    "rfilename": "tests/test_x_live.py"
+   },
+   {
+    "rfilename": "tests/test_x_production.py"
+   },
+   {
+    "rfilename": "tests/test_x_publishing.py"
+   },
+   {
+    "rfilename": "tests/test_youtube_live.py"
+   },
+   {
+    "rfilename": "tests/test_youtube_provider.py"
+   },
+   {
+    "rfilename": "workers/__init__.py"
+   },
+   {
+    "rfilename": "workers/cleanup_worker.py"
+   }
+  ],
+  "subdomain": "basyx-mediarouter",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "basyx/ffmpeg",
+ "repo_type": "spaces",
+ "sha": "a44271f7194879dea70a31501960e90380c86631",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/basyx/ffmpeg"
+}

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:55:38Z",
+ "hf_metadata": {
+  "sha": "52de91b6d59901d77c3a8becbf042232523fb508"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "saiharish29/iris-flower-classifier",
+ "repo_type": "spaces",
+ "sha": "52de91b6d59901d77c3a8becbf042232523fb508",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/saiharish29/iris-flower-classifier"
+}

@@ -1,0 +1,102 @@
+{
+ "captured_at": "2026-08-04T16:01:02Z",
+ "hf_metadata": {
+  "_id": "6a38480734487f4a3573b3e1",
+  "author": "bimaiblend",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🏗️",
+   "pinned": false,
+   "sdk": "gradio",
+   "short_description": "Stored-record validation for semantic BIM/IFC outputs",
+   "tags": [
+    "bim",
+    "ifc",
+    "semantic-bim",
+    "explainable-ai",
+    "gradio"
+   ],
+   "title": "Semantic XAIBIM Replay"
+  },
+  "createdAt": "2026-06-21T20:22:31.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://bimaiblend-semantic-xaibim-replay.hf.space",
+  "id": "bimaiblend/semantic-xaibim-replay",
+  "lastModified": "2026-07-28T22:09:21.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "bimaiblend-semantic-xaibim-replay.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "f431bc1fc557b8bd7e927be0b7fd8815231f2ae8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "SPACE_NOTES.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "sample20_public_predictions.jsonl"
+   },
+   {
+    "rfilename": "schema_public_sample20_v2.json"
+   }
+  ],
+  "subdomain": "bimaiblend-semantic-xaibim-replay",
+  "tags": [
+   "gradio",
+   "bim",
+   "ifc",
+   "semantic-bim",
+   "explainable-ai",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "bimaiblend/semantic-xaibim-replay",
+ "repo_type": "spaces",
+ "sha": "f431bc1fc557b8bd7e927be0b7fd8815231f2ae8",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/bimaiblend/semantic-xaibim-replay"
+}

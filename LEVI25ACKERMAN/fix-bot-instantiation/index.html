@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Battle Royale Mini</title>
+<style>
+  body { margin: 0; overflow: hidden; background: #0b0f19; color: #fff; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; user-select: none; }
+  canvas#gameCanvas { display: block; width: 100vw; height: 100vh; }
+  #minimapCanvas { position: absolute; bottom: 12px; right: 12px; width: 160px; height: 160px; background: rgba(0,0,0,0.55); border: 2px solid rgba(255,255,255,0.35); border-radius: 10px; }
+  #overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.88); z-index: 20; }
+  #overlay.hidden { display: none; }
+  .panel { background: #111827; padding: 36px 52px; border-radius: 14px; text-align: center; border: 1px solid #374151; box-shadow: 0 24px 60px rgba(0,0,0,0.6); max-width: 520px; }
+  .panel h1 { margin: 0 0 10px; font-size: 34px; color: #fbbf24; letter-spacing: 1px; }
+  .panel p { margin: 8px 0; color: #cbd5e1; font-size: 14px; line-height: 1.6; }
+  .key { display: inline-block; background: #1f2937; padding: 3px 8px; border-radius: 5px; font-weight: 700; color: #fff; border-bottom: 2px solid #0f172a; margin: 0 2px; font-size: 13px; }
+  button { margin-top: 18px; padding: 12px 36px; font-size: 17px; border: none; border-radius: 8px; background: #ef4444; color: #fff; cursor: pointer; font-weight: 700; letter-spacing: 0.5px; }
+  button:hover { background: #dc2626; }
+  #gameOver { position: absolute; inset: 0; background: rgba(0,0,0,0.88); display: none; align-items: center; justify-content: center; z-index: 30; }
+  #gameOver.active { display: flex; }
+</style>
+</head>
+<body>
+
+<canvas id="gameCanvas"></canvas>
+<canvas id="minimapCanvas" width="160" height="160"></canvas>
+
+<div id="overlay">
+  <div class="panel">
+    <h1>BATTLE ROYALE MINI</h1>
+    <p>Survive against 12 bots on a shrinking map. <br>Loot better guns and outlast the storm.</p>
+    <p>
+      <span class="key">W</span> <span class="key">A</span> <span class="key">S</span> <span class="key">D</span> Move &nbsp;&bull;&nbsp;
+      <span class="key">Mouse</span> Aim &nbsp;&bull;&nbsp;
+      <span class="key">Click</span> Shoot
+    </p>
+    <p>
+      <span class="key">1</span>–<span class="key">5</span> Switch Weapons &nbsp;&bull;&nbsp;
+      <span class="key">E</span> Loot Crate
+    </p>
+    <button id="startBtn">START MATCH</button>
+  </div>
+</div>
+
+<div id="gameOver">
+  <div class="panel">
+    <h1 id="goTitle">GAME OVER</h1>
+    <p id="goRank">Rank #1</p>
+    <p id="goKills">Kills: 0</p>
+    <button onclick="location.reload()">Play Again</button>
+  </div>
+</div>
+
+<script>
+const canvas = document.getElementById('gameCanvas');
+const ctx = canvas.getContext('2d');
+const mmCanvas = document.getElementById('minimapCanvas');
+const mmCtx = mmCanvas.getContext('2d');
+
+let W, H;
+function resize() { W = canvas.width = innerWidth; H = canvas.height = innerHeight; }
+window.addEventListener('resize', resize);
+resize();
+
+const MAP = 2400;
+const MAX_BOTS = 12;
+const OBSTACLE_COUNT = 50;
+const LOOT_COUNT = 35;
+
+function rand(a,b){ return Math.random()*(b-a)+a; }
+function dist(a,b){ return Math.hypot(a.x-b.x, a.y-b.y); }
+function clamp(v,mn,mx){ return Math.max(mn, Math.min(mx, v)); }
+function normalizeAngle(a){ while(a<= -Math.PI) a+=Math.PI*2; while(a>Math.PI) a-=Math.PI*2; return a; }
+
+const WEAPONS = [
+  { id:0, name:'Fist', damage:20, fireRate:350, bulletSpeed:0, range:65, spread:0, pellets:1, mag:Infinity, reserve:0, auto:true },
+  { id:1, name:'Pistol', damage:20, fireRate:260, bulletSpeed:11, range:450, spread:0.07, pellets:1, mag:12, reserve:48, auto:false },
+  { id:2, name:'Rifle', damage:24, fireRate:110, bulletSpeed:14, range:650, spread:0.10, pellets:1, mag:30, reserve:90, auto:true },
+  { id:3, name:'Sniper', damage:92, fireRate:950, bulletSpeed:22, range:1400, spread:0.008, pellets:1, mag:5, reserve:20, auto:false },
+  { id:4, name:'Shotgun', damage:13, fireRate:650, bulletSpeed:10, range:260, spread:0.28, pellets:6, mag:6, reserve:24, auto:false }
+];
+
+let keys = {};
+let mouse = { x:0, y:0, down:false };
+window.addEventListener('mousemove', e=>{ mouse.x=e.clientX; mouse.y=e.clientY; });
+window.addEventListener('mousedown', ()=>mouse.down=true);
+window.addEventListener('mouseup', ()=>mouse.down=false);
+window.addEventListener('keydown', e=>{
+  keys[e.code]=true;
+  if(e.code==='KeyE') tryLoot();
+  if(e.code.startsWith('Digit')) { let i=parseInt(e.key)-1; if(i>=0 && player && i<player.weapons.length) player.weaponIndex=i; }
+});
+window.addEventListener('keyup', e=>{ keys[e.code]=false; });
+
+function tryLoot(){
+  for(let i=lootBoxes.length-1;i>=0;i--){
+    if(dist(player, lootBoxes[i])<40){
+      const def = WEAPONS[lootBoxes[i].weaponId];
+      const ex = player.weapons.find(w=>w.id===def.id);
+      if(ex){ ex.ammo = Math.min(ex.ammo+def.mag, def.reserve); }
+      else { player.weapons.push({...def, ammo:def.mag}); }
+      lootBoxes.splice(i,1); break;
+    }
+  }
+}
+
+class Obstacle {
+  constructor(x,y,r,type){ this.x=x; this.y=y; this.r=r; this.type=type; this.color=type==='tree'?'#4e342e':'#757575'; }
+  draw(ctx){
+    ctx.fillStyle=this.color; ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,Math.PI*2); ctx.fill();
+    if(this.type==='tree'){
+      ctx.fillStyle='#2e7d32'; ctx.beginPath(); ctx.arc(this.x,this.y-this.r*0.35,this.r*0.85,0,Math.PI*2); ctx.fill();
+ ctx.fillStyle='#43a047'; ctx.beginPath(); ctx.arc(this.x,this.y-this.r*0.7,this.r*0.55,0,Math.PI*2); ctx.fill();
+    }
+  }
+}
+
+class LootBox {
+  constructor(x,y,weaponId){ this.x=x; this.y=y; this.r=11; this.weaponId=weaponId; }
+  draw(ctx){
+    ctx.fillStyle='#3b82f6'; ctx.globalAlpha=0.9; ctx.fillRect(this.x-this.r,this.y-this.r,this.r*2,this.r*2);
+    ctx.strokeStyle='rgba(59,130,246,0.6)'; ctx.lineWidth=3; ctx.strokeRect(this.x-this.r-2,this.y-this.r-2,this.r*2+4,this.r*2+4);
+    ctx.globalAlpha=1; ctx.fillStyle='#e0f2fe'; ctx.font='10px sans-serif'; ctx.textAlign='center';
+    ctx.fillText(WEAPONS[this.weaponId].name, this.x, this.y+3);
+    ctx.textAlign='left';
+  }
+}
+
+let obstacles=[], lootBoxes=[];
+
+class Entity {
+  constructor(x,y,r,color){ this.x=x; this.y=y; this.r=r; this.color=color; this.hp=100; this.maxHp=100; this.dead=false; this.speed=3.4; this.angle=0; this.lastShot=0; }
+  takeDamage(dmg, attacker){
+    this.hp-=dmg; if(this.hp<=0){ this.hp=0; this.dead=true; if(attacker && attacker.isPlayer) kills++; spawnParticles(this.x,this.y,this.color,6); }
+  }
+  move(vx,vy,dt){
+    let f=dt*60, nx=this.x+vx*f, ny=this.y+vy*f;
+    let cx=false, cy=false;
+    for(let o of obstacles){
+      if(Math.hypot(nx-o.x,this.y-o.y)<this.r+o.r) cx=true;
+      if(Math.hypot(this.x-o.x,ny-o.y)<this.r+o.r) cy=true;
+    }
+    if(!cx) this.x=nx; if(!cy) this.y=ny;
+    this.x=clamp(this.x,this.r,MAP-this.r); this.y=clamp(this.y,this.r,MAP-this.r);
+  }
+}
+
+class Bullet {
+  constructor(x,y,angle,speed,dmg,range,owner){
+    this.x=x; this.y=y; this.angle=angle; this.speed=speed; this.damage=dmg; this.range=range; this.owner=owner;
+    this.traveled=0; this.dead=false; this.r=2.5;
+  }
+  update(dt){
+    let f=dt*60, mv=this.speed*f;
+    let vx=Math.cos(this.angle)*mv, vy=Math.sin(this.angle)*mv;
+    this.x+=vx; this.y+=vy; this.traveled+=mv;
+    if(this.traveled>=this.range||this.x<0||this.y<0||this.x>MAP||this.y>MAP){ this.dead=true; return; }
+    for(let o of obstacles){ if(dist(this,o)<o.r+this.r){ this.dead=true; spawnParticles(this.x,this.y,'#bbb',3); return; } }
+    let targets = [player, ...bots];
+    for(let t of targets){ if(t!==this.owner && !t.dead && dist(this,t)<t.r+this.r){ t.takeDamage(this.damage,this.owner); this.dead=true; spawnParticles(this.x,this.y,'#ffaa00',4); return; } }
+  }
+  draw(ctx){ ctx.fillStyle='#fff176'; ctx.beginPath(); ctx.arc(this.x,this.y,this.r+0.5,0,Math.PI*2); ctx.fill(); }
+}
+
+let player, bots=[], bullets=[], particles=[], kills=0, gameOver=false, winner=false, started=false;
+let camera={x:MAP/2,y:MAP/2};
+
+let storm = { x:MAP/2, y:MAP/2, r:MAP*0.75, targetX:MAP/2, targetY:MAP/2, targetR:MAP*0.6, state:'calm', nextShrink:18, shrinkTime:15, damage:6 };
+
+function randomPointNearCenter(){
+ let a=rand(0,Math.PI*2), d=rand(200,MAP*0.45);
+  return { x:clamp(MAP/2+Math.cos(a)*d,60,MAP-60), y:clamp(MAP/2+Math.sin(a)*d,60,MAP-60) };
+}
+
+function initWorld(){
+  obstacles=[]; lootBoxes=[]; bots=[]; bullets=[]; particles=[]; kills=0;
+  let p = randomPointNearCenter(); player = new Entity(p.x,p.y,14,'#4ade80'); player.isPlayer=true; player.weapons=[{...WEAPONS[0],ammo:Infinity}]; player.weaponIndex=0;
+  for(let i=0;i<OBSTACLE_COUNT;i++){
+    let o = new Obstacle(rand(80,MAP-80), rand(80,MAP-80), rand(14,36), Math.random()>0.35?'tree':'rock');
+    obstacles.push(o);
+  }
+  for(let i=0;i<LOOT_COUNT;i++){
+    let w =1 + Math.floor(Math.random()*4);
+    lootBoxes.push(new LootBox(rand(80,MAP-80), rand(80,MAP-80), w));
+  }
+  while(bots.length < MAX_BOTS){
+    let a = rand(0,Math.PI*2), d = rand(300, MAP*0.48);
+    let bx = clamp(MAP/2 + Math.cos(a)*d, 60, MAP-60);
+    let by = clamp(MAP/2 + Math.sin(a)*d, 60, MAP-60);
+    let b = new Bot(bx,by,14,'#f87171'); b.isBot=true; b.speed = rand(2.8,3.6);
+    let wid = 1 + Math.floor(Math.random()*4);
+    b.weapons = [{...WEAPONS[wid], ammo: WEAPONS[wid].mag}];
+    b.weaponIndex = 0; b.wanderTarget={x:bx,y:by}; b.wanderTimer=rand(1,3);
+    bots.push(b);
+  }
+}
+
+function spawnParticles(x,y,color,n){ for(let i=0;i<n;i++) particles.push({x,y,vx:(Math.random()-0.5)*5,vy:(Math.random()-0.5)*5,life:1,color}); }
+
+class Bot extends Entity {
+  think(dt){
+    if(this.dead) return;
+    let weapon = this.weapons[this.weaponIndex];
+    let dStorm = dist(this,storm);
+    if(dStorm>storm.r){
+      const ang = Math.atan2(storm.y-this.y, storm.x-this.x);
+      this.move(Math.cos(ang)*this.speed*1.3, Math.sin(ang)*this.speed*1.3, dt);
+      this.angle=ang;
+ if(dist(this,storm)>storm.r) this.hp-=storm.damage*dt*0.7;
+      if(this.hp<=0){ this.dead=true; }
+ return;
+    }
+    let nearest=null, minD=380;
+    for(let e of [player,...bots]){
+      if(e!==this && !e.dead && dist(this,e)<minD){ minD=dist(this,e); nearest=e; }
+    }
+    if(nearest){
+      this.angle = Math.atan2(nearest.y-this.y, nearest.x-this.x);
+      if(minD < 240){
+        this.tryShoot(weapon);
+        this.move(0,0,dt);
+      } else {
+        let s=this.speed;
+        this.move(Math.cos(this.angle)*s, Math.sin(this.angle)*s, dt);
+      }
+    } else {
+      if(dist(this,this.wanderTarget)<30 || this.wanderTimer<=0){
+        this.wanderTarget={x:rand(60,MAP-60),y:rand(60,MAP-60)}; this.wanderTimer=rand(2,5);
+      }
+      this.wanderTimer-=dt;
+      const ang = Math.atan2(this.wanderTarget.y-this.y, this.wanderTarget.x-this.x);
+      this.move(Math.cos(ang)*this.speed, Math.sin(ang)*this.speed, dt);
+      this.angle=ang;
+    }
+  }
+  tryShoot(w){
+    if(!w) return; const now=Date.now(); if(now-this.lastShot<w.fireRate) return;
+    if(w.ammo<=0) return; this.lastShot=now; if(w.id!==0) w.ammo--;
+    if(w.id===0){
+      for(let t of [player,...bots]){ if(t!==this && !t.dead && dist(this,t)<w.range){
+        let a=Math.atan2(t.y-this.y,t.x-this.x); if(Math.abs(normalizeAngle(a-this.angle))<0.7) t.takeDamage(w.damage,this);
+      }}
+ spawnParticles(this.x+Math.cos(this.angle)*30,this.y+Math.sin(this.angle)*30,'#fff',5);
+    } else {
+      for(let i=0;i<w.pellets;i++){
+        let a=this.angle+(Math.random()-0.5)*w.spread*2;
+        bullets.push(new Bullet(this.x+Math.cos(this.angle)*18, this.y+Math.sin(this.angle)*18, a, w.bulletSpeed, w.damage, w.range, this));
+      }
+    }
+  }
+}
+
+function updateStorm(dt){
+  if(storm.state==='calm'){
+    storm.nextShrink-=dt;
+    if(storm.nextShrink<=0){
+      storm.state='shrinking'; storm.shrinkTime=rand(18,28);
+      let ang=rand(0,Math.PI*2); let d=rand(0,storm.r*0.5);
+      storm.targetX=clamp(storm.x+Math.cos(ang)*d,100,MAP-100); storm.targetY=clamp(storm.y+Math.sin(ang)*d,100,MAP-100);
+      storm.targetR=Math.max(80,storm.r*rand(0.45,0.72)); storm.nextShrink=rand(12,22);
+    }
+  } else {
+    let t=storm.shrinkTime; if(t<=0) t=1;
+    storm.x+=(storm.targetX-storm.x)*(dt/t); storm.y+=(storm.targetY-storm.y)*(dt/t);
+    storm.r+=(storm.targetR-storm.r)*(dt/t); storm.shrinkTime-=dt;
+    if(storm.shrinkTime<=0 || Math.abs(storm.r-storm.targetR)<2){ storm.state='calm'; storm.x=storm.targetX; storm.y=storm.targetY; storm.r=storm.targetR; }
+  }
+  let outside = dist(player,storm)>storm.r;
+  if(outside){ player.hp-=storm.damage*dt; if(player.hp<=0){ player.dead=true; } }
+  for(let b of bots){ if(!b.dead && dist(b,storm)>storm.r){ b.hp-=storm.damage*dt*0.7; if(b.hp<=0) b.dead=true; } }
+}
+
+function playerTryShoot(){
+  if(player.dead) return;
+  let w=player.weapons[player.weaponIndex]; const now=Date.now(); if(!w || now-player.lastShot<w.fireRate) return;
+  if(w.ammo<=0) return; player.lastShot=now; if(w.id!==0) w.ammo--;
+  if(w.id===0){
+    for(let t of [player,...bots]){ if(t!==player && !t.dead && dist(player,t)<w.range){
+      let a=Math.atan2(t.y-player.y,t.x-player.x); if(Math.abs(normalizeAngle(a-player.angle))<0.7) t.takeDamage(w.damage,player);
+    }}
+ spawnParticles(player.x+Math.cos(player.angle)*30,player.y+Math.sin(player.angle)*30,'#fff',5);
+  } else {
+    for(let i=0;i<w.pellets;i++){
+      let a=player.angle+(Math.random()-0.5)*w.spread*2;
+      bullets.push(new Bullet(player.x+Math.cos(player.angle)*18,player.y+Math.sin(player.angle)*18,a,w.bulletSpeed,w.damage,w.range,player));
+    }
+  }
+}
+
+function updatePlayer(dt){
+  if(player.dead) return;
+  let dx=0,dy=0;
+  if(keys['KeyW']||keys['ArrowUp']) dy=-1; if(keys['KeyS']||keys['ArrowDown']) dy=1;
+  if(keys['KeyA']||keys['ArrowLeft']) dx=-1; if(keys['KeyD']||keys['ArrowRight']) dx=1;
+  if(dx!==0 && dy!==0){ dx*=0.707; dy*=0.707; }
+  player.move(dx*player.speed, dy*player.speed, dt);
+  let ax=mouse.x-W/2, ay=mouse.y-H/2; player.angle=Math.atan2(ay,ax);
+  if(mouse.down) playerTryShoot();
+}
+
+function drawEntity(e){
+  ctx.fillStyle='rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(e.x,e.y+e.r-2,e.r,e.r*0.35,0,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle=e.color; ctx.beginPath(); ctx.arc(e.x,e.y,e.r,0,Math.PI*2); ctx.fill();
+  ctx.strokeStyle='rgba(255,255,255,0.85)'; ctx.lineWidth=2;
+  ctx.beginPath(); ctx.moveTo(e.x+Math.cos(e.angle)*e.r, e.y+Math.sin(e.angle)*e.r);
+  ctx.lineTo(e.x+Math.cos(e.angle)*(e.r+10), e.y+Math.sin(e.angle)*(e.r+10)); ctx.stroke();
+  if(e.hp<e.maxHp){
+    ctx.fillStyle='#b91c1c'; ctx.fillRect(e.x-14,e.y-22,28,4);
+    ctx.fillStyle='#22c55e'; ctx.fillRect(e.x-14,e.y-22,28*(e.hp/e.maxHp),4);
+  }
+}
+
+function drawGame(){
+  ctx.fillStyle='#4d7c3e'; ctx.fillRect(0,0,W,H);
+ ctx.save();
+  ctx.translate(W/2-camera.x, H/2-camera.y);
+
+  ctx.strokeStyle='rgba(255,255,255,0.06)'; ctx.lineWidth=1; ctx.beginPath();
+  for(let i=0;i<=MAP;i+=120){ ctx.moveTo(i,0); ctx.lineTo(i,MAP); ctx.moveTo(0,i); ctx.lineTo(MAP,i); }
+  ctx.stroke();
+
+  for(let o of obstacles) o.draw(ctx);
+  for(let lb of lootBoxes) lb.draw(ctx);
+  drawEntity(player);
+  for(let b of bots) if(!b.dead) drawEntity(b);
+  for(let b of bullets) b.draw(ctx);
+  for(let p of particles){ ctx.globalAlpha=p.life; ctx.fillStyle=p.color; ctx.fillRect(p.x-2,p.y-2,4,4); }
+  ctx.globalAlpha=1;
+
+  ctx.beginPath();
+  ctx.rect(-MAP*2, -MAP*2, MAP*5, MAP*5);
+  ctx.arc(storm.x, storm.y, storm.r, 0, Math.PI*2, true);
+  ctx.fillStyle = 'rgba(12, 24, 60, 0.55)';
+  ctx.fill('evenodd');
+  ctx.strokeStyle='rgba(100,200,255,0.85)'; ctx.lineWidth=4; ctx.beginPath(); ctx.arc(storm.x,storm.y,storm.r,0,Math.PI*2); ctx.stroke();
+
+  ctx.restore();
+}
+
+function drawUI(alive){
+  let w=player.weapons[player.weaponIndex];
+  ctx.save();
+  ctx.fillStyle='rgba(0,0,0,0.45)'; ctx.fillRect(12,12,220,82); ctx.fillStyle='#fff'; ctx.font='14px sans-serif';
+  ctx.fillText('HP', 22, 30);
+  ctx.fillStyle='#7f1d1d'; ctx.fillRect(20,36,200,14);
+  ctx.fillStyle='#ef4444'; ctx.fillRect(20,36,200*Math.max(0,player.hp/100),14);
+  ctx.fillStyle='#e5e7eb'; ctx.fillText('Alive: '+(alive+(player.dead?0:1)), 20, 78);
+  ctx.fillText('Kills: ' + kills, 130, 78);
+
+  let txt = w.name + (w.ammo===Infinity ? '' : '  ['+w.ammo+']');
+  ctx.font='bold16px sans-serif'; ctx.textAlign='center';
+  ctx.fillStyle='rgba(0,0,0,0.45)'; ctx.fillRect(W/2-110, H-56, 220, 40);
+  ctx.fillStyle='#fbbf24'; ctx.fillText(txt, W/2, H-30);
+  ctx.textAlign='left'; ctx.restore();
+}
+
+function drawMinimap(){
+  mmCtx.clearRect(0,0,160,160); let s=160, sc=s/MAP;
+  mmCtx.fillStyle='rgba(0,0,0,0.7)'; mmCtx.fillRect(0,0,s,s);
+  mmCtx.strokeStyle='rgba(100,200,255,0.5)'; mmCtx.lineWidth=1;
+  mmCtx.beginPath(); mmCtx.arc(storm.x*sc,storm.y*sc,Math.max(1,storm.r*sc),0,Math.PI*2); mmCtx.stroke();
+  mmCtx.fillStyle='#4ade80'; mmCtx.beginPath(); mmCtx.arc(player.x*sc,player.y*sc,3,0,Math.PI*2); mmCtx.fill();
+  mmCtx.fillStyle='#f87171';
+  for(let b of bots) if(!b.dead){ mmCtx.fillRect(b.x*sc-1.5,b.y*sc-1.5,3,3); }
+}
+
+function showGameOver(rank){
+  document.getElementById('gameOver').classList.add('active');
+  document.getElementById('goTitle').textContent = winner?'VICTORY':'GAME OVER';
+  document.getElementById('goRank').textContent = 'Rank #' + rank;
+  document.getElementById('goKills').textContent = 'Kills: ' + kills;
+}
+
+let last=performance.now(), cameraShake=0;
+function loop(now){
+  requestAnimationFrame(loop);
+  let dt=Math.min((now-last)/1000,0.06); last=now;
+  if(!started||gameOver){
+    if(!gameOver) drawGame(); return;
+  }
+  updateStorm(dt);
+  updatePlayer(dt);
+  for(let b of bots) if(!b.dead) b.think(dt);
+  for(let b of bullets) b.update(dt);
+  bullets=bullets.filter(b=>!b.dead);
+  for(let p of particles){ p.x+=p.vx; p.y+=p.vy; p.life-=dt*2.2; }
+  particles=particles.filter(p=>p.life>0);
+
+  let aliveBots=bots.filter(b=>!b.dead).length;
+  if(player.dead){ gameOver=true; showGameOver(aliveBots+1); }
+  else if(aliveBots===0){ gameOver=true; winner=true; showGameOver(1); }
+
+  camera.x+=(player.x-camera.x)*0.12; camera.y+=(player.y-camera.y)*0.12;
+  if(cameraShake>0){ camera.x+=(Math.random()-0.5)*cameraShake; camera.y+=(Math.random()-0.5)*cameraShake; cameraShake*=0.92; if(cameraShake<0.5) cameraShake=0; }
+
+ drawGame(); drawUI(aliveBots); drawMinimap();
+}
+
+initWorld();
+drawGame();
+
+document.getElementById('startBtn').addEventListener('click',()=>{
+  started=true; document.getElementById('overlay').classList.add('hidden'); loop(performance.now());
+});
+</script>
+</body>
+</html>
+<script data-huggingchat-badge="script">
+(function () {
+	try {
+		if (document.querySelector("[data-huggingchat-badge]:not(script)")) return;
+		var host = document.createElement("div");
+		host.setAttribute("data-huggingchat-badge", "");
+		var styles = [["all","initial"],["position","fixed"],["right","12px"],["bottom","12px"],["z-index","2147483647"],["display","block"],["visibility","visible"],["opacity","1"],["pointer-events","auto"],["width","auto"],["height","auto"],["margin","0"],["padding","0"],["max-width","none"],["max-height","none"],["transform","none"],["filter","none"],["clip-path","none"],["color-scheme","light"]];
+		for (var i = 0; i < styles.length; i++) {
+			host.style.setProperty(styles[i][0], styles[i][1], "important");
+		}
+		host.attachShadow({ mode: "closed" }).innerHTML = "<style>\n:host { all: initial; }\na {\n  display: flex;\n  align-items: center;\n  gap: 5px;\n  box-sizing: border-box;\n  height: 26px;\n  padding: 0 9px 0 7px;\n  border-radius: 999px;\n  border: 1px solid rgba(0, 0, 0, 0.07);\n  background: rgba(255, 255, 255, 0.92);\n  -webkit-backdrop-filter: saturate(180%) blur(8px);\n  backdrop-filter: saturate(180%) blur(8px);\n  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 6px 16px rgba(0, 0, 0, 0.06);\n  color: #111827;\n  font: 500 11px/1 ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif;\n  letter-spacing: 0.01em;\n  text-decoration: none;\n  white-space: nowrap;\n  opacity: 0.72;\n  transition: opacity 0.15s ease, transform 0.15s ease;\n}\na:hover, a:focus-visible { opacity: 1; transform: translateY(-1px); }\nsvg { width: 14px; height: 14px; flex: none; }\n@media print { a { display: none; } }\n<\/style><a href=\"https://huggingface.co/chat\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\"><path d=\"M16.0006 25.9992C13.8266 25.999 11.7118 25.2901 9.97686 23.9799C8.2419 22.6698 6.98127 20.8298 6.38599 18.7388C5.79071 16.6478 5.89323 14.4198 6.678 12.3923C7.46278 10.3648 8.88705 8.64837 10.735 7.50308C12.5829 6.35779 14.7538 5.84606 16.9187 6.04544C19.0837 6.24481 21.1246 7.14442 22.7323 8.60795C24.34 10.0715 25.4268 12.0192 25.8281 14.1559C26.2293 16.2926 25.9232 18.5019 24.9561 20.449C24.7703 20.8042 24.7223 21.2155 24.8211 21.604L25.4211 23.8316C25.4803 24.0518 25.4805 24.2837 25.4216 24.5039C25.3627 24.7242 25.2468 24.925 25.0856 25.0862C24.9244 25.2474 24.7235 25.3633 24.5033 25.4222C24.283 25.4811 24.0512 25.4809 23.831 25.4217L21.6034 24.8217C21.2172 24.7248 20.809 24.7729 20.4558 24.9567C19.0683 25.6467 17.5457 26.0068 16.0006 26.0068V25.9992Z\" fill=\"currentColor\"/><path d=\"M9.62598 16.0013C9.62598 15.3799 10.1294 14.8765 10.7508 14.8765C11.3721 14.8765 11.8756 15.3799 11.8756 16.0013C11.8756 17.0953 12.3102 18.1448 13.0838 18.9184C13.8574 19.692 14.9069 20.1266 16.001 20.1267C17.095 20.1267 18.1445 19.692 18.9181 18.9184C19.6918 18.1448 20.1264 17.0953 20.1264 16.0013C20.1264 15.3799 20.6299 14.8765 21.2512 14.8765C21.8725 14.8765 22.3759 15.3799 22.3759 16.0013C22.3759 17.6921 21.7046 19.3137 20.509 20.5093C19.3134 21.7049 17.6918 22.3762 16.001 22.3762C14.3102 22.3762 12.6885 21.7049 11.4929 20.5093C10.2974 19.3137 9.62598 17.6921 9.62598 16.0013Z\" fill=\"#fff\"/><\/svg><span>Made with HuggingChat<\/span><\/a>";
+		function attach() {
+			var parent = document.body || document.documentElement;
+			if (parent && host.parentNode !== parent) parent.appendChild(host);
+		}
+		attach();
+		// Artifacts that rewrite document.body wholesale would drop the badge.
+		if (document.body && typeof MutationObserver === "function") {
+			new MutationObserver(attach).observe(document.body, { childList: true });
+		} else {
+			document.addEventListener("DOMContentLoaded", attach);
+		}
+	} catch (e) {}
+})();
+</script>

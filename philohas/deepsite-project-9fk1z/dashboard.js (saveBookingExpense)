@@ -1,0 +1,7 @@
+async saveBookingExpense(e, bookingId) {
+        if (!this.hasPermission('manage_bookings')) {  // reuse booking perm; you may add 'add_booking_expense'
+            this.showToast('You do not have permission to add expenses', 'error');
+            return;
+        }
+        e.preventDefault();
+        const formData = new FormData(e.target);

@@ -1,0 +1,106 @@
+{
+ "captured_at": "2026-08-04T13:54:09Z",
+ "hf_metadata": {
+  "_id": "6a47dd9dbbe046c6592104ae",
+  "author": "Loren",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🐨",
+   "sdk": "docker",
+   "short_description": "Recherche dans FAQ",
+   "title": "API FAQ Choupidou"
+  },
+  "createdAt": "2026-07-03T16:04:45.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://loren-choupi-faq-api.hf.space",
+  "id": "Loren/choupi-faq-api",
+  "lastModified": "2026-07-06T14:51:00.000Z",
+  "likes": 0,
+  "models": [
+   "intfloat/multilingual-e5-small"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "loren-choupi-faq-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "57290ac7a483a3bf161ed9663490056d1455235b",
+  "siblings": [
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "README_api.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "data/faq_formulations.csv"
+   },
+   {
+    "rfilename": "data/faq_responses.csv"
+   },
+   {
+    "rfilename": "embeddings.py"
+   },
+   {
+    "rfilename": "faq_loader.py"
+   },
+   {
+    "rfilename": "models.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "loren-choupi-faq-api",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Loren/choupi-faq-api",
+ "repo_type": "spaces",
+ "sha": "57290ac7a483a3bf161ed9663490056d1455235b",
+ "web_url": "https://huggingface.co/spaces/Loren/choupi-faq-api"
+}

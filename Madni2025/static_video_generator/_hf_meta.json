@@ -1,0 +1,79 @@
+{
+ "captured_at": "2026-08-04T14:31:26Z",
+ "hf_metadata": {
+  "_id": "6a493e7ce5d170933a5c6c01",
+  "author": "Madni2025",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "purple",
+   "emoji": "🎬",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Static Video Generator"
+  },
+  "createdAt": "2026-07-04T17:10:20.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://madni2025-static-video-generator.hf.space",
+  "id": "Madni2025/static_video_generator",
+  "lastModified": "2026-07-06T04:58:17.000Z",
+  "likes": 0,
+  "models": [
+   "facebook/mms-tts-eng",
+   "facebook/mms-tts-urd-script_arabic"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "madni2025-static-video-generator.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "6f0a9f0b4293826ce7d5ddff3734a55b27d83a10",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "madni2025-static-video-generator",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Madni2025/static_video_generator",
+ "repo_type": "spaces",
+ "sha": "6f0a9f0b4293826ce7d5ddff3734a55b27d83a10",
+ "web_url": "https://huggingface.co/spaces/Madni2025/static_video_generator"
+}

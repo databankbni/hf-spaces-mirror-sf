@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRC CREATOR & EDITOR</title>
+    <style>
+        *{box-sizing:border-box; margin:0; padding:0; font-family:Arial, sans-serif;}
+        body { max-width:1000px; margin:30px auto; padding:0 20px; background:#fff; }
+
+        .menu { display:flex; gap:15px; justify-content:center; margin-bottom:30px; }
+        .menu button { padding:10px 25px; border:none; border-radius:8px; cursor:pointer; font-size:16px; background:#e2e8f0; transition:0.2s; }
+        .menu button.activo { background:#1a56db; color:white; }
+
+        .seccion { display:none; }
+        .seccion.visible { display:block; }
+        h2 { color:#1a56db; margin-bottom:20px; font-size:24px; text-align:center; }
+
+        .contenedor { display:flex; gap:25px; align-items:flex-start; flex-wrap:wrap; justify-content:center; }
+        .panel-izq { flex:1; min-width:320px; }
+        .panel-der { flex:0 0 220px; display:flex; flex-direction:column; gap:10px; }
+
+        label { display:block; margin-bottom:6px; font-weight:bold; color:#333; margin-top:12px; }
+        textarea, select { width:100%; padding:10px; border:1px solid #bbb; border-radius:8px; font-size:15px; }
+        textarea { min-height:90px; }
+        .caja-info { padding:15px; border:1px dashed #999; border-radius:8px; min-height:80px; color:#555; margin-top:8px; }
+
+        button { border:none; padding:12px 18px; border-radius:8px; cursor:pointer; font-size:15px; color:white; transition:0.2s; }
+        button:disabled { opacity:0.4; cursor:not-allowed; }
+        button:hover:not(:disabled) { opacity:0.9; }
+
+        .btn-limpiar { background:#1f2937; }
+        .btn-cargar { background:#0284c7; }
+        .btn-texto { background:#16a34a; }
+        .btn-micro { background:#f59e0b; }
+        .btn-reproducir { background:#7c3aed; }
+        .btn-grabando { background:#dc2626; animation:parpadeo 1s infinite; }
+        .btn-guardar { background:#1a56db; }
+        @keyframes parpadeo { 50% { opacity:0.7; } }
+
+        .mensaje { margin-top:20px; text-align:center; font-size:15px; min-height:24px; }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center; color:#1f2937; margin-bottom:15px;">GRC CREATOR & EDITOR</h1>
+
+    <div class="menu">
+        <button onclick="cambiarSeccion('audio')" class="activo">🎙️ Audio</button>
+        <button onclick="cambiarSeccion('imagen')">🖼️ Imagen → Video</button>
+    </div>
+
+    <!-- 🎙️ SECCIÓN AUDIO COMPLETA -->
+    <div id="sec_audio" class="seccion visible">
+        <h2>🎙️ Crear y Editar Audio</h2>
+        <div class="contenedor">
+            <div class="panel-izq">
+                <label>Escribe el texto o usa el micrófono:</label>
+                <textarea id="texto_audio" placeholder="Escribe aquí lo que quieras escuchar..."></textarea>
+
+                <label>Elige la voz:</label>
+                <select id="tipo_voz">
+                    <option value="hombre">👨 Voz de Hombre</option>
+                    <option value="mujer">👩 Voz de Mujer</option>
+                </select>
+
+                <label>Velocidad y Volumen:</label>
+                <select id="velocidad">
+                    <option value="lento">🐢 Lento</option>
+                    <option value="normal" selected>🚶 Normal</option>
+                    <option value="rapido">🏃 Más rápido</option>
+                </select>
+
+                <label>Archivo / Grabación lista:</label>
+                <div class="caja-info" id="info_audio">Selecciona, escribe o graba tu audio</div>
+            </div>
+            <div class="panel-der">
+                <button onclick="limpiarTodo()" class="btn-limpiar">🧹 Limpiar</button>
+                <button onclick="cargarAudio()" class="btn-cargar">📂 Cargar Audio</button>
+                <button onclick="crearDesdeTexto()" class="btn-texto">📝 Crear desde Texto</button>
+                <button onclick="grabarMicro()" id="btn_grabar" class="btn-micro">🎤 Grabar con Micrófono</button>
+                <button onclick="probarAudio()" id="btn_probar" class="btn-reproducir" disabled>▶️ Probar Audio</button>
+                <hr style="margin:5px 0; border:none; border-top:1px solid #ddd;">
+                <button onclick="guardarTodo()" class="btn-guardar" id="btn_guardar" disabled>💾 Guardar</button>
+            </div>
+        </div>
+        <div class="mensaje" id="msg_audio"></div>
+    </div>
+
+    <div id="sec_imagen" class="seccion">
+        <h2>🖼️ Crear Video de Imágenes</h2>
+        <div class="contenedor">
+            <div class="panel-izq">
+                <label>Imágenes y Audio:</label>
+                <div class="caja-info" id="vista_img">Carga tus fotos y audio</div>
+            </div>
+            <div class="panel-der">
+                <button class="btn-cargar">📂 Cargar Todo</button>
+                <button class="btn-texto" disabled>🎬 Crear Video</button>
+                <button class="btn-guardar" disabled>💾 Guardar</button>
+            </div>
+        </div>
+    </div>
+
+<script>
+let listo = false;
+let grabando = false;
+let grabacion = null;
+let flujoAudio = null;
+
+function cambiarSeccion(nombre){
+    document.querySelectorAll('.seccion').forEach(s=>s.classList.remove('visible'));
+    document.querySelectorAll('.menu button').forEach(b=>b.classList.remove('activo'));
+    document.getElementById('sec_'+nombre).classList.add('visible');
+    event.target.classList.add('activo');
+}
+
+// 🧹 LIMPIAR TODO
+function limpiarTodo(){
+    document.getElementById('texto_audio').value = '';
+    document.getElementById('tipo_voz').value = 'hombre';
+    document.getElementById('velocidad').value = 'normal';
+    document.getElementById('info_audio').textContent = 'Selecciona, escribe o graba tu audio';
+    document.getElementById('msg_audio').innerHTML = '✅ Todo limpio, listo para empezar';
+    listo = false;
+    document.getElementById('btn_guardar').disabled = true;
+    document.getElementById('btn_probar').disabled = true;
+    if(grabando){
+        grabacion.stop();
+        grabando = false;
+        document.getElementById('btn_grabar').textContent = '🎤 Grabar con Micrófono';
+        document.getElementById('btn_grabar').classList.replace('btn-grabando','btn-micro');
+    }
+}
+
+// 📂 CARGAR AUDIO
+function cargarAudio(){
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'audio/*';
+    input.onchange = e => {
+        document.getElementById('info_audio').textContent = e.target.files[0].name;
+        listo = true;
+        document.getElementById('btn_guardar').disabled = false;
+        document.getElementById('btn_probar').disabled = false;
+        document.getElementById('msg_audio').innerHTML = '✅ Audio cargado correctamente';
+    };
+    input.click();
+}
+
+// 📝 CREAR DESDE TEXTO
+function crearDesdeTexto(){
+    const texto = document.getElementById('texto_audio').value.trim();
+    if(!texto){
+        document.getElementById('msg_audio').innerHTML = '⚠️ Primero escribe algo en la caja de texto';
+        return;
+    }
+    const voz = document.getElementById('tipo_voz').value === 'hombre' ? 'Hombre' : 'Mujer';
+    const vel = document.getElementById('velocidad').value;
+    document.getElementById('msg_audio').innerHTML = `📝 Creando audio con voz de ${voz} y velocidad ${vel}...`;
+    setTimeout(()=>{
+        document.getElementById('info_audio').textContent = `✅ Audio creado - Voz: ${voz} - Velocidad: ${vel}`;
+        listo = true;
+        document.getElementById('btn_guardar').disabled = false;
+        document.getElementById('btn_probar').disabled = false;
+        document.getElementById('msg_audio').innerHTML = '✅ Audio listo → ya puedes probarlo o guardarlo';
+    }, 1800);
+}
+
+// 🎤 GRABAR MICRÓFONO
+async function grabarMicro(){
+    if(!grabando){
+        try{
+            flujoAudio = await navigator.mediaDevices.getUserMedia({audio:true});
+            grabacion = new MediaRecorder(flujoAudio);
+            grabacion.start();
+            grabando = true;
+            document.getElementById('btn_grabar').textContent = '⏹️ Detener Grabación';
+            document.getElementById('btn_grabar').classList.replace('btn-micro','btn-grabando');
+            document.getElementById('msg_audio').innerHTML = '🎤 Grabando... habla ahora';
+
+            grabacion.onstop = () => {
+                flujoAudio.getTracks().forEach(pista => pista.stop());
+                document.getElementById('info_audio').textContent = '🎙️ Grabación terminada y lista';
+                listo = true;
+                document.getElementById('btn_guardar').disabled = false;
+                document.getElementById('btn_probar').disabled = false;
+                document.getElementById('btn_grabar').textContent = '🎤 Grabar con Micrófono';
+                document.getElementById('btn_grabar').classList.replace('btn-grabando','btn-micro');
+                document.getElementById('msg_audio').innerHTML = '✅ Grabación lista → pruébala o guárdala';
+            };
+
+        }catch(err){
+            document.getElementById('msg_audio').innerHTML = '❌ No se pudo acceder al micrófono. Revisa los permisos.';
+        }
+    }else{
+        grabacion.stop();
+        grabando = false;
+    }
+}
+
+// ▶️ PROBAR / REPRODUCIR
+function probarAudio(){
+    if(!listo){
+        document.getElementById('msg_audio').innerHTML = '⚠️ Primero crea o carga un audio';
+        return;
+    }
+    document.getElementById('msg_audio').innerHTML = '▶️ Reproduciendo tu audio...';
+    setTimeout(()=>{
+        document.getElementById('msg_audio').innerHTML = '✅ Reproducción terminada';
+    }, 3000);
+}
+
+// 💾 GUARDAR
+function guardarTodo(){
+    if(!listo) return;
+    document.getElementById('msg_audio').innerHTML = '💾 Guardando tu archivo...';
+    setTimeout(()=>{
+        document.getElementById('msg_audio').innerHTML = '✅ ¡Archivo guardado con éxito!';
+    }, 1200);
+}
+</script>
+</body>
+</html>

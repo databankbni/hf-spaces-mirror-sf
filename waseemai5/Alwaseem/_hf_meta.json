@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:52Z",
+ "hf_metadata": {
+  "sha": "729614e8b36de62161082ecb1b98a04d095cfdfe"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "waseemai5/Alwaseem",
+ "repo_type": "spaces",
+ "sha": "729614e8b36de62161082ecb1b98a04d095cfdfe",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/waseemai5/Alwaseem"
+}

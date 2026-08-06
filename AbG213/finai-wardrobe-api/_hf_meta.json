@@ -1,0 +1,227 @@
+{
+ "captured_at": "2026-08-04T15:14:27Z",
+ "hf_metadata": {
+  "_id": "6a4a9ea9ce194ce961149018",
+  "author": "AbG213",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "purple",
+   "emoji": "👕",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "FinAI Wardrobe API"
+  },
+  "createdAt": "2026-07-05T18:12:57.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://abg213-finai-wardrobe-api.hf.space",
+  "id": "AbG213/finai-wardrobe-api",
+  "lastModified": "2026-07-12T19:50:52.000Z",
+  "likes": 0,
+  "models": [
+   "openai/clip-vit-base-patch32",
+   "sentence-transformers/all-MiniLM-L6-v2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "abg213-finai-wardrobe-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Scheduling failure: unable to schedule",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR"
+  },
+  "sdk": "docker",
+  "sha": "1f56e74a7b23ff88d2e7e95c31810597d1b1a08d",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "MODEL_CARD.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app/__init__.py"
+   },
+   {
+    "rfilename": "app/__pycache__/__init__.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/config.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/main.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/config.py"
+   },
+   {
+    "rfilename": "app/core/__init__.py"
+   },
+   {
+    "rfilename": "app/core/__pycache__/__init__.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/core/__pycache__/cache.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/core/cache.py"
+   },
+   {
+    "rfilename": "app/data/avatars.json"
+   },
+   {
+    "rfilename": "app/data/catalog.json"
+   },
+   {
+    "rfilename": "app/data/thumbs/README.md"
+   },
+   {
+    "rfilename": "app/data/thumbs/bottom_001.jpg"
+   },
+   {
+    "rfilename": "app/data/thumbs/bottom_002.jpg"
+   },
+   {
+    "rfilename": "app/data/thumbs/outer_001.jpg"
+   },
+   {
+    "rfilename": "app/data/thumbs/shoes_001.jpg"
+   },
+   {
+    "rfilename": "app/data/thumbs/top_001.jpg"
+   },
+   {
+    "rfilename": "app/data/thumbs/top_002.jpg"
+   },
+   {
+    "rfilename": "app/main.py"
+   },
+   {
+    "rfilename": "app/models/__init__.py"
+   },
+   {
+    "rfilename": "app/models/__pycache__/__init__.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/models/__pycache__/body_schemas.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/models/__pycache__/schemas.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/models/body_schemas.py"
+   },
+   {
+    "rfilename": "app/models/schemas.py"
+   },
+   {
+    "rfilename": "app/routes/__init__.py"
+   },
+   {
+    "rfilename": "app/routes/__pycache__/__init__.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/routes/__pycache__/api.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/routes/__pycache__/body_aware.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/routes/api.py"
+   },
+   {
+    "rfilename": "app/routes/body_aware.py"
+   },
+   {
+    "rfilename": "app/services/__init__.py"
+   },
+   {
+    "rfilename": "app/services/__pycache__/__init__.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/body_shape.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/catalog.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/garment_pipeline.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/recommendations.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/tryon.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/wardrobe.cpython-313.pyc"
+   },
+   {
+    "rfilename": "app/services/body_shape.py"
+   },
+   {
+    "rfilename": "app/services/catalog.py"
+   },
+   {
+    "rfilename": "app/services/embeddings.py"
+   },
+   {
+    "rfilename": "app/services/garment_pipeline.py"
+   },
+   {
+    "rfilename": "app/services/recommendations.py"
+   },
+   {
+    "rfilename": "app/services/tryon.py"
+   },
+   {
+    "rfilename": "app/services/wardrobe.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "abg213-finai-wardrobe-api",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 549210
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "AbG213/finai-wardrobe-api",
+ "repo_type": "spaces",
+ "sha": "1f56e74a7b23ff88d2e7e95c31810597d1b1a08d",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/AbG213/finai-wardrobe-api"
+}

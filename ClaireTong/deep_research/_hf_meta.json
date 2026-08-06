@@ -1,0 +1,98 @@
+{
+ "captured_at": "2026-08-04T13:23:54Z",
+ "hf_metadata": {
+  "_id": "6a68f9785ffc3eee4c38bf18",
+  "author": "ClaireTong",
+  "cardData": {
+   "app_file": "app.py",
+   "sdk": "gradio",
+   "sdk_version": "6.14.0",
+   "title": "deep_research"
+  },
+  "createdAt": "2026-07-28T18:48:24.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://clairetong-deep-research.hf.space",
+  "id": "ClaireTong/deep_research",
+  "lastModified": "2026-07-28T18:48:26.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "clairetong-deep-research.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "cc1ae9b7a2dca4dbb869a4b658f71d663ce14dc8",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "cc1ae9b7a2dca4dbb869a4b658f71d663ce14dc8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "email_agent.py"
+   },
+   {
+    "rfilename": "messenger.py"
+   },
+   {
+    "rfilename": "planner_agent.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "research_manager.py"
+   },
+   {
+    "rfilename": "search_agent.py"
+   },
+   {
+    "rfilename": "simple.py"
+   },
+   {
+    "rfilename": "styles.py"
+   },
+   {
+    "rfilename": "writer_agent.py"
+   }
+  ],
+  "subdomain": "clairetong-deep-research",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ClaireTong/deep_research",
+ "repo_type": "spaces",
+ "sha": "cc1ae9b7a2dca4dbb869a4b658f71d663ce14dc8",
+ "web_url": "https://huggingface.co/spaces/ClaireTong/deep_research"
+}

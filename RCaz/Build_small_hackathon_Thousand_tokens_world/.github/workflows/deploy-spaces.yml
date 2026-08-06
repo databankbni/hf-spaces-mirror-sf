@@ -1,0 +1,28 @@
+name: Deploy to Hugging Face Spaces
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app.py'
+      - 'crew2.py'
+      - 'requirements.txt'
+      - 'README.md'
+      - 'config/**'
+      - 'skills/**'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push to HF Spaces
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          git remote add spaces https://RCaz:${HF_TOKEN}@huggingface.co/spaces/RCaz/Build_small_hackathon_Thousand_tokens_world
+          git push spaces main:main --force

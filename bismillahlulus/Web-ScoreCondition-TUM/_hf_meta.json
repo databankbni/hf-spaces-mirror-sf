@@ -1,0 +1,92 @@
+{
+ "captured_at": "2026-08-04T16:01:03Z",
+ "hf_metadata": {
+  "_id": "6a4cba63a7755f6f620deeef",
+  "author": "bismillahlulus",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🚦",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Traffic Condition Scorer"
+  },
+  "createdAt": "2026-07-07T08:35:47.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://bismillahlulus-web-scorecondition-tum.hf.space",
+  "id": "bismillahlulus/Web-ScoreCondition-TUM",
+  "lastModified": "2026-07-07T08:50:06.000Z",
+  "likes": 0,
+  "models": [
+   "bismillahlulus/ScoreCondition-TUM"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "bismillahlulus-web-scorecondition-tum.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "06f6eda5dd98e683c2159ee37489e50e556659e6",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "sample_data.txt"
+   },
+   {
+    "rfilename": "traffic_scorer_model.pkl"
+   }
+  ],
+  "subdomain": "bismillahlulus-web-scorecondition-tum",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 381
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "bismillahlulus/Web-ScoreCondition-TUM",
+ "repo_type": "spaces",
+ "sha": "06f6eda5dd98e683c2159ee37489e50e556659e6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/bismillahlulus/Web-ScoreCondition-TUM"
+}

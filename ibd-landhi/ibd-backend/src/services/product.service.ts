@@ -1,0 +1,1411 @@
+import { prisma } from '@config/database.js';
+import { BadRequestError, ConflictError, NotFoundError } from '@utils/errors.js';
+import { invalidateProductCache, invalidateCategoryCache } from '@utils/cache.js';
+import type { Prisma } from '@prisma/client';
+import type { ProductForBadges } from '../types/common.js';
+import type {
+  CreateCategoryData,
+  UpdateCategoryData,
+  CreateProductData,
+  UpdateProductData,
+  CreateVariantData,
+  UpdateVariantData,
+  AddProductImageData,
+  UpdateProductImageData,
+  AddSpecificationData,
+  UpdateSpecificationData,
+  AddInventoryLogData,
+  ProductQuery,
+  CategoryQuery,
+} from '@validators/product.validator.js';
+
+// Type alias for Decimal
+type Decimal = Prisma.Decimal;
+
+// ============================================
+// BADGE CALCULATION HELPERS
+// ============================================
+
+type BadgeType = 'SALE' | 'HOT' | 'NEW' | 'LIMITED';
+
+/**
+ * Calculate automatic badges for a product based on business rules
+ */
+function calculateAutomaticBadges(product: {
+  price: number | string | Decimal;
+  originalPrice?: number | string | Decimal | null;
+  stockQuantity: number;
+  createdAt: Date | string;
+  totalReviews: number;
+}): BadgeType[] {
+  const badges: BadgeType[] = [];
+
+  // Convert price to number
+  const price = typeof product.price === 'string'
+    ? parseFloat(product.price)
+    : typeof product.price === 'object' && 'toNumber' in product.price
+    ? product.price.toNumber()
+    : product.price;
+
+  // Convert originalPrice to number
+  const originalPrice = product.originalPrice
+    ? (typeof product.originalPrice === 'string'
+      ? parseFloat(product.originalPrice)
+      : typeof product.originalPrice === 'object' && 'toNumber' in product.originalPrice
+      ? product.originalPrice.toNumber()
+      : product.originalPrice)
+    : null;
+
+  const createdAt = typeof product.createdAt === 'string' ? new Date(product.createdAt) : product.createdAt;
+
+  // SALE badge: originalPrice > price
+  if (originalPrice && originalPrice > price) {
+    badges.push('SALE');
+  }
+
+  // LIMITED badge: stockQuantity < 15
+  if (product.stockQuantity < 15) {
+    badges.push('LIMITED');
+  }
+
+  // NEW badge: created within last 15 days
+  const fifteenDaysAgo = new Date();
+  fifteenDaysAgo.setDate(fifteenDaysAgo.getDate() - 15);
+  if (createdAt >= fifteenDaysAgo) {
+    badges.push('NEW');
+  }
+
+  return badges;
+}
+
+/**
+ * Merge manual and automatic badges with priority
+ * Priority: Manual > SALE > LIMITED > HOT > NEW
+ * Maximum 2 badges total
+ */
+function mergeBadges(manualBadges: string[], automaticBadges: BadgeType[]): BadgeType[] {
+  const badgePriority: BadgeType[] = ['SALE', 'LIMITED', 'HOT', 'NEW'];
+  const result: BadgeType[] = [];
+
+  // Add manual badges first (they have highest priority)
+  for (const badge of manualBadges) {
+    if (result.length >= 2) break;
+    if (badgePriority.includes(badge as BadgeType)) {
+      result.push(badge as BadgeType);
+    }
+  }
+
+  // Fill remaining slots with automatic badges following priority order
+  for (const priorityBadge of badgePriority) {
+    if (result.length >= 2) break;
+    if (!result.includes(priorityBadge) && automaticBadges.includes(priorityBadge)) {
+      result.push(priorityBadge);
+    }
+  }
+
+  return result;
+}
+
+/**
+ * Get top seller product IDs (for HOT badge)
+ * This is a placeholder - in production, calculate from order data
+ */
+async function getTopSellerIds(limit: number = 10): Promise<string[]> {
+  // For MVP, use totalReviews as a proxy for popularity
+  const topProducts = await prisma.product.findMany({
+    where: { isActive: true },
+    orderBy: { totalReviews: 'desc' },
+    take: limit,
+    select: { id: true },
+  });
+
+  return topProducts.map(p => p.id);
+}
+
+/**
+ * Attach calculated badges to a product
+ */
+function attachBadgesToProduct(product: ProductForBadges, topSellerIds: string[] = []): ProductForBadges {
+  const automaticBadges = calculateAutomaticBadges({
+    price: product.price,
+    originalPrice: product.originalPrice,
+    stockQuantity: product.stockQuantity,
+    createdAt: product.createdAt,
+    totalReviews: product.totalReviews || 0,
+  });
+
+  // Add HOT badge if product is in top sellers
+  if (topSellerIds.includes(product.id)) {
+    automaticBadges.push('HOT');
+  }
+
+  const manualBadges = product.badges || [];
+  const finalBadges = mergeBadges(manualBadges, automaticBadges);
+
+  return {
+    ...product,
+    badges: finalBadges,
+  };
+}
+
+// ============================================
+// CATEGORY SERVICES
+// ============================================
+
+export const createCategory = async (data: CreateCategoryData) => {
+  // Check if category with slug already exists
+  const existingCategory = await prisma.category.findUnique({
+    where: { slug: data.slug },
+  });
+
+  if (existingCategory) {
+    throw new ConflictError('Category with this slug already exists');
+  }
+
+  // If parentId provided, verify parent exists
+  if (data.parentId) {
+    const parentCategory = await prisma.category.findUnique({
+      where: { id: data.parentId },
+    });
+
+    if (!parentCategory) {
+      throw new NotFoundError('Parent category not found');
+    }
+  }
+
+  const category = await prisma.category.create({
+    data: {
+      name: data.name,
+      slug: data.slug,
+      description: data.description || null,
+      parentId: data.parentId || null,
+      displayOrder: data.displayOrder,
+      isActive: data.isActive,
+    },
+    include: {
+      parent: {
+        select: {
+          id: true,
+          name: true,
+          slug: true,
+        },
+      },
+      _count: {
+        select: {
+          children: true,
+          products: true,
+        },
+      },
+    },
+  });
+
+  return category;
+};
+
+export const getCategories = async (query: CategoryQuery) => {
+  const page = parseInt(query.page) || 1;
+  const limit = parseInt(query.limit) || 10;
+  const skip = (page - 1) * limit;
+
+  const where: Prisma.CategoryWhereInput = {};
+
+  if (query.parentId) {
+    where.parentId = query.parentId;
+  }
+
+  if (query.isActive !== undefined) {
+    where.isActive = query.isActive === 'true';
+  }
+
+  const [categories, total] = await Promise.all([
+    prisma.category.findMany({
+      where,
+      skip,
+      take: limit,
+      orderBy: { displayOrder: 'asc' },
+      include: {
+        parent: {
+          select: {
+            id: true,
+            name: true,
+            slug: true,
+          },
+        },
+        _count: {
+          select: {
+            children: true,
+            productCategories: true,
+          },
+        },
+      },
+    }),
+    prisma.category.count({ where }),
+  ]);
+
+  return {
+    categories,
+    pagination: {
+      total,
+      page,
+      limit,
+      totalPages: Math.ceil(total / limit),
+    },
+  };
+};
+
+export const getCategoryById = async (id: string) => {
+  const category = await prisma.category.findUnique({
+    where: { id },
+    include: {
+      parent: {
+        select: {
+          id: true,
+          name: true,
+          slug: true,
+        },
+      },
+      children: {
+        select: {
+          id: true,
+          name: true,
+          slug: true,
+          isActive: true,
+        },
+      },
+      _count: {
+        select: {
+          productCategories: true,
+        },
+      },
+    },
+  });
+
+  if (!category) {
+    throw new NotFoundError('Category not found');
+  }
+
+  return category;
+};
+
+export const getCategoryBySlug = async (slug: string) => {
+  const category = await prisma.category.findUnique({
+    where: { slug },
+    include: {
+      parent: {
+        select: {
+          id: true,
+          name: true,
+          slug: true,
+        },
+      },
+      children: {
+        select: {
+          id: true,
+          name: true,
+          slug: true,
+          isActive: true,
+        },
+      },
+      _count: {
+        select: {
+          productCategories: true,
+        },
+      },
+    },
+  });
+
+  if (!category) {
+    throw new NotFoundError('Category not found');
+  }
+
+  return category;
+};
+
+export const updateCategory = async (id: string, data: UpdateCategoryData) => {
+  const category = await prisma.category.findUnique({ where: { id } });
+
+  if (!category) {
+    throw new NotFoundError('Category not found');
+  }
+
+  // Check slug uniqueness if updating
+  if (data.slug && data.slug !== category.slug) {
+    const existingCategory = await prisma.category.findUnique({
+      where: { slug: data.slug },
+    });
+
+    if (existingCategory) {
+      throw new ConflictError('Category with this slug already exists');
+    }
+  }
+
+  // Verify parent exists if updating parentId
+  if (data.parentId !== undefined && data.parentId !== null) {
+    const parentCategory = await prisma.category.findUnique({
+      where: { id: data.parentId },
+    });
+
+    if (!parentCategory) {
+      throw new NotFoundError('Parent category not found');
+    }
+
+    // Prevent circular references
+    if (data.parentId === id) {
+      throw new BadRequestError('Category cannot be its own parent');
+    }
+  }
+
+  // Build update data with only defined fields
+  const updateData: Prisma.CategoryUpdateInput = {};
+  if (data.name !== undefined) updateData.name = data.name;
+  if (data.slug !== undefined) updateData.slug = data.slug;
+  if (data.description !== undefined) updateData.description = data.description;
+  if (data.parentId !== undefined) {
+    updateData.parent = data.parentId ? { connect: { id: data.parentId } } : { disconnect: true };
+  }
+  if (data.displayOrder !== undefined) updateData.displayOrder = data.displayOrder;
+  if (data.isActive !== undefined) updateData.isActive = data.isActive;
+
+  const updatedCategory = await prisma.category.update({
+    where: { id },
+    data: updateData,
+    include: {
+      parent: {
+        select: {
+          id: true,
+          name: true,
+          slug: true,
+        },
+      },
+      _count: {
+        select: {
+          children: true,
+          products: true,
+        },
+      },
+    },
+  });
+
+  // Clear category cache after updating (affects product listings)
+  invalidateCategoryCache();
+
+  return updatedCategory;
+};
+
+export const deleteCategory = async (id: string) => {
+  const category = await prisma.category.findUnique({
+    where: { id },
+    include: {
+      _count: {
+        select: {
+          children: true,
+          products: true,
+        },
+      },
+    },
+  });
+
+  if (!category) {
+    throw new NotFoundError('Category not found');
+  }
+
+  if (category._count.children > 0) {
+    throw new BadRequestError('Cannot delete category with subcategories. Please delete or move subcategories first.');
+  }
+
+  // Soft delete: set isActive to false instead of deleting
+  // This preserves product relationships and prevents foreign key constraint violations
+  await prisma.category.update({
+    where: { id },
+    data: { isActive: false }
+  });
+
+  // Clear category cache after deleting (affects product listings)
+  invalidateCategoryCache();
+
+  return {
+    message: 'Category deleted successfully',
+    softDelete: true,
+    affectedProducts: category._count.products
+  };
+};
+
+// ============================================
+// PRODUCT SERVICES
+// ============================================
+
+export const createProduct = async (data: CreateProductData) => {
+  // Check if product with slug already exists
+  const existingProduct = await prisma.product.findUnique({
+    where: { slug: data.slug },
+  });
+
+  if (existingProduct) {
+    throw new ConflictError('Product with this slug already exists');
+  }
+
+  // Check if SKU already exists
+  const existingSKU = await prisma.product.findUnique({
+    where: { sku: data.sku },
+  });
+
+  if (existingSKU) {
+    throw new ConflictError('Product with this SKU already exists');
+  }
+
+  // Verify all categories exist
+  const categories = await prisma.category.findMany({
+    where: { id: { in: data.categoryIds } },
+  });
+
+  if (categories.length !== data.categoryIds.length) {
+    throw new NotFoundError('One or more categories not found');
+  }
+
+  const product = await prisma.product.create({
+    data: {
+      name: data.name,
+      slug: data.slug,
+      description: data.description || null,
+      sku: data.sku,
+      inStock: data.inStock,
+      price: data.price,
+      originalPrice: data.originalPrice || null,
+      stockQuantity: data.stockQuantity,
+      lowStockThreshold: data.lowStockThreshold,
+      badges: data.badges || [],
+      isFeatured: data.isFeatured,
+      isNewArrival: data.isNewArrival,
+      locallyManufactured: data.locallyManufactured,
+      isActive: data.isActive,
+      categories: {
+        create: data.categoryIds.map((categoryId) => ({
+          categoryId,
+        })),
+      },
+    },
+    include: {
+      categories: {
+        include: {
+          category: {
+            select: {
+              id: true,
+              name: true,
+              slug: true,
+            },
+          },
+        },
+      },
+    },
+  });
+
+  // Attach calculated badges before returning
+  const topSellerIds = await getTopSellerIds();
+
+  // Clear product cache after creating new product
+  invalidateProductCache();
+
+  return attachBadgesToProduct(product, topSellerIds);
+};
+
+export const getProducts = async (query: ProductQuery) => {
+  const page = parseInt(query.page) || 1;
+  const limit = parseInt(query.limit) || 10;
+  const skip = (page - 1) * limit;
+
+  const where: Prisma.ProductWhereInput = {};
+
+  // Only filter by isActive if includeInactive is not set to 'true'
+  // This allows admins to see soft-deleted products
+  if (query.includeInactive !== 'true') {
+    where.isActive = true;
+  }
+
+  if (query.categoryId) {
+    where.categories = {
+      some: {
+        categoryId: query.categoryId,
+      },
+    };
+  }
+
+  if (query.search) {
+    where.OR = [
+      { name: { contains: query.search, mode: 'insensitive' } },
+      { description: { contains: query.search, mode: 'insensitive' } },
+      { sku: { contains: query.search, mode: 'insensitive' } },
+    ];
+  }
+
+  if (query.isFeatured !== undefined) {
+    where.isFeatured = query.isFeatured === 'true';
+  }
+
+  if (query.isNewArrival !== undefined) {
+    where.isNewArrival = query.isNewArrival === 'true';
+  }
+
+  if (query.locallyManufactured !== undefined) {
+    where.locallyManufactured = query.locallyManufactured === 'true';
+  }
+
+  if (query.minPrice || query.maxPrice) {
+    where.price = {};
+    if (query.minPrice) {
+      where.price.gte = parseFloat(query.minPrice);
+    }
+    if (query.maxPrice) {
+      where.price.lte = parseFloat(query.maxPrice);
+    }
+  }
+
+  if (query.inStock === 'true') {
+    where.stockQuantity = { gt: 0 };
+  }
+
+  // Map sort options to Prisma orderBy
+  let orderBy: Prisma.ProductOrderByWithRelationInput = { createdAt: 'desc' }; // default
+
+  if (query.sortBy) {
+    switch (query.sortBy) {
+      case 'price_asc':
+        orderBy = { price: 'asc' };
+        break;
+      case 'price_desc':
+        orderBy = { price: 'desc' };
+        break;
+      case 'newest':
+        orderBy = { createdAt: 'desc' };
+        break;
+      case 'popular':
+        orderBy = { totalReviews: 'desc' };
+        break;
+      case 'rating':
+        orderBy = { averageRating: 'desc' };
+        break;
+      default:
+        orderBy = { createdAt: 'desc' };
+    }
+  }
+
+  const [products, total] = await Promise.all([
+    prisma.product.findMany({
+      where,
+      skip,
+      take: limit,
+      orderBy,
+      include: {
+        categories: {
+          include: {
+            category: {
+              select: {
+                id: true,
+                name: true,
+                slug: true,
+              },
+            },
+          },
+        },
+        images: {
+          orderBy: { displayOrder: 'asc' },
+          take: 1,
+        },
+        _count: {
+          select: {
+            variants: true,
+            reviews: true,
+          },
+        },
+      },
+    }),
+    prisma.product.count({ where }),
+  ]);
+
+  // Attach calculated badges to all products
+  const topSellerIds = await getTopSellerIds();
+  const productsWithBadges = products.map(product => attachBadgesToProduct(product, topSellerIds));
+
+  return {
+    products: productsWithBadges,
+    pagination: {
+      total,
+      page,
+      limit,
+      totalPages: Math.ceil(total / limit),
+    },
+  };
+};
+
+export const getProductById = async (id: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id },
+    include: {
+      categories: {
+        include: {
+          category: true,
+        },
+      },
+      variants: {
+        where: { isActive: true },
+        orderBy: { createdAt: 'asc' },
+      },
+      images: {
+        orderBy: { displayOrder: 'asc' },
+      },
+      specifications: {
+        orderBy: { createdAt: 'asc' },
+      },
+      _count: {
+        select: {
+          reviews: true,
+        },
+      },
+    },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  // Attach calculated badges
+  const topSellerIds = await getTopSellerIds();
+  return attachBadgesToProduct(product, topSellerIds);
+};
+
+export const getProductBySlug = async (slug: string) => {
+  const product = await prisma.product.findUnique({
+    where: { slug },
+    include: {
+      categories: {
+        include: {
+          category: true,
+        },
+      },
+      variants: {
+        where: { isActive: true },
+        orderBy: { createdAt: 'asc' },
+      },
+      images: {
+        orderBy: { displayOrder: 'asc' },
+      },
+      specifications: {
+        orderBy: { createdAt: 'asc' },
+      },
+      _count: {
+        select: {
+          reviews: true,
+        },
+      },
+    },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  // Attach calculated badges
+  const topSellerIds = await getTopSellerIds();
+  return attachBadgesToProduct(product, topSellerIds);
+};
+
+export const updateProduct = async (id: string, data: UpdateProductData) => {
+  const product = await prisma.product.findUnique({ where: { id } });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  // Check slug uniqueness if updating
+  if (data.slug && data.slug !== product.slug) {
+    const existingProduct = await prisma.product.findUnique({
+      where: { slug: data.slug },
+    });
+
+    if (existingProduct) {
+      throw new ConflictError('Product with this slug already exists');
+    }
+  }
+
+  // Check SKU uniqueness if updating
+  if (data.sku && data.sku !== product.sku) {
+    const existingSKU = await prisma.product.findUnique({
+      where: { sku: data.sku },
+    });
+
+    if (existingSKU) {
+      throw new ConflictError('Product with this SKU already exists');
+    }
+  }
+
+  // Verify categories exist if updating
+  if (data.categoryIds) {
+    const categories = await prisma.category.findMany({
+      where: { id: { in: data.categoryIds } },
+    });
+
+    if (categories.length !== data.categoryIds.length) {
+      throw new NotFoundError('One or more categories not found');
+    }
+  }
+
+  // Build update data with only defined fields
+  const updateData: Prisma.ProductUpdateInput = {};
+  if (data.name !== undefined) updateData.name = data.name;
+  if (data.slug !== undefined) updateData.slug = data.slug;
+  if (data.description !== undefined) updateData.description = data.description;
+  if (data.sku !== undefined) updateData.sku = data.sku;
+  if (data.inStock !== undefined) updateData.inStock = data.inStock;
+  if (data.price !== undefined) updateData.price = data.price;
+  if (data.originalPrice !== undefined) updateData.originalPrice = data.originalPrice;
+  if (data.stockQuantity !== undefined) updateData.stockQuantity = data.stockQuantity;
+  if (data.lowStockThreshold !== undefined) updateData.lowStockThreshold = data.lowStockThreshold;
+  if (data.badges !== undefined) updateData.badges = data.badges;
+  if (data.isFeatured !== undefined) updateData.isFeatured = data.isFeatured;
+  if (data.isNewArrival !== undefined) updateData.isNewArrival = data.isNewArrival;
+  if (data.locallyManufactured !== undefined) updateData.locallyManufactured = data.locallyManufactured;
+  if (data.isActive !== undefined) updateData.isActive = data.isActive;
+
+  // Handle category updates if provided
+  if (data.categoryIds) {
+    // Delete existing product-category associations
+    await prisma.productCategory.deleteMany({
+      where: { productId: id },
+    });
+
+    // Add categories relationship to update data
+    updateData.categories = {
+      create: data.categoryIds.map((categoryId) => ({
+        categoryId,
+      })),
+    };
+  }
+
+  const updatedProduct = await prisma.product.update({
+    where: { id },
+    data: updateData,
+    include: {
+      categories: {
+        include: {
+          category: {
+            select: {
+              id: true,
+              name: true,
+              slug: true,
+            },
+          },
+        },
+      },
+    },
+  });
+
+  // Attach calculated badges before returning
+  const topSellerIds = await getTopSellerIds();
+
+  // Clear product cache after updating
+  invalidateProductCache(id);
+
+  return attachBadgesToProduct(updatedProduct, topSellerIds);
+};
+
+export const deleteProduct = async (id: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id },
+    include: {
+      orderItems: true,
+    }
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  // Soft delete: set isActive to false instead of deleting
+  // This preserves order history and referential integrity
+  await prisma.product.update({
+    where: { id },
+    data: { isActive: false }
+  });
+
+  // Clear product cache after deleting
+  invalidateProductCache(id);
+
+  return {
+    message: 'Product deleted successfully',
+    softDelete: true
+  };
+};
+
+// ============================================
+// PRODUCT VARIANT SERVICES
+// ============================================
+
+export const createVariant = async (data: CreateVariantData) => {
+  // Verify product exists
+  const product = await prisma.product.findUnique({
+    where: { id: data.productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  // Check SKU uniqueness
+  const existingSKU = await prisma.productVariant.findUnique({
+    where: { sku: data.sku },
+  });
+
+  if (existingSKU) {
+    throw new ConflictError('Variant with this SKU already exists');
+  }
+
+  const variant = await prisma.productVariant.create({
+    data: {
+      productId: data.productId,
+      name: data.name,
+      sku: data.sku,
+      price: data.price,
+      stockQuantity: data.stockQuantity,
+      attributes: JSON.stringify(data.attributes),
+      isActive: data.isActive,
+    },
+  });
+
+  return variant;
+};
+
+export const getVariantsByProduct = async (productId: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id: productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  const variants = await prisma.productVariant.findMany({
+    where: { productId },
+    orderBy: { createdAt: 'asc' },
+  });
+
+  return variants;
+};
+
+export const updateVariant = async (id: string, data: UpdateVariantData) => {
+  const variant = await prisma.productVariant.findUnique({ where: { id } });
+
+  if (!variant) {
+    throw new NotFoundError('Variant not found');
+  }
+
+  // Check SKU uniqueness if updating
+  if (data.sku && data.sku !== variant.sku) {
+    const existingSKU = await prisma.productVariant.findUnique({
+      where: { sku: data.sku },
+    });
+
+    if (existingSKU) {
+      throw new ConflictError('Variant with this SKU already exists');
+    }
+  }
+
+  // Build update data with only defined fields
+  const updateData: Prisma.ProductVariantUpdateInput = {};
+  if (data.name !== undefined) updateData.name = data.name;
+  if (data.sku !== undefined) updateData.sku = data.sku;
+  if (data.price !== undefined) updateData.price = data.price;
+  if (data.stockQuantity !== undefined) updateData.stockQuantity = data.stockQuantity;
+  if (data.attributes !== undefined) updateData.attributes = JSON.stringify(data.attributes);
+  if (data.isActive !== undefined) updateData.isActive = data.isActive;
+
+  const updatedVariant = await prisma.productVariant.update({
+    where: { id },
+    data: updateData,
+  });
+
+  return updatedVariant;
+};
+
+export const deleteVariant = async (id: string) => {
+  const variant = await prisma.productVariant.findUnique({ where: { id } });
+
+  if (!variant) {
+    throw new NotFoundError('Variant not found');
+  }
+
+  await prisma.productVariant.delete({ where: { id } });
+
+  return { message: 'Variant deleted successfully' };
+};
+
+// ============================================
+// PRODUCT IMAGE SERVICES
+// ============================================
+
+export const addProductImage = async (data: AddProductImageData) => {
+  const product = await prisma.product.findUnique({
+    where: { id: data.productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  const image = await prisma.productImage.create({
+    data: {
+      productId: data.productId,
+      url: data.url,
+      altText: data.altText || null,
+      displayOrder: data.displayOrder,
+    },
+  });
+
+  return image;
+};
+
+export const getProductImages = async (productId: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id: productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  const images = await prisma.productImage.findMany({
+    where: { productId },
+    orderBy: { displayOrder: 'asc' },
+  });
+
+  return images;
+};
+
+export const updateProductImage = async (id: string, data: UpdateProductImageData) => {
+  const image = await prisma.productImage.findUnique({ where: { id } });
+
+  if (!image) {
+    throw new NotFoundError('Image not found');
+  }
+
+  // Build update data with only defined fields
+  const updateData: Prisma.ProductImageUpdateInput = {};
+  if (data.url !== undefined) updateData.url = data.url;
+  if (data.altText !== undefined) updateData.altText = data.altText;
+  if (data.displayOrder !== undefined) updateData.displayOrder = data.displayOrder;
+
+  const updatedImage = await prisma.productImage.update({
+    where: { id },
+    data: updateData,
+  });
+
+  return updatedImage;
+};
+
+export const deleteProductImage = async (id: string) => {
+  const image = await prisma.productImage.findUnique({ where: { id } });
+
+  if (!image) {
+    throw new NotFoundError('Image not found');
+  }
+
+  await prisma.productImage.delete({ where: { id } });
+
+  return { message: 'Image deleted successfully' };
+};
+
+// ============================================
+// PRODUCT SPECIFICATION SERVICES
+// ============================================
+
+export const addSpecification = async (data: AddSpecificationData) => {
+  const product = await prisma.product.findUnique({
+    where: { id: data.productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  const specification = await prisma.productSpecification.create({
+    data: {
+      productId: data.productId,
+      key: data.key,
+      value: data.value,
+    },
+  });
+
+  return specification;
+};
+
+export const getSpecifications = async (productId: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id: productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  const specifications = await prisma.productSpecification.findMany({
+    where: { productId },
+    orderBy: { createdAt: 'asc' },
+  });
+
+  return specifications;
+};
+
+export const updateSpecification = async (id: string, data: UpdateSpecificationData) => {
+  const specification = await prisma.productSpecification.findUnique({
+    where: { id },
+  });
+
+  if (!specification) {
+    throw new NotFoundError('Specification not found');
+  }
+
+  // Build update data with only defined fields
+  const updateData: Prisma.ProductSpecificationUpdateInput = {};
+  if (data.key !== undefined) updateData.key = data.key;
+  if (data.value !== undefined) updateData.value = data.value;
+
+  const updatedSpecification = await prisma.productSpecification.update({
+    where: { id },
+    data: updateData,
+  });
+
+  return updatedSpecification;
+};
+
+export const deleteSpecification = async (id: string) => {
+  const specification = await prisma.productSpecification.findUnique({
+    where: { id },
+  });
+
+  if (!specification) {
+    throw new NotFoundError('Specification not found');
+  }
+
+  await prisma.productSpecification.delete({ where: { id } });
+
+  return { message: 'Specification deleted successfully' };
+};
+
+// ============================================
+// INVENTORY LOG SERVICES
+// ============================================
+
+export const addInventoryLog = async (data: AddInventoryLogData, createdBy?: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id: data.productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  // Create inventory log
+  const log = await prisma.inventoryLog.create({
+    data: {
+      productId: data.productId,
+      type: data.type,
+      quantity: data.quantity,
+      reason: data.reason || null,
+      createdBy: createdBy || null,
+    },
+  });
+
+  // Update product stock based on log type
+  let newStockQuantity = product.stockQuantity;
+
+  if (data.type === 'ADDITION') {
+    newStockQuantity += Math.abs(data.quantity);
+  } else if (data.type === 'DEDUCTION') {
+    newStockQuantity -= Math.abs(data.quantity);
+  } else if (data.type === 'ADJUSTMENT') {
+    newStockQuantity = data.quantity;
+  }
+
+  // Ensure stock doesn't go negative
+  if (newStockQuantity < 0) {
+    throw new BadRequestError('Stock quantity cannot be negative');
+  }
+
+  await prisma.product.update({
+    where: { id: data.productId },
+    data: { stockQuantity: newStockQuantity },
+  });
+
+  return { log, newStockQuantity };
+};
+
+export const getInventoryLogs = async (productId: string) => {
+  const product = await prisma.product.findUnique({
+    where: { id: productId },
+  });
+
+  if (!product) {
+    throw new NotFoundError('Product not found');
+  }
+
+  const logs = await prisma.inventoryLog.findMany({
+    where: { productId },
+    orderBy: { createdAt: 'desc' },
+    take: 50,
+  });
+
+  return logs;
+};
+
+// ============================================
+// DEDICATED PRODUCT QUERY SERVICES
+// ============================================
+
+/**
+ * Get featured products
+ */
+export const getFeaturedProducts = async (limit: number = 10) => {
+  const products = await prisma.product.findMany({
+    where: {
+      isFeatured: true,
+      isActive: true,
+      stockQuantity: { gt: 0 },
+    },
+    take: limit,
+    orderBy: { createdAt: 'desc' },
+    include: {
+      categories: {
+        include: {
+          category: {
+            select: {
+              id: true,
+              name: true,
+              slug: true,
+            },
+          },
+        },
+      },
+      images: {
+        orderBy: { displayOrder: 'asc' },
+        take: 1,
+      },
+      _count: {
+        select: {
+          variants: true,
+          reviews: true,
+        },
+      },
+    },
+  });
+
+  // Attach calculated badges to all products
+  const topSellerIds = await getTopSellerIds();
+  return products.map(product => attachBadgesToProduct(product, topSellerIds));
+};
+
+/**
+ * Get new arrival products
+ */
+export const getNewArrivals = async (limit: number = 10) => {
+  const products = await prisma.product.findMany({
+    where: {
+      isNewArrival: true,
+      isActive: true,
+    },
+    take: limit,
+    orderBy: { createdAt: 'desc' },
+    include: {
+      categories: {
+        include: {
+          category: {
+            select: {
+              id: true,
+              name: true,
+              slug: true,
+            },
+          },
+        },
+      },
+      images: {
+        orderBy: { displayOrder: 'asc' },
+        take: 1,
+      },
+      _count: {
+        select: {
+          variants: true,
+          reviews: true,
+        },
+      },
+    },
+  });
+
+  // Attach calculated badges to all products
+  const topSellerIds = await getTopSellerIds();
+  return products.map(product => attachBadgesToProduct(product, topSellerIds));
+};
+
+/**
+ * Get products by category ID
+ */
+export const getProductsByCategory = async (
+  categoryId: string,
+  page: number = 1,
+  limit: number = 20
+) => {
+  const skip = (page - 1) * limit;
+
+  // Verify category exists
+  const category = await prisma.category.findUnique({
+    where: { id: categoryId },
+  });
+
+  if (!category) {
+    throw new NotFoundError('Category not found');
+  }
+
+  const [products, total] = await Promise.all([
+    prisma.product.findMany({
+      where: {
+        categories: {
+          some: {
+            categoryId,
+          },
+        },
+        isActive: true,
+      },
+      skip,
+      take: limit,
+      orderBy: { createdAt: 'desc' },
+      include: {
+        categories: {
+          include: {
+            category: {
+              select: {
+                id: true,
+                name: true,
+                slug: true,
+              },
+            },
+          },
+        },
+        images: {
+          orderBy: { displayOrder: 'asc' },
+          take: 1,
+        },
+        _count: {
+          select: {
+            variants: true,
+            reviews: true,
+          },
+        },
+      },
+    }),
+    prisma.product.count({
+      where: {
+        categories: {
+          some: {
+            categoryId,
+          },
+        },
+        isActive: true,
+      },
+    }),
+  ]);
+
+  // Attach calculated badges to all products
+  const topSellerIds = await getTopSellerIds();
+  const productsWithBadges = products.map(product => attachBadgesToProduct(product, topSellerIds));
+
+  return {
+    products: productsWithBadges,
+    category,
+    pagination: {
+      total,
+      page,
+      limit,
+      totalPages: Math.ceil(total / limit),
+    },
+  };
+};
+
+/**
+ * Get products by category slug
+ */
+export const getProductsByCategorySlug = async (
+  categorySlug: string,
+  page: number = 1,
+  limit: number = 20
+) => {
+  const skip = (page - 1) * limit;
+
+  // Verify category exists
+  const category = await prisma.category.findUnique({
+    where: { slug: categorySlug },
+  });
+
+  if (!category) {
+    throw new NotFoundError('Category not found');
+  }
+
+  const [products, total] = await Promise.all([
+    prisma.product.findMany({
+      where: {
+        categories: {
+          some: {
+            categoryId: category.id,
+          },
+        },
+        isActive: true,
+      },
+      skip,
+      take: limit,
+      orderBy: { createdAt: 'desc' },
+      include: {
+        categories: {
+          include: {
+            category: {
+              select: {
+                id: true,
+                name: true,
+                slug: true,
+              },
+            },
+          },
+        },
+        images: {
+          orderBy: { displayOrder: 'asc' },
+          take: 1,
+        },
+        _count: {
+          select: {
+            variants: true,
+            reviews: true,
+          },
+        },
+      },
+    }),
+    prisma.product.count({
+      where: {
+        categories: {
+          some: {
+            categoryId: category.id,
+          },
+        },
+        isActive: true,
+      },
+    }),
+  ]);
+
+  // Attach calculated badges to all products
+  const topSellerIds = await getTopSellerIds();
+  const productsWithBadges = products.map(product => attachBadgesToProduct(product, topSellerIds));
+
+  return {
+    products: productsWithBadges,
+    category,
+    pagination: {
+      total,
+      page,
+      limit,
+      totalPages: Math.ceil(total / limit),
+    },
+  };
+};

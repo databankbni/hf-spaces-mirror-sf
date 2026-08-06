@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Order Confirmations — TestSupplier{% endblock %}
+{% block content %}
+<h1>Order Confirmations</h1>
+<form method="get" action="/orders" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 4px">
+  <select name="status" style="padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-family:inherit">
+    <option value="">All statuses</option>
+    {% for st in ['open','confirmed','closed'] %}
+    <option value="{{ st }}" {% if status == st %}selected{% endif %}>{{ st }}</option>
+    {% endfor %}
+  </select>
+  <select name="plant" style="padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-family:inherit">
+    <option value="">All plants</option>
+    {% for pl in plants %}
+    <option value="{{ pl }}" {% if plant == pl %}selected{% endif %}>{{ pl }}</option>
+    {% endfor %}
+  </select>
+  <input type="text" name="q" value="{{ q }}" placeholder="Search PO, material, lot…"
+         style="padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;min-width:220px">
+  <button class="btn" type="submit" style="padding:8px 16px">Filter</button>
+  {% if status or plant or q %}<a href="/orders">clear</a>{% endif %}
+  <span class="muted" style="margin-left:auto"><a href="/api/v1/orders.csv">Download CSV</a></span>
+</form>
+<p class="muted">{{ total }} confirmations · page {{ page }} of {{ n_pages }}</p>
+<table id="orders">
+  <thead>
+  <tr><th>PO Number</th><th>Confirmation</th><th>Order Date</th><th>Ship-to Plant</th>
+      <th>Status</th><th>Currency</th><th>Total</th><th>Lines</th></tr>
+  </thead>
+  <tbody>
+  {% for r in rows %}
+  <tr>
+    <td><a href="/orders/{{ r.po_number }}">{{ r.po_number }}</a></td>
+    <td>{{ r.confirmation_number }}</td>
+    <td>{{ r.order_date }}</td>
+    <td>{{ r.ship_to_plant }}</td>
+    <td><span class="pill">{{ r.status }}</span></td>
+    <td>{{ r.currency }}</td>
+    <td>{{ r.total_amount }}</td>
+    <td>{{ r.line_count }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+<nav class="pg">
+  {% if page > 1 %}<a href="/orders?page={{ page - 1 }}{{ qs }}">&laquo; previous</a>{% endif %}
+  {% for p in range(1, n_pages + 1) %}
+    {% if p == page %}<strong>{{ p }}</strong>{% else %}<a href="/orders?page={{ p }}{{ qs }}">{{ p }}</a>{% endif %}
+  {% endfor %}
+  {% if page < n_pages %}<a href="/orders?page={{ page + 1 }}{{ qs }}">next &raquo;</a>{% endif %}
+</nav>
+{% endblock %}

@@ -1,0 +1,360 @@
+{
+ "captured_at": "2026-08-06T03:10:05Z",
+ "hf_metadata": {
+  "_id": "6a4bbc80aaa11483a6d76747",
+  "author": "cihenzi",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "red",
+   "emoji": "🔍",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Buscador de Anterioridades INAPI"
+  },
+  "createdAt": "2026-07-06T14:32:32.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://cihenzi-buscador-anterioridades.hf.space",
+  "id": "cihenzi/buscador-anterioridades",
+  "lastModified": "2026-08-06T01:53:44.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "cihenzi-buscador-anterioridades.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "f93d76f61c81a5ae0c6a8a9ad45bd06d6225efc2",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "f93d76f61c81a5ae0c6a8a9ad45bd06d6225efc2",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "api.py"
+   },
+   {
+    "rfilename": "buscador/__init__.py"
+   },
+   {
+    "rfilename": "buscador/busqueda.py"
+   },
+   {
+    "rfilename": "buscador/config.py"
+   },
+   {
+    "rfilename": "buscador/datos.py"
+   },
+   {
+    "rfilename": "buscador/indice.py"
+   },
+   {
+    "rfilename": "buscador/normalizacion.py"
+   },
+   {
+    "rfilename": "buscador/validacion.py"
+   },
+   {
+    "rfilename": "construir_datos.py"
+   },
+   {
+    "rfilename": "data/marcas_oponibles.parquet"
+   },
+   {
+    "rfilename": "diagnostico.py"
+   },
+   {
+    "rfilename": "exploracion/auditar_validador.py"
+   },
+   {
+    "rfilename": "exploracion/diagnostico_anterioridades.py"
+   },
+   {
+    "rfilename": "exploracion/diagnostico_id_anterioridad.py"
+   },
+   {
+    "rfilename": "exploracion/diagnostico_ortografico.py"
+   },
+   {
+    "rfilename": "exploracion/exportar_estados.py"
+   },
+   {
+    "rfilename": "exploracion/inspeccionar_datos.py"
+   },
+   {
+    "rfilename": "exploracion/inspeccionar_rechazos.py"
+   },
+   {
+    "rfilename": "exploracion/probar_busqueda.py"
+   },
+   {
+    "rfilename": "exploracion/verificar_match.py"
+   },
+   {
+    "rfilename": "exploracion/verificar_nombres_solicitud.py"
+   },
+   {
+    "rfilename": "filtrar_causal_h.py"
+   },
+   {
+    "rfilename": "frontend/.gitignore"
+   },
+   {
+    "rfilename": "frontend/AGENTS.md"
+   },
+   {
+    "rfilename": "frontend/CLAUDE.md"
+   },
+   {
+    "rfilename": "frontend/README.md"
+   },
+   {
+    "rfilename": "frontend/bun.lock"
+   },
+   {
+    "rfilename": "frontend/components.json"
+   },
+   {
+    "rfilename": "frontend/eslint.config.mjs"
+   },
+   {
+    "rfilename": "frontend/next.config.ts"
+   },
+   {
+    "rfilename": "frontend/package.json"
+   },
+   {
+    "rfilename": "frontend/postcss.config.mjs"
+   },
+   {
+    "rfilename": "frontend/public/file.svg"
+   },
+   {
+    "rfilename": "frontend/public/globe.svg"
+   },
+   {
+    "rfilename": "frontend/public/next.svg"
+   },
+   {
+    "rfilename": "frontend/public/uploads/inapi_logo.jpg"
+   },
+   {
+    "rfilename": "frontend/public/vercel.svg"
+   },
+   {
+    "rfilename": "frontend/public/window.svg"
+   },
+   {
+    "rfilename": "frontend/src/app/favicon.ico"
+   },
+   {
+    "rfilename": "frontend/src/app/globals.css"
+   },
+   {
+    "rfilename": "frontend/src/app/layout.tsx"
+   },
+   {
+    "rfilename": "frontend/src/app/page.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/BuscadorApp.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/help/HelpAccordion.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/layout/BreadcrumbNav.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/layout/InapiFooter.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/layout/InapiHeader.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/legal/LegalDisclaimerGate.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/results/ResultCard.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/results/ResultsEmptyState.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/results/ResultsGuidance.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/results/ResultsPagination.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/search/ClassPicker.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/accordion.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/alert.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/badge.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/button.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/card.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/checkbox.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/input.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/pagination.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/popover.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ui/skeleton.tsx"
+   },
+   {
+    "rfilename": "frontend/src/lib/api.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/copy.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/ncl-classes.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/search-layout.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/similarity.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/types.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/utils.ts"
+   },
+   {
+    "rfilename": "frontend/tsconfig.json"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "medir.py"
+   },
+   {
+    "rfilename": "medir_latencia.py"
+   },
+   {
+    "rfilename": "monitoring/buscador.service"
+   },
+   {
+    "rfilename": "monitoring/healthcheck.sh"
+   },
+   {
+    "rfilename": "monitoring/watchdog.sh"
+   },
+   {
+    "rfilename": "pytest.ini"
+   },
+   {
+    "rfilename": "queda.txt"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "scripts/dev.sh"
+   },
+   {
+    "rfilename": "tests/__init__.py"
+   },
+   {
+    "rfilename": "tests/test_busqueda.py"
+   },
+   {
+    "rfilename": "tests/test_datos.py"
+   },
+   {
+    "rfilename": "tests/test_normalizacion.py"
+   },
+   {
+    "rfilename": "tests/test_validacion.py"
+   },
+   {
+    "rfilename": "uploads/inapi_logo.jpg"
+   },
+   {
+    "rfilename": "validar.py"
+   },
+   {
+    "rfilename": "validar_rapido.py"
+   }
+  ],
+  "subdomain": "cihenzi-buscador-anterioridades",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 6681750
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": "frontend/.gitignore",
+   "stored_as": "frontend/_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "cihenzi/buscador-anterioridades",
+ "repo_type": "spaces",
+ "sha": "f93d76f61c81a5ae0c6a8a9ad45bd06d6225efc2",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/cihenzi/buscador-anterioridades"
+}

@@ -1,0 +1,195 @@
+{
+ "captured_at": "2026-08-04T15:14:27Z",
+ "hf_metadata": {
+  "_id": "69f7270a4f08d2f9689b1a61",
+  "author": "AhmadZaweet",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "blue",
+   "emoji": "🌌",
+   "pinned": false,
+   "python_version": "3.12",
+   "sdk": "gradio",
+   "sdk_version": "6.10.0",
+   "title": "Stellar Classification"
+  },
+  "createdAt": "2026-05-03T10:44:26.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://ahmadzaweet-stellar-classification.hf.space",
+  "id": "AhmadZaweet/stellar-classification",
+  "lastModified": "2026-08-01T23:01:28.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "ahmadzaweet-stellar-classification.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "59e662fc910b0c34ef470d6189616d748824c5ee",
+  "siblings": [
+   {
+    "rfilename": ".coverage"
+   },
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": ".gitlab-ci.yml"
+   },
+   {
+    "rfilename": ".pre-commit-config.yaml"
+   },
+   {
+    "rfilename": "CODE_OF_CONDUCT.md"
+   },
+   {
+    "rfilename": "CONTRIBUTING.md"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "MODEL_CARD.md"
+   },
+   {
+    "rfilename": "Makefile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "config/config.yaml"
+   },
+   {
+    "rfilename": "data/sdss-18-classification.csv"
+   },
+   {
+    "rfilename": "docker-compose.yml"
+   },
+   {
+    "rfilename": "environment.yml"
+   },
+   {
+    "rfilename": "images/favicon.png"
+   },
+   {
+    "rfilename": "images/stellar-classfication-cover-image.png"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "models/LGBMClassifier.bz2"
+   },
+   {
+    "rfilename": "models/LGBMClassifier.onnx"
+   },
+   {
+    "rfilename": "mypy.ini"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "ruff.toml"
+   },
+   {
+    "rfilename": "scripts/__init__.py"
+   },
+   {
+    "rfilename": "scripts/export_onnx.py"
+   },
+   {
+    "rfilename": "src/__init__.py"
+   },
+   {
+    "rfilename": "src/inference.py"
+   },
+   {
+    "rfilename": "src/ui_assets.py"
+   },
+   {
+    "rfilename": "src/utils.py"
+   },
+   {
+    "rfilename": "stellar-classification.code-workspace"
+   },
+   {
+    "rfilename": "stellar-classification.html"
+   },
+   {
+    "rfilename": "stellar-classification.ipynb"
+   },
+   {
+    "rfilename": "stellar-objects-classification-results.csv"
+   },
+   {
+    "rfilename": "tests/__init__.py"
+   },
+   {
+    "rfilename": "tests/test_inference.py"
+   },
+   {
+    "rfilename": "tests/test_onnx_export.py"
+   },
+   {
+    "rfilename": "tests/test_utils.py"
+   }
+  ],
+  "subdomain": "ahmadzaweet-stellar-classification",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "AhmadZaweet/stellar-classification",
+ "repo_type": "spaces",
+ "sha": "59e662fc910b0c34ef470d6189616d748824c5ee",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification"
+}

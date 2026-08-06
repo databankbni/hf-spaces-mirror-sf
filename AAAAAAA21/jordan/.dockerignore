@@ -1,0 +1,23 @@
+# Copy this file to your Hugging Face Space root alongside backend files.
+
+venv/
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+.git/
+.gitignore
+
+*.md
+!README.md
+
+.DS_Store
+Thumbs.db
+
+# Local Chroma cache (rebuilt during docker build)
+data/chroma/

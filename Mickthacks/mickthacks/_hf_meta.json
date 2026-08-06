@@ -1,0 +1,138 @@
+{
+ "captured_at": "2026-08-04T14:31:32Z",
+ "hf_metadata": {
+  "_id": "6a570bd27f12c0880c1ada86",
+  "author": "Mickthacks",
+  "cardData": {
+   "app_file": "app.py",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "mickthacks"
+  },
+  "createdAt": "2026-07-15T04:25:54.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mickthacks-mickthacks.hf.space",
+  "id": "Mickthacks/mickthacks",
+  "lastModified": "2026-07-15T07:04:47.000Z",
+  "likes": 0,
+  "models": [
+   "ChouiRRV/illustrious-xl10-improved-uncensored-v30-sdxl"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mickthacks-mickthacks.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Exit code: 1. Reason: .99it/s]\n\n\rLoading weights:   0%|          | 0/196 [00:00<?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00<00:00, 4583.66it/s]\n\n\rLoading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  6.65it/s]\u001b[A\rLoading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  6.65it/s]\nTraceback (most recent call last):\n  File \"/app/app.py\", line 11, in <module>\n    ).to(\"cuda\")\n      ~~^^^^^^^^\n  File \"/usr/local/lib/python3.13/site-packages/diffusers/pipelines/pipeline_utils.py\", line 570, in to\n    module.to(device, dtype)\n    ~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/site-packages/transformers/modeling_utils.py\", line 3761, in to\n    return super().to(*args, **kwargs)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py\", line 1383, in to\n    return self._apply(convert)\n           ~~~~~~~~~~~^^^^^^^^^\n  File \"/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py\", line 933, in _apply\n    module._apply(fn)\n    ~~~~~~~~~~~~~^^^^\n  File \"/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py\", line 933, in _apply\n    module._apply(fn)\n    ~~~~~~~~~~~~~^^^^\n  File \"/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py\", line 964, in _apply\n    param_applied = fn(param)\n  File \"/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py\", line 1369, in convert\n    return t.to(\n           ~~~~^\n        device,\n        ^^^^^^^\n        dtype if t.is_floating_point() or t.is_complex() else None,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        non_blocking,\n        ^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/local/lib/python3.13/site-packages/torch/cuda/__init__.py\", line 529, in _lazy_init\n    torch._C._cuda_init()\n    ~~~~~~~~~~~~~~~~~~~^^\nRuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx\n",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR"
+  },
+  "sdk": "gradio",
+  "sha": "67618393fc6a8d5bf5f913b9e7163d4f3881cab6",
+  "siblings": [
+   {
+    "rfilename": ".config/.last_opt_in_prompt.yaml"
+   },
+   {
+    "rfilename": ".config/.last_survey_prompt.yaml"
+   },
+   {
+    "rfilename": ".config/.last_update_check.json"
+   },
+   {
+    "rfilename": ".config/active_config"
+   },
+   {
+    "rfilename": ".config/config_sentinel"
+   },
+   {
+    "rfilename": ".config/configurations/config_default"
+   },
+   {
+    "rfilename": ".config/default_configs.db"
+   },
+   {
+    "rfilename": ".config/gce"
+   },
+   {
+    "rfilename": ".config/hidden_gcloud_config_universe_descriptor_data_cache_configs.db"
+   },
+   {
+    "rfilename": ".config/logs/2026.06.04/13.38.54.010366.log"
+   },
+   {
+    "rfilename": ".config/logs/2026.06.04/13.39.12.467650.log"
+   },
+   {
+    "rfilename": ".config/logs/2026.06.04/13.39.22.644527.log"
+   },
+   {
+    "rfilename": ".config/logs/2026.06.04/13.39.24.274402.log"
+   },
+   {
+    "rfilename": ".config/logs/2026.06.04/13.39.36.079406.log"
+   },
+   {
+    "rfilename": ".config/logs/2026.06.04/13.39.37.138439.log"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "sample_data/README.md"
+   },
+   {
+    "rfilename": "sample_data/anscombe.json"
+   },
+   {
+    "rfilename": "sample_data/california_housing_test.csv"
+   },
+   {
+    "rfilename": "sample_data/california_housing_train.csv"
+   },
+   {
+    "rfilename": "sample_data/mnist_test.csv"
+   },
+   {
+    "rfilename": "sample_data/mnist_train_small.csv"
+   }
+  ],
+  "subdomain": "mickthacks-mickthacks",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 54813323
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Mickthacks/mickthacks",
+ "repo_type": "spaces",
+ "sha": "67618393fc6a8d5bf5f913b9e7163d4f3881cab6",
+ "web_url": "https://huggingface.co/spaces/Mickthacks/mickthacks"
+}

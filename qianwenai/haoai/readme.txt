@@ -1,0 +1,1 @@
+https://github.com/iplocate/free-proxy-list/blob/main/all-proxies.txt

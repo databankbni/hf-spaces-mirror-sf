@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-07-30T04:35:50.405687+00:00",
+  "baseline_model": "Seasonal-Naive",
+  "normalization": "Per-config metric / Seasonal-Naive metric",
+  "metric_aggregation": "Geometric mean over dataset configurations",
+  "rank_aggregation": "Positive integer order by mean per-config CRPS rank; falls back to MSE when CRPS is unavailable",
+  "config_key": [
+    "dataset",
+    "term_length",
+    "frequency",
+    "prediction_length"
+  ],
+  "num_configs": 13,
+  "num_models": 12,
+  "num_rows_missing_prediction_length": 0
+}

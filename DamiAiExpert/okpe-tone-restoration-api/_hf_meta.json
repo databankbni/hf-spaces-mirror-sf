@@ -1,0 +1,107 @@
+{
+ "captured_at": "2026-08-04T13:24:04Z",
+ "hf_metadata": {
+  "_id": "6a4dd16ff0d1d8e1f7874860",
+  "author": "DamiAiExpert",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🔤",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Okpe Tone Restoration API"
+  },
+  "createdAt": "2026-07-08T04:26:23.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://damiaiexpert-okpe-tone-restoration-api.hf.space",
+  "id": "DamiAiExpert/okpe-tone-restoration-api",
+  "lastModified": "2026-07-14T02:13:39.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "damiaiexpert-okpe-tone-restoration-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "29e69d1278ce6790cda648804cb2782e9988726f",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "deploy_to_huggingface.ps1"
+   },
+   {
+    "rfilename": "model_artifacts/okpe_bilstm_crf.weights.h5"
+   },
+   {
+    "rfilename": "model_artifacts/okpe_grapheme_char2idx.pkl"
+   },
+   {
+    "rfilename": "model_artifacts/okpe_grapheme_idx2char.pkl"
+   },
+   {
+    "rfilename": "model_artifacts/okpe_model_metadata.json"
+   },
+   {
+    "rfilename": "model_service.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "static/index.html"
+   },
+   {
+    "rfilename": "static/script.js"
+   },
+   {
+    "rfilename": "static/styles.css"
+   }
+  ],
+  "subdomain": "damiaiexpert-okpe-tone-restoration-api",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 29486928
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "DamiAiExpert/okpe-tone-restoration-api",
+ "repo_type": "spaces",
+ "sha": "29e69d1278ce6790cda648804cb2782e9988726f",
+ "web_url": "https://huggingface.co/spaces/DamiAiExpert/okpe-tone-restoration-api"
+}

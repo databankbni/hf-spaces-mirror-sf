@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N51ZW Warbird Tracking Center V2.0</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+
+    <div id="mockBanner" class="mock-banner hidden">
+      ⚠ TESTMODUS AKTIV · FAKE-FLUGDATEN · NICHT ECHT
+    </div>
+
+    <section class="hero-image">
+      <div class="hero-overlay">
+        <p class="eyebrow">P-51D MUSTANG · 1944</p>
+        <h1>N51ZW</h1>
+      </div>
+    </section>
+
+    <section class="status-panel">
+      <div class="status-head">
+        <div id="statusBadge" class="status-badge unknown">UNKNOWN</div>
+        <p id="message">Warte auf Daten ...</p>
+      </div>
+
+      <div class="quick-grid">
+        <div class="quick-card">
+          <span>CALLSIGN</span>
+          <strong id="callsign">-</strong>
+        </div>
+
+        <div class="quick-card">
+          <span>STATUS</span>
+          <strong id="aircraftStatus">-</strong>
+        </div>
+
+        <div class="quick-card">
+          <span>HÖHE</span>
+          <strong id="altitude">-</strong>
+        </div>
+
+        <div class="quick-card">
+          <span>SPEED</span>
+          <strong id="speed">-</strong>
+        </div>
+
+        <div class="quick-card">
+          <span>HEADING</span>
+          <strong id="heading">-</strong>
+        </div>
+      </div>
+
+      <div class="small-row">
+        <span>Quelle: <strong id="source">-</strong></span>
+        <span>Letzte Abfrage: <strong id="time">-</strong></span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Flugzeug</h3>
+        <div class="data-row"><span>Registration</span><strong id="aircraft">N51ZW</strong></div>
+        <div class="data-row"><span>ICAO24</span><strong id="icao24">a6616a</strong></div>
+        <div class="data-row"><span>Land</span><strong id="country">-</strong></div>
+        <div class="data-row"><span>Vertical Rate</span><strong id="verticalRate">-</strong></div>
+      </article>
+
+      <article class="card">
+        <h3>Position</h3>
+        <div class="data-row"><span>Latitude</span><strong id="latitude">-</strong></div>
+        <div class="data-row"><span>Longitude</span><strong id="longitude">-</strong></div>
+
+        <div id="mapWaiting" class="map-placeholder">
+          Karte wartet auf echte Live-Koordinaten
+        </div>
+
+        <div id="map" class="map hidden"></div>
+      </article>
+    </section>
+
+    <section class="card log-card">
+      <h3>Event Log</h3>
+      <ul id="eventLog"></ul>
+    </section>
+
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

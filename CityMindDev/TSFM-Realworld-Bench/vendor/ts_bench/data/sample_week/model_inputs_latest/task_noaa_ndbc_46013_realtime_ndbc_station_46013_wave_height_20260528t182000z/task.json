@@ -1,0 +1,17 @@
+{
+  "task_id": "task_noaa_ndbc_46013_realtime_ndbc_station_46013_wave_height_20260528t182000z",
+  "dataset_id": "noaa_ndbc_46013_realtime",
+  "target_entity_id": "ndbc_station_46013",
+  "target_variable_id": "wave_height",
+  "forecast_issue_time": "2026-05-29T02:34:20.656362Z",
+  "context_start": "2026-05-27T13:40:00Z",
+  "context_end": "2026-05-28T18:20:00Z",
+  "horizon_start": "2026-05-28T18:50:00Z",
+  "horizon_end": "2026-05-29T01:50:00Z",
+  "input_length": "96",
+  "horizon_length": "24",
+  "frequency": "10min",
+  "covariate_variable_ids": "[\"air_temperature\", \"pressure\", \"water_temperature\", \"wind_speed\"]",
+  "task_split": "sample_week",
+  "created_at": "2026-05-29T02:34:20.656362Z"
+}

@@ -1,0 +1,170 @@
+templates:
+  - id: thumbnail_pack
+    name: Thumbnail Pack
+    category: utility
+    description: Extract a bounded set of representative JPEG frames and return them as a ZIP archive.
+    author: Enterprise Media API
+    version: 1
+    tags: [thumbnail, frames, zip, utility]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [zip]
+    parameters:
+      fps: {type: number, default: 0.1, minimum: 0.01, maximum: 10}
+      max_frames: {type: integer, default: 12, minimum: 1, maximum: 500}
+    pipeline: [{operation: extract_frames, fps: "{{ fps }}", max_frames: "{{ max_frames }}"}]
+    output: {format: zip}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {fps: 0.1, max_frames: 12}
+
+  - id: extract_frames
+    name: Extract Frames
+    category: utility
+    description: Extract JPEG frames at a configurable rate and package them as a ZIP archive.
+    author: Enterprise Media API
+    version: 1
+    tags: [frames, extraction, zip, video]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [zip]
+    parameters:
+      fps: {type: number, default: 1, minimum: 0.01, maximum: 60}
+      max_frames: {type: integer, default: 100, minimum: 1, maximum: 10000}
+    pipeline: [{operation: extract_frames, fps: "{{ fps }}", max_frames: "{{ max_frames }}"}]
+    output: {format: zip}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {fps: 1, max_frames: 100}
+
+  - id: extract_audio
+    name: Extract Audio
+    category: utility
+    description: Extract a video's audio track into a selected supported audio format.
+    author: Enterprise Media API
+    version: 1
+    tags: [audio, extraction, video, utility]
+    estimated_runtime: fast
+    supported_inputs: [video, url, ytdlp]
+    supported_outputs: [mp3, wav, aac, m4a, flac, ogg, opus]
+    parameters:
+      format:
+        type: string
+        default: mp3
+        enum: [mp3, wav, aac, m4a, flac, ogg, opus]
+    pipeline: [{operation: extract_audio, format: "{{ format }}"}]
+    output: {format: "{{ format }}"}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {format: mp3}
+
+  - id: merge_videos
+    name: Merge Videos
+    category: utility
+    description: Normalize dimensions and merge two or more videos into one MP4.
+    author: Enterprise Media API
+    version: 1
+    tags: [merge, videos, normalize, utility]
+    estimated_runtime: slow
+    supported_inputs: [video, multiple]
+    supported_outputs: [mp4]
+    parameters:
+      width: {type: integer, default: 1280, minimum: 2, maximum: 7680}
+      height: {type: integer, default: 720, minimum: 2, maximum: 4320}
+    pipeline:
+      - operation: merge_videos
+        inputs: [originals]
+        width: "{{ width }}"
+        height: "{{ height }}"
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/part-1.mp4"}
+          - {url: "https://example.com/part-2.mp4"}
+        parameters: {width: 1280, height: 720}
+
+  - id: concat_videos
+    name: Concatenate Videos
+    category: utility
+    description: Concatenate multiple videos safely, re-encoding by default for stream compatibility.
+    author: Enterprise Media API
+    version: 1
+    tags: [concat, videos, sequence, utility]
+    estimated_runtime: slow
+    supported_inputs: [video, multiple]
+    supported_outputs: [mp4]
+    parameters:
+      stream_copy: {type: boolean, default: false}
+      width: {type: integer, default: 1280, minimum: 2, maximum: 7680}
+      height: {type: integer, default: 720, minimum: 2, maximum: 4320}
+    pipeline:
+      - operation: concat_videos
+        inputs: [originals]
+        stream_copy: "{{ stream_copy }}"
+        width: "{{ width }}"
+        height: "{{ height }}"
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/part-1.mp4"}
+          - {url: "https://example.com/part-2.mp4"}
+        parameters: {stream_copy: false}
+
+  - id: compress_max
+    name: Maximum Compression
+    category: utility
+    description: Produce a small MP4 using a high CRF and constrained width for bandwidth-sensitive delivery.
+    author: Enterprise Media API
+    version: 1
+    tags: [compress, small, mobile, bandwidth]
+    estimated_runtime: fast
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      max_width: {type: integer, default: 854, minimum: 2, maximum: 7680}
+    pipeline:
+      - {operation: compress, crf: 32, preset: veryfast, max_width: "{{ max_width }}", format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {max_width: 854}
+
+  - id: compress_balanced
+    name: Balanced Compression
+    category: utility
+    description: Compress video with a balanced quality and output-size preset.
+    author: Enterprise Media API
+    version: 1
+    tags: [compress, balanced, mp4, utility]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 25, minimum: 0, maximum: 51}
+      max_width: {type: integer, default: 1920, minimum: 2, maximum: 7680}
+    pipeline:
+      - {operation: compress, crf: "{{ crf }}", preset: medium, max_width: "{{ max_width }}", format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {crf: 25, max_width: 1920}
+
+  - id: compress_mobile
+    name: Mobile Compression
+    category: utility
+    description: Resize and compress video for efficient mobile playback.
+    author: Enterprise Media API
+    version: 1
+    tags: [compress, mobile, 720p, bandwidth]
+    estimated_runtime: fast
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 28, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1280, height: 720, fit: contain}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, max_width: 1280, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {crf: 28}

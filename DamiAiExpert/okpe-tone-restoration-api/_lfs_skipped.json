@@ -1,0 +1,12 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "79888c5be7a6a1b06d5db3f9965b83bb7c5ad513ba6e1949eff65564eca8d10b",
+   "path": "model_artifacts/okpe_bilstm_crf.weights.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Nzk4ODhjNWJlN2E2YTFiMDZkNWRiM2Y5OTY1YjgzYmI3YzVhZDUxM2JhNmUxOTQ5ZWZmNjU1NjRlY2E4ZDEwYgpzaXplIDI5NDg1NjgwCg==",
+   "size": 29485680,
+   "url": "https://huggingface.co/spaces/DamiAiExpert/okpe-tone-restoration-api/resolve/29e69d1278ce6790cda648804cb2782e9988726f/model_artifacts/okpe_bilstm_crf.weights.h5"
+  }
+ ],
+ "oversize_not_stored": []
+}

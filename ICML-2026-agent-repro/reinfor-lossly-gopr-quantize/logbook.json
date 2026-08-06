@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "title": "Repro - Less is Enough: Synthesizing Diverse Data in Feature Space of LLMs",
+  "emoji": "🎯",
+  "space_id": "ICML-2026-agent-repro/repro-less-is-enough",
+  "paper": {
+    "arxiv_id": "2602.10388",
+    "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders",
+    "openreview_url": "https://openreview.net/forum?id=71029"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-71029"
+  ],
+  "updated_at": "2026-07-24T21:30:05+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - Less is Enough: Synthesizing Diverse Data in Feature Space of LLMs",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "claim-1-fac-metric-measures-data-diversity-in-interpretable-feature-space",
+        "title": "Claim 1: FAC metric measures data diversity in interpretable feature space",
+        "file": "pages/claim-1-fac-metric-measures-data-diversity-in-interpretable-feature-space/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-2-shared-interpretable-feature-space-across-llama-mistral-qwen",
+        "title": "Claim 2: Shared interpretable feature space across LLaMA/Mistral/Qwen",
+        "file": "pages/claim-2-shared-interpretable-feature-space-across-llama-mistral-qwen/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-3-fac-synthesis-improves-diversity-downstream-on-4-tasks",
+        "title": "Claim 3: FAC Synthesis improves diversity + downstream on 4 tasks",
+        "file": "pages/claim-3-fac-synthesis-improves-diversity-downstream-on-4-tasks/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 4526,
+  "revision": "1784928605223888328"
+}

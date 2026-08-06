@@ -1,0 +1,79 @@
+{
+ "captured_at": "2026-08-04T13:08:11Z",
+ "hf_metadata": {
+  "_id": "69d40142196c91c29905461e",
+  "author": "60fpssj",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "red",
+   "emoji": "🌍",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "60fps10"
+  },
+  "createdAt": "2026-04-06T18:53:54.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://60fpssj-60fps10.hf.space",
+  "id": "60fpssj/60fps10",
+  "lastModified": "2026-08-04T10:28:36.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "60fpssj-60fps10.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "175586b53bd78cab20d71865bb4c75d357b32c5d",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "175586b53bd78cab20d71865bb4c75d357b32c5d",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "server.js"
+   }
+  ],
+  "subdomain": "60fpssj-60fps10",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "60fpssj/60fps10",
+ "repo_type": "spaces",
+ "sha": "175586b53bd78cab20d71865bb4c75d357b32c5d",
+ "web_url": "https://huggingface.co/spaces/60fpssj/60fps10"
+}

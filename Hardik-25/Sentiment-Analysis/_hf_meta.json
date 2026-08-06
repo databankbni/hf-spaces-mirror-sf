@@ -1,0 +1,238 @@
+{
+ "captured_at": "2026-08-04T13:40:05Z",
+ "hf_metadata": {
+  "_id": "6a4e2f906262fa33d63770a3",
+  "author": "Hardik-25",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "purple",
+   "emoji": "🎬",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Sentiment Analysis"
+  },
+  "createdAt": "2026-07-08T11:08:00.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://hardik-25-sentiment-analysis.hf.space",
+  "id": "Hardik-25/Sentiment-Analysis",
+  "lastModified": "2026-07-08T18:48:36.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "hardik-25-sentiment-analysis.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "ccdc581e4c847d17b3baf089a8db10c5d2c0b3c9",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "backend/.env"
+   },
+   {
+    "rfilename": "backend/Dockerfile"
+   },
+   {
+    "rfilename": "backend/package-lock.json"
+   },
+   {
+    "rfilename": "backend/package.json"
+   },
+   {
+    "rfilename": "backend/prisma/schema.prisma"
+   },
+   {
+    "rfilename": "backend/prisma/seed.js"
+   },
+   {
+    "rfilename": "backend/src/config/index.js"
+   },
+   {
+    "rfilename": "backend/src/controllers/predict.controller.js"
+   },
+   {
+    "rfilename": "backend/src/middleware/errorHandler.js"
+   },
+   {
+    "rfilename": "backend/src/middleware/rateLimiter.js"
+   },
+   {
+    "rfilename": "backend/src/middleware/validation.js"
+   },
+   {
+    "rfilename": "backend/src/routes/v1.routes.js"
+   },
+   {
+    "rfilename": "backend/src/server.js"
+   },
+   {
+    "rfilename": "backend/src/services/dbService.js"
+   },
+   {
+    "rfilename": "backend/src/services/mlService.js"
+   },
+   {
+    "rfilename": "data/X_test_pad.npy"
+   },
+   {
+    "rfilename": "data/X_train_pad.npy"
+   },
+   {
+    "rfilename": "data/config.pkl"
+   },
+   {
+    "rfilename": "data/gru_config.pkl"
+   },
+   {
+    "rfilename": "data/gru_history.pkl"
+   },
+   {
+    "rfilename": "data/tokenizer.pkl"
+   },
+   {
+    "rfilename": "data/y_test.npy"
+   },
+   {
+    "rfilename": "data/y_train.npy"
+   },
+   {
+    "rfilename": "docker-compose.yml"
+   },
+   {
+    "rfilename": "frontend/app.js"
+   },
+   {
+    "rfilename": "frontend/film_reel.png"
+   },
+   {
+    "rfilename": "frontend/index.html"
+   },
+   {
+    "rfilename": "frontend/inside.html"
+   },
+   {
+    "rfilename": "frontend/inside.js"
+   },
+   {
+    "rfilename": "frontend/style.css"
+   },
+   {
+    "rfilename": "hf_start.sh"
+   },
+   {
+    "rfilename": "ml_service/Dockerfile"
+   },
+   {
+    "rfilename": "ml_service/app/api/routes.py"
+   },
+   {
+    "rfilename": "ml_service/app/config.py"
+   },
+   {
+    "rfilename": "ml_service/app/schemas/prediction.py"
+   },
+   {
+    "rfilename": "ml_service/app/services/explainer.py"
+   },
+   {
+    "rfilename": "ml_service/app/services/model_loader.py"
+   },
+   {
+    "rfilename": "ml_service/app/services/predictor.py"
+   },
+   {
+    "rfilename": "ml_service/app/utils/preprocessing.py"
+   },
+   {
+    "rfilename": "ml_service/main.py"
+   },
+   {
+    "rfilename": "ml_service/requirements.txt"
+   },
+   {
+    "rfilename": "ml_service/test_ml_service.py"
+   },
+   {
+    "rfilename": "models_bert/tuned/config.json"
+   },
+   {
+    "rfilename": "models_bert/tuned/model.safetensors"
+   },
+   {
+    "rfilename": "models_bert/tuned/special_tokens_map.json"
+   },
+   {
+    "rfilename": "models_bert/tuned/threshold.pkl"
+   },
+   {
+    "rfilename": "models_bert/tuned/tokenizer.json"
+   },
+   {
+    "rfilename": "models_bert/tuned/tokenizer_config.json"
+   },
+   {
+    "rfilename": "models_bert/tuned/training_config.json"
+   },
+   {
+    "rfilename": "models_lstm/best_lstm_model.keras"
+   },
+   {
+    "rfilename": "models_ml/sentiment_model.pkl"
+   },
+   {
+    "rfilename": "models_ml/tfidf_vectorizer.pkl"
+   },
+   {
+    "rfilename": "nginx.conf"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "supervisord.conf"
+   }
+  ],
+  "subdomain": "hardik-25-sentiment-analysis",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 543042347
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Hardik-25/Sentiment-Analysis",
+ "repo_type": "spaces",
+ "sha": "ccdc581e4c847d17b3baf089a8db10c5d2c0b3c9",
+ "web_url": "https://huggingface.co/spaces/Hardik-25/Sentiment-Analysis"
+}

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:00Z",
+ "hf_metadata": {
+  "sha": "efe3e91b39d63032d37ac57f806aee60fd0f21d5"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "thuongnguyen1212/om18-api-server",
+ "repo_type": "spaces",
+ "sha": "efe3e91b39d63032d37ac57f806aee60fd0f21d5",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/thuongnguyen1212/om18-api-server"
+}

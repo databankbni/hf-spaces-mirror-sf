@@ -1,0 +1,89 @@
+{
+ "captured_at": "2026-08-04T15:34:23Z",
+ "hf_metadata": {
+  "_id": "6a4bdbda4c97f1facb5fd677",
+  "author": "Wajid00",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "green",
+   "emoji": "🏢",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "PDF CHAT BOT"
+  },
+  "createdAt": "2026-07-06T16:46:18.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://wajid00-pdf-chat-bot.hf.space",
+  "id": "Wajid00/PDF-CHAT-BOT",
+  "lastModified": "2026-07-06T18:09:50.000Z",
+  "likes": 0,
+  "models": [
+   "sentence-transformers/all-MiniLM-L6-v2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "wajid00-pdf-chat-bot.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "c45eb47fb53c7e3fd585a1881d9755fd03911d25",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "python-ai.pdf"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "wajid00-pdf-chat-bot",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 576979
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Wajid00/PDF-CHAT-BOT",
+ "repo_type": "spaces",
+ "sha": "c45eb47fb53c7e3fd585a1881d9755fd03911d25",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Wajid00/PDF-CHAT-BOT"
+}

@@ -1,0 +1,508 @@
+{
+ "captured_at": "2026-08-04T14:31:35Z",
+ "hf_metadata": {
+  "_id": "6a3c191f5eb72bb11a554f10",
+  "author": "MioA9",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🏗️",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "NEXUS FMS"
+  },
+  "createdAt": "2026-06-24T17:51:27.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mioa9-nexus-fms.hf.space",
+  "id": "MioA9/nexus-fms",
+  "lastModified": "2026-08-02T10:26:35.000Z",
+  "likes": 0,
+  "models": [
+   "BAAI/bge-small-en-v1.5",
+   "MioA9/gemma3-4b-nexus-qlora-v1",
+   "cross-encoder/ms-marco-MiniLM-L6-v2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mioa9-nexus-fms.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "1a7874e5d5c4dd479466b6dd01c96fbdfddfccec",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".github/workflows/reminder-check.yml"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "SPACES.md"
+   },
+   {
+    "rfilename": "backend/.env.example"
+   },
+   {
+    "rfilename": "backend/app/__init__.py"
+   },
+   {
+    "rfilename": "backend/app/api/__init__.py"
+   },
+   {
+    "rfilename": "backend/app/api/chat.py"
+   },
+   {
+    "rfilename": "backend/app/api/reminders.py"
+   },
+   {
+    "rfilename": "backend/app/api/suggestions.py"
+   },
+   {
+    "rfilename": "backend/app/core/__init__.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/__init__.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/_common.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/budget_analysis_agent.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/contract_timeline_agent.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/email_sender.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/incident_triage_agent.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/portfolio_overview_agent.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/reminder_agent.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/reminder_store.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/tools.py"
+   },
+   {
+    "rfilename": "backend/app/core/agents/vendor_comparison_agent.py"
+   },
+   {
+    "rfilename": "backend/app/core/cache.py"
+   },
+   {
+    "rfilename": "backend/app/core/capabilities.py"
+   },
+   {
+    "rfilename": "backend/app/core/chat_pipeline.py"
+   },
+   {
+    "rfilename": "backend/app/core/config.py"
+   },
+   {
+    "rfilename": "backend/app/core/corpus_index.py"
+   },
+   {
+    "rfilename": "backend/app/core/entity_registry.py"
+   },
+   {
+    "rfilename": "backend/app/core/llm.py"
+   },
+   {
+    "rfilename": "backend/app/core/query_processor.py"
+   },
+   {
+    "rfilename": "backend/app/core/recovery.py"
+   },
+   {
+    "rfilename": "backend/app/core/retrieval.py"
+   },
+   {
+    "rfilename": "backend/app/core/suggestion_answers.py"
+   },
+   {
+    "rfilename": "backend/app/core/suggestions.py"
+   },
+   {
+    "rfilename": "backend/app/core/triage.py"
+   },
+   {
+    "rfilename": "backend/app/core/validator.py"
+   },
+   {
+    "rfilename": "backend/app/core/verify.py"
+   },
+   {
+    "rfilename": "backend/app/main.py"
+   },
+   {
+    "rfilename": "backend/app/prompts/system_prompt.md"
+   },
+   {
+    "rfilename": "backend/app/schemas/__init__.py"
+   },
+   {
+    "rfilename": "backend/app/schemas/chat.py"
+   },
+   {
+    "rfilename": "backend/app/schemas/reminders.py"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/01_HVAC_Preventive_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/02_HVAC_Emergency_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/03_CCTV_Installation_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/04_CCTV_Maintenance_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/05_Lift_PM_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/06_Lift_Breakdown_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/07_Fire_Safety_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/08_Fire_Extinguisher_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/09_Access_Control_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/10_Guarding_Services_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/11_Patrol_Services_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/12_Visitor_Reception_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/13_Plumbing_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/14_Electrical_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/15_Generator_UPS_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/16_Building_Automation_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/17_Pest_Control_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/18_Housekeeping_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/19_Facade_Cleaning_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/competitor_contracts/20_Waste_Management_Comparison.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/corpus_index.json"
+   },
+   {
+    "rfilename": "backend/data/corpus/corpus_manifest.json"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/01_Apex_Climate_Systems_HVAC_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/02_Apex_Climate_Systems_HVAC_Austin.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/03_Vertex_SecureVision_CCTV_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/04_Vertex_SecureVision_CCTV_Plano.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/05_Summit_Lift_Services_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/06_Summit_Lift_Services_FortWorth.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/07_IronGate_Access_Control_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/08_IronGate_Access_Control_Austin.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/09_BlueShield_Fire_Life_Safety_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/10_BlueShield_Fire_Life_Safety_Plano.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/11_ClearFlow_Plumbing_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/12_ClearFlow_Plumbing_FortWorth.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/13_PrimeEdge_Electrical_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/14_PrimeEdge_Electrical_Austin.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/15_GreenArc_Landscaping_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/16_GreenArc_Landscaping_Plano.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/17_SafeStep_Housekeeping_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/18_SafeStep_Housekeeping_Austin.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/19_Titan_Guard_Services_HQ.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/current_contracts/20_Titan_Guard_Services_Plano.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/01_Facility_Overall_Operations_SOP.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/02_HVAC_Operations_Maintenance_AMC.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/03_Electrical_Systems_Drawings_Certificates.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/04_Fire_Safety_Compliance_NOC_Drills.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/05_Security_CCTV_Assets_Incidents.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/06_HSE_Risk_PPE_Permits.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/07_Water_Treatment_Testing_Pipes.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/08_Plumbing_Layout_Repair.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/09_Civil_Structural_Drawings.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/10_Energy_Audit_Metering_Targets.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/11_Network_BMS_IT_Infrastructure_Licenses.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/12_Parking_Operations_AMC_ANPR_Barriers.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/13_Budgeting_AMC_Calendar_Renewals.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/14_General_Housekeeping_Pest_Space.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/15_Waste_Disposal_Compliance.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/16_Emergency_BCP_Evaluations_Drills.txt"
+   },
+   {
+    "rfilename": "backend/data/corpus/domain_docs/17_Vendors_Contracts_Onboarding.txt"
+   },
+   {
+    "rfilename": "backend/requirements.txt"
+   },
+   {
+    "rfilename": "backend/scripts/__init__.py"
+   },
+   {
+    "rfilename": "backend/scripts/compare_retrieval.py"
+   },
+   {
+    "rfilename": "backend/scripts/pregenerate_suggestions.py"
+   },
+   {
+    "rfilename": "backend/scripts/run_metrics.py"
+   },
+   {
+    "rfilename": "backend/scripts/seed_demo_reminders.py"
+   },
+   {
+    "rfilename": "backend/scripts/seed_suggestion_cache.py"
+   },
+   {
+    "rfilename": "backend/scripts/smoke_test_retrieval.py"
+   },
+   {
+    "rfilename": "backend/sql/reminders_schema.sql"
+   },
+   {
+    "rfilename": "frontend/.env.example"
+   },
+   {
+    "rfilename": "frontend/.gitignore"
+   },
+   {
+    "rfilename": "frontend/README.md"
+   },
+   {
+    "rfilename": "frontend/eslint.config.js"
+   },
+   {
+    "rfilename": "frontend/index.html"
+   },
+   {
+    "rfilename": "frontend/package-lock.json"
+   },
+   {
+    "rfilename": "frontend/package.json"
+   },
+   {
+    "rfilename": "frontend/postcss.config.js"
+   },
+   {
+    "rfilename": "frontend/public/vite.svg"
+   },
+   {
+    "rfilename": "frontend/src/App.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/AgentsPage.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ChatInput.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ChatWindow.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/Header.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/MessageBubble.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/OptionsPanel.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/Sidebar.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ThinkingIndicator.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/WorkflowSteps.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/agents/IncidentTriageCard.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/agents/ReminderAgent.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/agents/ReminderForm.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/agents/ReminderList.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/agents/VendorComparisonCard.jsx"
+   },
+   {
+    "rfilename": "frontend/src/components/icons.jsx"
+   },
+   {
+    "rfilename": "frontend/src/context/ChatHistoryContext.jsx"
+   },
+   {
+    "rfilename": "frontend/src/context/ThemeContext.jsx"
+   },
+   {
+    "rfilename": "frontend/src/hooks/useChat.js"
+   },
+   {
+    "rfilename": "frontend/src/hooks/useReminders.js"
+   },
+   {
+    "rfilename": "frontend/src/hooks/useSuggestions.js"
+   },
+   {
+    "rfilename": "frontend/src/index.css"
+   },
+   {
+    "rfilename": "frontend/src/lib/sse.js"
+   },
+   {
+    "rfilename": "frontend/src/main.jsx"
+   },
+   {
+    "rfilename": "frontend/tailwind.config.js"
+   },
+   {
+    "rfilename": "frontend/vite.config.js"
+   }
+  ],
+  "subdomain": "mioa9-nexus-fms",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "MioA9/nexus-fms",
+ "repo_type": "spaces",
+ "sha": "1a7874e5d5c4dd479466b6dd01c96fbdfddfccec",
+ "web_url": "https://huggingface.co/spaces/MioA9/nexus-fms"
+}

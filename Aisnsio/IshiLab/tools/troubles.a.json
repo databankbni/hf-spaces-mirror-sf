@@ -1,0 +1,331 @@
+[
+{
+  "id": "efflorescence",
+  "look": "white", "place": ["exterior","floor","entrance"], "stone": ["granite","limestone","tile","concrete"],
+  "who": "guided",
+  "ja": {
+    "name": "白華（エフロレッセンス）",
+    "sub": "石やタイルの表面・目地に白い粉状・結晶状のものが浮き出る",
+    "tell": "水で濡らすと一時的に消えて見え、乾くとまた白く出る。晴天が続いても消えない。ブラシで擦ると粉が落ちる。",
+    "cause": "下地モルタル・コンクリート中の水酸化カルシウムが水に溶けて表面へ移動し、空気中の二酸化炭素と反応して固まったもの。原因は「汚れ」ではなく石材の裏側を通る水。石材自体に吸水性があるため、雨水・散水・結露・漏水が入るかぎり再発します。",
+    "ignore": "回を重ねるごとに結晶が硬くなり、酸性洗浄でも落ちにくくなります。目地の劣化や吸上げシミを伴うと、最終的に張り替えになる例が少なくありません。",
+    "fix": [
+      "発生範囲と水の供給源（漏水・目地切れ・散水・植栽への灌水）を特定する。ここを止めないと必ず再発します。",
+      "厚い結晶はケレン等で物理的に落とす。いきなり薬品をかけない。",
+      "周囲の目地・コンクリート部分に中和剤を先に塗って養生する。",
+      "エフロ除去剤（酸性）を汚れの程度に応じて希釈し、刷毛・ブラシで塗布。必要に応じてブラッシング。",
+      "中和剤で中和し、汚水・濯ぎ水を一滴残さず回収する。残すと水垢と再発の原因になります。",
+      "完全に乾燥させたうえで、石種に合った浸透性吸水防止剤を表面と小口に塗布して再発を止める。"
+    ],
+    "materials": [
+      {"n":"エフロ除去剤（酸性洗浄剤）","r":"固着した白華結晶を溶解する。大理石には使用不可"},
+      {"n":"中和剤","r":"洗浄前の目地養生と、洗浄後の中和。酸性洗浄とは必ずセットで使う"},
+      {"n":"浸透性吸水防止剤（石種別）","r":"石の内部に浸透層をつくり、水の移動そのものを止めて再発を防ぐ"}
+    ],
+    "mistake": "大理石に酸性洗浄剤を使って表面を溶かしてしまう事故が最も多い。また、白華を落としただけで水の供給源と吸水を止めないため、数ヶ月で全く同じ場所に再発します。",
+    "prevent": "石種に合った浸透性吸水防止剤を表面＋小口に規定量（100〜200cc/㎡）塗布。裏面には塗らない（セメントの接着力が落ちます）。"
+  },
+  "en": {
+    "name": "Efflorescence",
+    "sub": "White powder or crystalline crust rising on stone, tile and joints",
+    "tell": "Disappears when wet, returns white when dry. Never fades in dry weather. Brushing releases powder.",
+    "cause": "Calcium hydroxide in the mortar or concrete substrate dissolves in water, migrates to the surface and hardens on contact with CO₂. This is not surface dirt — it is water moving behind the stone. As long as rain, irrigation, condensation or a leak keeps feeding it, it comes back.",
+    "ignore": "Each cycle leaves harder crystals that resist even acid cleaning. Combined with joint failure or rising damp, it often ends in replacing the stone.",
+    "fix": [
+      "Map the affected area and find the water source — a leak, a failed joint, sprinklers, planter irrigation. Nothing else holds if this is not stopped.",
+      "Remove thick crust mechanically first. Never start with chemicals.",
+      "Pre-treat surrounding joints and concrete with neutraliser to protect them.",
+      "Apply an acid efflorescence remover, diluted to the severity, by brush; agitate where needed.",
+      "Neutralise, then recover every drop of waste and rinse water. Residue causes scale and recurrence.",
+      "Dry fully, then apply the penetrating water-repellent matched to the stone, to face and edges, to stop it returning."
+    ],
+    "materials": [
+      {"n":"Acid efflorescence remover","r":"Dissolves hardened deposits. Never on marble"},
+      {"n":"Neutraliser","r":"Protects joints beforehand and neutralises afterwards — always paired with acid cleaning"},
+      {"n":"Penetrating water-absorption inhibitor","r":"Forms a layer inside the stone that stops the water movement causing it"}
+    ],
+    "mistake": "By far the most common accident is acid cleaner used on marble, which etches it. Second: removing the deposit without stopping the water, so it reappears in exactly the same place within months.",
+    "prevent": "Apply the stone-appropriate penetrating inhibitor to the face and edges at the specified rate (100–200 cc/m²). Never to the back — it reduces the mortar bond."
+  }
+},
+{
+  "id": "rising-damp",
+  "look": "dark", "place": ["floor","exterior","entrance"], "stone": ["marble","limestone","granite"],
+  "who": "specialist",
+  "ja": {
+    "name": "吸上げによる濡れ色・黒ずみ",
+    "sub": "乾いているはずの石が、いつまでも濡れたように濃く見える",
+    "tell": "雨や清掃と関係なく、いつ見ても同じ場所が濃い。輪郭がぼんやりしていて、拭いても洗っても変わらない。表面の汚れではなく石の中の水です。",
+    "cause": "石材の裏面・小口から、下地モルタルの水分とセメント灰汁を石が吸い上げている状態。石は吸水性があるため、内部が濡れると表面から濃く透けて見えます。使い方や日常清掃とは無関係に発生するため、責任の所在が使用者ではなく建築側になるケースが多いトラブルです。",
+    "ignore": "濡れ色のまま放置すると白華・カビ・藻を併発し、寒冷地では凍害、表層剥離に進みます。ここまで来ると洗浄では戻らず張り替えになります。",
+    "fix": [
+      "まず水の供給源を特定する（防水層の切れ、目地の劣化、漏水、植栽の灌水、結露）。ここを断たない限り改善しません。",
+      "水を止めたうえで、石を十分に乾燥させる。含水したまま次の工程に進むと薬剤も保護剤も効きません。",
+      "表面に出ている白華・汚れを、石種に合った洗浄剤で除去し、中和・汚水回収を行う。",
+      "乾燥を確認のうえ、石種に合った浸透性吸水防止剤を表面と小口に規定量塗布する。表面と小口を処理することで裏面からの吸上げを止めます。",
+      "改善しない範囲は、下地からの是正（防水・目地の打ち替え）または部分張り替えを検討する。"
+    ],
+    "materials": [
+      {"n":"浸透性吸水防止剤（石種別）","r":"石の内部に5mm以上の浸透層を形成し、吸水率を1/8〜1/10に下げる。吸上げを止める中心材料"},
+      {"n":"石種に合った洗浄剤","r":"表面に出た白華・汚れの除去。大理石には酸性を使わない"},
+      {"n":"中和剤","r":"酸性洗浄後の中和"},
+      {"n":"目地材・防水材","r":"水の供給源そのものを断つ"}
+    ],
+    "mistake": "表面にワックスや塗膜系コーティングを塗って隠そうとするのが最悪手です。通気が止まり、塗膜の下に水が溜まって斑模様になり、やがてポップアウト（表層剥離）を起こします。また裏面に吸水防止処理を行うとセメントの接着力が落ちるため、裏面には塗りません。",
+    "prevent": "石張り前に、表面と小口へ浸透性吸水防止剤を規定量塗布しておくのが最も確実で、最も安価です。"
+  },
+  "en": {
+    "name": "Rising damp / permanent wet-look staining",
+    "sub": "Stone that should be dry stays permanently dark, as if wet",
+    "tell": "The same area is dark regardless of rain or cleaning, with soft edges, and wiping or washing changes nothing. This is water inside the stone, not dirt on it.",
+    "cause": "The stone is drawing moisture and cement alkali up from the setting bed through its back and edges. Because stone absorbs water, a wet interior reads as a dark patch on the face. It occurs regardless of how the building is used or cleaned — which is why responsibility usually sits with the construction side, not the occupier.",
+    "ignore": "Left alone it brings efflorescence, mould and algae, and in cold regions frost damage and surface delamination. At that point cleaning no longer recovers it and the stone is replaced.",
+    "fix": [
+      "Identify the water source first — failed waterproofing, open joints, a leak, planter irrigation, condensation. Nothing improves until it is cut off.",
+      "With the water stopped, dry the stone thoroughly. Neither chemicals nor protectants work on saturated stone.",
+      "Remove surface efflorescence and soiling with a cleaner suited to the stone; neutralise and recover the waste water.",
+      "Once dry, apply the stone-appropriate penetrating inhibitor to face and edges at the specified rate. Treating face and edges is what stops absorption from behind.",
+      "Where it does not improve, correct the substrate (waterproofing, joint replacement) or replace the affected stone."
+    ],
+    "materials": [
+      {"n":"Penetrating water-absorption inhibitor","r":"Builds a 5 mm+ layer inside the stone, cutting absorption to 1/8–1/10. The core material here"},
+      {"n":"Stone-appropriate cleaner","r":"Removes surface efflorescence and soiling. Never acid on marble"},
+      {"n":"Neutraliser","r":"Neutralises after acid cleaning"},
+      {"n":"Joint and waterproofing materials","r":"Cuts off the water at source"}
+    ],
+    "mistake": "The worst move is hiding it under wax or a film-forming coating. Breathability stops, water collects under the film, it goes blotchy and eventually pops out. Also, never treat the back face — it reduces the mortar bond.",
+    "prevent": "Treating face and edges with a penetrating inhibitor before the stone is laid is both the most reliable and the cheapest answer."
+  }
+},
+{
+  "id": "picture-frame",
+  "look": "dark", "place": ["floor","exterior"], "stone": ["granite","marble","limestone"],
+  "who": "guided",
+  "ja": {
+    "name": "額縁状のシミ（目地際の黒ずみ）",
+    "sub": "一枚一枚の石の外周だけが、額縁のように黒ずむ",
+    "tell": "石の中央はきれいなのに、四辺の縁だけが均一に濃い。複数枚で同じ形に出るのが特徴です。",
+    "cause": "裏面処理だけを行い、小口（側面）を処理していない場合の典型的な症状です。裏は止まっていても、小口から水と灰汁が入り、目地際から石の中へ広がります。目地の劣化や打ち替え不良でも同じ形に出ます。",
+    "ignore": "縁から中央へ徐々に広がり、最終的には一枚全体の濡れ色・白華になります。早い段階なら小口処理と目地補修で止まります。",
+    "fix": [
+      "目地の状態を確認する。切れ・痩せ・浮きがあれば打ち替えが先。",
+      "汚れの種類（灰汁・カビ・一般汚れ）を見極め、石種に合った洗浄剤で洗浄し、中和・汚水回収を行う。",
+      "十分に乾燥させる。",
+      "浸透性吸水防止剤を、石の表面に加えて目地際・小口へ確実に染み込ませる。ここを省くと必ず再発します。",
+      "拭き取りを行い、12時間は雨・散水を避ける。"
+    ],
+    "materials": [
+      {"n":"浸透性吸水防止剤（石種別）","r":"小口・目地際からの浸入を止める"},
+      {"n":"石種に合った洗浄剤・中和剤","r":"既に入った汚れの除去"},
+      {"n":"目地材","r":"浸入経路そのものを塞ぐ"}
+    ],
+    "mistake": "表面だけ洗って終わりにすること。原因は小口と目地なので、そこを処理しなければ数ヶ月で同じ額縁が戻ります。",
+    "prevent": "石張り前の保護処理では、表面と同じだけ小口に手間をかける。裏面処理だけの仕様は額縁シミの原因になります。"
+  },
+  "en": {
+    "name": "Picture-frame staining around joints",
+    "sub": "A dark border around the edge of each individual stone",
+    "tell": "The centre of the stone is clean while all four edges are evenly dark, and the same shape repeats across many units.",
+    "cause": "The classic result of treating the back of the stone but not its edges. The back is sealed, but water and cement alkali enter through the edges and spread inward from the joints. Failed or badly replaced joints produce the same pattern.",
+    "ignore": "It widens from the edge toward the centre until the whole unit reads wet and efflorescent. Caught early, edge treatment and joint repair stop it.",
+    "fix": [
+      "Check the joints. Cracked, shrunken or debonded joints must be replaced first.",
+      "Identify the soiling (alkali, mould, general), clean with a stone-appropriate product, neutralise and recover the waste.",
+      "Dry thoroughly.",
+      "Apply the penetrating inhibitor to the face and — critically — work it into the edges and joint margins. Skipping this guarantees recurrence.",
+      "Wipe off residue and keep rain and irrigation off for 12 hours."
+    ],
+    "materials": [
+      {"n":"Penetrating water-absorption inhibitor","r":"Blocks ingress at the edges and joint margins"},
+      {"n":"Stone-appropriate cleaner and neutraliser","r":"Removes what has already entered"},
+      {"n":"Joint material","r":"Closes the entry path itself"}
+    ],
+    "mistake": "Washing the face and stopping there. The cause is at the edges and joints, so the frame returns within months.",
+    "prevent": "In pre-installation protection, spend as much effort on the edges as on the face. A back-only specification is what creates picture-frame staining."
+  }
+},
+{
+  "id": "water-scale",
+  "look": "white", "place": ["exterior","water","entrance"], "stone": ["granite","tile","marble"],
+  "who": "guided",
+  "ja": {
+    "name": "水垢・スケール（白いくもり）",
+    "sub": "タイルや御影石が白くくもり、艶が抜けて見える",
+    "tell": "水滴の跡や流れた筋の形に残る。乾いた布では取れず、水をかけると一瞬消えてまた白く戻る。",
+    "cause": "水道水・雨水に含まれるカルシウム・シリカが乾燥時に濃縮し、表面に固着したもの。清掃時の濯ぎ水を回収せず放置したことが原因になっている例が非常に多く、外壁の水切り不良、散水、空調ドレンからの水も原因になります。",
+    "ignore": "層状に積み重なって硬くなり、鏡面の場合は光沢を失って研磨が必要になります。早い段階なら洗浄だけで戻ります。",
+    "fix": [
+      "水の供給源（散水・ドレン・水切り不良）を確認する。",
+      "目視できないほど薄い段階なら、まず中性洗剤＋パッドで試す。落ちれば薬品は不要です。",
+      "落ちない場合、水垢除去剤（酸性）を希釈し、刷毛・ブラシまたはポリッシャーで処理する。",
+      "中和剤で中和し、汚水と濯ぎ水を全量回収する。ここを怠ると同じ水垢を作り直すことになります。",
+      "乾燥後、必要に応じて表面保護剤を塗布し、次の付着を軽くする。"
+    ],
+    "materials": [
+      {"n":"水垢除去剤（酸性）","r":"固着したスケールを溶解。フッ化物を含む製品は大理石不可・鏡面は必ずテスト施工"},
+      {"n":"中和剤","r":"洗浄後の中和と目地養生"},
+      {"n":"表面保護剤","r":"再付着を軽減し、日常清掃を楽にする"}
+    ],
+    "mistake": "鏡面の御影石にフッ化物系の強い酸をテストなしで使い、艶を曇らせてしまう事故が起きます。必ず目立たない場所でテスト施工を。大理石には使用できません。",
+    "prevent": "日常清掃で「濯ぎ水を残さない」だけで大半は防げます。清掃スタッフへの指導効果が最も大きいトラブルです。"
+  },
+  "en": {
+    "name": "Water scale / hard-water film",
+    "sub": "Tile or granite goes cloudy white and loses its gloss",
+    "tell": "It follows droplet marks or run-off streaks, will not come off with a dry cloth, and vanishes for a second when wetted before returning white.",
+    "cause": "Calcium and silica in tap or rain water concentrate as it dries and bond to the surface. Very often the real cause is rinse water left behind after cleaning; poor drip details, irrigation and air-conditioning condensate also feed it.",
+    "ignore": "It builds in layers and hardens. On polished surfaces the gloss is lost and re-polishing becomes necessary. Caught early, cleaning alone recovers it.",
+    "fix": [
+      "Check where the water comes from — irrigation, condensate drains, failed drip edges.",
+      "If the film is light, try neutral detergent and a pad first. If that lifts it, no chemicals are needed.",
+      "If not, dilute an acid scale remover and work it with brush, pad or polisher.",
+      "Neutralise and recover all waste and rinse water. Skipping this simply rebuilds the same scale.",
+      "Once dry, apply a surface protectant if appropriate to reduce re-deposition."
+    ],
+    "materials": [
+      {"n":"Acid scale remover","r":"Dissolves bonded scale. Fluoride-bearing types must never touch marble, and polished surfaces require a test area"},
+      {"n":"Neutraliser","r":"Neutralises afterwards and protects joints beforehand"},
+      {"n":"Surface protectant","r":"Reduces re-deposition and makes daily cleaning easier"}
+    ],
+    "mistake": "Using a strong fluoride-based acid on polished granite without a test patch and dulling the finish. Always test somewhere inconspicuous. Never use it on marble.",
+    "prevent": "Simply not leaving rinse water behind prevents most of it — the trouble where instructing the cleaning team pays off most."
+  }
+},
+{
+  "id": "rust",
+  "look": "brown", "place": ["exterior","floor","entrance"], "stone": ["granite","marble","limestone","tile"],
+  "who": "guided",
+  "ja": {
+    "name": "錆・鉄分による茶色い汚れ",
+    "sub": "石の表面に茶色〜赤褐色のシミが出る",
+    "tell": "手すり・金物の根元、アンカー位置、鉄粉が飛ぶ場所から流れた形に出る。石自体に含まれる鉄分が原因のこともあります。",
+    "cause": "外部金物・アンカー・鉄粉の錆が水で流れて石に染み込む場合と、石材そのものに含まれる鉄分が水と反応して内部から発色する場合があります。後者は洗浄しても再発するため、水を止める処理が不可欠です。",
+    "ignore": "時間の経過とともに深く浸透し、表面洗浄では届かなくなります。金物由来の場合は金物側の腐食も進行します。",
+    "fix": [
+      "発生源を特定する（金物・アンカー・外部からの鉄粉・石自体の鉄分）。",
+      "金物由来なら、まず金物側の防錆・交換を行う。ここを直さなければ何度でも再発します。",
+      "錆除去剤（中性）を希釈して塗布し、数分置いてブラッシング。反応が始まると錆が紫色に変化します。",
+      "錆が消えたら十分に水洗いする。紫色が残る場合は水洗い後に染抜き剤を用いる。",
+      "中和・汚水回収を行い、乾燥後に浸透性吸水防止剤で水の浸入を止める。"
+    ],
+    "materials": [
+      {"n":"錆除去剤（中性）","r":"石を傷めずに鉄分を還元・除去する。5〜10倍希釈が目安"},
+      {"n":"染抜き剤","r":"錆除去後に残った変色の処理"},
+      {"n":"浸透性吸水防止剤","r":"石内部の鉄分が水と反応するのを抑え、再発を防ぐ"}
+    ],
+    "mistake": "錆除去剤と染抜き剤は強く反応します。同時に使わず、間に必ず水洗いを挟み、使用したウエスも別々に廃棄してください。廃棄時は20倍以上に希釈します。",
+    "prevent": "金物の防錆と、石への浸透性吸水防止剤処理。石自体の鉄分による発錆は、水を入れないことでしか止められません。"
+  },
+  "en": {
+    "name": "Rust and iron staining",
+    "sub": "Brown to red-brown stains spreading across the stone",
+    "tell": "It runs from handrail bases, fixings and anchor positions, or wherever iron dust settles. Sometimes the iron is inside the stone itself.",
+    "cause": "Either rust from external metalwork, anchors or airborne iron dust washing into the stone, or iron minerals within the stone reacting with water and colouring from the inside. The second type recurs after cleaning unless the water is stopped.",
+    "ignore": "It penetrates deeper over time until surface cleaning can no longer reach it, while the metalwork itself keeps corroding.",
+    "fix": [
+      "Find the source — metalwork, anchors, external iron dust, or the stone's own iron content.",
+      "If it is metalwork, treat or replace it first. Without that it returns indefinitely.",
+      "Dilute a neutral rust remover, apply, leave a few minutes and agitate. Once reacting, the rust turns purple.",
+      "When the rust is gone, rinse thoroughly. If purple remains, rinse and then use a stain remover.",
+      "Neutralise, recover the waste, dry, and apply the penetrating inhibitor to keep water out."
+    ],
+    "materials": [
+      {"n":"Neutral rust remover","r":"Reduces and lifts iron without attacking the stone. Typically 5–10× dilution"},
+      {"n":"Stain remover","r":"Handles discolouration left after the rust is gone"},
+      {"n":"Penetrating water-absorption inhibitor","r":"Stops water reaching iron inside the stone, preventing recurrence"}
+    ],
+    "mistake": "Rust remover and stain remover react strongly with each other. Never use them together — rinse thoroughly in between, and dispose of the used cloths separately, diluting waste at least 20×.",
+    "prevent": "Protect the metalwork and treat the stone with a penetrating inhibitor. Iron within the stone can only be stopped by keeping water out."
+  }
+},
+{
+  "id": "biological",
+  "look": "green", "place": ["exterior","entrance","garden"], "stone": ["limestone","granite","concrete","tile"],
+  "who": "guided",
+  "ja": {
+    "name": "カビ・藻・苔（緑や黒の汚れ）",
+    "sub": "北面や湿った場所の石が緑・黒く変色する",
+    "tell": "日当たりの悪い面、水がかかる面、植栽まわりに集中する。濡れると色が濃くなり、乾くと粉っぽく見えます。",
+    "cause": "吸水率の高い石ほどカビ・藻類が生息しやすくなります。石が水を含んでいる状態が続くこと自体が原因で、日常清掃の頻度不足だけの問題ではありません。放置すると石の劣化を早めます。",
+    "ignore": "美観を損なうだけでなく、菌糸・根が石の細孔に入り込んで内部から劣化させます。滑りやすくなり、転倒事故のリスクにもなります。",
+    "fix": [
+      "水の供給源（散水・排水不良・植栽の灌水・結露）を確認する。",
+      "カビ・藻の除去剤（塩素系）を原液〜5倍に希釈し、ナイロン刷毛で塗布する。",
+      "汚れが浮いたら拭き取り、よく水洗いする。ひどい場合は湿布後にスチームを併用すると効果的です。",
+      "藻類が中心の場合は染抜き剤（過酸化水素系）のほうが有効なことがあります。",
+      "乾燥後、抗菌剤入りの浸透性吸水防止剤を塗布して再発周期を延ばす。"
+    ],
+    "materials": [
+      {"n":"カビ・藻の除去剤（塩素系）","r":"原液〜5倍希釈。漂白作用があるため周辺養生が必要"},
+      {"n":"染抜き剤（過酸化水素系）","r":"藻類やシミに有効"},
+      {"n":"抗菌剤入り浸透性吸水防止剤","r":"石の吸水率を下げ、菌・藻が住めない状態にする"}
+    ],
+    "mistake": "塩素系の除去剤と酸性洗浄剤の併用は絶対に行わないでください（有毒ガスが発生します）。また漂白作用があるため、周囲のカーペット・植栽・金物の養生が必要です。",
+    "prevent": "吸水率を下げることが本質的な対策です。抗菌剤入りの保護剤を使うと、日常清掃の頻度そのものを下げられます。"
+  },
+  "en": {
+    "name": "Mould, algae and moss",
+    "sub": "Stone on shaded or damp elevations turning green or black",
+    "tell": "Concentrated on north faces, splash zones and around planting. Darker when wet, powdery-looking when dry.",
+    "cause": "The more absorbent the stone, the better it hosts mould and algae. The root cause is stone that stays wet — not simply insufficient cleaning frequency. Left in place, it accelerates deterioration of the stone itself.",
+    "ignore": "Beyond appearance, hyphae and roots enter the pores and break the stone down from within. Surfaces also become slippery, creating a trip and fall risk.",
+    "fix": [
+      "Check the water source — irrigation, poor drainage, planter watering, condensation.",
+      "Apply a chlorine-based mould and algae remover, neat to 5× dilution, with a nylon brush.",
+      "When the growth lifts, wipe off and rinse well. For heavy growth, poultice then steam.",
+      "Where algae dominate, a peroxide-based stain remover is sometimes more effective.",
+      "Once dry, apply an antimicrobial penetrating inhibitor to lengthen the recurrence cycle."
+    ],
+    "materials": [
+      {"n":"Chlorine-based mould and algae remover","r":"Neat to 5× dilution. Bleaching action — mask surroundings"},
+      {"n":"Peroxide-based stain remover","r":"Effective on algae and staining"},
+      {"n":"Antimicrobial penetrating inhibitor","r":"Lowers absorption so growth can no longer establish"}
+    ],
+    "mistake": "Never combine chlorine-based removers with acid cleaners — the mix releases toxic gas. And because they bleach, carpet, planting and metalwork nearby must be masked.",
+    "prevent": "Reducing absorption is the real fix. An antimicrobial protectant lowers the required cleaning frequency itself."
+  }
+},
+{
+  "id": "oil-soot",
+  "look": "dark", "place": ["floor","entrance","parking"], "stone": ["granite","limestone","concrete","tile"],
+  "who": "daily",
+  "ja": {
+    "name": "油シミ・煤煙汚れ",
+    "sub": "駐車場・厨房まわり・幹線道路側の石が黒く汚れる",
+    "tell": "水拭きでは変わらず、濡らすとかえって濃く見える。触るとわずかにベタつくことがあります。",
+    "cause": "植物油・グリス・エンジンオイル・排気の煤が石の細孔に染み込んだ状態。水は油を落とさないため、水洗いだけでは決して改善しません。石は吸水性があるため、時間とともに深部へ進みます。",
+    "ignore": "深部まで浸透すると表面洗浄では届かなくなり、湿布（ポルティス）や研磨が必要になります。",
+    "fix": [
+      "アルカリ洗浄剤（濃縮タイプ）を汚れの程度に応じて希釈する。濃度は現場で調整します。",
+      "塗布して汚れを浮かせ、ブラッシングする。浸み込みがひどい場合はスチーム洗浄機を併用すると効果が大きく上がります。",
+      "汚水を全量回収し、よく水洗いする。",
+      "乾燥後、撥油性のある表面保護剤を塗布して次の浸み込みを防ぐ。"
+    ],
+    "materials": [
+      {"n":"アルカリ洗浄剤（濃縮）","r":"油分・煤煙を分解。現場に応じて希釈率を調整できる"},
+      {"n":"表面保護剤（撥油タイプ）","r":"油汚れの浸み込みを防ぐ。浸透性吸水防止剤とのダブルコートが効果的"}
+    ],
+    "mistake": "油汚れに酸性洗浄剤を使っても落ちません（対象が違います）。また水洗いのみで済ませると、油が薄く広がってかえって範囲が広がります。",
+    "prevent": "駐車場・厨房動線・エントランス床には、浸透性吸水防止剤＋撥油性の表面保護剤のダブルコートが最も費用対効果が高い。日常清掃の負担が明確に下がります。"
+  },
+  "en": {
+    "name": "Oil and soot staining",
+    "sub": "Dark soiling in car parks, kitchen routes and roadside elevations",
+    "tell": "Damp mopping changes nothing, and wetting makes it look darker. It can feel slightly tacky.",
+    "cause": "Vegetable oil, grease, engine oil or exhaust soot absorbed into the pores. Water does not lift oil, so rinsing alone never improves it — and because stone absorbs, it works deeper over time.",
+    "ignore": "Once deep, surface cleaning can no longer reach it and poulticing or grinding is required.",
+    "fix": [
+      "Dilute a concentrated alkaline cleaner to suit the severity — concentration is adjusted on site.",
+      "Apply, let it lift the soiling, and agitate. Where absorption is heavy, a steam cleaner greatly improves the result.",
+      "Recover all waste water and rinse well.",
+      "Once dry, apply an oil-repellent surface protectant to stop the next absorption."
+    ],
+    "materials": [
+      {"n":"Concentrated alkaline cleaner","r":"Breaks down oil and soot; dilution tuned to the site"},
+      {"n":"Oil-repellent surface protectant","r":"Stops oil absorbing. Most effective double-coated over a penetrating inhibitor"}
+    ],
+    "mistake": "Acid cleaners do nothing to oil — wrong target. And rinsing alone spreads the oil thinner and wider.",
+    "prevent": "For car parks, kitchen routes and entrance floors, a penetrating inhibitor plus an oil-repellent top coat is the best value there is, and it visibly lowers the daily cleaning burden."
+  }
+}
+]

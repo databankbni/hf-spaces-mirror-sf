@@ -1,0 +1,932 @@
+{
+ "captured_at": "2026-08-04T15:19:55Z",
+ "hf_metadata": {
+  "_id": "6a111f4b0caa0efbd35e9f07",
+  "author": "ChasenOm",
+  "cardData": {
+   "app_port": 8080,
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "📝",
+   "header": "mini",
+   "pinned": false,
+   "sdk": "docker",
+   "short_desc": "A practical journey behind training SOTA LLMs",
+   "tags": [
+    "research-article-template",
+    "research paper",
+    "scientific paper",
+    "data visualization"
+   ],
+   "thumbnail": "https://tfrere-research-article-template.hf.space/thumb.auto.jpg",
+   "title": "Bringing paper to life: A modern template for scientific writing"
+  },
+  "createdAt": "2026-05-23T03:30:19.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://chasenom-research-article-template.hf.space",
+  "id": "ChasenOm/research-article-template",
+  "lastModified": "2026-07-18T21:27:52.000Z",
+  "likes": 0,
+  "models": [
+   "HuggingFaceTB/SmolLM3-3B",
+   "meta-llama/Llama-3.1-70B",
+   "meta-llama/Llama-3.1-8B",
+   "meta-llama/Llama-3.2-1B"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "chasenom-research-article-template.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.0",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "33b9a3e2a66479c4763354b203b656e11934a07f",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "33b9a3e2a66479c4763354b203b656e11934a07f",
+  "siblings": [
+   {
+    "rfilename": ".ai/skills/article-frontmatter/SKILL.md"
+   },
+   {
+    "rfilename": ".ai/skills/create-html-embed/SKILL.md"
+   },
+   {
+    "rfilename": ".ai/skills/create-html-embed/directives.md"
+   },
+   {
+    "rfilename": ".ai/skills/deploy-to-hf-spaces/SKILL.md"
+   },
+   {
+    "rfilename": ".cursor/skills"
+   },
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "AGENTS.md"
+   },
+   {
+    "rfilename": "CLAUDE.md"
+   },
+   {
+    "rfilename": "CONTRIBUTING.md"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "GEMINI.md"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app/astro.config.mjs"
+   },
+   {
+    "rfilename": "app/package-lock.json"
+   },
+   {
+    "rfilename": "app/package.json"
+   },
+   {
+    "rfilename": "app/plugins/astro/generate-llms-txt.mjs"
+   },
+   {
+    "rfilename": "app/plugins/rehype/code-copy.mjs"
+   },
+   {
+    "rfilename": "app/plugins/rehype/post-citation.mjs"
+   },
+   {
+    "rfilename": "app/plugins/rehype/restore-at-in-code.mjs"
+   },
+   {
+    "rfilename": "app/plugins/rehype/wrap-outputs.mjs"
+   },
+   {
+    "rfilename": "app/plugins/rehype/wrap-tables.mjs"
+   },
+   {
+    "rfilename": "app/plugins/remark/ignore-citations-in-code.mjs"
+   },
+   {
+    "rfilename": "app/plugins/remark/output-container.mjs"
+   },
+   {
+    "rfilename": "app/plugins/remark/unwrap-citation-links.mjs"
+   },
+   {
+    "rfilename": "app/postcss.config.mjs"
+   },
+   {
+    "rfilename": "app/public/data"
+   },
+   {
+    "rfilename": "app/public/hf-space-parent-listener.js"
+   },
+   {
+    "rfilename": "app/public/robots.txt"
+   },
+   {
+    "rfilename": "app/public/scripts/color-palettes.js"
+   },
+   {
+    "rfilename": "app/public/thumb.png"
+   },
+   {
+    "rfilename": "app/screenshots/1-embed--banner.png"
+   },
+   {
+    "rfilename": "app/screenshots/10-image--a-placeholder-image-alt-text.png"
+   },
+   {
+    "rfilename": "app/screenshots/11-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/12-katex.png"
+   },
+   {
+    "rfilename": "app/screenshots/13-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/14-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/15-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/16-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/17-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/18-image--first-image-in-stack.png"
+   },
+   {
+    "rfilename": "app/screenshots/19-image--second-image-in-stack.png"
+   },
+   {
+    "rfilename": "app/screenshots/2-image--the-smol-training-playbook-the-secrets-to-building-world-class-llms.png"
+   },
+   {
+    "rfilename": "app/screenshots/20-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/21-embed--this-is-a-chart-title.png"
+   },
+   {
+    "rfilename": "app/screenshots/22-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/23-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/24-embed--post-training-adventure.png"
+   },
+   {
+    "rfilename": "app/screenshots/25-embed--the-experiment-map-source-prompt-model.png"
+   },
+   {
+    "rfilename": "app/screenshots/26-embed--parameter-calculator--all-options.png"
+   },
+   {
+    "rfilename": "app/screenshots/26-embed--parameter-calculator--open-select.png"
+   },
+   {
+    "rfilename": "app/screenshots/26-embed--parameter-calculator--option-0--yes.png"
+   },
+   {
+    "rfilename": "app/screenshots/26-embed--parameter-calculator--option-1--no.png"
+   },
+   {
+    "rfilename": "app/screenshots/26-embed--parameter-calculator.png"
+   },
+   {
+    "rfilename": "app/screenshots/27-embed--arxiv-research-paper-clustering.png"
+   },
+   {
+    "rfilename": "app/screenshots/28-embed--visual-similarity-of-typefaces.png"
+   },
+   {
+    "rfilename": "app/screenshots/29-embed--mnist-like-neural-network.png"
+   },
+   {
+    "rfilename": "app/screenshots/3-image--finevision-open-data-is-all-you-need.png"
+   },
+   {
+    "rfilename": "app/screenshots/30-embed--parameter-comparison--all-options.png"
+   },
+   {
+    "rfilename": "app/screenshots/30-embed--parameter-comparison--btn-0--llama-3-2-1b.png"
+   },
+   {
+    "rfilename": "app/screenshots/30-embed--parameter-comparison--btn-1--smollm3-3b.png"
+   },
+   {
+    "rfilename": "app/screenshots/30-embed--parameter-comparison--btn-2--llama-3-1-8b.png"
+   },
+   {
+    "rfilename": "app/screenshots/30-embed--parameter-comparison--btn-3--llama-3-1-70b.png"
+   },
+   {
+    "rfilename": "app/screenshots/30-embed--parameter-comparison.png"
+   },
+   {
+    "rfilename": "app/screenshots/31-embed--attention-mechanisms.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--all-options.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--open-select.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-0--select-path.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-1--intranode-cpu-gpu.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-2--intranode-gpu-gpu-via-cpu.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-3--intranode-gpu-gpu-via-nvswitch.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-4--intranode-gpu-gpu-via-efa.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-5--internode-gpu-gpu-via-efa.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-6--storage-gpu-storage.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-7--storage-cpu-storage.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--option-8--storage-gpu-storage-via-cpu.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--all-options.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--open-select.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-0--select-path.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-1--intranode-cpu-gpu.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-2--intranode-gpu-gpu-via-cpu.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-3--intranode-gpu-gpu-via-nvswitch.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-4--intranode-gpu-gpu-via-efa.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-5--internode-gpu-gpu-via-efa.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-6--storage-gpu-storage.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-7--storage-cpu-storage.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--option-8--storage-gpu-storage-via-cpu.png"
+   },
+   {
+    "rfilename": "app/screenshots/32-embed--aws-bandwidth-bottleneck.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--all-options.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--combo-0-0--cpu-only--bandwidth.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--combo-0-1--cpu-only--iops.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--combo-1-0--gpu-direct--bandwidth.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--combo-1-1--gpu-direct--iops.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--combo-2-0--cpu-gpu--bandwidth.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--combo-2-1--cpu-gpu--iops.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--open-select-0.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps--open-select-1.png"
+   },
+   {
+    "rfilename": "app/screenshots/33-embed--storage-performance-heatmaps.png"
+   },
+   {
+    "rfilename": "app/screenshots/34-embed--should-you-train-your-own-model.png"
+   },
+   {
+    "rfilename": "app/screenshots/35-embed--generic-line-chart.png"
+   },
+   {
+    "rfilename": "app/screenshots/36-embed--generic-six-line-charts-grid.png"
+   },
+   {
+    "rfilename": "app/screenshots/37-embed--interactive-mathematical-function-plotter.png"
+   },
+   {
+    "rfilename": "app/screenshots/38-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/39-katex.png"
+   },
+   {
+    "rfilename": "app/screenshots/40-katex.png"
+   },
+   {
+    "rfilename": "app/screenshots/41-image--visual-vocabulary-choosing-the-right-chart-by-task.png"
+   },
+   {
+    "rfilename": "app/screenshots/42-katex.png"
+   },
+   {
+    "rfilename": "app/screenshots/5-embed--content-structure.png"
+   },
+   {
+    "rfilename": "app/screenshots/6-table.png"
+   },
+   {
+    "rfilename": "app/screenshots/7-katex.png"
+   },
+   {
+    "rfilename": "app/screenshots/8-katex.png"
+   },
+   {
+    "rfilename": "app/screenshots/9-table.png"
+   },
+   {
+    "rfilename": "app/scripts/EXPORT-PDF-BOOK.md"
+   },
+   {
+    "rfilename": "app/scripts/README-PDF-BOOK.md"
+   },
+   {
+    "rfilename": "app/scripts/export-latex.mjs"
+   },
+   {
+    "rfilename": "app/scripts/export-pdf-book-simple.mjs"
+   },
+   {
+    "rfilename": "app/scripts/export-pdf-book.mjs"
+   },
+   {
+    "rfilename": "app/scripts/export-pdf.mjs"
+   },
+   {
+    "rfilename": "app/scripts/extract-used-assets.mjs"
+   },
+   {
+    "rfilename": "app/scripts/generate-trackio-data.mjs"
+   },
+   {
+    "rfilename": "app/scripts/jitter-trackio-data.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/README.md"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/bib-cleaner.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/filters/equation-ids.lua"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/index.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/latex-converter.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/mdx-converter.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/metadata-extractor.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/package-lock.json"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/package.json"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/post-processor.mjs"
+   },
+   {
+    "rfilename": "app/scripts/latex-importer/reference-preprocessor.mjs"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/.cursorignore"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/README.md"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/env.example"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/index.mjs"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/input/pages.json"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/mdx-converter.mjs"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/notion-converter.mjs"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/package-lock.json"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/package.json"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/post-processor.mjs"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/static/bibliography.bib"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/static/frontmatter.mdx"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/test-comment-fix-processed.md"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/test-component-spacing.md"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/test-external-images.md"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/test-social-media.md"
+   },
+   {
+    "rfilename": "app/scripts/notion-importer/yarn.lock"
+   },
+   {
+    "rfilename": "app/scripts/screenshot-elements.mjs"
+   },
+   {
+    "rfilename": "app/scripts/sync-template.mjs"
+   },
+   {
+    "rfilename": "app/src/components/Accordion.astro"
+   },
+   {
+    "rfilename": "app/src/components/Footer.astro"
+   },
+   {
+    "rfilename": "app/src/components/FullWidth.astro"
+   },
+   {
+    "rfilename": "app/src/components/Glossary.astro"
+   },
+   {
+    "rfilename": "app/src/components/HeroArticle.astro"
+   },
+   {
+    "rfilename": "app/src/components/HeroPaper.astro"
+   },
+   {
+    "rfilename": "app/src/components/HfUser.astro"
+   },
+   {
+    "rfilename": "app/src/components/HtmlEmbed.astro"
+   },
+   {
+    "rfilename": "app/src/components/Image.astro"
+   },
+   {
+    "rfilename": "app/src/components/Note.astro"
+   },
+   {
+    "rfilename": "app/src/components/Quote.astro"
+   },
+   {
+    "rfilename": "app/src/components/RawHtml.astro"
+   },
+   {
+    "rfilename": "app/src/components/Reference.astro"
+   },
+   {
+    "rfilename": "app/src/components/Seo.astro"
+   },
+   {
+    "rfilename": "app/src/components/Sidenote.astro"
+   },
+   {
+    "rfilename": "app/src/components/Stack.astro"
+   },
+   {
+    "rfilename": "app/src/components/TableOfContents.astro"
+   },
+   {
+    "rfilename": "app/src/components/ThemeToggle.astro"
+   },
+   {
+    "rfilename": "app/src/components/Wide.astro"
+   },
+   {
+    "rfilename": "app/src/components/demo/ColorPicker.astro"
+   },
+   {
+    "rfilename": "app/src/components/demo/Palettes.astro"
+   },
+   {
+    "rfilename": "app/src/components/heroUtils.ts"
+   },
+   {
+    "rfilename": "app/src/content/article.mdx"
+   },
+   {
+    "rfilename": "app/src/content/assets/audio/audio-example.mp3"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/admin_seq_write.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/attention_evals.csv"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/attention_loss.csv"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/banner_visualisation_data.csv"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/continuous-glider.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/data.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/font-sprite-mapping.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/font-sprite.svg"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/formatting_filters.csv"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/fsx_seq_write.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/mnist-variant-model.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/relevance_filters.csv"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/root_seq_write.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/scratch_seq_write.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/typography_data.json"
+   },
+   {
+    "rfilename": "app/src/content/assets/data/vision.csv"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/article-template.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/finevision.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/maintain-the-unmaintainable.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/paper-template.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/placeholder-wide.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/placeholder.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/smoll-training-guide.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/image/visual-vocabulary-poster.png"
+   },
+   {
+    "rfilename": "app/src/content/assets/sprites/font-sprite.svg"
+   },
+   {
+    "rfilename": "app/src/content/bibliography.bib"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/best-practices.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/built-with-this.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/components.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/debug-components.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/getting-started.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/greetings.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/import-content.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/introduction.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/markdown.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/vibe-coding-charts.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/demo/writing-your-content.mdx"
+   },
+   {
+    "rfilename": "app/src/content/chapters/monroe-doctrine.mdx"
+   },
+   {
+    "rfilename": "app/src/content/embeds/arxiv/arxiv.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/arxiv/fetch_arxiv_api.py"
+   },
+   {
+    "rfilename": "app/src/content/embeds/arxiv/generate_umap.py"
+   },
+   {
+    "rfilename": "app/src/content/embeds/banner.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-bar.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-benchmark.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-confusion-matrix.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-equation-editor.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-line-quad.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-matrix.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-neural-network.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-pie-quad.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-pie.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-scatter.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/d3-umap-typography.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/demo/content-structure.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/rope-demo.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/sankey.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/attention-mechanisms.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/aws-bandwidth-bottleneck.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/gds-interactive-heatmaps.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/generic-d3-line-chart.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/generic-d3-six-line-charts.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/model-architecture-decision-flowchart.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/parameter-calculator.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/parameter-comparison.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/post-training-adventure.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/smol-playbook/train-model-decision-flowchart.html"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/1-download-fonts.mjs"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/2-generate-svgs.mjs"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/3-generate-pngs.mjs"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/4-generate-umap.py"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/5-generate-sprite.mjs"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/auto-continue-pipeline.sh"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/poetry.lock"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/pyproject.toml"
+   },
+   {
+    "rfilename": "app/src/content/embeds/typography/run-full-pipeline.sh"
+   },
+   {
+    "rfilename": "app/src/env.d.ts"
+   },
+   {
+    "rfilename": "app/src/pages/dataviz.astro"
+   },
+   {
+    "rfilename": "app/src/pages/index.astro"
+   },
+   {
+    "rfilename": "app/src/scripts/README.md"
+   },
+   {
+    "rfilename": "app/src/scripts/mermaid-zoom-optimized.js"
+   },
+   {
+    "rfilename": "app/src/scripts/mermaid-zoom.js"
+   },
+   {
+    "rfilename": "app/src/styles/_base.css"
+   },
+   {
+    "rfilename": "app/src/styles/_layout.css"
+   },
+   {
+    "rfilename": "app/src/styles/_print-book.css"
+   },
+   {
+    "rfilename": "app/src/styles/_print.css"
+   },
+   {
+    "rfilename": "app/src/styles/_reset.css"
+   },
+   {
+    "rfilename": "app/src/styles/_variables.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_button.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_card.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_code.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_form.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_mermaid.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_table.css"
+   },
+   {
+    "rfilename": "app/src/styles/components/_tag.css"
+   },
+   {
+    "rfilename": "app/src/styles/global.css"
+   },
+   {
+    "rfilename": "app/src/utils/extract-embeds.mjs"
+   },
+   {
+    "rfilename": "app/yarn.lock"
+   },
+   {
+    "rfilename": "create-research-article/cli.js"
+   },
+   {
+    "rfilename": "create-research-article/package.json"
+   },
+   {
+    "rfilename": "entrypoint.sh"
+   },
+   {
+    "rfilename": "nginx.conf"
+   },
+   {
+    "rfilename": "scripts/release.mjs"
+   }
+  ],
+  "subdomain": "chasenom-research-article-template",
+  "tags": [
+   "docker",
+   "research-article-template",
+   "research paper",
+   "scientific paper",
+   "data visualization",
+   "region:us"
+  ],
+  "usedStorage": 72195709
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ChasenOm/research-article-template",
+ "repo_type": "spaces",
+ "sha": "33b9a3e2a66479c4763354b203b656e11934a07f",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/ChasenOm/research-article-template"
+}

@@ -1,0 +1,19 @@
+{
+  "config_file": "risk_config.tumaco.json",
+  "config_sha256": "2fd7a0653aea2508e36cc4e3bf3e35560f824439237fd52654a903d6f9d5436e",
+  "generated_at": "2026-07-08T22:57:16+00:00",
+  "factores_activos": {
+    "densidad": 0.35,
+    "periferia": 0.3,
+    "actividad": 0.2,
+    "policia": 0.15
+  },
+  "perfiles": {
+    "densidad": "flat",
+    "periferia": "flat",
+    "actividad": "flat",
+    "policia": "flat"
+  },
+  "omitidos_sin_dato": [],
+  "celdas": 475
+}

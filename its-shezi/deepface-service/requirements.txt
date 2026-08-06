@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+deepface
+opencv-python
+Pillow
+numpy
+python-multipart
+tf-keras

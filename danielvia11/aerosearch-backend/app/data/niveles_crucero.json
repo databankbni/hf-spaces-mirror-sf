@@ -1,0 +1,41 @@
+{
+  "fuente_pdf": "ENR 1.7.pdf",
+  "nota": "Diccionario curado de la regla de asignacion de niveles de crucero segun derrota magnetica (regla semicircular OACI). Es la tabla mas transversal de todo el corpus -- no es especifica de Yopal, aplica a cualquier vuelo IFR/VFR en cualquier FIR de Colombia. CORREGIDO respecto a la version original de este archivo: esa version tomaba el limite de altitud donde el VFR deja de estar autorizado (aprox. FL175/FL165) de la tabla de RAC 91 (Tabla 7-3, pagina 205), cuya extraccion via find_tables()/layout tiene columnas que se desalinean visualmente. Se encontro despues una SEGUNDA copia de la misma tabla en ENR 1.7.pdf (paginas 3-4, 'Procedimientos de Reglaje de Altimetro'), en texto mucho mas limpio (encabezados 'ESPACIO AEREO INFERIOR'/'ESPACIO AEREO SUPERIOR' explicitos, sin celdas fusionadas ambiguas) y verificado con find_tables() sin ninguna ambiguedad de columnas: el limite real es FL195 (derrota 000-179) y FL185 (derrota 180-359) -- unos 20 FL mas alto de lo que se habia estimado inicialmente con la tabla de RAC 91. Por encima de esos niveles, la seccion 'ESPACIO AEREO SUPERIOR' de ENR 1.7 solo lista columnas IFR (ninguna columna VFR), confirmando que el VFR esta prohibido por completo en el espacio aereo superior, no solo restringido. Se corrige el dato con la fuente mas confiable (ENR 1.7) en vez de dejar la estimacion aproximada anterior, y se cambia la atribucion de fuente de RAC 91 a ENR 1.7 en consecuencia -- ver REGISTRO_CAMBIOS.md por la seccion que documenta esta correccion. Ademas se agrega la altitud de transicion de Colombia (18.000 FT, unica para todo el territorio incluido San Andres y Providencia), dato que faltaba y que es necesario para interpretar correctamente la tabla (determina cuando la posicion vertical se expresa en altitud vs. en nivel de vuelo).",
+  "textos": [
+    {
+      "id": "regla_ifr_000_179",
+      "pagina": 3,
+      "texto": "Regla de asignación de niveles de crucero (RAC 91 / ENR 1.7): para vuelos IFR con derrota magnética entre 000° y 179°, los niveles de vuelo autorizados son los impares en miles de pies: FL010, FL030, FL050, FL070, FL090... en pasos de 2000 FT, sin límite superior definido en esta dirección (continúa en el espacio aéreo superior)."
+    },
+    {
+      "id": "regla_vfr_000_179",
+      "pagina": 3,
+      "texto": "Regla de asignación de niveles de crucero (RAC 91 / ENR 1.7): para vuelos VFR con derrota magnética entre 000° y 179°, los niveles de vuelo autorizados son los impares en miles de pies más 500 FT: FL035, FL055, FL075, FL095... en pasos de 2000 FT, hasta FL195 como máximo. Por encima de ese nivel (espacio aéreo superior), el VFR está prohibido en Colombia."
+    },
+    {
+      "id": "regla_ifr_180_359",
+      "pagina": 3,
+      "texto": "Regla de asignación de niveles de crucero (RAC 91 / ENR 1.7): para vuelos IFR con derrota magnética entre 180° y 359°, los niveles de vuelo autorizados son los pares en miles de pies: FL020, FL040, FL060, FL080, FL100... en pasos de 2000 FT, sin límite superior definido en esta dirección (continúa en el espacio aéreo superior)."
+    },
+    {
+      "id": "regla_vfr_180_359",
+      "pagina": 3,
+      "texto": "Regla de asignación de niveles de crucero (RAC 91 / ENR 1.7): para vuelos VFR con derrota magnética entre 180° y 359°, los niveles de vuelo autorizados son los pares en miles de pies más 500 FT: FL045, FL065, FL085, FL105... en pasos de 2000 FT, hasta FL185 como máximo. Por encima de ese nivel (espacio aéreo superior), el VFR está prohibido en Colombia."
+    },
+    {
+      "id": "nota_vfr_prohibido_superior",
+      "pagina": 3,
+      "texto": "En Colombia (ENR 1.7, tabla de niveles de vuelo), el espacio aéreo superior (por encima de FL195 en derrota 000°-179° y de FL185 en derrota 180°-359°) es exclusivamente IFR: los vuelos VFR no están autorizados en ningún nivel del espacio aéreo superior, sin excepción."
+    },
+    {
+      "id": "separacion_minima_espacio_inferior",
+      "pagina": 4,
+      "texto": "En el espacio aéreo inferior de Colombia (ENR 1.7), la separación vertical mínima entre vuelos es: 500 FT entre vuelos VFR, 500 FT entre VFR e IFR, y 1000 FT o 2000 FT entre vuelos IFR según corresponda (según aplicabilidad de RVSM)."
+    },
+    {
+      "id": "altitud_transicion_colombia",
+      "pagina": 1,
+      "texto": "La altitud de transición en todo el territorio colombiano es de 18.000 pies (incluyendo el espacio aéreo de San Andrés y Providencia), aplicable dentro de los espacios aéreos controlados. El altímetro se ajusta a 29.92 pulgadas (1013.2 hPa) en las Regiones de Información de Vuelo (FIR) al cruzar esa altitud."
+    }
+  ]
+}

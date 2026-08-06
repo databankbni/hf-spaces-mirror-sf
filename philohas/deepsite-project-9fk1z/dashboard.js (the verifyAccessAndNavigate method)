@@ -1,0 +1,32 @@
+verifyAccessAndNavigate(page, requiredPerm = null) {
+        if (!this.isLoggedIn || !this.currentManager) {
+            this.showToast('Manager access required. Please login first.', 'error');
+            this.showLoginModal();
+            return;
+        }
+        if (requiredPerm && !this.hasPermission(requiredPerm)) {
+            this.showToast('You do not have permission to access this section', 'error');
+            return;
+        }
+        this.requestOTP(() => {
+            this.currentPage = page;
+            this.updateActiveNav();
+            this.loadPage(page);
+            if (window.innerWidth < 768) {
+                const sidebar = document.getElementById('sidebar');
+                if (sidebar) sidebar.classList.add('hidden');
+            }
+        });
+    }
+
+    updateSidebarPermissions() {
+        // Show/hide sidebar items based on permissions
+        document.querySelectorAll('.perm-item').forEach(el => {
+            const perm = el.getAttribute('data-perm');
+            if (perm && !this.hasPermission(perm)) {
+                el.style.display = 'none';
+            } else {
+                el.style.display = '';
+            }
+        });
+    }

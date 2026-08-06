@@ -1,0 +1,34 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "26612763b25698558e3a8a0330aeecefa2861aeeb2f28f2b8e48caef705a4f42",
+   "path": "models/umami/checkpoints/esm2_final_full_model.pth",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjY2MTI3NjNiMjU2OTg1NThlM2E4YTAzMzBhZWVjZWZhMjg2MWFlZWIyZjI4ZjJiOGU0OGNhZWY3MDVhNGY0MgpzaXplIDEzNjgyMjIzOQo=",
+   "size": 136822239,
+   "url": "https://huggingface.co/spaces/yylcqu123/pep2taste-api/resolve/173d91e563e91b154cb6df537f7738b95801fa1f/models/umami/checkpoints/esm2_final_full_model.pth"
+  },
+  {
+   "oid": "090514d7ea23e7512c641a0d53b6cc6b92cf11ddcca046b55994584714381cbe",
+   "path": "models/umami/checkpoints/pepbert_final_full_model.pt",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDkwNTE0ZDdlYTIzZTc1MTJjNjQxYTBkNTNiNmNjNmI5MmNmMTFkZGNjYTA0NmI1NTk5NDU4NDcxNDM4MWNiZQpzaXplIDIxMDczMTEyCg==",
+   "size": 21073112,
+   "url": "https://huggingface.co/spaces/yylcqu123/pep2taste-api/resolve/173d91e563e91b154cb6df537f7738b95801fa1f/models/umami/checkpoints/pepbert_final_full_model.pt"
+  },
+  {
+   "oid": "d76f2bd2903c40bac22582741ee3963eb7c010ddde8dabe0a8cf8382a6c63094",
+   "path": "models/umami/checkpoints/prott5_final_full_model.pth",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDc2ZjJiZDI5MDNjNDBiYWMyMjU4Mjc0MWVlMzk2M2ViN2MwMTBkZGRlOGRhYmUwYThjZjgzODJhNmM2MzA5NApzaXplIDQyMzI5NzgK",
+   "size": 4232978,
+   "url": "https://huggingface.co/spaces/yylcqu123/pep2taste-api/resolve/173d91e563e91b154cb6df537f7738b95801fa1f/models/umami/checkpoints/prott5_final_full_model.pth"
+  },
+  {
+   "oid": "06bfab35c36d66a5ca875e6381b3a59eb982ef9d69ed905cfeeff592a4551a60",
+   "path": "models/umami/pretrained/PepBERT-large-UniParc/tmodel_17.pt",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDZiZmFiMzVjMzZkNjZhNWNhODc1ZTYzODFiM2E1OWViOTgyZWY5ZDY5ZWQ5MDVjZmVlZmY1OTJhNDU1MWE2MApzaXplIDU5NTQwNDc0Cg==",
+   "size": 59540474,
+   "url": "https://huggingface.co/spaces/yylcqu123/pep2taste-api/resolve/173d91e563e91b154cb6df537f7738b95801fa1f/models/umami/pretrained/PepBERT-large-UniParc/tmodel_17.pt"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "anti-inflammation",
+    "type": "iv_therapy",
+    "name": "Anti-Inflammation",
+    "status": "active",
+    "price_from": "$249",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": true,
+    "fs_id": "5omgPd5Qnh2GnnWdZDLV",
+    "description": "Supports circulation by helping calm the body's inflammatory response.",
+    "keywords": [
+      "anti-inflammation",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "athletic-recovery",
+    "type": "iv_therapy",
+    "name": "Athletic Recovery",
+    "status": "active",
+    "price_from": "$249",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "wzk0sP1y0qP3kSCokkiv",
+    "description": "Essential amino acids, B vitamins, taurine, and magnesium for recovery from strenuous training.",
+    "keywords": [
+      "athletic recovery",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "beauty-iv",
+    "type": "iv_therapy",
+    "name": "Beauty IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "3KBFIqxanvDJ99lXCgkk",
+    "description": "Beauty and skin health IV formulation.",
+    "keywords": [
+      "beauty iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "energy-boost",
+    "type": "iv_therapy",
+    "name": "Energy Boost",
+    "status": "active",
+    "price_from": "$199",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "2mW0ZeuAV4RC36h7E6S9",
+    "description": "Sustainable energy and mental clarity through IV B vitamins and taurine.",
+    "keywords": [
+      "energy boost",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "get-hydrated-iv",
+    "type": "iv_therapy",
+    "name": "Get Hydrated IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "ar5c0f2PNcI6Rv1WjrLB",
+    "description": "Hydration IV therapy for wellness and recovery.",
+    "keywords": [
+      "get hydrated iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "hangover-iv",
+    "type": "iv_therapy",
+    "name": "Hangover IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "9RWLpuHI9iNlGt9PU678",
+    "description": "Recovery IV therapy for hangover relief.",
+    "keywords": [
+      "hangover iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "immunity",
+    "type": "iv_therapy",
+    "name": "Immunity",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "imUCciHdjWHDNq6saHBq",
+    "description": "Immune support IV formulation.",
+    "keywords": [
+      "immunity",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "myers-cocktail-iv",
+    "type": "iv_therapy",
+    "name": "Myers Cocktail IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "960S3vxmesPXOe4sbc22",
+    "description": "Classic Myers Cocktail IV vitamin and mineral blend.",
+    "keywords": [
+      "myers cocktail iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "nad-500-iv",
+    "type": "iv_therapy",
+    "name": "NAD+ 500 IV",
+    "status": "active",
+    "price_from": "$299",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": true,
+    "fs_id": "2OrVEz04GCtP0Sjsu0SW",
+    "description": "NAD+ infusion at the 500 mg level for cellular energy and longevity goals.",
+    "keywords": [
+      "nad+ 500 iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "nad-1000",
+    "type": "iv_therapy",
+    "name": "NAD+ 1000",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "4SxtO9YunNoaNsxJMgNy",
+    "description": "NAD+ infusion at the 1000 mg level for cellular energy and longevity goals.",
+    "keywords": [
+      "nad+ 1000",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "skinny-drip-iv",
+    "type": "iv_therapy",
+    "name": "Skinny Drip IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "GGQWEi4g6gitC6eXo3ch",
+    "description": "IV formulation positioned around body composition and metabolic support goals.",
+    "keywords": [
+      "skinny drip iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "stress-relief-iv",
+    "type": "iv_therapy",
+    "name": "Stress Relief IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "2YUQ4klm1zLQfQ7StFsK",
+    "description": "IV formulation positioned around stress, tension, and nervous system support.",
+    "keywords": [
+      "stress relief iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "super-b-hydration",
+    "type": "iv_therapy",
+    "name": "Super-B Hydration",
+    "status": "active",
+    "price_from": "$149",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "PEzPHlSnFpTZodLhGbvK",
+    "description": "A liter of electrolyte fluids with IV B vitamins for rehydration and energy conversion.",
+    "keywords": [
+      "super-b hydration",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "super-b-hydration-iv",
+    "type": "iv_therapy",
+    "name": "Super-B Hydration IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "AKCpefL4NIPbbEVBaDby",
+    "description": "Electrolyte and B vitamin hydration IV.",
+    "keywords": [
+      "super-b hydration iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "the-signature-drip-iv",
+    "type": "iv_therapy",
+    "name": "The Signature Drip IV",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "FHdgZXLjTqKH2CqULTW0",
+    "description": "ARYVV's signature IV blend.",
+    "keywords": [
+      "the signature drip iv",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "ultimate-beauty",
+    "type": "iv_therapy",
+    "name": "Ultimate Beauty",
+    "status": "active",
+    "price_from": "$299",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "LgFIBtwBzGDPzIh4iDTY",
+    "description": "B and C vitamins, minerals, electrolytes, and glutathione for hair, skin, and nail goals.",
+    "keywords": [
+      "ultimate beauty",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "ultimate-hangover",
+    "type": "iv_therapy",
+    "name": "Ultimate Hangover",
+    "status": "active",
+    "price_from": "$299",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "YmhNjebn2wzw0JjYLCa0",
+    "description": "B vitamins, electrolytes, and amino acids with anti-nausea and headache support, plus glutathione.",
+    "keywords": [
+      "ultimate hangover",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  },
+  {
+    "id": "ultimate-immunity",
+    "type": "iv_therapy",
+    "name": "Ultimate Immunity",
+    "status": "active",
+    "price_from": "$299",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/iv-therapy",
+    "tier": "PREMIUM",
+    "featured": false,
+    "fs_id": "vt9uXXUekq4P2VqgU8JS",
+    "description": "High-dose vitamin C, zinc, and glutathione to support the immune system during illness.",
+    "keywords": [
+      "ultimate immunity",
+      "iv",
+      "iv therapy",
+      "drip"
+    ]
+  }
+]

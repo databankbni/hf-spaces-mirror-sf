@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | KURDOVA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📦 Checkout</h1>
+
+<h2>Your Order</h2>
+
+<div id="checkout-items"></div>
+
+<h3 id="grand-total">
+    💰 Total: 0 IQD
+</h3>
+
+<form class="checkout-form">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="text" placeholder="City" required>
+
+<input type="text" placeholder="Address" required>
+
+<textarea placeholder="Notes (Optional)"></textarea>
+
+<button type="button" class="shop-btn">
+Complete Order
+</button>
+
+</form>
+
+</div>
+<script>
+const orderBtn = document.querySelector(".shop-btn");
+
+orderBtn.addEventListener("click", function () {
+
+    const name = document.querySelector('input[placeholder="Full Name"]').value;
+    const phone = document.querySelector('input[placeholder="Phone Number"]').value;
+    const city = document.querySelector('input[placeholder="City"]').value;
+    const address = document.querySelector('input[placeholder="Address"]').value;
+    const notes = document.querySelector("textarea").value;
+
+  const products = JSON.parse(localStorage.getItem("cart")) || [];
+
+let items = "";
+
+products.forEach(product => {
+
+items += `
+👗 ${product.title}
+📏 Size: ${product.size}
+💰 ${product.price}
+
+`;
+
+});
+
+const message = `
+🛍️ New Order
+
+🛍️ Products:
+${items}
+
+👤 Name: ${name}
+📱 Phone: ${phone}
+🏙️ City: ${city}
+📍 Address: ${address}
+
+📝 Notes: ${notes}
+`;
+const shopPhone = "9647504449537";
+
+window.open(
+`https://wa.me/${shopPhone}?text=${encodeURIComponent(message)}`,
+"_blank"
+);
+
+localStorage.removeItem("cart");
+
+alert("✅ Your Order has been received!");
+
+window.location.href = "index.html";
+});
+
+</script>
+
+<script src="checkout.js"></script>
+
+</body>
+</html>

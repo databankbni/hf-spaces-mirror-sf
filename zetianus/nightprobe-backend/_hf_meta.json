@@ -1,0 +1,22 @@
+{
+ "captured_at": "2026-08-04T17:15:20Z",
+ "hf_metadata": {
+  "sha": "65ed9eb51b9f96a10ad6b5af6164da1d37710832"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": "frontend/.gitignore",
+   "stored_as": "frontend/_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "zetianus/nightprobe-backend",
+ "repo_type": "spaces",
+ "sha": "65ed9eb51b9f96a10ad6b5af6164da1d37710832",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/zetianus/nightprobe-backend"
+}

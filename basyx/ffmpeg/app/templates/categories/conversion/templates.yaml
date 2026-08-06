@@ -1,0 +1,139 @@
+templates:
+  - id: mp4
+    name: Convert to MP4
+    category: conversion
+    description: Convert video to broadly compatible H.264/AAC MP4.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, mp4, h264, video]
+    estimated_runtime: medium
+    supported_inputs: [video, url, ytdlp]
+    supported_outputs: [mp4]
+    parameters: {}
+    pipeline: [{operation: convert_video, format: mp4}]
+    output: {format: mp4}
+    examples: [{input: {url: "https://example.com/input.mov"}, parameters: {}}]
+
+  - id: mov
+    name: Convert to MOV
+    category: conversion
+    description: Convert video to a MOV container using the shared video converter.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, mov, video, quicktime]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [mov]
+    parameters: {}
+    pipeline: [{operation: convert_video, format: mov}]
+    output: {format: mov}
+    examples: [{input: {url: "https://example.com/input.mp4"}, parameters: {}}]
+
+  - id: avi
+    name: Convert to AVI
+    category: conversion
+    description: Convert video to an AVI container using MPEG-4 video and MP3 audio.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, avi, video, legacy]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [avi]
+    parameters: {}
+    pipeline: [{operation: convert_video, format: avi}]
+    output: {format: avi}
+    examples: [{input: {url: "https://example.com/input.mp4"}, parameters: {}}]
+
+  - id: webm
+    name: Convert to WebM
+    category: conversion
+    description: Convert video to VP9/Opus WebM for modern web playback.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, webm, vp9, web]
+    estimated_runtime: slow
+    supported_inputs: [video, url]
+    supported_outputs: [webm]
+    parameters: {}
+    pipeline: [{operation: convert_video, format: webm}]
+    output: {format: webm}
+    examples: [{input: {url: "https://example.com/input.mp4"}, parameters: {}}]
+
+  - id: gif
+    name: Convert to GIF
+    category: conversion
+    description: Generate a palette-optimized animated GIF from video.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, gif, animation, image]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [gif]
+    parameters:
+      fps: {type: number, default: 10, minimum: 1, maximum: 30}
+      width: {type: integer, default: 480, minimum: 2, maximum: 3840}
+    pipeline: [{operation: generate_gif, fps: "{{ fps }}", width: "{{ width }}"}]
+    output: {format: gif}
+    examples:
+      - input: {url: "https://example.com/clip.mp4"}
+        parameters: {fps: 10, width: 480}
+
+  - id: mp3
+    name: Convert to MP3
+    category: conversion
+    description: Extract or convert media audio to 192 kbps MP3.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, mp3, audio, extract]
+    estimated_runtime: fast
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [mp3]
+    parameters: {}
+    pipeline: [{operation: convert_audio, format: mp3}]
+    output: {format: mp3}
+    examples: [{input: {url: "https://example.com/input.wav"}, parameters: {}}]
+
+  - id: wav
+    name: Convert to WAV
+    category: conversion
+    description: Convert media audio to uncompressed PCM WAV.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, wav, audio, pcm]
+    estimated_runtime: fast
+    supported_inputs: [video, audio, url]
+    supported_outputs: [wav]
+    parameters: {}
+    pipeline: [{operation: convert_audio, format: wav}]
+    output: {format: wav}
+    examples: [{input: {url: "https://example.com/input.mp3"}, parameters: {}}]
+
+  - id: aac
+    name: Convert to AAC
+    category: conversion
+    description: Convert media audio to AAC at a practical streaming bitrate.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, aac, audio, streaming]
+    estimated_runtime: fast
+    supported_inputs: [video, audio, url]
+    supported_outputs: [aac]
+    parameters: {}
+    pipeline: [{operation: convert_audio, format: aac}]
+    output: {format: aac}
+    examples: [{input: {url: "https://example.com/input.wav"}, parameters: {}}]
+
+  - id: flac
+    name: Convert to FLAC
+    category: conversion
+    description: Convert media audio to lossless FLAC.
+    author: Enterprise Media API
+    version: 1
+    tags: [conversion, flac, audio, lossless]
+    estimated_runtime: fast
+    supported_inputs: [video, audio, url]
+    supported_outputs: [flac]
+    parameters: {}
+    pipeline: [{operation: convert_audio, format: flac}]
+    output: {format: flac}
+    examples: [{input: {url: "https://example.com/input.wav"}, parameters: {}}]

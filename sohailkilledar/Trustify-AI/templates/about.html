@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  try { document.documentElement.setAttribute('data-theme', localStorage.getItem('trustify_theme') || 'dark'); } catch (e) {}
+</script>
+<meta charset="UTF-8">
+<title>About | Trustify AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Trustify AI is a forensic media verification platform built by Sohail Killedar, combining neural classification, news correlation and AI reasoning.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z' fill='%2321D4C4'/%3E%3Cpath d='M13 20L18 25L28 14' stroke='%230A0C10' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="about.css">
+<style>
+</style>
+</head>
+<body>
+
+<div class="sidebar-scrim" id="sidebarScrim" onclick="toggleSidebar()"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M13 20L18 25L28 14" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div><span class="brand-name">Trustify</span><span class="brand-tag">FORENSIC AI</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" class="nav-link"><i class="fas fa-magnifying-glass"></i> New Scan</a>
+    <a href="history.html" class="nav-link"><i class="fas fa-folder-open"></i> Case Files</a>
+    <a href="about.html" class="nav-link active"><i class="fas fa-user-shield"></i> About</a>
+  </nav>
+  <p class="rail-label">Recent Scans</p>
+  <div class="history-rail"><div class="history-list" id="historyList"></div></div>
+  <div class="sidebar-footer">
+    <button class="theme-toggle" onclick="toggleTheme()"><i id="themeIcon" class="fas fa-moon"></i><span id="themeLabel">Dark mode</span></button>
+    <p class="credit">Built by <strong>Sohail Killedar</strong></p>
+  </div>
+</aside>
+
+<header class="topbar">
+  <button class="icon-btn" onclick="toggleSidebar()"><i class="fas fa-bars"></i></button>
+  <div class="topbar-brand">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M13 20L18 25L28 14" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Trustify
+  </div>
+  <button class="icon-btn" onclick="toggleTheme()"><i id="themeIconMini" class="fas fa-moon"></i></button>
+</header>
+
+<main class="main">
+  <div class="about-wrap">
+    <p class="eyebrow">About the project</p>
+    <h1>Built to make verification feel like forensics, not guesswork.</h1>
+    <p class="lead">Trustify AI is a media-forensics tool that puts text claims, images and video clips through a three-stage pipeline — neural classification, global news correlation, and AI reasoning — and returns a single, explainable verdict.</p>
+
+    <div class="pipeline">
+      <div class="pipeline-step">
+        <div class="pipeline-num">01</div>
+        <div><h3>Neural Classification Engine</h3><p>Scores incoming content for fake-news probability, toxicity, and propaganda-style language using a locally-run classifier.</p></div>
+      </div>
+      <div class="pipeline-step">
+        <div class="pipeline-num">02</div>
+        <div><h3>Global News Similarity</h3><p>Cross-references the claim against live news sources to surface corroborating or contradicting headlines.</p></div>
+      </div>
+      <div class="pipeline-step">
+        <div class="pipeline-num">03</div>
+        <div><h3>AI Reasoning Synthesis</h3><p>A language model reads the combined evidence and writes a plain-language explanation behind the final verdict.</p></div>
+      </div>
+    </div>
+
+    <p class="eyebrow">Stack</p>
+    <div class="stack-grid">
+      <div class="stack-chip">Python / Flask</div>
+      <div class="stack-chip">Jinja2</div>
+      <div class="stack-chip">HTML / CSS / JS</div>
+      <div class="stack-chip">NLI Classifier</div>
+      <div class="stack-chip">News API</div>
+      <div class="stack-chip">LLM Reasoning</div>
+    </div>
+
+    <p class="eyebrow">Developer</p>
+    <div class="developer-card">
+      <div class="dev-avatar">SK</div>
+      <div>
+        <div class="dev-name">Sohail Killedar</div>
+        <div class="dev-role">DESIGNER &amp; DEVELOPER — TRUSTIFY AI</div>
+        <div class="dev-links">
+          <a href="https://sohailkilledar-trustify-ai.hf.space/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Project</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box">
+      <i class="fas fa-triangle-exclamation"></i>Trustify AI is a portfolio and research project. Verdicts are model-generated and can be wrong — always cross-check high-stakes claims against official sources before acting on them.
+    </div>
+  </div>
+</main>
+
+<script src="about.js">
+</script>
+</body>
+</html>

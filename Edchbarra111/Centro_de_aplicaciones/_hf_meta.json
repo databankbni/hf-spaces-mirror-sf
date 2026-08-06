@@ -1,0 +1,79 @@
+{
+ "captured_at": "2026-08-04T13:34:19Z",
+ "hf_metadata": {
+  "_id": "69a5ca88afe8843d3c266cb9",
+  "author": "Edchbarra111",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🌍",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "short_description": "Organiza los espacios para procesar información",
+   "title": "Centro De Aplicaciones"
+  },
+  "createdAt": "2026-03-02T17:36:08.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://edchbarra111-centro-de-aplicaciones.hf.space",
+  "id": "Edchbarra111/Centro_de_aplicaciones",
+  "lastModified": "2026-07-08T11:58:36.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "edchbarra111-centro-de-aplicaciones.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.50.4",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "a0ab793ac5ad56526300b583f0064bcdad92db11",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "a0ab793ac5ad56526300b583f0064bcdad92db11",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "edchbarra111-centro-de-aplicaciones",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Edchbarra111/Centro_de_aplicaciones",
+ "repo_type": "spaces",
+ "sha": "a0ab793ac5ad56526300b583f0064bcdad92db11",
+ "web_url": "https://huggingface.co/spaces/Edchbarra111/Centro_de_aplicaciones"
+}

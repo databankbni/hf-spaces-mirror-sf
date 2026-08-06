@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "bb5a2eea18ac5ed7a6dc4da577d3d18cdd0b04fdd4e7159fe73125e137432c61",
+   "path": "BudgetBuddy_Image_Header1.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmI1YTJlZWExOGFjNWVkN2E2ZGM0ZGE1NzdkM2QxOGNkZDBiMDRmZGQ0ZTcxNTlmZTczMTI1ZTEzNzQzMmM2MQpzaXplIDE0NzUxMTUK",
+   "size": 1475115,
+   "url": "https://huggingface.co/spaces/kode-with-klossy/3.3-groupA3-capstone/resolve/2094ef3d57301c7604623aeba8f12e4942fed07c/BudgetBuddy_Image_Header1.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Proxy Pool Manager{% endblock %}</title>
+    <link rel="stylesheet" href="/static/css/main.css">
+    {% block head_extra %}{% endblock %}
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="/" class="brand">Proxy Pool Manager</a>
+            <nav class="topnav">
+                <a href="/" class="{{ 'active' if active_page == 'dashboard' else '' }}">Dashboard</a>
+                <a href="/proxies" class="{{ 'active' if active_page == 'proxies' else '' }}">Proxies</a>
+                <a href="/stats" class="{{ 'active' if active_page == 'stats' else '' }}">Statistics</a>
+                <a href="/config" class="{{ 'active' if active_page == 'config' else '' }}">Config</a>
+                <a href="/sources" class="{{ 'active' if active_page == 'sources' else '' }}">Sources</a>
+                <a href="/about" class="{{ 'active' if active_page == 'about' else '' }}">About</a>
+                <a href="/profile" class="{{ 'active' if active_page == 'profile' else '' }}">Profile</a>
+            </nav>
+            {% if user %}
+            <div class="user-area">
+                <span class="username">{{ user.username }}</span>
+                <a href="/logout">退出</a>
+            </div>
+            {% endif %}
+        </div>
+    </header>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">Proxy Pool Manager v2.0</footer>
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>

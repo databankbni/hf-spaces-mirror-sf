@@ -1,0 +1,92 @@
+{
+ "captured_at": "2026-08-04T15:51:29Z",
+ "hf_metadata": {
+  "_id": "6a5fbc6d0d5b77336b799875",
+  "author": "akhaliq",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "red",
+   "colorTo": "blue",
+   "emoji": "🌖",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Laguna S 2.1"
+  },
+  "createdAt": "2026-07-21T18:37:33.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://akhaliq-laguna-s-2-1.hf.space",
+  "id": "akhaliq/Laguna-S-2.1",
+  "lastModified": "2026-07-27T16:04:13.000Z",
+  "likes": 3,
+  "models": [
+   "poolside/Laguna-S-2.1"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "akhaliq-laguna-s-2-1.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "e6a2dac4d0a71b2c598cc5ca0d95f6978d5c7608",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "e6a2dac4d0a71b2c598cc5ca0d95f6978d5c7608",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "akhaliq-laguna-s-2-1",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "akhaliq/Laguna-S-2.1",
+ "repo_type": "spaces",
+ "sha": "e6a2dac4d0a71b2c598cc5ca0d95f6978d5c7608",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/akhaliq/Laguna-S-2.1"
+}

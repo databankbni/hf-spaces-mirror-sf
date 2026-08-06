@@ -1,0 +1,59 @@
+{
+  "nota": "Zonas de espacio aereo de uso militar cercanas a El Yopal (SKYP): la zona de entrenamiento SKE1 (ENR 6.3, con datos de coordenadas y procedimiento operativo) y las zonas de operaciones militares MOA 80-84 (ENR 5.2). Se curo a mano porque find_tables() confirmo que la fila 'MOA 82 YOPAL' tiene su limite inferior (7000 FT) partido por el salto de pagina del PDF -- el valor queda huerfano en la fila inicial de la pagina siguiente sin ninguna etiqueta que lo asocie a MOA 82, un riesgo real de perder el dato o de que quede mal atribuido durante el chunking.",
+  "zona_entrenamiento": {
+    "fuente_pdf": "ENR 6.3.pdf",
+    "pagina": 3,
+    "identificacion": "SKE1",
+    "nombre": "Casanare",
+    "tipo": "Militar",
+    "limite_superior": "14000 FT",
+    "limite_inferior": "8000 FT",
+    "horario": "H24",
+    "administracion": "la Fuerza Aeroespacial Colombiana (FAC)",
+    "finalidad": "zona militar de maniobras e instrucción militar",
+    "frecuencia_control": "121.8 MHz (CENTAURO Información)",
+    "procedimiento_ats": "El sobrevuelo de aeronaves civiles en esta zona requiere autorización previa del Grupo Aéreo del Casanare (GACAS), con sede en El Yopal; las dependencias ATS del aeropuerto deben informar de cualquier aeronave que solicite ingresar a la zona.",
+    "limites_laterales": "Polígono desde el VOR/DME EYP de El Yopal. P-1: radial 059° a 30 NM. P-2: radial 059° a 50 NM (línea recta desde P-1). Arco de 50 NM hasta P-3 (radial 078° a 50 NM). P-4: radial 078° a 30 NM. Regreso a P-1 por arco de 30 NM."
+  },
+  "moas": {
+    "fuente_pdf": "ENR 5.2.pdf",
+    "zonas": [
+      {
+        "identificacion": "MOA 80 YOPAL",
+        "limite_superior": "9000 FT",
+        "limite_inferior": "7000 FT",
+        "horario": null,
+        "pagina": 17
+      },
+      {
+        "identificacion": "MOA 81 YOPAL",
+        "limite_superior": "9000 FT",
+        "limite_inferior": "7000 FT",
+        "horario": null,
+        "pagina": 17
+      },
+      {
+        "identificacion": "MOA 82 YOPAL",
+        "limite_superior": "9000 FT",
+        "limite_inferior": "7000 FT",
+        "horario": null,
+        "pagina": 17,
+        "nota": "El límite inferior (7000 FT) aparece en la fila inicial de la página siguiente del PDF (ENR 5.2 - 18) sin ninguna etiqueta que lo asocie -- se verificó manualmente que corresponde a este MOA."
+      },
+      {
+        "identificacion": "MOA 83 YOPAL",
+        "limite_superior": "9000 FT AMSL",
+        "limite_inferior": "7000 FT AMSL",
+        "horario": "H24 (activación y desactivación H24)",
+        "pagina": 18
+      },
+      {
+        "identificacion": "MOA 84 YOPAL",
+        "limite_superior": "9000 FT",
+        "limite_inferior": "7000 FT",
+        "horario": null,
+        "pagina": 18
+      }
+    ]
+  }
+}

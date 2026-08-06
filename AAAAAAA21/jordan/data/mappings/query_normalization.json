@@ -1,0 +1,28 @@
+{
+  "replacements": [
+    { "from": "hearth", "to": "heart" },
+    { "from": "healt", "to": "health" },
+    { "from": "weigth", "to": "weight" },
+    { "from": "fatige", "to": "fatigue" },
+    { "from": "longevety", "to": "longevity" },
+    { "from": "six packs", "to": "six pack" },
+    { "from": "develope", "to": "develop" },
+    { "from": "ghk cu", "to": "ghk-cu" },
+    { "from": "ghk-cu peptide", "to": "ghk-cu" },
+    { "from": "ghk cu peptide", "to": "ghk-cu" },
+    { "from": "bpc 157", "to": "bpc-157" },
+    { "from": "tb 500", "to": "tb-500" },
+    { "from": "cjc 1295", "to": "cjc-1295" },
+    { "from": "pt 141", "to": "pt-141" },
+    { "from": "skin care", "to": "skincare" },
+    { "from": "collagen support", "to": "collagen" },
+    { "from": "peptide for skin", "to": "skin peptide" },
+    { "from": "peptides for skin", "to": "skin peptide" },
+    { "from": "anti aging skin", "to": "anti-aging skin" },
+    { "from": "hair thinning", "to": "thinning hair" },
+    { "from": "blood labs", "to": "bloodlabs" },
+    { "from": "nad spray", "to": "nad+ spray" },
+    { "from": "compare bpc 157", "to": "compare bpc-157" },
+    { "from": "compare tb 500", "to": "compare tb-500" }
+  ]
+}

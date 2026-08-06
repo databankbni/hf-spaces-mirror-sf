@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Cancel superseded runs on the same ref to save minutes.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Lint · Typecheck · Test · Build
+    runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      # Unit tests and `next build` don't launch a browser, so skip the ~150 MB
+      # Chromium download during `npm ci`. The Docker job validates the browser.
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm install --no-audit --no-fund
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      # Anonymous-only build (no secrets needed); proves the bundle compiles.
+      - run: npm run build
+
+  docker:
+    name: Build Docker image
+    runs-on: ubuntu-latest
+    # Validates the Playwright-based Dockerfile actually builds. Heavier than the
+    # quality job (it pulls the Playwright base image); cached across runs.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build image (no push)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          tags: litmus:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "bloodlabs",
+    "type": "booking",
+    "name": "Bloodlabs",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Comprehensive blood testing with CLIA certified laboratories.",
+    "keywords": [
+      "bloodlabs",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  },
+  {
+    "id": "md-consultations",
+    "type": "booking",
+    "name": "MD Consultations",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Virtual and in-person consultations with board-certified physicians.",
+    "keywords": [
+      "md consultations",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  },
+  {
+    "id": "booster-shots",
+    "type": "booking",
+    "name": "Booster Shots",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Quick vitamin and wellness injections.",
+    "keywords": [
+      "booster shots",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  },
+  {
+    "id": "iv-therapy",
+    "type": "booking",
+    "name": "IV Therapy",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Intravenous vitamin and hydration therapy.",
+    "keywords": [
+      "iv therapy",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  },
+  {
+    "id": "nad-treatments",
+    "type": "booking",
+    "name": "NAD+ Treatments",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Anti-aging and cellular regeneration therapy.",
+    "keywords": [
+      "nad+ treatments",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  },
+  {
+    "id": "cryo-treatments",
+    "type": "booking",
+    "name": "Cryo Treatments",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Whole body and localized cryotherapy.",
+    "keywords": [
+      "cryo treatments",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  },
+  {
+    "id": "led-light-therapy",
+    "type": "booking",
+    "name": "LED Light Therapy",
+    "status": "active",
+    "price_from": "N/A",
+    "url": "https://aryvv-staging.web.app/bookings",
+    "description": "Phototherapy for skin health and wellness.",
+    "keywords": [
+      "led light therapy",
+      "book",
+      "appointment",
+      "in-clinic"
+    ]
+  }
+]

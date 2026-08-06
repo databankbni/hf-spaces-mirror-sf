@@ -1,0 +1,13 @@
+.vercel
+.env*
+saas-slim/.next/
+download/
+db/
+upload/
+tool-results/
+*.db
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.gif

@@ -1,0 +1,587 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "45d9b7d2da844ea75d868cc0fafc90f52e5aa8890bf9f648120cb9fcf94278a7",
+   "path": "ndcs/100 Congo FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDVkOWI3ZDJkYTg0NGVhNzVkODY4Y2MwZmFmYzkwZjUyZTVhYTg4OTBiZjlmNjQ4MTIwY2I5ZmNmOTQyNzhhNwpzaXplIDIwMzE1MDQ0Cg==",
+   "size": 20315044,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/100%20Congo%20FR.pdf"
+  },
+  {
+   "oid": "bba950c864f5b985fbc580face7bef7062cbda722c60fe53b5710ddd35d5b060",
+   "path": "ndcs/101 UAE.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmJhOTUwYzg2NGY1Yjk4NWZiYzU4MGZhY2U3YmVmNzA2MmNiZGE3MjJjNjBmZTUzYjU3MTBkZGQzNWQ1YjA2MApzaXplIDM1NzM4NjUK",
+   "size": 3573865,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/101%20UAE.pdf"
+  },
+  {
+   "oid": "75e368032fd263bd7ba62757515f19e1c7bbd1b0cae67a8cc80299d40f6c47eb",
+   "path": "ndcs/102 Lebanon.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzVlMzY4MDMyZmQyNjNiZDdiYTYyNzU3NTE1ZjE5ZTFjN2JiZDFiMGNhZTY3YThjYzgwMjk5ZDQwZjZjNDdlYgpzaXplIDMzOTg3OTkxCg==",
+   "size": 33987991,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/102%20Lebanon.pdf"
+  },
+  {
+   "oid": "c96864ef3893ce2529bb12ea2fb7e4ee9508266fab040701bab99cbfbb2cba50",
+   "path": "ndcs/102 NDC Kazakhstan 3.0 RUSS.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Yzk2ODY0ZWYzODkzY2UyNTI5YmIxMmVhMmZiN2U0ZWU5NTA4MjY2ZmFiMDQwNzAxYmFiOTljYmZiYjJjYmE1MApzaXplIDQwMzEwMTA5Cg==",
+   "size": 40310109,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/102%20NDC%20Kazakhstan%203.0%20RUSS.pdf"
+  },
+  {
+   "oid": "68cc14774c2cc3a5dd27c506aaa133987266ad1fe35009d0892c0abe87132c98",
+   "path": "ndcs/110 Gabon FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjhjYzE0Nzc0YzJjYzNhNWRkMjdjNTA2YWFhMTMzOTg3MjY2YWQxZmUzNTAwOWQwODkyYzBhYmU4NzEzMmM5OApzaXplIDQ3ODI4NTQK",
+   "size": 4782854,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/110%20Gabon%20FR.pdf"
+  },
+  {
+   "oid": "b6d73695e9c3d0cafad4767a1dcb5988de467aa4318c792062a2ee18732295e3",
+   "path": "ndcs/110 Morocco FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjZkNzM2OTVlOWMzZDBjYWZhZDQ3NjdhMWRjYjU5ODhkZTQ2N2FhNDMxOGM3OTIwNjJhMmVlMTg3MzIyOTVlMwpzaXplIDM0MDE3ODIK",
+   "size": 3401782,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/110%20Morocco%20FR.pdf"
+  },
+  {
+   "oid": "181148e41d5c31b05a537086fe3fc2d3f95cc3115dacfae48e32e4919d94b801",
+   "path": "ndcs/112 Bolivia ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTgxMTQ4ZTQxZDVjMzFiMDVhNTM3MDg2ZmUzZmMyZDNmOTVjYzMxMTVkYWNmYWU0OGUzMmU0OTE5ZDk0YjgwMQpzaXplIDE2MDMzMDAK",
+   "size": 1603300,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/112%20Bolivia%20ESP.pdf"
+  },
+  {
+   "oid": "df9b234bcda291bd71ddf0bf7e053686a6581bf40399db93d59e6fae80f3e0ba",
+   "path": "ndcs/114 Angola.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGY5YjIzNGJjZGEyOTFiZDcxZGRmMGJmN2UwNTM2ODZhNjU4MWJmNDAzOTlkYjkzZDU5ZTZmYWU4MGYzZTBiYQpzaXplIDk1MDI2MDIK",
+   "size": 9502602,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/114%20Angola.pdf"
+  },
+  {
+   "oid": "3f0435608e71e561c84eb3875d0994f2249b222455e4e5d9cba2460c7f21ec91",
+   "path": "ndcs/114 Sri Lanka.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6M2YwNDM1NjA4ZTcxZTU2MWM4NGViMzg3NWQwOTk0ZjIyNDliMjIyNDU1ZTRlNWQ5Y2JhMjQ2MGM3ZjIxZWM5MQpzaXplIDI5NzMyNTMK",
+   "size": 2973253,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/114%20Sri%20Lanka.pdf"
+  },
+  {
+   "oid": "c257cb90f1ac8ced54c346cff669384f3526e38ccf7ee5578e48dfc412998838",
+   "path": "ndcs/118 Ecuador ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YzI1N2NiOTBmMWFjOGNlZDU0YzM0NmNmZjY2OTM4NGYzNTI2ZTM4Y2NmN2VlNTU3OGU0OGRmYzQxMjk5ODgzOApzaXplIDE3NDY4NzkxCg==",
+   "size": 17468791,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/118%20Ecuador%20ESP.pdf"
+  },
+  {
+   "oid": "7f10d27eda15207681abc249e226428b8db093f63eb46e54331192cd800d7e0d",
+   "path": "ndcs/128 BELIZE.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2YxMGQyN2VkYTE1MjA3NjgxYWJjMjQ5ZTIyNjQyOGI4ZGIwOTNmNjNlYjQ2ZTU0MzMxMTkyY2Q4MDBkN2UwZApzaXplIDk5NTAzNDQ4Cg==",
+   "size": 99503448,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/128%20BELIZE.pdf"
+  },
+  {
+   "oid": "3112096186a9d06fecd02216fb800a7fa372227fd418cfbdcf3a78bd2b43e0b9",
+   "path": "ndcs/132 COTE D'IVOIRE FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzExMjA5NjE4NmE5ZDA2ZmVjZDAyMjE2ZmI4MDBhN2ZhMzcyMjI3ZmQ0MThjZmJkY2YzYTc4YmQyYjQzZTBiOQpzaXplIDUzMTM3MDYK",
+   "size": 5313706,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/132%20COTE%20D%27IVOIRE%20FR.pdf"
+  },
+  {
+   "oid": "e0a6cfe9e2430fa599015501d32871ff5725713024d653bdb1d30db12fd5b62d",
+   "path": "ndcs/135 Comoros FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTBhNmNmZTllMjQzMGZhNTk5MDE1NTAxZDMyODcxZmY1NzI1NzEzMDI0ZDY1M2JkYjFkMzBkYjEyZmQ1YjYyZApzaXplIDc3MDg2NTMK",
+   "size": 7708653,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/135%20Comoros%20FR.pdf"
+  },
+  {
+   "oid": "0e899d0b7eb48409bbcba41e02c2f1f914e05ffaa95a57a06a7ed28e8065c907",
+   "path": "ndcs/137 Mauritania FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MGU4OTlkMGI3ZWI0ODQwOWJiY2JhNDFlMDJjMmYxZjkxNGUwNWZmYWE5NWE1N2EwNmE3ZWQyOGU4MDY1YzkwNwpzaXplIDIwMTM4MTkyCg==",
+   "size": 20138192,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/137%20Mauritania%20FR.pdf"
+  },
+  {
+   "oid": "d850dbe364b36d9939885587c95fcf5ba10e1b2b7ec89567de225f0f71fbc151",
+   "path": "ndcs/137 Timor-Leste.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDg1MGRiZTM2NGIzNmQ5OTM5ODg1NTg3Yzk1ZmNmNWJhMTBlMWIyYjdlYzg5NTY3ZGUyMjVmMGY3MWZiYzE1MQpzaXplIDcyMzQ0MzUK",
+   "size": 7234435,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/137%20Timor-Leste.pdf"
+  },
+  {
+   "oid": "b4ea9e20bd288be90599718a9e27cc022a5ac003de5c3b9c5daddffe0665e336",
+   "path": "ndcs/138 Paraguay NDC 3.0 ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjRlYTllMjBiZDI4OGJlOTA1OTk3MThhOWUyN2NjMDIyYTVhYzAwM2RlNWMzYjljNWRhZGRmZmUwNjY1ZTMzNgpzaXplIDI5MDcwMTcyCg==",
+   "size": 29070172,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/138%20Paraguay%20NDC%203.0%20ESP.pdf"
+  },
+  {
+   "oid": "437f336e620e8db666e1954ea023bcdaf37804853c93371592f66109b769e574",
+   "path": "ndcs/146 Vanuatu NDC 3.0.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDM3ZjMzNmU2MjBlOGRiNjY2ZTE5NTRlYTAyM2JjZGFmMzc4MDQ4NTNjOTMzNzE1OTJmNjYxMDliNzY5ZTU3NApzaXplIDMxODA2NTIyCg==",
+   "size": 31806522,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/146%20Vanuatu%20NDC%203.0.pdf"
+  },
+  {
+   "oid": "49f41f21ddf19e7b0ec710e3a7afe7f05b7423533062fb17ccbf43006fdf123e",
+   "path": "ndcs/147 Sierra Leone NDC 3.0.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDlmNDFmMjFkZGYxOWU3YjBlYzcxMGUzYTdhZmU3ZjA1Yjc0MjM1MzMwNjJmYjE3Y2NiZjQzMDA2ZmRmMTIzZQpzaXplIDI4NDY2MDIK",
+   "size": 2846602,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/147%20Sierra%20Leone%20NDC%203.0.pdf"
+  },
+  {
+   "oid": "bb66fa1f89caa28ba9371c0035a2dc8777a2e66e7098b739d73401ca04dadfc6",
+   "path": "ndcs/15 Liechtenstein.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmI2NmZhMWY4OWNhYTI4YmE5MzcxYzAwMzVhMmRjODc3N2EyZTY2ZTcwOThiNzM5ZDczNDAxY2EwNGRhZGZjNgpzaXplIDExMzI0OTcK",
+   "size": 1132497,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/15%20Liechtenstein.pdf"
+  },
+  {
+   "oid": "950e71bd945a4a165aba3aed93546796584894ebe0093b9cc7deab9341d3f4f5",
+   "path": "ndcs/152 Rwanda NDC3.0 Final.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OTUwZTcxYmQ5NDVhNGExNjVhYmEzYWVkOTM1NDY3OTY1ODQ4OTRlYmUwMDkzYjljYzdkZWFiOTM0MWQzZjRmNQpzaXplIDU5Mjc2NjgK",
+   "size": 5927668,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/152%20Rwanda%20NDC3.0%20Final.pdf"
+  },
+  {
+   "oid": "76f07cabeba8618b814b6392783856541a61ad5063ad2bba15269583846577f0",
+   "path": "ndcs/153 The Bahamas NDC 3.0.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzZmMDdjYWJlYmE4NjE4YjgxNGI2MzkyNzgzODU2NTQxYTYxYWQ1MDYzYWQyYmJhMTUyNjk1ODM4NDY1NzdmMApzaXplIDM0MDM0OTcK",
+   "size": 3403497,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/153%20The%20Bahamas%20NDC%203.0.pdf"
+  },
+  {
+   "oid": "57606c72910cf29435395b00b0107a0896046b99e29dc76b44f3523bb3acf2b4",
+   "path": "ndcs/157 Costa Rica ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTc2MDZjNzI5MTBjZjI5NDM1Mzk1YjAwYjAxMDdhMDg5NjA0NmI5OWUyOWRjNzZiNDRmMzUyM2JiM2FjZjJiNApzaXplIDI3ODc2Njk5Cg==",
+   "size": 27876699,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/157%20Costa%20Rica%20ESP.pdf"
+  },
+  {
+   "oid": "75729210b9273ccde188d13fa4607b4977e159e96f7e167f133409e51cb1e6f2",
+   "path": "ndcs/157 NDC 3.0 México ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzU3MjkyMTBiOTI3M2NjZGUxODhkMTNmYTQ2MDdiNDk3N2UxNTllOTZmN2UxNjdmMTMzNDA5ZTUxY2IxZTZmMgpzaXplIDQ3NDQ5MTQK",
+   "size": 4744914,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/157%20NDC%203.0%20Me%CC%81xico%20ESP.pdf"
+  },
+  {
+   "oid": "246c838fe60b582f7aaccea8966af70e20483ae0c5efe018c421325ca29155c4",
+   "path": "ndcs/158 Cambodia.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjQ2YzgzOGZlNjBiNTgyZjdhYWNjZWE4OTY2YWY3MGUyMDQ4M2FlMGM1ZWZlMDE4YzQyMTMyNWNhMjkxNTVjNApzaXplIDMwMDMzODIK",
+   "size": 3003382,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/158%20Cambodia.pdf"
+  },
+  {
+   "oid": "12fe31f49c73ee27cd175b5b6843f2148c9b7bf63425158791bc1c34cad97283",
+   "path": "ndcs/166 Suriname.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTJmZTMxZjQ5YzczZWUyN2NkMTc1YjViNjg0M2YyMTQ4YzliN2JmNjM0MjUxNTg3OTFiYzFjMzRjYWQ5NzI4MwpzaXplIDIxNDg4NjIzCg==",
+   "size": 21488623,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/166%20Suriname.pdf"
+  },
+  {
+   "oid": "306e48051d22097b5e92d0d551b8194d0aa8c1bbb9636cd31de8fe1525e49ab2",
+   "path": "ndcs/179 BENIN FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzA2ZTQ4MDUxZDIyMDk3YjVlOTJkMGQ1NTFiODE5NGQwYWE4YzFiYmI5NjM2Y2QzMWRlOGZlMTUyNWU0OWFiMgpzaXplIDY1MDE0MzAK",
+   "size": 6501430,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/179%20BENIN%20FR.pdf"
+  },
+  {
+   "oid": "16aec478656af99f9c7e44e208e846188e80e8ae4f9ce567b65f0d42eb169b15",
+   "path": "ndcs/18 ANDORRA ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTZhZWM0Nzg2NTZhZjk5ZjljN2U0NGUyMDhlODQ2MTg4ZTgwZThhZTRmOWNlNTY3YjY1ZjBkNDJlYjE2OWIxNQpzaXplIDc0ODk5NzUK",
+   "size": 7489975,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/18%20ANDORRA%20ESP.pdf"
+  },
+  {
+   "oid": "21eff012c7f0256155b012530c1adbd660ba0da91be3e321072c93393cd99ae5",
+   "path": "ndcs/188 Canada.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjFlZmYwMTJjN2YwMjU2MTU1YjAxMjUzMGMxYWRiZDY2MGJhMGRhOTFiZTNlMzIxMDcyYzkzMzkzY2Q5OWFlNQpzaXplIDIxMzE0MTE0Cg==",
+   "size": 21314114,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/188%20Canada.pdf"
+  },
+  {
+   "oid": "ba0ad03ed3e42f242204e3e67a5597e2dfd107e2e804be80a42ef35552399d1a",
+   "path": "ndcs/21 KENYA.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmEwYWQwM2VkM2U0MmYyNDIyMDRlM2U2N2E1NTk3ZTJkZmQxMDdlMmU4MDRiZTgwYTQyZWYzNTU1MjM5OWQxYQpzaXplIDMxMzQxMTUK",
+   "size": 3134115,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/21%20KENYA.pdf"
+  },
+  {
+   "oid": "2636efb7ca69e74a99fb849e4d4dd1f061fce27499e5150ed3ffbc8ecac5cfab",
+   "path": "ndcs/222 Dominican Republic ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjYzNmVmYjdjYTY5ZTc0YTk5ZmI4NDllNGQ0ZGQxZjA2MWZjZTI3NDk5ZTUxNTBlZDNmZmJjOGVjYWM1Y2ZhYgpzaXplIDY3MjQ4MzAK",
+   "size": 6724830,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/222%20Dominican%20Republic%20ESP.pdf"
+  },
+  {
+   "oid": "a90b9753e0290131d27d27a14587448af46e6dc6240382274ee603f6b6d002af",
+   "path": "ndcs/23 Switzerland.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTkwYjk3NTNlMDI5MDEzMWQyN2QyN2ExNDU4NzQ0OGFmNDZlNmRjNjI0MDM4MjI3NGVlNjAzZjZiNmQwMDJhZgpzaXplIDU2MTM3NTEK",
+   "size": 5613751,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/23%20Switzerland.pdf"
+  },
+  {
+   "oid": "2c7dadc4cd2f3fa50fa5adbf683d13df860ea06357b367de5e07d492c9a90df0",
+   "path": "ndcs/29 Ethiopia.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmM3ZGFkYzRjZDJmM2ZhNTBmYTVhZGJmNjgzZDEzZGY4NjBlYTA2MzU3YjM2N2RlNWUwN2Q0OTJjOWE5MGRmMApzaXplIDE5MzA2MTcK",
+   "size": 1930617,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/29%20Ethiopia.pdf"
+  },
+  {
+   "oid": "054a52d6c0bea3315af703c1c68708fc1e4f3e4b2c0c9234b46260356c7533da",
+   "path": "ndcs/302 Venezuela ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDU0YTUyZDZjMGJlYTMzMTVhZjcwM2MxYzY4NzA4ZmMxZTRmM2U0YjJjMGM5MjM0YjQ2MjYwMzU2Yzc1MzNkYQpzaXplIDMxNTkwODY1Cg==",
+   "size": 31590865,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/302%20Venezuela%20ESP.pdf"
+  },
+  {
+   "oid": "ae228e210341f3c03b5d87dcab5a784ae94ff3d95044d0ecfd6784eb6447bcd6",
+   "path": "ndcs/32 Bahrain.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YWUyMjhlMjEwMzQxZjNjMDNiNWQ4N2RjYWI1YTc4NGFlOTRmZjNkOTUwNDRkMGVjZmQ2Nzg0ZWI2NDQ3YmNkNgpzaXplIDk0Nzk0NTAK",
+   "size": 9479450,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/32%20Bahrain.pdf"
+  },
+  {
+   "oid": "64d2d14059f0cb296f03fef4fc4fb2c44a18912b177c80de69e3cbd3c6c837e1",
+   "path": "ndcs/33 Tuvalu.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjRkMmQxNDA1OWYwY2IyOTZmMDNmZWY0ZmM0ZmIyYzQ0YTE4OTEyYjE3N2M4MGRlNjllM2NiZDNjNmM4MzdlMQpzaXplIDE1ODg1NjMK",
+   "size": 1588563,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/33%20Tuvalu.pdf"
+  },
+  {
+   "oid": "700a448ce022b34fda0384f545b8e35978c05c1615b4efcf872fafbcfe25622a",
+   "path": "ndcs/34 INDIA.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzAwYTQ0OGNlMDIyYjM0ZmRhMDM4NGY1NDViOGUzNTk3OGMwNWMxNjE1YjRlZmNmODcyZmFmYmNmZTI1NjIyYQpzaXplIDEwODM2MjMK",
+   "size": 1083623,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/34%20INDIA.pdf"
+  },
+  {
+   "oid": "5ca0640e025d2895dc52ae70a43e426666299aa87fa65b1849c7be560bc720fe",
+   "path": "ndcs/34 New Zealand.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NWNhMDY0MGUwMjVkMjg5NWRjNTJhZTcwYTQzZTQyNjY2NjI5OWFhODdmYTY1YjE4NDljN2JlNTYwYmM3MjBmZQpzaXplIDYzNzIwOTgK",
+   "size": 6372098,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/34%20New%20Zealand.pdf"
+  },
+  {
+   "oid": "74c9cad1fd44bab2c9a18cd9334d9cd7e435552710a28ba4000647c06f5782b6",
+   "path": "ndcs/34 Solomon Islands.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzRjOWNhZDFmZDQ0YmFiMmM5YTE4Y2Q5MzM0ZDljZDdlNDM1NTUyNzEwYTI4YmE0MDAwNjQ3YzA2ZjU3ODJiNgpzaXplIDEyMzc3NzAK",
+   "size": 1237770,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/34%20Solomon%20Islands.pdf"
+  },
+  {
+   "oid": "6e83f59f881b62bdcc0f361b39f77012f4950c02dba96f573fff53b1cfd1a299",
+   "path": "ndcs/35 Saint Lucia.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmU4M2Y1OWY4ODFiNjJiZGNjMGYzNjFiMzlmNzcwMTJmNDk1MGMwMmRiYTk2ZjU3M2ZmZjUzYjFjZmQxYTI5OQpzaXplIDE0NjYxMTMK",
+   "size": 1466113,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/35%20Saint%20Lucia.pdf"
+  },
+  {
+   "oid": "7dfc0d143285bcff73a900a133adf1e01d4ca5988de5471b27ce96f028e6d8aa",
+   "path": "ndcs/36 Australia NDC.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2RmYzBkMTQzMjg1YmNmZjczYTkwMGExMzNhZGYxZTAxZDRjYTU5ODhkZTU0NzFiMjdjZTk2ZjAyOGU2ZDhhYQpzaXplIDQ0MjE2NjUK",
+   "size": 4421665,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/36%20Australia%20NDC.pdf"
+  },
+  {
+   "oid": "cabf1528cf49ac728ca703fbf8de9f34b6edc7b5a2590735995d6a8553ab9176",
+   "path": "ndcs/37 NDC_3.0_Georgia.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Y2FiZjE1MjhjZjQ5YWM3MjhjYTcwM2ZiZjhkZTlmMzRiNmVkYzdiNWEyNTkwNzM1OTk1ZDZhODU1M2FiOTE3NgpzaXplIDI3NjMzNjgxCg==",
+   "size": 27633681,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/37%20NDC_3.0_Georgia.pdf"
+  },
+  {
+   "oid": "8fe5f2ca91390c4d99ad85fbbb1b42095265d9a00e813cd7dc0210c7afdb9a9c",
+   "path": "ndcs/38 Final Submission of Zambia NDC 3.0.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGZlNWYyY2E5MTM5MGM0ZDk5YWQ4NWZiYmIxYjQyMDk1MjY1ZDlhMDBlODEzY2Q3ZGMwMjEwYzdhZmRiOWE5YwpzaXplIDQ5NjQwNDUK",
+   "size": 4964045,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/38%20Final%20Submission%20of%20Zambia%20NDC%203.0.pdf"
+  },
+  {
+   "oid": "6b117dcf5e8a246a75a3772c98d5f1c71589c4fe0d44f85dacc4ef707338147a",
+   "path": "ndcs/39 Marshall Islands.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmIxMTdkY2Y1ZThhMjQ2YTc1YTM3NzJjOThkNWYxYzcxNTg5YzRmZTBkNDRmODVkYWNjNGVmNzA3MzM4MTQ3YQpzaXplIDYwMjc0NzkK",
+   "size": 6027479,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/39%20Marshall%20Islands.pdf"
+  },
+  {
+   "oid": "dc15f8b66632bc052ccc7c043d7f7f68b2aa18bddaa311dfbaffd8c7f1a392ce",
+   "path": "ndcs/39 PANAMA ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGMxNWY4YjY2NjMyYmMwNTJjY2M3YzA0M2Q3ZjdmNjhiMmFhMThiZGRhYTMxMWRmYmFmZmQ4YzdmMWEzOTJjZQpzaXplIDY2NDI5NzEK",
+   "size": 6642971,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/39%20PANAMA%20ESP.pdf"
+  },
+  {
+   "oid": "58ffb07ee7e75e97f69fdd64392e936899a9e3bc4aebb54d615432290ee11523",
+   "path": "ndcs/40 NIUE.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NThmZmIwN2VlN2U3NWU5N2Y2OWZkZDY0MzkyZTkzNjg5OWE5ZTNiYzRhZWJiNTRkNjE1NDMyMjkwZWUxMTUyMwpzaXplIDQyMzAwNjgK",
+   "size": 4230068,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/40%20NIUE.pdf"
+  },
+  {
+   "oid": "4c1c3389b78f7e921d0bc18b89a30353e3b183697f287b32e7e42c1d86c0def9",
+   "path": "ndcs/42 CUBA ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGMxYzMzODliNzhmN2U5MjFkMGJjMThiODlhMzAzNTNlM2IxODM2OTdmMjg3YjMyZTdlNDJjMWQ4NmMwZGVmOQpzaXplIDEzMDQ0OTkK",
+   "size": 1304499,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/42%20CUBA%20ESP.pdf"
+  },
+  {
+   "oid": "f9111a86cccf3e4e8f55782ac1233a576b6f298f23e9aa16b99a40dd7f691fa6",
+   "path": "ndcs/42 Eswatini.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjkxMTFhODZjY2NmM2U0ZThmNTU3ODJhYzEyMzNhNTc2YjZmMjk4ZjIzZTlhYTE2Yjk5YTQwZGQ3ZjY5MWZhNgpzaXplIDMxNTMzNjAK",
+   "size": 3153360,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/42%20Eswatini.pdf"
+  },
+  {
+   "oid": "8020becc08b5cd998ee98d64f7a5cdeb439935331bc0ff2b5fbd200c76ed17cb",
+   "path": "ndcs/42 Zimbabwe.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODAyMGJlY2MwOGI1Y2Q5OThlZTk4ZDY0ZjdhNWNkZWI0Mzk5MzUzMzFiYzBmZjJiNWZiZDIwMGM3NmVkMTdjYgpzaXplIDI0MTUzOTEK",
+   "size": 2415391,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/42%20Zimbabwe.pdf"
+  },
+  {
+   "oid": "e917b6213232efa601ce9bb74b71ea7b0e9ee6cdc144372fc683f43b700baf64",
+   "path": "ndcs/458 Colombia ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTkxN2I2MjEzMjMyZWZhNjAxY2U5YmI3NGI3MWVhN2IwZTllZTZjZGMxNDQzNzJmYzY4M2Y0M2I3MDBiYWY2NApzaXplIDcwMTAxMzMK",
+   "size": 7010133,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/458%20Colombia%20ESP.pdf"
+  },
+  {
+   "oid": "449ab27e7034184eda0638979b39ca39f73acb84b56dc09521c36283ac868471",
+   "path": "ndcs/45Samoa NDC3.0_FINAL.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDQ5YWIyN2U3MDM0MTg0ZWRhMDYzODk3OWIzOWNhMzlmNzNhY2I4NGI1NmRjMDk1MjFjMzYyODNhYzg2ODQ3MQpzaXplIDYxNTA1MTQK",
+   "size": 6150514,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/45Samoa%20NDC3.0_FINAL.pdf"
+  },
+  {
+   "oid": "9b397c5d7fa564a0f6d62137498756a6b90092929c956c2eb07985db0389e0da",
+   "path": "ndcs/48 RUSSIA RUSS.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWIzOTdjNWQ3ZmE1NjRhMGY2ZDYyMTM3NDk4NzU2YTZiOTAwOTI5MjljOTU2YzJlYjA3OTg1ZGIwMzg5ZTBkYQpzaXplIDYxMTU3MTEK",
+   "size": 6115711,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/48%20RUSSIA%20RUSS.pdf"
+  },
+  {
+   "oid": "f46723c9e7276d842d5c5e53d8f4b80a67cf79e16bd4d71e5a8497e68e669426",
+   "path": "ndcs/50 IRAQ ARB.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjQ2NzIzYzllNzI3NmQ4NDJkNWM1ZTUzZDhmNGI4MGE2N2NmNzllMTZiZDRkNzFlNWE4NDk3ZTY4ZTY2OTQyNgpzaXplIDUyNTMyNzEK",
+   "size": 5253271,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/50%20IRAQ%20ARB.pdf"
+  },
+  {
+   "oid": "b0e389a98ebe94e5cb9e8977c02b12a9220de531e572eaad26c47c7115092663",
+   "path": "ndcs/50 Maldives.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjBlMzg5YTk4ZWJlOTRlNWNiOWU4OTc3YzAyYjEyYTkyMjBkZTUzMWU1NzJlYWFkMjZjNDdjNzExNTA5MjY2MwpzaXplIDI3NTQ3MDYK",
+   "size": 2754706,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/50%20Maldives.pdf"
+  },
+  {
+   "oid": "2548b70f8069047d984a131d0b01d2b9fdb0527438bc98165b2c34569fe77f0a",
+   "path": "ndcs/51 Mauritius.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjU0OGI3MGY4MDY5MDQ3ZDk4NGExMzFkMGIwMWQyYjlmZGIwNTI3NDM4YmM5ODE2NWIyYzM0NTY5ZmU3N2YwYQpzaXplIDEzNDc3MDgK",
+   "size": 1347708,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/51%20Mauritius.pdf"
+  },
+  {
+   "oid": "7bccbe7949a7bd242d41738f3a44c80e5a697d2fdb73ab1f75d7a59a0cecbb86",
+   "path": "ndcs/52 Barbados NDC.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2JjY2JlNzk0OWE3YmQyNDJkNDE3MzhmM2E0NGM4MGU1YTY5N2QyZmRiNzNhYjFmNzVkN2E1OWEwY2VjYmI4NgpzaXplIDEzNzMwODkK",
+   "size": 1373089,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/52%20Barbados%20NDC.pdf"
+  },
+  {
+   "oid": "0474615130f19c37224fd9e2a236060f0e57d93b0867b2e0f3c1bfe2c75f3684",
+   "path": "ndcs/52 Monaco FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDQ3NDYxNTEzMGYxOWMzNzIyNGZkOWUyYTIzNjA2MGYwZTU3ZDkzYjA4NjdiMmUwZjNjMWJmZTJjNzVmMzY4NApzaXplIDIyNzY0NjMK",
+   "size": 2276463,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/52%20Monaco%20FR.pdf"
+  },
+  {
+   "oid": "14819c3311fa9b23800b6169312432e93738e0e21aba6aa2a6b85a440b7d2b61",
+   "path": "ndcs/56 Indonesia_Second NDC_2025.10.24.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTQ4MTljMzMxMWZhOWIyMzgwMGI2MTY5MzEyNDMyZTkzNzM4ZTBlMjFhYmE2YWEyYTZiODVhNDQwYjdkMmI2MQpzaXplIDExODEzMzMK",
+   "size": 1181333,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/56%20Indonesia_Second%20NDC_2025.10.24.pdf"
+  },
+  {
+   "oid": "f95dfd3236d0615d2b03331676c32ba893244b1ad94b779ed68682c9acffc976",
+   "path": "ndcs/58 Palau.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Zjk1ZGZkMzIzNmQwNjE1ZDJiMDMzMzE2NzZjMzJiYTg5MzI0NGIxYWQ5NGI3NzllZDY4NjgyYzlhY2ZmYzk3NgpzaXplIDQwMzEzODUK",
+   "size": 4031385,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/58%20Palau.pdf"
+  },
+  {
+   "oid": "38f99173365cedfaa0d11ce0fd6d6561e27f35941d46dbf0b79cc5f9253679e7",
+   "path": "ndcs/58 Somalia NDC 3.0.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzhmOTkxNzMzNjVjZWRmYWEwZDExY2UwZmQ2ZDY1NjFlMjdmMzU5NDFkNDZkYmYwYjc5Y2M1ZjkyNTM2NzllNwpzaXplIDE4Njc5MTg0Cg==",
+   "size": 18679184,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/58%20Somalia%20NDC%203.0.pdf"
+  },
+  {
+   "oid": "66ccb345080e44d95dc63a829c97cb12d4f2e22552f6cfecd9468d617ec9111c",
+   "path": "ndcs/61 Liberia.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjZjY2IzNDUwODBlNDRkOTVkYzYzYTgyOWM5N2NiMTJkNGYyZTIyNTUyZjZjZmVjZDk0NjhkNjE3ZWM5MTExYwpzaXplIDIzMTYwODAK",
+   "size": 2316080,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/61%20Liberia.pdf"
+  },
+  {
+   "oid": "7e3f8ea926079eedfc6c0fd3ec0754aa62a0c3ed8fa53acc8225e4c17e97270d",
+   "path": "ndcs/63Nauru NDC 3.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2UzZjhlYTkyNjA3OWVlZGZjNmMwZmQzZWMwNzU0YWE2MmEwYzNlZDhmYTUzYWNjODIyNWU0YzE3ZTk3MjcwZApzaXplIDIwNzAxODYK",
+   "size": 2070186,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/63Nauru%20NDC%203.pdf"
+  },
+  {
+   "oid": "725d8d896760de2b627e87750f3997455e8fbd61e9e2a5f16a4680210c37c292",
+   "path": "ndcs/65 Cameroon FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzI1ZDhkODk2NzYwZGUyYjYyN2U4Nzc1MGYzOTk3NDU1ZThmYmQ2MWU5ZTJhNWYxNmE0NjgwMjEwYzM3YzI5MgpzaXplIDE3NTEyNTQK",
+   "size": 1751254,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/65%20Cameroon%20FR.pdf"
+  },
+  {
+   "oid": "4742f0941581eec1f69cca1ade081b63643cf9463b4337bac8e8aa113c67362f",
+   "path": "ndcs/66 Central African Republic FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDc0MmYwOTQxNTgxZWVjMWY2OWNjYTFhZGUwODFiNjM2NDNjZjk0NjNiNDMzN2JhYzhlOGFhMTEzYzY3MzYyZgpzaXplIDIxNDQ4NjYK",
+   "size": 2144866,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/66%20Central%20African%20Republic%20FR.pdf"
+  },
+  {
+   "oid": "b0bac076dcb21838b3af1c6af9993ecdc3e320410f80c066a3924fafc814091f",
+   "path": "ndcs/67 Tunisia FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjBiYWMwNzZkY2IyMTgzOGIzYWYxYzZhZjk5OTNlY2RjM2UzMjA0MTBmODBjMDY2YTM5MjRmYWZjODE0MDkxZgpzaXplIDI0NDUwNDkK",
+   "size": 2445049,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/67%20Tunisia%20FR.pdf"
+  },
+  {
+   "oid": "4d52c8627b6d17a5eca48dd67db1a2a7f318171519876aeb1f01f9ead5f2c421",
+   "path": "ndcs/68 Micronesia.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGQ1MmM4NjI3YjZkMTdhNWVjYTQ4ZGQ2N2RiMWEyYTdmMzE4MTcxNTE5ODc2YWViMWYwMWY5ZWFkNWYyYzQyMQpzaXplIDQ3NjEzMzgK",
+   "size": 4761338,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/68%20Micronesia.pdf"
+  },
+  {
+   "oid": "ccb575a010fb041532eda55b2a34d821b3efa4a1f345f96dd12a053e5bb8060e",
+   "path": "ndcs/70 Nigeria NDC 3.0.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Y2NiNTc1YTAxMGZiMDQxNTMyZWRhNTViMmEzNGQ4MjFiM2VmYTRhMWYzNDVmOTZkZDEyYTA1M2U1YmI4MDYwZQpzaXplIDEzMjgyMTMxCg==",
+   "size": 13282131,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/70%20Nigeria%20NDC%203.0.pdf"
+  },
+  {
+   "oid": "9fbfb5389f75c013f5a34d2344bee3954144acbcd0e9db93e72de8b117955bd9",
+   "path": "ndcs/71 Eritrea.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWZiZmI1Mzg5Zjc1YzAxM2Y1YTM0ZDIzNDRiZWUzOTU0MTQ0YWNiY2QwZTlkYjkzZTcyZGU4YjExNzk1NWJkOQpzaXplIDI4MzI3OTYK",
+   "size": 2832796,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/71%20Eritrea.pdf"
+  },
+  {
+   "oid": "a219759c7ae2e5b66dce93f1ade3125ef577079a6178e885a0034d7b65340714",
+   "path": "ndcs/72HON NDC 3.0 2026 Oficial ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTIxOTc1OWM3YWUyZTViNjZkY2U5M2YxYWRlMzEyNWVmNTc3MDc5YTYxNzhlODg1YTAwMzRkN2I2NTM0MDcxNApzaXplIDY5NDIwMTU4Cg==",
+   "size": 69420158,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/72HON%20NDC%203.0%202026%20Oficial%20ESP.pdf"
+  },
+  {
+   "oid": "febfc2e79f408333e2369787f73c0b26c0a448a638c47bf2570c3fa9b88d56ac",
+   "path": "ndcs/76 Fiji NDC3.0_Final.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmViZmMyZTc5ZjQwODMzM2UyMzY5Nzg3ZjczYzBiMjZjMGE0NDhhNjM4YzQ3YmYyNTcwYzNmYTliODhkNTZhYwpzaXplIDQ2MzI3ODE0Cg==",
+   "size": 46327814,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/76%20Fiji%20NDC3.0_Final.pdf"
+  },
+  {
+   "oid": "1917f0814081daeb97d6f274900c62506baa757a6edc22d28b3634744f6875ea",
+   "path": "ndcs/77 Uruguay ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTkxN2YwODE0MDgxZGFlYjk3ZDZmMjc0OTAwYzYyNTA2YmFhNzU3YTZlZGMyMmQyOGIzNjM0NzQ0ZjY4NzVlYQpzaXplIDMwMjc5MjIK",
+   "size": 3027922,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/77%20Uruguay%20ESP.pdf"
+  },
+  {
+   "oid": "699754974f49151da9dbc73645c05fa0dab3a66638302ad70680fdec662bfa9a",
+   "path": "ndcs/79 Sao Tome and Principe.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Njk5NzU0OTc0ZjQ5MTUxZGE5ZGJjNzM2NDVjMDVmYTBkYWIzYTY2NjM4MzAyYWQ3MDY4MGZkZWM2NjJiZmE5YQpzaXplIDE0ODY2NTUzCg==",
+   "size": 14866553,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/79%20Sao%20Tome%20and%20Principe.pdf"
+  },
+  {
+   "oid": "860841fa3ed37025990d89e8eaf81d2ab58b0b45604a9725a4fefa98f9b128d3",
+   "path": "ndcs/80 Bangladesh.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODYwODQxZmEzZWQzNzAyNTk5MGQ4OWU4ZWFmODFkMmFiNThiMGI0NTYwNGE5NzI1YTRmZWZhOThmOWIxMjhkMwpzaXplIDYwOTEwMzMK",
+   "size": 6091033,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/80%20Bangladesh.pdf"
+  },
+  {
+   "oid": "ecf8d194e4613af949232c8e928d7a9c1f018c62ad81aa3a00008ad8d118c833",
+   "path": "ndcs/81 Moldova.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWNmOGQxOTRlNDYxM2FmOTQ5MjMyYzhlOTI4ZDdhOWMxZjAxOGM2MmFkODFhYTNhMDAwMDhhZDhkMTE4YzgzMwpzaXplIDE5MzAxMzkK",
+   "size": 1930139,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/81%20Moldova.pdf"
+  },
+  {
+   "oid": "982c0e8c652384fca18518f3825c9fb152f59aae5c04b9ea20ca6c30588fec69",
+   "path": "ndcs/82NDC de El Salvador 2025 ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OTgyYzBlOGM2NTIzODRmY2ExODUxOGYzODI1YzlmYjE1MmY1OWFhZTVjMDRiOWVhMjBjYTZjMzA1ODhmZWM2OQpzaXplIDc3MTA4NTIK",
+   "size": 7710852,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/82NDC%20de%20El%20Salvador%202025%20ESP.pdf"
+  },
+  {
+   "oid": "b3466638616e93b570f6d99b2a4ec3dc0b1b2dc48426591a49fe01408e7d6357",
+   "path": "ndcs/87 PERU ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjM0NjY2Mzg2MTZlOTNiNTcwZjZkOTliMmE0ZWMzZGMwYjFiMmRjNDg0MjY1OTFhNDlmZTAxNDA4ZTdkNjM1NwpzaXplIDk0MDg1ODYK",
+   "size": 9408586,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/87%20PERU%20ESP.pdf"
+  },
+  {
+   "oid": "bce223b98e46e29a83aa3561699f06628f708a3e7af0ad9de8b70c698d946fc6",
+   "path": "ndcs/91BKF-CDN 3.0_BURKINA FASO FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmNlMjIzYjk4ZTQ2ZTI5YTgzYWEzNTYxNjk5ZjA2NjI4ZjcwOGEzZTdhZjBhZDlkZThiNzBjNjk4ZDk0NmZjNgpzaXplIDE4NDMzNTgK",
+   "size": 1843358,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/91BKF-CDN%203.0_BURKINA%20FASO%20FR.pdf"
+  },
+  {
+   "oid": "8f6d4b82104f9bc5059d7bbda1a959de3c788fe231e7d9b88ce5539f9afcfa65",
+   "path": "ndcs/92 CDN3.0  BURUNDI FR.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGY2ZDRiODIxMDRmOWJjNTA1OWQ3YmJkYTFhOTU5ZGUzYzc4OGZlMjMxZTdkOWI4OGNlNTUzOWY5YWZjZmE2NQpzaXplIDM5MzYzOTUxCg==",
+   "size": 39363951,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/92%20CDN3.0%20%20BURUNDI%20FR.pdf"
+  },
+  {
+   "oid": "000a03cdd7e0bfe502b4060e27794876bcb0ba761b08a0ebb4d9d00b0e604cf6",
+   "path": "ndcs/92 NICARAGUA ESP.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDAwYTAzY2RkN2UwYmZlNTAyYjQwNjBlMjc3OTQ4NzZiY2IwYmE3NjFiMDhhMGViYjRkOWQwMGIwZTYwNGNmNgpzaXplIDM0ODI4NjMK",
+   "size": 3482863,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/92%20NICARAGUA%20ESP.pdf"
+  },
+  {
+   "oid": "f0842c3e83d3184e811222165f4a8e89935da7516648f8b2f671afdf1390508e",
+   "path": "ndcs/92 Tonga.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjA4NDJjM2U4M2QzMTg0ZTgxMTIyMjE2NWY0YThlODk5MzVkYTc1MTY2NDhmOGIyZjY3MWFmZGYxMzkwNTA4ZQpzaXplIDExMTg2NTg1Cg==",
+   "size": 11186585,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/92%20Tonga.pdf"
+  },
+  {
+   "oid": "c1bf6951cf9b0385ca2b2480e67adcd502f2f766985e24fd7c599cb91b12d7de",
+   "path": "ndcs/94 NDC 3.0 Cabo Verde.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YzFiZjY5NTFjZjliMDM4NWNhMmIyNDgwZTY3YWRjZDUwMmYyZjc2Njk4NWUyNGZkN2M1OTljYjkxYjEyZDdkZQpzaXplIDg5MDI1NzgK",
+   "size": 8902578,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/94%20NDC%203.0%20Cabo%20Verde.pdf"
+  },
+  {
+   "oid": "358805ee53eaba5e8908cb6c97ac8cbeb6dc06b765bea618b491a95407ed7a40",
+   "path": "ndcs/95 NDC3.0 Malawi.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzU4ODA1ZWU1M2VhYmE1ZTg5MDhjYjZjOTdhYzhjYmViNmRjMDZiNzY1YmVhNjE4YjQ5MWE5NTQwN2VkN2E0MApzaXplIDU1OTExNDIK",
+   "size": 5591142,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/95%20NDC3.0%20Malawi.pdf"
+  },
+  {
+   "oid": "57e1112af71c67426fb35a0f1f3e5d1b5678bbf4fdeed17fd68aa404721453b9",
+   "path": "ndcs/96 Azerbaijan.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTdlMTExMmFmNzFjNjc0MjZmYjM1YTBmMWYzZTVkMWI1Njc4YmJmNGZkZWVkMTdmZDY4YWE0MDQ3MjE0NTNiOQpzaXplIDcyODIwMDEK",
+   "size": 7282001,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/96%20Azerbaijan.pdf"
+  },
+  {
+   "oid": "8c9954b70adac1493506f71ad25567b0406e0a2dc925283a4662037d763fa909",
+   "path": "ndcs/99 Kyrgyzstan RUSS.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGM5OTU0YjcwYWRhYzE0OTM1MDZmNzFhZDI1NTY3YjA0MDZlMGEyZGM5MjUyODNhNDY2MjAzN2Q3NjNmYTkwOQpzaXplIDEyMzAzMzMzCg==",
+   "size": 12303333,
+   "url": "https://huggingface.co/spaces/jaff4r/Climate-Justice-in-NDCs/resolve/1129c0864459b81183ae2f91509bc843b8e2ffb7/ndcs/99%20Kyrgyzstan%20RUSS.pdf"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

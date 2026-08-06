@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Iris Model's Journey — Train, Host, Call</title>
+<style>
+  :root{
+    --paper:#FBF7EE;
+    --ink:#241F1A;
+    --soil:#5B4636;
+    --leaf:#3F6B4A;
+    --petal:#C0612B;
+    --sky:#3A6E8C;
+    --line:#D9CDB8;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family: 'Georgia', 'Iowan Old Style', serif;
+    line-height:1.6;
+  }
+  .display{
+    font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+    font-weight:700;
+  }
+  .mono{
+    font-family: 'SFMono-Regular','Menlo','Consolas',monospace;
+    font-size:0.85em;
+  }
+  header.hero{
+    padding:70px 8vw 60px;
+    border-bottom:3px solid var(--soil);
+    background:
+      radial-gradient(circle at 85% 20%, rgba(192,97,43,0.10), transparent 45%),
+      radial-gradient(circle at 10% 80%, rgba(63,107,74,0.12), transparent 50%);
+  }
+  .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:0.18em;
+    font-size:0.75rem;
+    color:var(--soil);
+    font-family:'Trebuchet MS', sans-serif;
+    margin-bottom:18px;
+  }
+  h1.display{
+    font-size:clamp(2.2rem, 5vw, 3.6rem);
+    margin:0 0 18px;
+    color:var(--ink);
+  }
+  .hero p.lede{
+    max-width:640px;
+    font-size:1.15rem;
+    color:var(--soil);
+  }
+  .badge-row{
+    margin-top:28px;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .badge{
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.8rem;
+    padding:6px 14px;
+    border:1.5px solid var(--soil);
+    border-radius:999px;
+    color:var(--soil);
+  }
+
+  main{
+    max-width:880px;
+    margin:0 auto;
+    padding:60px 8vw 100px;
+  }
+
+  .lemonade{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:5px solid var(--petal);
+    padding:28px 32px;
+    border-radius:4px;
+    margin-bottom:60px;
+  }
+  .lemonade h2{margin-top:0;font-size:1.3rem;}
+  .lemonade ol{margin:18px 0 0; padding-left:22px;}
+  .lemonade li{margin-bottom:8px;}
+
+  .stage{
+    position:relative;
+    padding:0 0 64px 64px;
+    border-left:2px solid var(--line);
+    margin-left:18px;
+  }
+  .stage:last-of-type{border-left:2px solid transparent;}
+  .stage .num{
+    position:absolute;
+    left:-22px;
+    top:0;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:var(--ink);
+    color:var(--paper);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Trebuchet MS', sans-serif;
+    font-weight:700;
+    font-size:1.1rem;
+  }
+  .stage.train .num{background:var(--leaf);}
+  .stage.save .num{background:var(--soil);}
+  .stage.host .num{background:var(--sky);}
+  .stage.call .num{background:var(--petal);}
+
+  .stage h2{
+    font-size:1.6rem;
+    margin:2px 0 4px;
+  }
+  .stage .where{
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.85rem;
+    color:var(--soil);
+    margin-bottom:16px;
+  }
+  .stage p{margin:0 0 14px;}
+
+  .explain{
+    background:#F1ECDD;
+    border-radius:4px;
+    padding:14px 18px;
+    font-size:0.95rem;
+    margin:0 0 18px;
+  }
+  .explain b{color:var(--soil);}
+
+  pre{
+    background:#1E1B17;
+    color:#E8E1D3;
+    padding:18px 20px;
+    border-radius:6px;
+    overflow-x:auto;
+    font-size:0.82rem;
+    line-height:1.55;
+    margin:0 0 18px;
+  }
+  pre .c{color:#8FA38C;} /* comments */
+  code{font-family:'SFMono-Regular','Menlo','Consolas',monospace;}
+
+  .filetable{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:18px;
+    font-size:0.92rem;
+  }
+  .filetable th, .filetable td{
+    border:1px solid var(--line);
+    padding:8px 12px;
+    text-align:left;
+  }
+  .filetable th{
+    background:#F1ECDD;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+
+  .result-chip{
+    display:inline-block;
+    background:#EAF2EC;
+    border:1px solid var(--leaf);
+    color:var(--leaf);
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.85rem;
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:14px;
+  }
+
+  .glossary{
+    margin-top:70px;
+  }
+  .glossary h2{font-size:1.6rem;}
+  .gloss-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px 28px;
+    margin-top:20px;
+  }
+  @media (max-width: 620px){
+    .gloss-grid{grid-template-columns:1fr;}
+  }
+  .term{
+    border-top:2px solid var(--ink);
+    padding-top:8px;
+  }
+  .term .word{
+    font-family:'Trebuchet MS', sans-serif;
+    font-weight:700;
+    font-size:0.95rem;
+    color:var(--petal);
+  }
+  .term p{margin:4px 0 0; font-size:0.92rem;}
+
+  .pipeline{
+    margin:70px 0;
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:8px;
+    padding:36px 30px;
+  }
+  .pipeline h2{
+    color:var(--paper);
+    margin-top:0;
+    font-size:1.3rem;
+  }
+  .pipe-row{
+    display:flex;
+    gap:0;
+    align-items:stretch;
+    margin-top:24px;
+    flex-wrap:wrap;
+  }
+  .pipe-step{
+    flex:1;
+    min-width:140px;
+    padding:18px 16px;
+    border:1px solid #4a443c;
+    text-align:center;
+  }
+  .pipe-step .label{
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.7rem;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    opacity:0.6;
+  }
+  .pipe-step .what{
+    font-family:'Trebuchet MS', sans-serif;
+    font-weight:700;
+    margin:6px 0 2px;
+    font-size:1.05rem;
+  }
+  .pipe-step .who{font-size:0.82rem;opacity:0.75;}
+  .arrow{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.4rem;
+    padding:0 6px;
+    opacity:0.5;
+  }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:36px 8vw 60px;
+    font-size:0.85rem;
+    color:var(--soil);
+    text-align:center;
+    font-family:'Trebuchet MS', sans-serif;
+  }
+  a{color:var(--sky);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">A personal ML deployment log</div>
+  <h1 class="display">The Iris Model's Journey</h1>
+  <p class="lede">
+    A record of training a small machine learning model, putting it on a free
+    public server, and calling it from an entirely separate program — the same
+    basic shape behind every real-world ML product, just shrunk down to fit
+    on a Tuesday afternoon.
+  </p>
+  <div class="badge-row">
+    <span class="badge">scikit-learn</span>
+    <span class="badge">Google Colab</span>
+    <span class="badge">Hugging Face Spaces</span>
+    <span class="badge">Gradio</span>
+  </div>
+</header>
+
+<main>
+
+  <div class="lemonade">
+    <h2 class="display">The whole idea, as a lemonade stand</h2>
+    <ol>
+      <li><b>Train</b> — figure out your lemonade recipe (the model learns patterns from data)</li>
+      <li><b>Save</b> — write the recipe down on paper (save the model as a file)</li>
+      <li><b>Host</b> — set up your stand somewhere people can find it (put the model on a public server)</li>
+      <li><b>Call</b> — someone walks up and asks for lemonade, you hand it over (an outside program asks for a prediction and gets one back)</li>
+    </ol>
+  </div>
+
+  <section class="stage train">
+    <div class="num">1</div>
+    <div class="where">Google Colab · free, in-browser, no installs</div>
+    <h2 class="display">Train the model</h2>
+    <div class="explain">
+      <b>What "training" really means:</b> the computer looked at 150 real
+      flowers, each with 4 known measurements and a known species, and
+      searched for patterns connecting the two — the same way a person might
+      eventually start guessing dog breeds correctly after seeing enough
+      labeled photos.
+    </div>
+<pre><span class="c"># Load 150 example flowers, each with 4 measurements + known species</span>
+<span style="color:#E8A87C">from</span> sklearn.datasets <span style="color:#E8A87C">import</span> load_iris
+<span style="color:#E8A87C">from</span> sklearn.model_selection <span style="color:#E8A87C">import</span> train_test_split
+<span style="color:#E8A87C">from</span> sklearn.ensemble <span style="color:#E8A87C">import</span> RandomForestClassifier
+<span style="color:#E8A87C">import</span> joblib
+
+data = load_iris()
+X, y = data.data, data.target
+
+<span class="c"># Hold some flowers back, so we can test honestly afterward</span>
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=<span style="color:#9FC9E0">0.2</span>, random_state=<span style="color:#9FC9E0">42</span>)
+
+<span class="c"># This line IS the learning step</span>
+model = RandomForestClassifier(n_estimators=<span style="color:#9FC9E0">100</span>, random_state=<span style="color:#9FC9E0">42</span>)
+model.fit(X_train, y_train)
+
+accuracy = model.score(X_test, y_test)
+<span style="color:#E8A87C">print</span>(<span style="color:#C9D88B">f"Accuracy: {accuracy:.2%}"</span>)   <span class="c"># → 96.67%</span>
+
+joblib.dump(model, <span style="color:#C9D88B">"iris_model.pkl"</span>)</pre>
+    <span class="result-chip">✓ Accuracy: 96.67%</span>
+    <p><b>Key idea:</b> a trained model is nothing mystical — it's just a file
+    full of numbers representing the rules it learned. That file is what
+    gets carried into every later step.</p>
+  </section>
+
+  <section class="stage save">
+    <div class="num">2</div>
+    <div class="where">One line of code, one new file</div>
+    <h2 class="display">Save it to a file</h2>
+    <div class="explain">
+      <b>Why this matters:</b> the trained model lives in memory while Colab
+      is open, but vanishes the moment the notebook closes. Saving it as
+      <code class="mono">iris_model.pkl</code> ("pickle" — Python's way of
+      freezing an object to disk) means it can be picked back up anywhere,
+      anytime, by any program.
+    </div>
+  </section>
+
+  <section class="stage host">
+    <div class="num">3</div>
+    <div class="where">Hugging Face Spaces · free server, public address</div>
+    <h2 class="display">Host the model</h2>
+    <div class="explain">
+      A Hugging Face Space is a small free computer that's always on,
+      reachable by anyone with the link. It needed exactly three files:
+    </div>
+    <table class="filetable">
+      <tr><th>File</th><th>Job</th></tr>
+      <tr><td class="mono">iris_model.pkl</td><td>The trained "brain" from Step 1</td></tr>
+      <tr><td class="mono">app.py</td><td>Code that loads the brain and answers questions</td></tr>
+      <tr><td class="mono">requirements.txt</td><td>A shopping list of libraries the server needs installed</td></tr>
+    </table>
+<pre><span style="color:#E8A87C">import</span> gradio <span style="color:#E8A87C">as</span> gr
+<span style="color:#E8A87C">import</span> joblib
+<span style="color:#E8A87C">import</span> numpy <span style="color:#E8A87C">as</span> np
+
+<span class="c"># Loaded once, when the server starts up</span>
+model = joblib.load(<span style="color:#C9D88B">"iris_model.pkl"</span>)
+species_names = [<span style="color:#C9D88B">"setosa"</span>, <span style="color:#C9D88B">"versicolor"</span>, <span style="color:#C9D88B">"virginica"</span>]
+
+<span style="color:#E8A87C">def</span> predict_flower(sepal_length, sepal_width, petal_length, petal_width):
+    features = np.array([[sepal_length, sepal_width, petal_length, petal_width]])
+    prediction = model.predict(features)[<span style="color:#9FC9E0">0</span>]
+    probabilities = model.predict_proba(features)[<span style="color:#9FC9E0">0</span>]
+    result = species_names[prediction]
+    confidence = probabilities[prediction]
+    <span style="color:#E8A87C">return</span> <span style="color:#C9D88B">f"{result} (confidence: {confidence:.1%})"</span>
+
+<span class="c"># One function → both a web page AND a callable API, automatically</span>
+demo = gr.Interface(
+    fn=predict_flower,
+    inputs=[gr.Number(label=<span style="color:#C9D88B">"Sepal Length (cm)"</span>, value=<span style="color:#9FC9E0">5.1</span>), <span class="c">...</span>],
+    outputs=gr.Textbox(label=<span style="color:#C9D88B">"Predicted Species"</span>),
+    title=<span style="color:#C9D88B">"Iris Flower Classifier"</span>,
+)
+demo.launch()</pre>
+    <p><b>Key idea:</b> <code class="mono">gr.Interface(...)</code> does a lot
+    of invisible work — it builds the web form you see, wires it to your
+    function, <i>and</i> exposes an API endpoint
+    (<code class="mono">/predict_flower</code>) that any outside program can
+    reach. One function, two doors in.</p>
+  </section>
+
+  <section class="stage call">
+    <div class="num">4</div>
+    <div class="where">A brand new, unrelated Colab notebook</div>
+    <h2 class="display">Call it from the outside</h2>
+    <div class="explain">
+      This proves it's a real, callable service — not just a web page. A
+      completely separate notebook, with zero knowledge of how the model was
+      built, asked it for an answer over the internet.
+    </div>
+<pre>!pip install gradio_client -q
+<span style="color:#E8A87C">from</span> gradio_client <span style="color:#E8A87C">import</span> Client
+
+client = Client(<span style="color:#C9D88B">"saiharish29/iris-flower-classifier"</span>)
+
+result = client.predict(
+    sepal_length=<span style="color:#9FC9E0">5.1</span>,
+    sepal_width=<span style="color:#9FC9E0">3.5</span>,
+    petal_length=<span style="color:#9FC9E0">1.4</span>,
+    petal_width=<span style="color:#9FC9E0">0.2</span>,
+    api_name=<span style="color:#C9D88B">"/predict_flower"</span>
+)
+<span style="color:#E8A87C">print</span>(result)</pre>
+    <span class="result-chip">✓ setosa (confidence: 100.0%) — answered in ~22ms</span>
+    <p><b>What actually happened under the hood:</b>
+    <code class="mono">client.predict(...)</code> sent a structured message
+    over the internet (an HTTP request) to the Hugging Face Space. The Space
+    ran <code class="mono">predict_flower</code> on its own server and sent
+    the answer back. This is the exact same mechanism phone apps use to talk
+    to company servers — <code class="mono">gradio_client</code> just hides
+    the raw wiring.</p>
+  </section>
+
+  <div class="pipeline">
+    <h2 class="display">The shape of it, start to finish</h2>
+    <div class="pipe-row">
+      <div class="pipe-step">
+        <div class="label">My computer</div>
+        <div class="what">Train model</div>
+        <div class="who">"I taught it"</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="pipe-step">
+        <div class="label">Hugging Face Space</div>
+        <div class="what">Host model</div>
+        <div class="who">"Anyone can reach it"</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="pipe-step">
+        <div class="label">Any other app</div>
+        <div class="what">Call model</div>
+        <div class="who">"I used it"</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="glossary">
+    <h2 class="display">Glossary, in plain English</h2>
+    <div class="gloss-grid">
+      <div class="term"><div class="word">Model</div><p>A file of learned patterns/rules, produced by training.</p></div>
+      <div class="term"><div class="word">Training</div><p>Showing the computer lots of labeled examples so it can find patterns.</p></div>
+      <div class="term"><div class="word">Accuracy</div><p>The percentage of test examples the model got right.</p></div>
+      <div class="term"><div class="word">.pkl file</div><p>A saved Python object — here, the trained model frozen to disk.</p></div>
+      <div class="term"><div class="word">Hosting</div><p>Putting a model on a server with a public address so others can reach it.</p></div>
+      <div class="term"><div class="word">API</div><p>A defined way for programs to talk to each other: data in, data out.</p></div>
+      <div class="term"><div class="word">Endpoint</div><p>The specific address/name of one function an API exposes, e.g. <code class="mono">/predict_flower</code>.</p></div>
+      <div class="term"><div class="word">Client</div><p>The program making the request — the "asker."</p></div>
+      <div class="term"><div class="word">Server</div><p>The program answering the request — the "responder," here the Hugging Face Space.</p></div>
+      <div class="term"><div class="word">Latency</div><p>How long it takes to get a response back, often measured in milliseconds.</p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Built and deployed end-to-end: training in Google Colab, hosted on Hugging Face Spaces with Gradio.<br>
+  Live model: <a href="https://huggingface.co/spaces/saiharish29/iris-flower-classifier" target="_blank">huggingface.co/spaces/saiharish29/iris-flower-classifier</a>
+</footer>
+
+</body>
+</html>

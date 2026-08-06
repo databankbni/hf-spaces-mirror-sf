@@ -1,0 +1,33 @@
+# AI-Powered Equity Research Platform — Hugging Face Space requirements
+#
+# IMPORTANT: use version FLOORS (>=), not exact pins.
+# The Space base image is Python 3.13; exact pins of older versions have no
+# prebuilt cp313 wheels and blow past the build timeout compiling from source.
+# Gradio itself is provided/managed by the Space runtime — do not pin it here.
+
+# ── Core ML / NLP ────────────────────────────────────────────────────────────
+datasets>=2.19
+sentence-transformers>=3.0
+transformers>=4.40        # FinBERT sentiment + in-domain classifier
+huggingface-hub>=0.30
+
+# ── Similarity search ────────────────────────────────────────────────────────
+faiss-cpu>=1.9
+
+# ── Model artifacts (sentiment_clf.joblib, price_scenario_model.joblib) ──────
+joblib>=1.3
+
+# ── Market data + scientific stack (all ship cp313 wheels at these floors) ───
+yfinance>=0.2.54
+curl_cffi>=0.7        # browser-impersonating session → reliable .info on cloud IPs
+numpy>=1.26,<3
+pandas>=2.2.3
+scikit-learn>=1.6
+matplotlib>=3.9.2
+
+# ── Document research (.pdf upload) ──────────────────────────────────────────
+pypdf>=4.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+requests>=2.32
+tqdm>=4.66

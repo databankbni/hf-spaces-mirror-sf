@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block title %}Statistics - Proxy Pool Manager{% endblock %}
+
+{% block content %}
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.total }}</div>
+        <div class="stat-label">Total</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.active }}</div>
+        <div class="stat-label">Active</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.inactive }}</div>
+        <div class="stat-label">Inactive</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{ (stats.active / stats.total * 100)|round(1) if stats.total > 0 else 0 }}%</div>
+        <div class="stat-label">Success Rate</div>
+    </div>
+</div>
+
+<div class="chart-grid">
+    <div class="card">
+        <h2 class="card-title">By Country</h2>
+        <div class="bar-chart">
+            {% for country, count in stats.by_country.items() %}
+            <div class="bar-item">
+                <span class="bar-label" title="{{ country }}">{{ country }}</span>
+                <div class="bar-container">
+                    <div class="bar-fill" style="width: {{ (count / stats.total * 100)|round }}%"></div>
+                </div>
+                <span class="bar-value">{{ count }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="card-title">By Source</h2>
+        <div class="bar-chart">
+            {% for source, count in stats.by_source.items() %}
+            <div class="bar-item">
+                <span class="bar-label" title="{{ source }}">{{ source }}</span>
+                <div class="bar-container">
+                    <div class="bar-fill" style="width: {{ (count / stats.total * 100)|round }}%"></div>
+                </div>
+                <span class="bar-value">{{ count }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h2 class="card-title">By Protocol</h2>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Protocol</th>
+                    <th>Count</th>
+                    <th>Percentage</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for protocol, count in stats.by_protocol.items() %}
+                <tr>
+                    <td><span class="protocol-badge">{{ protocol }}</span></td>
+                    <td><strong>{{ count }}</strong></td>
+                    <td>{{ (count / stats.total * 100)|round(1) if stats.total > 0 else 0 }}%</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

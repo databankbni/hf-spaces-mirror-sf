@@ -1,0 +1,12 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "358e8e8177f4a9c0512bef3cbcc065d0febdb5d59b919a18940a91b073768114",
+   "path": "Genisi.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzU4ZThlODE3N2Y0YTljMDUxMmJlZjNjYmNjMDY1ZDBmZWJkYjVkNTliOTE5YTE4OTQwYTkxYjA3Mzc2ODExNApzaXplIDEzNDMyNjIK",
+   "size": 1343262,
+   "url": "https://huggingface.co/spaces/AnesKAM/Genisi/resolve/574a69555a17028632ebb9891591ea6063079e4c/Genisi.png"
+  }
+ ],
+ "oversize_not_stored": []
+}

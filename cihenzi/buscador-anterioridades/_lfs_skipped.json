@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "3802e7462c75d913c4f20949d8199e0e7ad76f991d7612b7af8b8241180d961d",
+   "path": "data/marcas_oponibles.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzgwMmU3NDYyYzc1ZDkxM2M0ZjIwOTQ5ZDgxOTllMGU3YWQ3NmY5OTFkNzYxMmI3YWY4YjgyNDExODBkOTYxZApzaXplIDYxNDk4MDIK",
+   "size": 6149802,
+   "url": "https://huggingface.co/spaces/cihenzi/buscador-anterioridades/resolve/f93d76f61c81a5ae0c6a8a9ad45bd06d6225efc2/data/marcas_oponibles.parquet"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

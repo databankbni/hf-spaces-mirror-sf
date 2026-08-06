@@ -1,0 +1,4 @@
+if (!this.hasPermission('delete_staff')) {
+            this.showToast('You do not have permission to delete staff members', 'error');
+            return;
+        }

@@ -1,0 +1,27 @@
+# Ruff configuration file
+target-version = "py312"
+line-length = 100
+
+[lint]
+# E: Error, F: Pyflakes, W: Warning, UP: pyupgrade, B: bugbear, I: isort
+# C4: comprehensions, SIM: simplify, RUF: ruff-specific
+# PD: pandas-vet, NPY: numpy-specific, PT: pytest-style
+select = ["E", "F", "UP", "B", "I", "W", "PD", "NPY"]
+ignore = ["E501"]
+
+# Allow fix for all enabled rules (when `--fix`) is provided.
+fixable = ["ALL"]
+unfixable = []
+
+[format]
+# Use double quotes for strings.
+quote-style = "double"
+
+# Indent with spaces, rather than tabs.
+indent-style = "space"
+
+# Respect the line length limit.
+skip-magic-trailing-comma = false
+
+# Use LF line endings.
+line-ending = "lf"

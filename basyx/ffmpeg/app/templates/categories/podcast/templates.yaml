@@ -1,0 +1,99 @@
+templates:
+  - id: podcast_video
+    name: Podcast Video
+    category: podcast
+    description: Normalize and encode a recorded podcast video for full-length HD publishing.
+    author: Enterprise Media API
+    version: 1
+    tags: [podcast, video, youtube, audio]
+    estimated_runtime: slow
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: medium, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/podcast-recording.mp4"}
+        parameters: {crf: 23}
+
+  - id: podcast_short
+    name: Podcast Short
+    category: podcast
+    description: Trim a podcast excerpt and prepare it as a normalized vertical social clip.
+    author: Enterprise Media API
+    version: 1
+    tags: [podcast, short, vertical, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      start: {type: number, default: 0, minimum: 0, maximum: 86400}
+      duration: {type: number, default: 60, minimum: 1, maximum: 180}
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: trim, start: "{{ start }}", duration: "{{ duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/episode.mp4"}
+        parameters: {start: 120, duration: 60}
+
+  - id: audiogram
+    name: Podcast Audiogram
+    category: podcast
+    description: Combine a supplied audiogram artwork image and podcast audio into a shareable video.
+    author: Enterprise Media API
+    version: 1
+    tags: [podcast, audiogram, image, audio]
+    estimated_runtime: medium
+    supported_inputs: [image, audio]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 30, minimum: 1, maximum: 3600}
+      fps: {type: integer, default: 30, minimum: 1, maximum: 60}
+    pipeline:
+      - {operation: image_to_video, duration: "{{ duration }}", fps: "{{ fps }}"}
+      - operation: replace_audio
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: 24, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/audiogram.png"}
+          - {url: "https://example.com/clip.mp3"}
+        parameters: {duration: 30}
+
+  - id: waveform_video
+    name: Waveform Video
+    category: podcast
+    description: Turn a supplied waveform artwork image and matching audio into an HD podcast visualization.
+    author: Enterprise Media API
+    version: 1
+    tags: [podcast, waveform, visualization, audio]
+    estimated_runtime: medium
+    supported_inputs: [image, audio]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 60, minimum: 1, maximum: 3600}
+      width: {type: integer, default: 1920, minimum: 2, maximum: 7680}
+      height: {type: integer, default: 1080, minimum: 2, maximum: 4320}
+    pipeline:
+      - {operation: resize_image, width: "{{ width }}", height: "{{ height }}", fit: contain, format: png}
+      - {operation: image_to_video, duration: "{{ duration }}", fps: 30}
+      - operation: replace_audio
+        inputs: [current, original:1]
+      - {operation: normalize_video}
+      - {operation: compress, crf: 23, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - inputs:
+          - {url: "https://example.com/waveform.png"}
+          - {url: "https://example.com/podcast.mp3"}
+        parameters: {duration: 60}

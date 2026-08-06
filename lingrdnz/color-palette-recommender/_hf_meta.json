@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:30:21Z",
+ "hf_metadata": {
+  "sha": "e1429fc6394498fe127bfcac4f2581a841c5aea3"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "lingrdnz/color-palette-recommender",
+ "repo_type": "spaces",
+ "sha": "e1429fc6394498fe127bfcac4f2581a841c5aea3",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/lingrdnz/color-palette-recommender"
+}

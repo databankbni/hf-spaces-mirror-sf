@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "49804bf7767809be5d5bfe9dc25f401442e0d24f242dded6b6dabea56bb645b0",
+   "path": "HTSAT_AudioSet_Saved_1.ckpt",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDk4MDRiZjc3Njc4MDliZTVkNWJmZTlkYzI1ZjQwMTQ0MmUwZDI0ZjI0MmRkZWQ2YjZkYWJlYTU2YmI2NDViMApzaXplIDEyNzA3Mjc1OQo=",
+   "size": 127072759,
+   "url": "https://huggingface.co/spaces/teamup-tech/HTS-AT/resolve/959a2700fc71d1bda44ddd11a21282b0c6b2b841/HTSAT_AudioSet_Saved_1.ckpt"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

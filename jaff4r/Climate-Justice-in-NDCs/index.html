@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNU-EHS FAST Team | JUST-NDC: Assessing Transformative Climate Justice in NDC 3.0</title>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/svg-pan-zoom@3.6.1/dist/svg-pan-zoom.min.js"></script>
+    <style>
+        :root {
+            --primary: #004d80; 
+            --secondary: #009edb; 
+            --accent: #2e7d32; 
+            --pending: #FDBE02; /* Mango for pending map items */
+            --bg-color: #f4f7f6;
+            --text-main: #333333;
+            --card-bg: #ffffff;
+            --border: #e0e0e0;
+        }
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; display: flex; color: var(--text-main); background-color: var(--bg-color); }
+        
+        .sidebar { width: 280px; background-color: var(--card-bg); height: 100vh; padding: 30px 20px; box-sizing: border-box; border-right: 1px solid var(--border); box-shadow: 2px 0 5px rgba(0,0,0,0.05); position: fixed; overflow-y: auto; }
+        .sidebar h2 { font-size: 1.1rem; color: var(--primary); margin-bottom: 30px; text-transform: uppercase; letter-spacing: 1px; border-bottom: 2px solid var(--secondary); padding-bottom: 10px; }
+        .sidebar button { display: block; width: 100%; padding: 14px 18px; margin-bottom: 12px; border: none; background: transparent; cursor: pointer; text-align: left; border-radius: 12px; font-size: 1rem; color: var(--text-main); transition: all 0.2s ease; font-weight: 500; }
+        .sidebar button:hover { background: #eef5f9; color: var(--primary); transform: translateX(5px); }
+        .sidebar button.active-btn { background: var(--primary); color: #fff; }
+        
+        .content { margin-left: 280px; flex-grow: 1; padding: 50px; box-sizing: border-box; max-width: 1400px; }
+        .page { display: none; animation: fadeIn 0.4s; }
+        .page.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        h1 { color: var(--primary); font-size: 2.2rem; margin-top: 0; }
+        h2 { color: var(--secondary); margin-top: 40px; }
+        p { line-height: 1.6; font-size: 1.05rem; }
+        
+        .card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 25px; }
+        .lang-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 15px; margin-bottom: 30px; }
+        .card { padding: 30px; border-radius: 16px; background: var(--card-bg); border-left: 5px solid #ccc; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.2s; }
+        
+        .lang-card { padding: 20px; border-radius: 16px; background: #fff; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border-bottom: 4px solid var(--secondary); transition: transform 0.2s; }
+        .lang-card h2 { margin: 0; color: var(--primary); font-size: 2.2rem; }
+        .lang-card p { margin: 5px 0 0 0; color: #555; font-weight: 500; font-size: 0.95rem; }
+        .card:hover, .lang-card:hover { transform: translateY(-3px); }
+        
+        .ui-box { background: #fff; padding: 25px; border-radius: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-top: 25px; border: 1px solid var(--border); }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 12px 15px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+        
+        .sticky-th th { background-color: #f8f9fa; color: var(--primary); font-weight: 600; position: sticky; top: 0; z-index: 10; cursor: pointer; user-select: none; transition: background 0.2s; }
+        .sticky-th th:hover { background-color: #e9ecef; }
+        .sticky-th th::after { content: ' \21D5'; font-size: 0.8rem; color: #999; }
+        .sort-asc::after { content: ' \2191' !important; color: var(--primary) !important; }
+        .sort-desc::after { content: ' \2193' !important; color: var(--primary) !important; }
+        
+        .no-sort::after { content: none !important; }
+        .no-sort { cursor: default !important; }
+        .no-sort:hover { background-color: #f8f9fa !important; }
+
+        .table-container { max-height: 400px; overflow-y: auto; margin-bottom: 30px; border-bottom: 1px solid var(--border); }
+        
+        .matrix-table { margin-top: 20px; border: 1px solid #999; }
+        .matrix-table th, .matrix-table td { border: 1px solid #666; font-size: 0.95rem; line-height: 1.4; cursor: default; }
+        .matrix-table th::after { content: none; }
+        .col-dim { font-weight: bold; background-color: #ffffff; width: 15%; }
+        .col-absent { background-color: #e2e3e5; width: 15%; }
+        .col-weak { background-color: #d48b71; width: 20%; color: #000; }
+        .col-mod { background-color: #c9c05e; width: 25%; color: #000; }
+        .col-strong { background-color: #88b08d; width: 25%; color: #000; }
+        .matrix-header { font-weight: 700; font-size: 1.05rem; }
+
+        .status-badge { padding: 8px 15px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; cursor: pointer; user-select: none; display: inline-block; border: 1px solid rgba(0,0,0,0.1); transition: transform 0.1s; }
+        .status-badge:active { transform: scale(0.95); }
+        .badge-done { background: #e8f5e9; color: var(--accent); box-shadow: 0 2px 4px rgba(46, 125, 50, 0.2); }
+        .badge-pending { background: #fff8dc; color: #8a6d0b; box-shadow: 0 2px 4px rgba(253, 190, 2, 0.15); }
+        
+        .download-btn { background-color: var(--secondary); color: white; padding: 6px 12px; border-radius: 8px; text-decoration: none; font-size: 0.85rem; font-weight: bold; transition: background 0.2s; white-space: nowrap; border: none; cursor: pointer;}
+        .download-btn:hover { background-color: var(--primary); }
+
+        .search-box { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 10px; font-size: 1rem; font-family: inherit; box-sizing: border-box; }
+
+        .timeline-list { list-style: none; padding-left: 0; }
+        .timeline-list li { margin-bottom: 15px; padding-left: 20px; border-left: 3px solid var(--secondary); }
+        .timeline-date { font-weight: bold; color: var(--primary); display: block; margin-bottom: 5px; }
+
+        .framework-diagram { margin: 30px 0; max-width: 900px; }
+        .framework-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .framework-box { padding: 25px; border-radius: 16px; color: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .framework-box h3 { margin-top: 0; font-size: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+        .framework-box p { margin-bottom: 0; font-size: 0.95rem; line-height: 1.5; }
+        .box-recognitional { background-color: #63986a; }
+        .box-procedural { background-color: #427255; }
+        .box-distributive { background-color: #8c5042; }
+        .box-restorative { background-color: #bb6e4b; }
+        .transformative-container { text-align: center; margin-top: 15px; }
+        .arrow-down { font-size: 2rem; color: #001f3f; margin-bottom: 10px; }
+        .box-transformative { background-color: #001f3f; color: #fff; padding: 30px; border-radius: 16px; box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+        .box-transformative h3 { margin-top: 0; font-size: 1.5rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #fff; }
+        .box-transformative p { margin-bottom: 0; font-size: 1.05rem; }
+
+        .example-box { padding: 20px; border-radius: 16px; margin-bottom: 20px; background: #fff; border-left: 6px solid; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .ex-tokenistic { border-left-color: #d48b71; background: #fdf6f3; }
+        .ex-partial { border-left-color: #c9c05e; background: #fdfdf5; }
+        .ex-embedded { border-left-color: #88b08d; background: #f4f9f5; }
+        .ex-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border-bottom: 1px solid rgba(0,0,0,0.1); padding-bottom: 10px; }
+        .ex-badge { padding: 5px 12px; border-radius: 6px; font-weight: bold; color: #000; font-size: 0.85rem; text-transform: uppercase;}
+        .badge-tok { background: #d48b71; }
+        .badge-par { background: #c9c05e; }
+        .badge-emb { background: #88b08d; }
+        .ex-content strong { display: block; margin-bottom: 5px; color: var(--primary); }
+        .ex-content p { margin-top: 0; font-size: 0.95rem; }
+        
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 5px; color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>JUST-NDC</h2>
+        <button id="btn-dashboard" class="active-btn" onclick="showPage('dashboard', this)">Project Tracker</button>
+        <button id="btn-methodology" onclick="showPage('methodology', this)">Framework & Methodology</button>
+        <button id="btn-map" onclick="showPage('map', this)">Global Map & Status</button>
+        <button id="btn-repository" onclick="showPage('repository', this)">Coding Examples</button>
+    </div>
+
+    <div class="content">
+        <!-- PAGE 1: DASHBOARD -->
+        <div id="dashboard" class="page active">
+            <h1>JUST-NDC: Assessing Transformative Climate Justice in NDC 3.0</h1>
+            <p>Tracking the analysis of 120 NDCs (+2 Annexes). Target velocity: 2 NDCs per working day.</p>
+            
+            <div class="ui-box" style="border-left: 6px solid var(--secondary); background: #eef5f9; margin-bottom: 25px; padding: 20px 25px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                    <div>
+                        <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); font-weight: bold;">📍 Current Timeline Marker</span>
+                        <h3 id="current-date-display" style="margin: 5px 0 0 0; color: var(--primary); font-size: 1.4rem;">August 5, 2026</h3>
+                    </div>
+                    <div style="text-align: right;">
+                        <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); font-weight: bold;">Active Work Phase</span>
+                        <h3 id="current-phase-display" style="margin: 5px 0 0 0; color: var(--accent); font-size: 1.3rem;">Data Execution and Initial Mapping</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ui-box">
+                <div id="gantt_chart" style="width: 100%; height: 320px;"></div>
+            </div>
+            
+            <div class="ui-box">
+                <h3>Detailed Project Roadmap</h3>
+                <ul class="timeline-list">
+                    <li><span class="timeline-date">July 20 – July 31: Project Setup and Calibration</span>Translating the transformative climate justice framework into structured AI prompts. Includes the July 30th UN-Habitat meeting to align technical parameters and pilot testing on early NDC 3.0 submissions to calibrate "tokenistic" vs. "embedded" distinctions.</li>
+                    <li><span class="timeline-date">August 1 – August 31: Data Execution and Initial Mapping</span>Locking the document corpus (pre-Aug 1 deadline). Running the full dataset through the AI tool to extract statements, mapping results onto the two-axis matrix, and packaging all data for seamless October transition.</li>
+                    <li><span class="timeline-date">September 1 – September 30: Paternity Leave</span>Jaffar disconnected. Andreia leads human verification of analyzed texts.</li>
+                    <li><span class="timeline-date">October 1 – October 31: Synthesis, Drafting and Visualization</span>Synthesizing AI-generated results, evaluating data for procedural over-reliance ("justice-washing"), drafting core findings and recommendations, and finalizing visual heatmap assets.</li>
+                    <li><span class="timeline-date">November 1 – November 8: Final Polish and Pre-COP Dissemination</span>Final blind cross-review on AI outputs. Publishing the report and preparing presentation materials before COP 31 begins on November 9th.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PAGE 2: METHODOLOGY -->
+        <div id="methodology" class="page">
+            <h1>Framework & Methodology Instruction Manual</h1>
+            <p>Welcome to the UNU-EHS FAST team's NDC evaluation hub. If you are new to this project (e.g., incoming researchers or student assistants), this page outlines exactly how we conduct our line-by-line analysis of NDC 3.0 documents to evaluate their commitments to transformative climate justice.</p>
+            
+            <h2>1. The Transformative Climate Justice Framework</h2>
+            <div class="framework-diagram">
+                <div class="framework-grid">
+                    <div class="framework-box box-recognitional"><h3>Recognitional Justice</h3><p>Acknowledges marginalized groups, Indigenous rights, diverse values and knowledge systems, addressing exclusion and power imbalances.</p></div>
+                    <div class="framework-box box-procedural"><h3>Procedural Justice</h3><p>Ensures transparent, inclusive and fair decision-making processes with meaningful participation for all affected groups.</p></div>
+                    <div class="framework-box box-distributive"><h3>Distributive Justice</h3><p>Equitably shares the benefits and burdens of climate actions and impacts across groups, scales and generations.</p></div>
+                    <div class="framework-box box-restorative"><h3>Restorative Justice</h3><p>Recognizes and seeks to address past climate injustices or historical responsibilities through reparative measures and responses.</p></div>
+                </div>
+                <div class="transformative-container">
+                    <div class="arrow-down">⬇</div>
+                    <div class="box-transformative"><h3>Transformative Climate Justice</h3><p>Addressing the root causes of climate change and social injustice.</p></div>
+                </div>
+            </div>
+
+            <h2>2. The Line-by-Line Coding Guide</h2>
+            <div class="ui-box">
+                <p>To process our corpus of 120 NDC documents at scale while maintaining rigorous qualitative standards, we follow a strict hybrid workflow. Here is what you need to do step-by-step:</p>
+                <ol style="line-height: 1.8;">
+                    <li><strong>Review the Extracted Text:</strong> Instead of reading hundreds of pages manually, an AI (NLP) tool will scrape the PDFs and pre-flag paragraphs containing implicit or explicit mentions of justice. Your job begins with reviewing these flagged text excerpts.</li>
+                    <li><strong>Interpret & Categorize the Dimension:</strong> Read the specific statement carefully. Use the four definitions listed in the framework diagram above to decide which dimension of climate justice (Recognitional, Procedural, Distributive, or Restorative) the text aligns with.</li>
+                    <li><strong>Assess the Level of Commitment:</strong> Next, you must grade how strong the policy commitment actually is. We use a four-tier grading scale. Evaluate the excerpt against the Matrix Table below to see if it qualifies as <em>No Mention</em>, <em>Tokenistic</em>, <em>Partial</em>, or <em>Embedded</em>. Pay special attention to whether the statement is just a vague aspiration (Tokenistic) or backed by a legally binding institutional framework (Embedded).</li>
+                    <li><strong>Log the Data & Cross-Review:</strong> Once categorized and graded, log the entry into our shared output repository. To ensure reliability and prevent "justice-washing", your coded entries will undergo a secondary, blind cross-verification by another team member.</li>
+                </ol>
+            </div>
+            
+            <h2>3. Commitment Grading Matrix</h2>
+            <table class="matrix-table">
+                <thead>
+                    <tr class="matrix-header"><th class="col-dim" style="background:#fff;">Justice dimension</th><th class="col-absent">No mention (absent)</th><th class="col-weak">Tokenistic justice (weak commitment)</th><th class="col-mod">Partial justice (moderate commitment)</th><th class="col-strong">Embedded justice (strong commitment)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td class="col-dim">Recognitional justice</td><td class="col-absent">No explicit mention of marginalized or vulnerable groups.</td><td class="col-weak">Mentions marginalized or vulnerable groups but without specifying any measures to address their needs.</td><td class="col-mod">Mentions marginalized or vulnerable groups and specifies concrete measures, but these are not backed by formal institutional structures or legal frameworks.</td><td class="col-strong">Recognition and measures for marginalized or vulnerable groups are backed by formal institutional structures or legal frameworks, with clear accountability and enforcement mechanisms.</td></tr>
+                    <tr><td class="col-dim">Procedural justice</td><td class="col-absent">No mention of participatory governance, transparency or stakeholder involvement.</td><td class="col-weak">Mentions participation, transparency or stakeholder engagement but without specifying solid mechanisms for implementation.</td><td class="col-mod">Specifies participatory governance, transparency or stakeholder engagement mechanisms, but these are not backed by formal institutional structures or legal frameworks.</td><td class="col-strong">Participatory governance, transparency and stakeholder engagement mechanisms are backed by formal institutional structures or legal frameworks, with guaranteed implementation and accountability.</td></tr>
+                    <tr><td class="col-dim">Distributive justice</td><td class="col-absent">No mention of equitable allocation of resources, finance or benefits.</td><td class="col-weak">Broadly references equity or allocation of resources or finance but without specifying any mechanisms to ensure delivery.</td><td class="col-mod">Specifies allocation mechanisms for resources, finance or benefits, but these are not backed by formal institutional structures or legal frameworks.</td><td class="col-strong">Equitable allocation of resources, finance or benefits is backed by formal institutional structures or legal frameworks, with monitoring and accountability mechanisms.</td></tr>
+                    <tr><td class="col-dim">Restorative justice</td><td class="col-absent">No mention of addressing historical injustices, loss and damage, or reparative measures.</td><td class="col-weak">Acknowledges historical injustices, loss and damage, or reparative needs but without specifying concrete measures.</td><td class="col-mod">Specifies reparative measures or loss and damage actions, but these are not backed by formal institutional structures or legal frameworks.</td><td class="col-strong">Reparative measures and loss and damage actions are backed by formal institutional structures or legal frameworks, with dedicated funding, accountability and monitoring mechanisms.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- PAGE 3: MAP & STATUS -->
+        <div id="map" class="page">
+            <h1>Global NDC Analysis Status</h1>
+            <p>Visualizing the 120 NDC documents targeted for this study, plus 2 Annexes.</p>
+
+            <div class="ui-box" style="background: linear-gradient(135deg, #004d80 0%, #009edb 100%); color: white; border: none; margin-bottom: 25px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+                    <div>
+                        <h2 style="color: white; margin: 0 0 5px 0;">Country Analysis Completion Tracker</h2>
+                        <p style="margin: 0; opacity: 0.9; font-size: 0.95rem;">Real-time progress representing all 146 countries covered</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <span id="progress-ratio" style="font-size: 2.2rem; font-weight: bold; display: block; line-height: 1;">0 / 146</span>
+                        <span id="progress-percent" style="font-size: 1.1rem; opacity: 0.9; font-weight: 500;">0.0% Completed</span>
+                    </div>
+                </div>
+                <div style="width: 100%; background: rgba(255,255,255,0.2); height: 12px; border-radius: 6px; margin-top: 15px; overflow: hidden;">
+                    <div id="progress-bar-fill" style="width: 0%; background: #50e3c2; height: 100%; transition: width 0.4s ease;"></div>
+                </div>
+            </div>
+            
+            <div class="lang-container">
+                <div class="lang-card"><h2>82</h2><p>English</p></div>
+                <div class="lang-card"><h2>16</h2><p>Spanish</p></div>
+                <div class="lang-card"><h2>15</h2><p>French</p></div>
+                <div class="lang-card"><h2>4</h2><p>Russian</p></div>
+                <div class="lang-card"><h2>1</h2><p>Arabic</p></div>
+                <div class="lang-card"><h2>1</h2><p>Chinese</p></div>
+                <div class="lang-card"><h2>1</h2><p>Ukrainian</p></div>
+            </div>
+
+            <div class="ui-box">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 10px;">
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <label for="regionSelect"><strong>Map View Preset:</strong></label>
+                        <select id="regionSelect" class="search-box" style="width: auto; margin-bottom: 0;" onchange="drawRegionsMap()">
+                            <option value="world">World Overview</option>
+                            <option value="029">Caribbean (Island States)</option>
+                            <option value="009">Oceania / Pacific Islands</option>
+                            <option value="150">Europe</option>
+                            <option value="002">Africa</option>
+                            <option value="142">Asia</option>
+                            <option value="019">Americas</option>
+                        </select>
+                    </div>
+                    <span style="font-size: 0.85rem; color: #666;">💡 <strong>Tip:</strong> Scroll/pinch on map to zoom & drag to pan. Click any country to toggle status.</span>
+                </div>
+                <div id="regions_div" style="width: 100%; height: 450px; overflow: hidden; position: relative;"></div>
+            </div>
+
+            <div class="ui-box">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3>Document Index</h3>
+                    <p style="font-size: 0.9rem; color: #666; font-style: italic; margin:0;">Click a status badge to toggle. Click headers to sort.</p>
+                </div>
+                <input type="text" id="searchInput" class="search-box" placeholder="Search by country or language..." onkeyup="filterTable('countryTable')">
+                <div class="table-container">
+                    <table id="countryTable" class="sticky-th">
+                        <thead>
+                            <tr>
+                                <th onclick="sortTable(0, 'countryTable')">Country</th>
+                                <th onclick="sortTable(1, 'countryTable')">Language</th>
+                                <th onclick="sortTable(2, 'countryTable')">Page</th>
+                                <th onclick="sortTable(3, 'countryTable')">Status</th>
+                                <th class="no-sort">File</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Annexes Index</h3>
+                <div class="table-container" style="max-height: 200px;">
+                    <table id="annexTable" class="sticky-th">
+                        <thead>
+                            <tr>
+                                <th onclick="sortTable(0, 'annexTable')">Annex</th>
+                                <th onclick="sortTable(1, 'annexTable')">Language</th>
+                                <th onclick="sortTable(2, 'annexTable')">Page</th>
+                                <th class="no-sort">File</th>
+                            </tr>
+                        </thead>
+                        <tbody id="annexBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 4: CODING EXAMPLES & SUBMISSION -->
+        <div id="repository" class="page">
+            <h1>Coding Examples & Analysis</h1>
+            <p style="font-size: 1.1rem; margin-bottom: 30px;">Welcome to the Coding Examples & Analysis hub. This section serves as a practical reference guide for our coding methodology. It illustrates how we interpret and grade real-world policy statements extracted from NDCs to maintain analytical consistency. Review the examples below to understand the nuanced differences between a mere tokenistic mention and a fully embedded commitment. You can also practice applying the framework by submitting and categorizing your own examples at the bottom of the page.</p>
+            
+            <div id="examples-list">
+                <!-- Dynamically populated by JS -->
+            </div>
+
+            <div class="ui-box" style="background: #f8f9fa; border: 1px dashed #ccc;">
+                <h3 style="margin-top: 0; color: var(--primary);">Submit a New Coding Example</h3>
+                <p style="font-size: 0.9rem; color: #555;">Use this form to test your coding skills. Submitted examples will be saved locally to your browser for review.</p>
+                
+                <div class="form-group">
+                    <label for="new-level">Commitment Level:</label>
+                    <select id="new-level" class="search-box" style="width: auto; min-width: 200px;">
+                        <option value="Tokenistic">Tokenistic</option>
+                        <option value="Partial">Partial</option>
+                        <option value="Embedded">Embedded</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="new-statement">Policy Statement Extracted from NDC:</label>
+                    <textarea id="new-statement" class="search-box" rows="3" placeholder='e.g., "The government commits to supporting vulnerable communities..."'></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="new-analysis">Your Analysis / Justification:</label>
+                    <textarea id="new-analysis" class="search-box" rows="3" placeholder="Explain why this statement fits the selected commitment level..."></textarea>
+                </div>
+                <button onclick="submitExample()" class="download-btn">Save Example to Hub</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Core NDC Data (Strictly 120 NDCs mapped to file names / URLs)
+        const defaultNdcData = [
+            { c: "Andorra", l: "Spanish", s: 1, p: 18, mapTarget: "AD", f: "18 ANDORRA ESP.pdf" }, { c: "Belize", l: "English", s: 1, p: 128, mapTarget: "BZ", f: "128 BELIZE.pdf" }, { c: "Brazil", l: "English", s: 1, p: 44, mapTarget: "BR", f: "44 Brazil.pdf" }, 
+            { c: "Canada", l: "English", s: 1, p: 188, mapTarget: "CA", f: "188 Canada.pdf" }, { c: "Cuba", l: "Spanish", s: 1, p: 42, mapTarget: "CU", f: "42 CUBA ESP.pdf" }, { c: "Ecuador", l: "Spanish", s: 1, p: 118, mapTarget: "EC", f: "118 Ecuador ESP.pdf" }, 
+            { c: "Japan", l: "English", s: 1, p: 15, mapTarget: "JP", f: "15 Japan.pdf" }, { c: "Kenya", l: "English", s: 1, p: 21, mapTarget: "KE", f: "21 KENYA.pdf" }, { c: "Maldives", l: "English", s: 1, p: 50, mapTarget: "MV", f: "50 Maldives.pdf" }, 
+            { c: "Marshall Islands", l: "English", s: 1, p: 39, mapTarget: "MH", f: "39 Marshall Islands.pdf" }, { c: "Moldova", l: "English", s: 1, p: 81, mapTarget: "MD", f: "81 Moldova.pdf" }, { c: "Monaco", l: "French", s: 1, p: 52, mapTarget: "MC", f: "52 Monaco FR.pdf" }, 
+            { c: "Montenegro", l: "English", s: 1, p: 14, mapTarget: "ME", f: "14 Montenegro.pdf" }, { c: "Nepal", l: "English", s: 1, p: 40, mapTarget: "NP", f: "40 Nepal NDC3.pdf" }, { c: "New Zealand", l: "English", s: 1, p: 34, mapTarget: "NZ", f: "34 New Zealand.pdf" }, 
+            { c: "Niue", l: "English", s: 1, p: 40, mapTarget: "NU", f: "40 NIUE.pdf" }, { c: "Norway", l: "English", s: 1, p: 16, mapTarget: "NO", f: "16 Norway.pdf" }, { c: "Saint Lucia", l: "English", s: 1, p: 35, mapTarget: "LC", f: "35 Saint Lucia.pdf" }, 
+            { c: "Singapore", l: "English", s: 1, p: 31, mapTarget: "SG", f: "31 Singapore.pdf" }, { c: "Somalia", l: "English", s: 1, p: 58, mapTarget: "SO", f: "58 Somalia NDC 3.0.pdf" }, { c: "Switzerland", l: "English", s: 1, p: 23, mapTarget: "CH", f: "23 Switzerland.pdf" }, 
+            { c: "United Arab Emirates", l: "English", s: 1, p: 101, mapTarget: "AE", f: "101 UAE.pdf" }, { c: "United Kingdom", l: "English", s: 1, p: 74, mapTarget: "GB", f: "74 United Kingdom.pdf" }, { c: "United States", l: "English", s: 1, p: 33, mapTarget: "US", f: "33 United States.pdf" }, 
+            { c: "Uruguay", l: "Spanish", s: 1, p: 77, mapTarget: "UY", f: "77 Uruguay ESP.pdf" }, { c: "Zambia", l: "English", s: 1, p: 38, mapTarget: "ZM", f: "38 Final Submission of Zambia NDC 3.0.pdf" }, { c: "Zimbabwe", l: "English", s: 1, p: 42, mapTarget: "ZW", f: "42 Zimbabwe.pdf" },
+            { c: "Angola", l: "English", s: 0, p: 114, mapTarget: "AO", f: "114 Angola.pdf" }, { c: "Armenia", l: "English", s: 0, p: 43, mapTarget: "AM", f: "43Armenia's NDC 3.0.pdf" }, { c: "Australia", l: "English", s: 0, p: 36, mapTarget: "AU", f: "36 Australia NDC.pdf" }, 
+            { c: "Azerbaijan", l: "English", s: 0, p: 96, mapTarget: "AZ", f: "96 Azerbaijan.pdf" }, { c: "Bahrain", l: "English", s: 0, p: 32, mapTarget: "BH", f: "32 Bahrain.pdf" }, { c: "Bangladesh", l: "English", s: 0, p: 80, mapTarget: "BD", f: "80 Bangladesh.pdf" }, 
+            { c: "Barbados", l: "English", s: 0, p: 52, mapTarget: "BB", f: "52 Barbados NDC.pdf" }, { c: "Belarus", l: "English", s: 0, p: 25, mapTarget: "BY", f: "25 Belarus RUSS.pdf" }, { c: "Bhutan", l: "English", s: 0, p: 30, mapTarget: "BT", f: "30 Bhutan.pdf" }, 
+            { c: "Brunei Darussalam", l: "English", s: 0, p: 27, mapTarget: "BN", f: "27 Brunei Darussalam.pdf" }, { c: "Cabo Verde", l: "English", s: 0, p: 94, mapTarget: "CV", f: "94 NDC 3.0 Cabo Verde.pdf" }, { c: "Cambodia", l: "English", s: 0, p: 158, mapTarget: "KH", f: "158 Cambodia.pdf" }, 
+            { c: "Ethiopia", l: "English", s: 0, p: 29, mapTarget: "ET", f: "29 Ethiopia.pdf" }, { c: "European Union", l: "English", s: 0, p: 47, mapTarget: "EU_EXPAND", f: "47 European Union (27 Countries).pdf" }, 
+            { c: "Fiji", l: "English", s: 0, p: 76, mapTarget: "FJ", f: "76 Fiji NDC3.0_Final.pdf" }, { c: "Georgia", l: "English", s: 0, p: 37, mapTarget: "GE", f: "37 NDC_3.0_Georgia.pdf" }, { c: "Guyana", l: "English", s: 0, p: 17, mapTarget: "GY", f: "17 Guyanas NDC 2025-2035.pdf" }, 
+            { c: "Holy See", l: "English", s: 0, p: 6, mapTarget: "VA", f: "6 Holy See.pdf" }, { c: "Iceland", l: "English", s: 0, p: 13, mapTarget: "IS", f: "13 Iceland's 2035 NDC.pdf" }, { c: "India", l: "English", s: 0, p: 34, mapTarget: "IN", f: "34 INDIA.pdf" }, 
+            { c: "Indonesia", l: "English", s: 0, p: 56, mapTarget: "ID", f: "56 Indonesia_Second NDC_2025.10.24.pdf" }, { c: "Jamaica", l: "English", s: 0, p: 23, mapTarget: "JM", f: "23 Jamaica.pdf" }, { c: "Saudi Arabia", l: "English", s: 0, p: 27, mapTarget: "SA", f: "27 Saudi Arabia.pdf" }, 
+            { c: "Lebanon", l: "English", s: 0, p: 102, mapTarget: "LB", f: "102 Lebanon.pdf" }, { c: "Liberia", l: "English", s: 0, p: 61, mapTarget: "LR", f: "61 Liberia.pdf" }, { c: "Liechtenstein", l: "English", s: 0, p: 15, mapTarget: "LI", f: "15 Liechtenstein.pdf" }, 
+            { c: "Malawi", l: "English", s: 0, p: 95, mapTarget: "MW", f: "95 NDC3.0 Malawi.pdf" }, { c: "Malaysia", l: "English", s: 0, p: 16, mapTarget: "MY", f: "16 Malaysia NDC 3.0 to UNFCCC 2025 final.pdf" }, { c: "Mauritius", l: "English", s: 0, p: 51, mapTarget: "MU", f: "51 Mauritius.pdf" }, 
+            { c: "Micronesia", l: "English", s: 0, p: 68, mapTarget: "FM", f: "68 Micronesia.pdf" }, { c: "Mongolia", l: "English", s: 0, p: 36, mapTarget: "MN", f: "36 Mongolia.pdf" }, { c: "Mozambique", l: "English", s: 0, p: 25, mapTarget: "MZ", f: "25 Mozambique.pdf" }, 
+            { c: "Nauru", l: "English", s: 0, p: 63, mapTarget: "NR", f: "63Nauru NDC 3.pdf" }, { c: "Nigeria", l: "English", s: 0, p: 70, mapTarget: "NG", f: "70 Nigeria NDC 3.0.pdf" }, 
+            { c: "Oman", l: "English", s: 0, p: 67, mapTarget: "OM", url: "https://unfccc.int/sites/default/files/2026-07/The%20Sultanate%20of%20Omans%20Third%20Nationally%20Determined%20Contributions%20%20%28NDC%203.0%29.pdf" },
+            { c: "Pakistan", l: "English", s: 0, p: 59, mapTarget: "PK", f: "59 Pakistan.pdf" }, 
+            { c: "Palau", l: "English", s: 0, p: 58, mapTarget: "PW", f: "58 Palau.pdf" }, { c: "Qatar", l: "English", s: 0, p: 39, mapTarget: "QA", f: "39 Qatar NDC 3.0.pdf" }, { c: "Republic of Korea", l: "English", s: 0, p: 28, mapTarget: "KR", f: "28The Republic of Koreas 2035 NDC.pdf" }, 
+            { c: "Rwanda", l: "English", s: 0, p: 152, mapTarget: "RW", f: "152 Rwanda NDC3.0 Final.pdf" }, { c: "Samoa", l: "English", s: 0, p: 45, mapTarget: "WS", f: "45Samoa NDC3.0_FINAL.pdf" }, { c: "Sao Tome and Principe", l: "English", s: 0, p: 79, mapTarget: "ST", f: "79 Sao Tome and Principe.pdf" }, 
+            { c: "Serbia", l: "English", s: 0, p: 13, mapTarget: "RS", f: "13 Serbia.pdf" }, { c: "Seychelles", l: "English", s: 0, p: 40, mapTarget: "SC", f: "40 Seychelles.pdf" }, { c: "Sierra Leone", l: "English", s: 0, p: 147, mapTarget: "SL", f: "147 Sierra Leone NDC 3.0.pdf" }, 
+            { c: "Solomon Islands", l: "English", s: 0, p: 34, mapTarget: "SB", f: "34 Solomon Islands.pdf" }, { c: "South Africa", l: "English", s: 0, p: 50, mapTarget: "ZA", f: "50 South Africa's.pdf" }, { c: "Sri Lanka", l: "English", s: 0, p: 114, mapTarget: "LK", f: "114 Sri Lanka.pdf" }, 
+            { c: "Suriname", l: "English", s: 0, p: 166, mapTarget: "SR", f: "166 Suriname.pdf" }, { c: "Thailand", l: "English", s: 0, p: 15, mapTarget: "TH", f: "15 Thailand NDC 3.0.pdf" }, { c: "The Bahamas", l: "English", s: 0, p: 153, mapTarget: "BS", f: "153 The Bahamas NDC 3.0.pdf" }, 
+            { c: "Timor-Leste", l: "English", s: 0, p: 137, mapTarget: "TL", f: "137 Timor-Leste Updated NDC 3.0.pdf" }, { c: "Tonga", l: "English", s: 0, p: 92, mapTarget: "TO", f: "92 Tonga.pdf" }, { c: "Trinidad and Tobago", l: "English", s: 0, p: 21, mapTarget: "TT", f: "21Trinidad and Tobago Second NDC.pdf" }, 
+            { c: "Türkiye", l: "English", s: 0, p: 21, mapTarget: "TR", f: "21 Türkiye.pdf" }, { c: "Tuvalu", l: "English", s: 0, p: 33, mapTarget: "TV", f: "33 Tuvalu.pdf" }, { c: "Vanuatu", l: "English", s: 0, p: 146, mapTarget: "VU", f: "146 Vanuatu NDC 3.0.pdf" }, 
+            { c: "Yemen", l: "English", s: 0, p: 13, mapTarget: "YE", f: "13 Yemens NDC3.0 Vision.pdf" }, { c: "Eswatini", l: "English", s: 0, p: 42, mapTarget: "SZ", f: "42 Eswatini.pdf" }, { c: "Eritrea", l: "English", s: 0, p: 71, mapTarget: "ER", f: "71 Eritrea.pdf" },
+            { c: "Bolivia", l: "Spanish", s: 0, p: 112, mapTarget: "BO", f: "112 Bolivia ESP.pdf" }, { c: "Colombia", l: "Spanish", s: 0, p: 458, mapTarget: "CO", f: "458 Colombia ESP.pdf" }, { c: "Costa Rica", l: "Spanish", s: 0, p: 157, mapTarget: "CR", f: "157 Costa Rica ESP.pdf" }, 
+            { c: "Dominican Republic", l: "Spanish", s: 0, p: 222, mapTarget: "DO", f: "222 Dominican Republic ESP.pdf" }, { c: "El Salvador", l: "Spanish", s: 0, p: 82, mapTarget: "SV", f: "82NDC de El Salvador 2025 ESP.pdf" }, { c: "Honduras", l: "Spanish", s: 0, p: 72, mapTarget: "HN", f: "72HON NDC 3.0 2026 Oficial ESP.pdf" }, 
+            { c: "Mexico", l: "Spanish", s: 0, p: 157, mapTarget: "MX", f: "157 NDC 3.0 México ESP.pdf" }, { c: "Nicaragua", l: "Spanish", s: 0, p: 92, mapTarget: "NI", f: "92 NICARAGUA ESP.pdf" }, { c: "Panama", l: "Spanish", s: 0, p: 39, mapTarget: "PA", f: "39 PANAMA ESP.pdf" }, 
+            { c: "Paraguay", l: "Spanish", s: 0, p: 138, mapTarget: "PY", f: "138 Paraguay NDC 3.0 ESP.pdf" }, { c: "Peru", l: "Spanish", s: 0, p: 87, mapTarget: "PE", f: "87 PERU ESP.pdf" }, { c: "Venezuela", l: "Spanish", s: 0, p: 302, mapTarget: "VE", f: "302 Venezuela ESP.pdf" },
+            { c: "Algeria", l: "French", s: 0, p: 45, mapTarget: "DZ", f: "45 Algeria FR.pdf" }, { c: "Benin", l: "French", s: 0, p: 179, mapTarget: "BJ", f: "179 BENIN FR.pdf" }, { c: "Burkina Faso", l: "French", s: 0, p: 91, mapTarget: "BF", f: "91BKF-CDN 3.0_BURKINA FASO FR.pdf" }, 
+            { c: "Burundi", l: "French", s: 0, p: 92, mapTarget: "BI", f: "92 CDN3.0_BURUNDI FR.pdf" }, { c: "Cameroon", l: "French", s: 0, p: 65, mapTarget: "CM", f: "65 Cameroon FR.pdf" }, { c: "Central African Republic", l: "French", s: 0, p: 66, mapTarget: "CF", f: "66 Central African Republic FR.pdf" }, 
+            { c: "Comoros", l: "French", s: 0, p: 135, mapTarget: "KM", f: "135 Comoros FR.pdf" }, { c: "Congo", l: "French", s: 0, p: 100, mapTarget: "CG", f: "100 Congo FR.pdf" }, { c: "Côte d'Ivoire", l: "French", s: 0, p: 132, mapTarget: "CI", f: "132 COTE D'IVOIRE FR.pdf" }, 
+            { c: "Gabon", l: "French", s: 0, p: 110, mapTarget: "GA", f: "110 Gabon FR.pdf" }, { c: "Guinea", l: "French", s: 0, p: 37, mapTarget: "GN", f: "37 Guinea FR.pdf" }, { c: "Mauritania", l: "French", s: 0, p: 137, mapTarget: "MR", f: "137 Mauritania FR.pdf" }, 
+            { c: "Morocco", l: "French", s: 0, p: 110, mapTarget: "MA", f: "110 Morocco FR.pdf" }, { c: "Tunisia", l: "French", s: 0, p: 67, mapTarget: "TN", f: "67 Tunisia FR.pdf" },
+            { c: "Kazakhstan", l: "Russian", s: 0, p: 102, mapTarget: "KZ", f: "102 NDC Kazakhstan 3.0 RUSS.pdf" }, { c: "Kyrgyzstan", l: "Russian", s: 0, p: 99, mapTarget: "KG", f: "99 Kyrgyzstan RUSS.pdf" }, { c: "Russia", l: "Russian", s: 0, p: 48, mapTarget: "RU", f: "48 RUSSIA RUSS.pdf" }, { c: "Uzbekistan", l: "Russian", s: 0, p: 68, mapTarget: "UZ", f: "68 Uzbekistan Third NDC RUSS.pdf" },
+            { c: "Iraq", l: "Arabic", s: 0, p: 50, mapTarget: "IQ", f: "50 IRAQ ARB.pdf" }, { c: "China", l: "Chinese", s: 0, p: 35, mapTarget: "CN", f: "35 China CN.pdf" }, { c: "Ukraine", l: "Ukrainian", s: 0, p: 24, mapTarget: "UA", f: "24 Ukraine UKR.pdf" }
+        ];
+
+        const defaultAnnexData = [
+            { c: "France (Annex)", l: "French", p: "-", f: "10 France ANNEX.pdf" },
+            { c: "Switzerland (Annex)", l: "English", p: "-", f: "8 Switzerland Annex.pdf" }
+        ];
+
+        const defaultExamples = [
+            { level: "Tokenistic", statement: "Supporting workers and communities is crucial for facilitating an equitable just transition that is centered around people.", analysis: "The statement is a general aspiration with no mechanism, target group definition, timeline, budget or accountable actor. Reads as signalling support rather than a deliverable policy step." },
+            { level: "Partial", statement: "Develop, strengthen and integrate the inclusion of people with disabilities in national climate decision-making processes (involving planning and programme implementation) which directly and indirectly affect their lives. This includes identifying barriers to adapting to climate change, enhancing access and applying an integrated approach to ensure appropriate support networks are in place for their families and community.", analysis: "Mentions participation and support for persons with disabilities, but does not cite any enacted law, designated authority, timeline or monitoring." },
+            { level: "Embedded", statement: "In 2016, the Government [. . .] endorsed the United Nations Declaration on the Rights of Indigenous Peoples (the Declaration) without qualification and committed to its full and effective implementation. In June 2021, Parliament passed legislation to advance the implementation of the United Nations Declaration. The legislation requires the Government [. . .], in consultation and cooperation with Indigenous Peoples, to take all measures necessary to ensure that the laws [. . .] are consistent with the rights of Indigenous Peoples set out in the Declaration, as well as to develop an action plan to achieve its objectives.", analysis: "Backed by legislation requiring alignment of laws with Indigenous rights and mandating a co-developed action plan with Indigenous Peoples. It names the accountable actor and pursues a legally binding process, making it an institutionalized, monitorable commitment." }
+        ];
+
+        // Initialize state via Deep Copy
+        let ndcData = JSON.parse(JSON.stringify(defaultNdcData));
+        let annexData = JSON.parse(JSON.stringify(defaultAnnexData));
+        let codingExamples = JSON.parse(JSON.stringify(defaultExamples));
+        
+        // Merge saved toggles from LocalStorage
+        const savedNdcData = localStorage.getItem('ndcTrackerState');
+        if (savedNdcData) {
+            const parsed = JSON.parse(savedNdcData);
+            ndcData.forEach(item => {
+                const savedMatch = parsed.find(p => p.c === item.c);
+                if (savedMatch && savedMatch.s !== undefined) {
+                    item.s = savedMatch.s;
+                }
+            });
+        }
+        
+        const savedExamples = localStorage.getItem('codingExamplesState');
+        if (savedExamples) codingExamples = JSON.parse(savedExamples);
+
+        const euCountries = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE"];
+        let currentSort = { table: null, col: null, asc: true };
+
+        function sortTable(colIndex, tableId) {
+            const table = document.getElementById(tableId);
+            const tbody = table.tBodies[0];
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            
+            const isAsc = currentSort.table === tableId && currentSort.col === colIndex ? !currentSort.asc : true;
+            currentSort = { table: tableId, col: colIndex, asc: isAsc };
+
+            table.querySelectorAll('th').forEach(th => { th.classList.remove('sort-asc', 'sort-desc'); });
+            table.querySelectorAll('th')[colIndex].classList.add(isAsc ? 'sort-asc' : 'sort-desc');
+
+            rows.sort((a, b) => {
+                let valA = a.cells[colIndex].innerText.trim();
+                let valB = b.cells[colIndex].innerText.trim();
+
+                if (colIndex === 2) {
+                    valA = parseInt(valA) || 0;
+                    valB = parseInt(valB) || 0;
+                    return isAsc ? valA - valB : valB - valA;
+                }
+                return isAsc ? valA.localeCompare(valB) : valB.localeCompare(valA);
+            });
+            tbody.append(...rows);
+        }
+
+        function toggleStatus(countryName) {
+            const country = ndcData.find(c => c.c === countryName);
+            if(country) {
+                country.s = country.s === 1 ? 0 : 1;
+                const stateToSave = ndcData.map(item => ({ c: item.c, s: item.s }));
+                localStorage.setItem('ndcTrackerState', JSON.stringify(stateToSave));
+                loadTables();
+                drawRegionsMap(); 
+            }
+        }
+
+        function updateProgressMetrics() {
+            let totalCountries = 0;
+            let analyzedCountries = 0;
+
+            ndcData.forEach(item => {
+                const weight = (item.c === "European Union") ? 27 : 1;
+                totalCountries += weight;
+                if (item.s === 1) analyzedCountries += weight;
+            });
+
+            const percentage = ((analyzedCountries / totalCountries) * 100).toFixed(1);
+
+            document.getElementById('progress-ratio').innerText = `${analyzedCountries} / ${totalCountries}`;
+            document.getElementById('progress-percent').innerText = `${percentage}% Completed`;
+            document.getElementById('progress-bar-fill').style.width = `${percentage}%`;
+        }
+
+        function updateTimelineMarker() {
+            const dateElem = document.getElementById('current-date-display');
+            const phaseElem = document.getElementById('current-phase-display');
+            if (!dateElem || !phaseElem) return;
+
+            const now = new Date();
+            const options = { year: 'numeric', month: 'long', day: 'numeric' };
+            dateElem.innerText = now.toLocaleDateString('en-US', options);
+
+            const currentYear = now.getFullYear();
+            const currentMonth = now.getMonth(); 
+            const currentDay = now.getDate();
+
+            if (currentYear === 2026 && currentMonth === 6) phaseElem.innerText = "Project Setup & Calibration";
+            else if (currentYear === 2026 && currentMonth === 7) phaseElem.innerText = "Data Execution & Initial Mapping";
+            else if (currentYear === 2026 && currentMonth === 8) phaseElem.innerText = "Paternity Leave & Andreia Verification";
+            else if (currentYear === 2026 && currentMonth === 9) phaseElem.innerText = "Synthesis, Drafting & Visualization";
+            else if (currentYear === 2026 && currentMonth === 10 && currentDay <= 8) phaseElem.innerText = "Final Polish & Pre-COP Dissemination";
+            else if (currentYear === 2026 && currentMonth === 10 && currentDay >= 9) phaseElem.innerText = "COP 31 Underway";
+            else phaseElem.innerText = "Data Execution & Initial Mapping";
+        }
+
+        function loadTables() {
+            const tbody = document.getElementById('tableBody');
+            let html = '';
+            ndcData.forEach(item => {
+                const badgeClass = item.s === 1 ? 'badge-done' : 'badge-pending';
+                const badgeText = item.s === 1 ? 'Analyzed ✓' : 'Pending ⟳';
+                const badge = `<span class="status-badge ${badgeClass}" onclick="toggleStatus('${item.c}')">${badgeText}</span>`;
+                
+                const fileUrl = item.url ? item.url : `ndcs/${encodeURIComponent(item.f)}`;
+                const dlBtn = `<a href="${fileUrl}" target="_blank" rel="noopener noreferrer" class="download-btn">Download PDF</a>`;
+                
+                html += `<tr><td>${item.c}</td><td>${item.l}</td><td>${item.p}</td><td>${badge}</td><td>${dlBtn}</td></tr>`;
+            });
+            tbody.innerHTML = html;
+
+            const abody = document.getElementById('annexBody');
+            let aHtml = '';
+            annexData.forEach(item => {
+                const fileUrl = item.url ? item.url : `ndcs/${encodeURIComponent(item.f)}`;
+                const dlBtn = `<a href="${fileUrl}" target="_blank" rel="noopener noreferrer" class="download-btn">Download PDF</a>`;
+                aHtml += `<tr><td>${item.c}</td><td>${item.l}</td><td>${item.p}</td><td>${dlBtn}</td></tr>`;
+            });
+            abody.innerHTML = aHtml;
+
+            updateProgressMetrics();
+        }
+
+        function renderExamples() {
+            const container = document.getElementById('examples-list');
+            let html = '';
+            
+            codingExamples.forEach(ex => {
+                let boxClass = '';
+                let badgeClass = '';
+                
+                if (ex.level === "Tokenistic") { boxClass = "ex-tokenistic"; badgeClass = "badge-tok"; }
+                else if (ex.level === "Partial") { boxClass = "ex-partial"; badgeClass = "badge-par"; }
+                else if (ex.level === "Embedded") { boxClass = "ex-embedded"; badgeClass = "badge-emb"; }
+
+                html += `
+                <div class="example-box ${boxClass}">
+                    <div class="ex-header">
+                        <span class="ex-badge ${badgeClass}">${ex.level} Commitment</span>
+                    </div>
+                    <div class="ex-content">
+                        <strong>Statement:</strong>
+                        <p style="font-family: Georgia, serif; font-style: italic;">"${ex.statement}"</p>
+                        <strong>Analysis:</strong>
+                        <p>${ex.analysis}</p>
+                    </div>
+                </div>`;
+            });
+            
+            container.innerHTML = html;
+        }
+
+        function submitExample() {
+            const level = document.getElementById('new-level').value;
+            const statement = document.getElementById('new-statement').value.trim();
+            const analysis = document.getElementById('new-analysis').value.trim();
+
+            if (!statement || !analysis) {
+                alert("Please fill in both the statement and analysis fields.");
+                return;
+            }
+
+            codingExamples.push({ level, statement, analysis });
+            localStorage.setItem('codingExamplesState', JSON.stringify(codingExamples));
+            
+            document.getElementById('new-statement').value = '';
+            document.getElementById('new-analysis').value = '';
+            
+            renderExamples();
+        }
+
+        function showPage(pageId, btnElement) {
+            document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+            document.querySelectorAll('.sidebar button').forEach(btn => btn.classList.remove('active-btn'));
+            document.getElementById(pageId).classList.add('active');
+            btnElement.classList.add('active-btn');
+            
+            if(pageId === 'dashboard') { drawGantt(); updateTimelineMarker(); }
+            if(pageId === 'map') { drawRegionsMap(); updateProgressMetrics(); }
+            if(pageId === 'repository') { renderExamples(); }
+        }
+
+        function filterTable(tableId) {
+            let input = document.getElementById("searchInput").value.toUpperCase();
+            let tr = document.getElementById(tableId).getElementsByTagName("tr");
+            for (let i = 1; i < tr.length; i++) {
+                let textMatch = false;
+                for (let j = 0; j < 3; j++) {
+                    let td = tr[i].getElementsByTagName("td")[j];
+                    if (td) {
+                        let txtValue = td.textContent || td.innerText;
+                        if (txtValue.toUpperCase().indexOf(input) > -1) {
+                            textMatch = true; break;
+                        }
+                    }
+                }
+                tr[i].style.display = textMatch ? "" : "none";
+            }
+        }
+
+        google.charts.load('current', {'packages':['gantt', 'geochart']});
+        google.charts.setOnLoadCallback(() => { 
+            loadTables(); 
+            drawGantt(); 
+            drawRegionsMap();
+            updateTimelineMarker();
+            renderExamples();
+        });
+
+        function drawGantt() {
+            var data = new google.visualization.DataTable();
+            data.addColumn('string', 'Task ID'); data.addColumn('string', 'Task Name'); data.addColumn('string', 'Resource');
+            data.addColumn('date', 'Start Date'); data.addColumn('date', 'End Date'); data.addColumn('number', 'Duration');
+            data.addColumn('number', 'Percent Complete'); data.addColumn('string', 'Dependencies');
+
+            data.addRows([
+                ['Setup', 'Project Setup & Calibration', 'Phase', new Date(2026, 6, 20), new Date(2026, 6, 31), null, 100, null],
+                ['Mtg1', 'UN-Habitat Meeting', 'Meeting', new Date(2026, 6, 30), new Date(2026, 6, 31), null, 100, null],
+                ['Data', 'Data Execution & Mapping', 'Analysis', new Date(2026, 7, 1), new Date(2026, 7, 31), null, 15, null],
+                ['Leave', 'Paternity Leave', 'Leave', new Date(2026, 8, 1), new Date(2026, 8, 30), null, 0, null],
+                ['Verify', 'Andreia Verification', 'Verification', new Date(2026, 8, 1), new Date(2026, 8, 30), null, 0, null],
+                ['Synth', 'Synthesis & Drafting', 'Phase', new Date(2026, 9, 1), new Date(2026, 9, 31), null, 0, null],
+                ['Final', 'Final Polish & Dissemination', 'Phase', new Date(2026, 10, 1), new Date(2026, 10, 8), null, 0, null],
+                ['COP', 'COP 31 Begins', 'Milestone', new Date(2026, 10, 9), new Date(2026, 10, 10), null, 0, null]
+            ]);
+
+            var options = {
+                height: 320,
+                gantt: { trackHeight: 35, palette: [ { "color": "#004d80", "dark": "#003355", "light": "#e7f1ff" }, { "color": "#2e7d32", "dark": "#1b5e20", "light": "#e8f5e9" }, { "color": "#009edb", "dark": "#007bb5", "light": "#e7f1ff" } ] }
+            };
+            var chart = new google.visualization.Gantt(document.getElementById('gantt_chart'));
+            chart.draw(data, options);
+        }
+
+        var panZoomInstance = null;
+
+        function drawRegionsMap() {
+            var data = new google.visualization.DataTable();
+            data.addColumn('string', 'Country');
+            data.addColumn('number', 'Value');
+            data.addColumn({type: 'string', role: 'tooltip'});
+
+            ndcData.forEach(item => {
+                const statusText = item.s === 1 ? 'Analyzed' : 'Pending';
+                if(item.mapTarget === "EU_EXPAND") {
+                    euCountries.forEach(euC => data.addRow([euC, item.s, `EU Member State\nStatus: ${statusText}`]));
+                } else if (item.mapTarget !== null) {
+                    data.addRow([item.mapTarget, item.s, `${item.c}\nStatus: ${statusText}`]);
+                }
+            });
+
+            var regionVal = document.getElementById('regionSelect') ? document.getElementById('regionSelect').value : 'world';
+
+            var options = {
+                region: regionVal,
+                colorAxis: { colors: ['#FDBE02', '#2e7d32'], minValue: 0, maxValue: 1 },
+                backgroundColor: 'transparent', 
+                datalessRegionColor: '#e0e0e0', 
+                defaultColor: '#e0e0e0', 
+                legend: 'none'
+            };
+
+            var chartContainer = document.getElementById('regions_div');
+            var chart = new google.visualization.GeoChart(chartContainer);
+
+            // Add click listener to toggle country status directly on the map
+            google.visualization.events.addListener(chart, 'select', function() {
+                var selection = chart.getSelection();
+                if (selection.length > 0) {
+                    var row = selection[0].row;
+                    var geoCode = data.getValue(row, 0);
+                    
+                    var matched = ndcData.find(item => {
+                        if (item.mapTarget === geoCode) return true;
+                        if (item.mapTarget === "EU_EXPAND" && euCountries.includes(geoCode)) return true;
+                        return false;
+                    });
+
+                    if (matched) {
+                        toggleStatus(matched.c);
+                    }
+                }
+            });
+
+            // Ensure the SVG manipulation logic correctly targets the new chart element
+            google.visualization.events.addListener(chart, 'ready', function() {
+                setTimeout(() => {
+                    var svgElem = chartContainer.querySelector('svg');
+                    if (svgElem) {
+                        if (panZoomInstance) {
+                            panZoomInstance.destroy();
+                        }
+                        panZoomInstance = svgPanZoom(svgElem, {
+                            zoomEnabled: true,
+                            controlIconsEnabled: true,
+                            fit: true,
+                            center: true,
+                            minZoom: 1,
+                            maxZoom: 15
+                        });
+                    }
+                }, 100);
+            });
+
+            chart.draw(data, options);
+        }
+    </script>
+</body>
+</html>

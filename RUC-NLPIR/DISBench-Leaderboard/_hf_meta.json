@@ -1,0 +1,143 @@
+{
+ "captured_at": "2026-08-04T14:32:55Z",
+ "hf_metadata": {
+  "_id": "698d3b30df518c09845876a7",
+  "author": "RUC-NLPIR",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "yellow",
+   "colorTo": "red",
+   "emoji": "🏆",
+   "pinned": true,
+   "sdk": "docker",
+   "title": "DISBench Leaderboard"
+  },
+  "createdAt": "2026-02-12T02:30:08.000Z",
+  "datasets": [
+   "RUC-NLPIR/DISBench"
+  ],
+  "disabled": false,
+  "gated": false,
+  "host": "https://ruc-nlpir-disbench-leaderboard.hf.space",
+  "id": "RUC-NLPIR/DISBench-Leaderboard",
+  "lastModified": "2026-08-03T08:09:46.000Z",
+  "likes": 6,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "ruc-nlpir-disbench-leaderboard.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "2d45cada9b9953b8390a500153d3bba7e1741efb",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "2d45cada9b9953b8390a500153d3bba7e1741efb",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "evaluate.py"
+   },
+   {
+    "rfilename": "groundtruth.jsonl"
+   },
+   {
+    "rfilename": "leaderboard_data.json"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "static/.DS_Store"
+   },
+   {
+    "rfilename": "static/ruc-logo.png"
+   },
+   {
+    "rfilename": "static/script.js"
+   },
+   {
+    "rfilename": "static/styles.css"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_110541.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_110551.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_110603.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111008.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111016.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111027.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111041.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111109.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111121.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_111134.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260212_115955.json"
+   },
+   {
+    "rfilename": "submissions/ImageSeeker_20260213_114053.json"
+   },
+   {
+    "rfilename": "templates/index.html"
+   }
+  ],
+  "subdomain": "ruc-nlpir-disbench-leaderboard",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 228980
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "RUC-NLPIR/DISBench-Leaderboard",
+ "repo_type": "spaces",
+ "sha": "2d45cada9b9953b8390a500153d3bba7e1741efb",
+ "web_url": "https://huggingface.co/spaces/RUC-NLPIR/DISBench-Leaderboard"
+}

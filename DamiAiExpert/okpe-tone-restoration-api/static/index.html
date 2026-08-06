@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Okpe Tone Restoration</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <div class="header">
+          <div>
+            <h1>Okpe Tone Restoration</h1>
+            <p>Restore Okpe tone marks and diacritics from plain text.</p>
+          </div>
+          <a href="/docs">Swagger</a>
+        </div>
+
+        <label for="input">Plain Okpe text</label>
+        <textarea id="input" rows="7">Ne otore akpo na o havwo reghe reghe feefe.</textarea>
+
+        <div class="actions">
+          <button id="restore">Restore Tone Marks</button>
+          <span id="status"></span>
+        </div>
+
+        <label for="output">Restored text</label>
+        <textarea id="output" rows="7" readonly></textarea>
+
+        <div class="meta" id="meta"></div>
+      </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>

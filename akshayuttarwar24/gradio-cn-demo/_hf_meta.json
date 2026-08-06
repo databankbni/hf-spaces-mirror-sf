@@ -1,0 +1,84 @@
+{
+ "captured_at": "2026-08-04T15:51:30Z",
+ "hf_metadata": {
+  "_id": "6a49fbb853e5330d3a508cbc",
+  "author": "akshayuttarwar24",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "green",
+   "emoji": "🏃",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Gradio Cn Demo"
+  },
+  "createdAt": "2026-07-05T06:37:44.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://akshayuttarwar24-gradio-cn-demo.hf.space",
+  "id": "akshayuttarwar24/gradio-cn-demo",
+  "lastModified": "2026-07-05T07:18:13.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "akshayuttarwar24-gradio-cn-demo.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "5654721b318728577dfdd460973cb31cb26b70e7",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "akshayuttarwar24-gradio-cn-demo",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "akshayuttarwar24/gradio-cn-demo",
+ "repo_type": "spaces",
+ "sha": "5654721b318728577dfdd460973cb31cb26b70e7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/akshayuttarwar24/gradio-cn-demo"
+}

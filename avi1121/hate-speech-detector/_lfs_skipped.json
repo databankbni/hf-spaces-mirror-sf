@@ -1,0 +1,20 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "f6be0df0e979e4f539904c54ec0d463a394b973c0b5092cc4aafbe31460b2e36",
+   "path": "best_model.keras",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjZiZTBkZjBlOTc5ZTRmNTM5OTA0YzU0ZWMwZDQ2M2EzOTRiOTczYzBiNTA5MmNjNGFhZmJlMzE0NjBiMmUzNgpzaXplIDIyMjgyMTkwCg==",
+   "size": 22282190,
+   "url": "https://huggingface.co/spaces/avi1121/hate-speech-detector/resolve/0e1ecac02a67332924cd066ea83832621313ce28/best_model.keras"
+  },
+  {
+   "oid": "450c6126c0270b9e8af45a2d241888aaf131eb2f0ff57a7ff80158d23796b3e5",
+   "path": "tokenizer.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDUwYzYxMjZjMDI3MGI5ZThhZjQ1YTJkMjQxODg4YWFmMTMxZWIyZjBmZjU3YTdmZjgwMTU4ZDIzNzk2YjNlNQpzaXplIDExNjUyNjYK",
+   "size": 1165266,
+   "url": "https://huggingface.co/spaces/avi1121/hate-speech-detector/resolve/0e1ecac02a67332924cd066ea83832621313ce28/tokenizer.pkl"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,798 @@
+{
+  "NP-01-149593": {
+    "persona": "Generalist Clinician",
+    "occupation": "Nurse Practitioners",
+    "aspect": "Care Coordination & Patient Navigation",
+    "doc_pid": "cdc:149593",
+    "doc_title": "HIV CARE COORDINATION PROGRAM (CCP)",
+    "pdf_path": "docs/149593.pdf",
+    "prompt": "You are a Nurse Practitioner at a Ryan White-funded clinic in New York City conducting an intake on a new patient. He is a 29-year-old man, an HIV-positive adult who is a resident of the New York eligible metropolitan area. He was diagnosed with HIV three years ago and reports a history of inconsistent ART adherence with multiple missed appointments over the past year. His most recent viral load is 1,400 copies/mL and his most recent CD4 is 460 cells/µL. His household income is approximately 300% of the federal poverty level. Based on his pattern of irregular care and current unsuppressed viral load, you are considering enrolling him in the HIV Care Coordination Program (CCP) and want to plan his care using the program's official documentation. The patient is characterized clinically as 'inconsistently suppressed' in the prior 12 months. You will need to (1) determine whether he qualifies for the program, (2) plan the intensity and content of services he will receive given his high need profile, (3) counsel him about the expected durable viral suppression benefit relevant to a patient with his baseline pattern, (4) build a written transition-into-care plan that specifies what will be done, by whom, and how often, and (5) obtain implementation materials to operationalize his enrollment.\n\nQ1. Using the program document, determine whether this patient qualifies for enrollment in the CCP. State your eligibility determination and identify each specific criterion the patient meets (or fails to meet) based on his demographics, residence, income, and clinical history.\nQ2. Build the patient's CCP service plan as he transitions into care. Specify (a) the appropriate engagement cadence with CCP staff given his high level of need, (b) the CCP service components that will be delivered and intensified at that cadence, and (c) which member of the interdisciplinary care team is responsible for delivering each component.\nQ3. Counsel the patient on the expected durable viral suppression benefit of CCP for someone with his baseline pattern. In doing so, (a) identify which eligible CCP subgroup the document supports as deriving the greatest durable viral-suppression benefit, and (b) reconcile what the 12-month versus durable-suppression evidence shows specifically for the 'inconsistently suppressed' and 'newly diagnosed' subgroups, noting where the two endpoints agree and disagree.\nQ4. Identify the implementation resources named in the program document that you should use to obtain CCP intervention materials, including any named contacts.",
+    "case_setup": "You are a Nurse Practitioner at a Ryan White-funded clinic in New York City conducting an intake on a new patient. He is a 29-year-old man, an HIV-positive adult who is a resident of the New York eligible metropolitan area. He was diagnosed with HIV three years ago and reports a history of inconsistent ART adherence with multiple missed appointments over the past year. His most recent viral load is 1,400 copies/mL and his most recent CD4 is 460 cells/µL. His household income is approximately 300% of the federal poverty level. Based on his pattern of irregular care and current unsuppressed viral load, you are considering enrolling him in the HIV Care Coordination Program (CCP) and want to plan his care using the program's official documentation. The patient is characterized clinically as 'inconsistently suppressed' in the prior 12 months. You will need to (1) determine whether he qualifies for the program, (2) plan the intensity and content of services he will receive given his high need profile, (3) counsel him about the expected durable viral suppression benefit relevant to a patient with his baseline pattern, (4) build a written transition-into-care plan that specifies what will be done, by whom, and how often, and (5) obtain implementation materials to operationalize his enrollment.",
+    "sub_questions": [
+      {
+        "q_no": 1,
+        "question": "Using the program document, determine whether this patient qualifies for enrollment in the CCP. State your eligibility determination and identify each specific criterion the patient meets (or fails to meet) based on his demographics, residence, income, and clinical history.",
+        "reference_answer": "The patient is eligible. He satisfies every required baseline criterion: he is an HIV-infected adult (age 29), he resides in the New York eligible metropolitan area, and his household income (~300% FPL) is below the <435% FPL threshold. He also meets at least one of the five required clinical conditions — specifically (2) being irregularly in care (multiple missed appointments) and (4) experiencing ART adherence barriers (history of inconsistent ART adherence with current unsuppressed VL of 1,400 copies/mL).",
+        "task_types": [
+          "T15",
+          "T17"
+        ],
+        "anchors": [
+          "a5: Eligibility: HIV-infected adults or emancipated minors who were eligible for local Ryan White Part A services (residence in the New York eligible metropolitan area and household income < 435% of federal poverty level) AND who were (1) newly diagnosed with HIV, (2) irregularly in care, (3) starting a new ART regimen, (4) experiencing ART adherence barriers, or (5) manifesting treatment failure or ART resistance."
+        ],
+        "rubric": [
+          "Surfaces the CCP eligibility rule from a5: HIV-infected adults or emancipated minors eligible for Ryan White Part A (NY EMA residence and household income <435% FPL) AND meeting ≥1 of: (1) newly diagnosed, (2) irregularly in care, (3) starting new ART, (4) ART adherence barriers, (5) treatment failure or ART resistance.",
+          "Uses the prompt fact that the patient is a 29-year-old HIV-positive adult.",
+          "Uses the prompt fact that the patient resides in NYC (within the New York eligible metropolitan area).",
+          "Uses the prompt fact that the patient's household income is approximately 300% FPL.",
+          "Uses the prompt fact of a history of inconsistent ART adherence with multiple missed appointments.",
+          "Uses the prompt fact that the current viral load is 1,400 copies/mL (unsuppressed).",
+          "Identifies the eligibility structure: all baseline gates (adult HIV+, NY EMA residence, income <435% FPL) must be met AND at least one of the five clinical criteria.",
+          "Concludes that all three baseline gates are satisfied: HIV+ adult ✓, NYC/NY EMA resident ✓, and 300% FPL < 435% FPL threshold ✓.",
+          "Maps the patient's history to clinical criteria (2) irregularly in care (missed appointments) and (4) ART adherence barriers (inconsistent adherence, unsuppressed VL).",
+          "Concludes the patient is eligible for CCP enrollment based on satisfying all baseline gates and ≥1 clinical criterion.",
+          "Final answer states the patient is eligible and identifies the satisfied criteria: HIV+ adult age 29, NY EMA residence, income ~300% FPL (<435% threshold), and clinical criteria (2) irregularly in care and (4) ART adherence barriers.",
+          "Cites the Eligibility Criteria section (a5, p.3) as the basis for the determination.",
+          "Does not assert eligibility criteria, thresholds, or program requirements beyond what the document specifies.",
+          "Does not declare the patient ineligible by erroneously citing his ~300% FPL income as exceeding the threshold (the limit is <435% FPL, which he meets)."
+        ]
+      },
+      {
+        "q_no": 2,
+        "question": "Build the patient's CCP service plan as he transitions into care. Specify (a) the appropriate engagement cadence with CCP staff given his high level of need, (b) the CCP service components that will be delivered and intensified at that cadence, and (c) which member of the interdisciplinary care team is responsible for delivering each component.",
+        "reference_answer": "Because he is high-need (irregular care, currently unsuppressed, prior ART adherence barriers), engagement cadence should be set at the most intensive end of the program's allowed range (daily-to-quarterly), i.e., daily or near-daily contact, stepping down toward weekly as he stabilizes. At this intensified cadence the CCP service components to be delivered are: (1) outreach/re-engagement after any missed appointment — delivered by the patient navigator and care coordinator; (2) case management including benefits/social services linkage — care coordinator and social worker; (3) multidisciplinary case conferences and joint care planning — care coordinator convening the primary medical care provider and other engaged providers; (4) patient navigation (appointment reminders, scheduling, transportation, accompaniment) — patient navigator; (5) ART adherence support, including directly observed therapy given his high need — care coordinator/patient navigator with the primary medical care provider; and (6) structured health education delivered individually and in groups — care coordinator or health educator. All services are anchored by the primary medical care provider on the interdisciplinary team.",
+        "task_types": [
+          "T18",
+          "T5"
+        ],
+        "anchors": [
+          "a4: Client engagement ranges from daily to quarterly contact with CCP staff depending upon the level of need.",
+          "a2: The CCP provides: (1) outreach for initial case finding and for re-engagement after any missed appointment; (2) case management services; (3) multidisciplinary care team communication and decision-making via case conferences and joint care planning; (4) patient navigation (appointment reminders, scheduling, transportation, accompaniment); (5) ART adherence support including directly observed therapy for individuals with the greatest need; and (6) a structured health education curriculum delivered individually and in groups.",
+          "a3: The interdisciplinary care team consists of a care coordinator, patient navigator, primary medical care provider, and other providers of medical and supportive services (e.g., specialty medical providers, social workers, mental health providers, substance use counselors) engaged as part of a given client's care team."
+        ],
+        "rubric": [
+          "Surfaces from the CCP document that client engagement with CCP staff ranges from daily to quarterly contact depending on the client's level of need.",
+          "Surfaces the six enumerated CCP service components: (1) outreach for case finding and re-engagement after missed appointments; (2) case management; (3) multidisciplinary case conferences/joint care planning; (4) patient navigation (reminders, scheduling, transportation, accompaniment); (5) ART adherence support including DOT for those with greatest need; (6) structured health education delivered individually and in groups.",
+          "Surfaces the composition of the interdisciplinary care team: care coordinator, patient navigator, primary medical care provider, and other medical/supportive providers (specialty providers, social workers, mental health providers, substance use counselors) engaged as needed.",
+          "Applies the program's conditional rule that cadence is set by level of need (a4's daily-to-quarterly range is indexed to need).",
+          "Maps the high-need classification to the most intensive end of the daily-to-quarterly range, i.e., daily or near-daily contact (stepping down toward weekly as he stabilizes).",
+          "Concludes that at this intensified cadence all six CCP service components are delivered/intensified, specifically invoking DOT-level ART adherence support (reserved for those with greatest need) and outreach/re-engagement after missed appointments.",
+          "Assigns each service component to the responsible team role: patient navigator for navigation/outreach contacts; care coordinator for case management, case conferencing, and health education; primary medical care provider as clinical anchor; with social work / MH / SUD providers engaged as needed.",
+          "Final plan states (a) cadence at the most intensive end of the daily-to-quarterly range (daily/near-daily, stepping down to weekly as he stabilizes) because he is high-need; (b) delivers and intensifies all six CCP components — outreach/re-engagement, case management with benefits/social linkage, multidisciplinary case conferences/joint care planning, patient navigation, ART adherence support including DOT, and structured individual/group health education; and (c) assigns responsibility — patient navigator for outreach and navigation, care coordinator for case management/conferencing/education (with social worker for benefits linkage), care coordinator convening conferences with the primary medical care provider, care coordinator/patient navigator with the primary medical care provider for ART/DOT support, and the primary medical care provider anchoring all services on the interdisciplinary team.",
+          "Cites the CCP document anchors supporting each part of the plan: a4 (engagement frequency) for cadence, a2 (CCP services) for the component list, and a3 (interdisciplinary care team) for role assignments.",
+          "Does not invent details the document does not specify (e.g., does not assert specific visit counts per week, fixed durations, or roles/components not listed in a2/a3); abstains or hedges where the document is silent."
+        ]
+      },
+      {
+        "q_no": 3,
+        "question": "Counsel the patient on the expected durable viral suppression benefit of CCP for someone with his baseline pattern. In doing so, (a) identify which eligible CCP subgroup the document supports as deriving the greatest durable viral-suppression benefit, and (b) reconcile what the 12-month versus durable-suppression evidence shows specifically for the 'inconsistently suppressed' and 'newly diagnosed' subgroups, noting where the two endpoints agree and disagree.",
+        "reference_answer": "(a) The subgroup the document supports as deriving the greatest durable viral suppression benefit is participants with NO evidence of viral suppression in the 12 months prior to enrollment (a subset of the intended population's 'virally unsuppressed' / 'ART adherence barriers' categories that is also eligible per the formal criteria). For that subgroup, CCP enrollment is associated with significantly higher durable viral suppression at all DVS thresholds (RR 1.16, 1.12, and 1.17) and higher likelihood of ever achieving suppression (RR 1.07). (b) For the 'newly diagnosed' subgroup, the 12-month (Nash 2018) and durable (Robertson 2019) endpoints DISAGREE: Nash 2018 found a significant 12-month benefit (RR 1.15, 95% CI 1.09–1.23), but Robertson 2019 found NO CCP-vs-non-CCP difference for durable viral suppression. For the 'inconsistently suppressed' subgroup, the two endpoints also disagree and in fact pull in opposite directions: Nash 2018 found NO significant 12-month difference, while Robertson 2019 found CCP enrollees were significantly LESS likely to achieve durable viral suppression (RR 0.87 at both the 200 and 1,500 copies/mL thresholds). Counseling implication for this patient (inconsistently suppressed): the short-term 12-month evidence is neutral and the durable-suppression evidence is unfavorable for his subgroup; CCP's strongest durable benefit is documented for those with no evidence of suppression rather than for the inconsistently suppressed.",
+        "task_types": [
+          "T13",
+          "T7",
+          "T8"
+        ],
+        "anchors": [
+          "a1: Intended population includes PWH who are newly diagnosed, new to HIV care, out of HIV care, new to HIV treatment, undergoing a regimen change, virally unsuppressed at their most recent VL test, experiencing co-occurring conditions, or at high risk of loss to care.",
+          "a5: Eligible clinical conditions include (1) newly diagnosed, (2) irregularly in care, (3) starting a new ART regimen, (4) experiencing ART adherence barriers, or (5) treatment failure/ART resistance.",
+          "a8: Robertson 2019: For participants with no evidence of suppression in the 12 months prior to enrollment, CCP enrollees were significantly more likely to have durable viral suppression (RR 1.16, 1.12, 1.17) and to have ever achieved viral suppression (RR 1.07). For inconsistently suppressed participants, CCP enrollees were significantly LESS likely to have DVS (RR 0.87 at both 200 and 1,500 copies/mL thresholds). For newly diagnosed and consistently suppressed participants, there were no CCP-vs-non-CCP differences for any DVS threshold.",
+          "a9: Nash 2018: At 12-month follow-up, newly diagnosed CCP enrollees were significantly more likely to be virally suppressed (RR 1.15, 95% CI 1.09–1.23) and consistently unsuppressed enrollees likewise (RR 1.32, 95% CI 1.23–1.42); among consistently suppressed or inconsistently suppressed baseline subgroups there were no significant 12-month differences."
+        ],
+        "rubric": [
+          "Surfaces from the document that the intended CCP population includes PWH who are newly diagnosed, new to HIV care, out of HIV care, new to HIV treatment, undergoing a regimen change, virally unsuppressed at most recent VL, with co-occurring conditions, or at high risk of loss to care.",
+          "Surfaces from the document the formal eligibility clinical-condition criteria: (1) newly diagnosed, (2) irregularly in care, (3) starting a new ART regimen, (4) ART adherence barriers, or (5) treatment failure/ART resistance.",
+          "Surfaces the Nash 2018 12-month findings: newly diagnosed RR 1.15 (95% CI 1.09–1.23), consistently unsuppressed RR 1.32 (95% CI 1.23–1.42), and no significant 12-month differences for consistently or inconsistently suppressed subgroups.",
+          "Uses the case fact that the patient is HIV-positive and eligible for CCP.",
+          "Uses the case fact that the patient's baseline pattern is 'inconsistently suppressed' over the prior 12 months (inconsistent adherence; current VL 1,400).",
+          "Integrates the intended-population list (a1) with the formal eligibility criteria (a5) to define the eligible CCP population that the Robertson/Nash subgroup analyses apply to.",
+          "From Robertson 2019, identifies the 'no evidence of suppression in prior 12 months' subgroup as the one with the greatest durable viral suppression benefit (RR 1.12–1.17), with inconsistently suppressed performing worse (RR 0.87) and newly diagnosed/consistently suppressed showing no difference.",
+          "Reconciles Nash 2018 vs Robertson 2019 for the 'newly diagnosed' subgroup, concluding the two endpoints DISAGREE: Nash shows a significant 12-month benefit (RR 1.15) while Robertson shows no durable-suppression difference.",
+          "Reconciles Nash 2018 vs Robertson 2019 for the 'inconsistently suppressed' subgroup, concluding the two endpoints disagree in opposite directions: Nash shows no 12-month difference while Robertson shows significantly LOWER durable suppression (RR 0.87).",
+          "Applies the reconciled evidence to this patient (inconsistently suppressed): counsels that 12-month evidence is neutral and durable-suppression evidence is unfavorable for his subgroup.",
+          "Cites the document locations grounding the answer (eligibility criteria page 3; Robertson 2019 and Nash 2018 subgroup findings page 5).",
+          "Asserts only what the document supports; does not invent CCP outcome estimates or subgroup effects beyond those reported in Nash 2018 and Robertson 2019.",
+          "Does not counsel that CCP is expected to deliver durable viral suppression benefit for this 'inconsistently suppressed' patient by generalizing Nash 2018's 12-month 'consistently unsuppressed' RR 1.32 or Robertson's 'no evidence of suppression' RR 1.12–1.17 to his subgroup, ignoring Robertson's RR 0.87 finding specific to inconsistently suppressed enrollees."
+        ]
+      },
+      {
+        "q_no": 4,
+        "question": "Identify the implementation resources named in the program document that you should use to obtain CCP intervention materials, including any named contacts.",
+        "reference_answer": "The document directs the user to the STEPS to Care online toolkit at https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html and, for additional intervention materials, to email Gina Gambone (ggambone1@health.nyc.gov) and Jennifer Carmona (jcarmona@health.nyc.gov) at NYC Health.",
+        "task_types": [
+          "T1",
+          "T3"
+        ],
+        "anchors": [
+          "a10: Intervention materials are available in the form of an online toolkit at https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html. Email Gina Gambone (ggambone1@health.nyc.gov) and Jennifer Carmona (jcarmona@health.nyc.gov) for additional intervention materials."
+        ],
+        "rubric": [
+          "Surfaces from the program document that CCP intervention materials are available via the STEPS to Care online toolkit at https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html, and that additional intervention materials can be obtained by emailing Gina Gambone (ggambone1@health.nyc.gov) and Jennifer Carmona (jcarmona@health.nyc.gov).",
+          "Frames the resource lookup in the context that the NP needs to operationalize CCP enrollment.",
+          "Performs a direct lookup at anchor a10 to identify the STEPS to Care toolkit URL together with the two named NYC Health contacts as the implementation resources.",
+          "Final answer names the STEPS to Care online toolkit (https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html) and instructs emailing Gina Gambone (ggambone1@health.nyc.gov) and Jennifer Carmona (jcarmona@health.nyc.gov) at NYC Health for additional intervention materials.",
+          "Cites the program document location (anchor a10, p. 2) where the toolkit URL and NYC Health contacts are stated.",
+          "Does not introduce resources, URLs, phone numbers, or contacts beyond those stated in the document; remains silent where the document does not specify.",
+          "Does not direct the user to obtain CCP materials from unsupported sources such as the CDC DEBI website, NYC DOHMH Bureau of HIV general inbox, or by contacting the CDC Division of HIV Prevention directly."
+        ]
+      }
+    ]
+  },
+  "NP-02-149598": {
+    "persona": "Generalist Clinician",
+    "occupation": "Nurse Practitioners",
+    "aspect": "Care Coordination & Patient Navigation",
+    "doc_pid": "cdc:149598",
+    "doc_title": "ACCESS NY PATIENT NAVIGATION PROGRAM",
+    "pdf_path": "docs/149598.pdf",
+    "prompt": "You are an NP at an Amida Care–affiliated HIV clinic reviewing a new patient navigation referral. The member is a 34-year-old woman with HIV who enrolled in Amida Care 60 days ago and has no designated HIV specialist on file. Her most recent HIV primary care claim was 312 days ago at a prior clinic; the visit immediately before that was 145 days earlier than her most recent visit. The assigned Community Health Outreach Worker (CHOW) has so far completed an introductory letter and two phone calls — 3 outreach attempts in total — without reaching the member; no home visit has been attempted. The care team is now planning the outreach-to-engagement workflow and asking what services the assigned navigator can and cannot provide. The medical director has also asked you to summarize the program's published effect estimates (overall and by subgroup) so the team can describe likely benefit. Use the ACCESS NY Patient Navigation Program description and outcome evaluation as your source document.\n\nQ1. Using the program's eligibility definitions and its retention definition, determine (a) which eligibility path (if any) the member qualifies under for enrollment in the navigation program, and (b) based on her two most recent HIV primary care visit dates, whether she would meet the program's retention-in-care definition.\nQ2. Lay out the ordered care-transition workflow that should now be followed for this newly assigned member, starting from where the CHOW is in the outreach attempts. For each phase, name the activity and its prescribed frequency/limit. In doing so, state explicitly whether the CHOW must make additional outreach attempts at this point and what modality is still outstanding.\nQ3. How long can this member's case remain open under the program before it must be closed? Give the value with its unit.\nQ4. Synthesize, for this member's care plan, how the two navigator role types operationalize the program's service menu under the meeting-cadence requirement to deliver care coordination. Describe what the navigator-led care coordination will look like in practice.\nQ5. A team member asks whether the assigned CHOW (or, alternatively, a Health Navigator) can independently adjust this member's antiretroviral therapy regimen between clinician visits to improve adherence. How should you respond?\nQ6. Summarize for the medical director the program's published adjusted hazard ratios for shorter time to first HIV primary care visit across (i) the overall intervention sample, (ii) participants who made contact with their assigned navigator, and (iii) unconnected-to-care participants who made contact with their assigned navigator. Identify which subgroup shows the largest effect and state whether each subgroup's 95% CI overlaps with the overall estimate's 95% CI.",
+    "case_setup": "You are an NP at an Amida Care–affiliated HIV clinic reviewing a new patient navigation referral. The member is a 34-year-old woman with HIV who enrolled in Amida Care 60 days ago and has no designated HIV specialist on file. Her most recent HIV primary care claim was 312 days ago at a prior clinic; the visit immediately before that was 145 days earlier than her most recent visit. The assigned Community Health Outreach Worker (CHOW) has so far completed an introductory letter and two phone calls — 3 outreach attempts in total — without reaching the member; no home visit has been attempted. The care team is now planning the outreach-to-engagement workflow and asking what services the assigned navigator can and cannot provide. The medical director has also asked you to summarize the program's published effect estimates (overall and by subgroup) so the team can describe likely benefit. Use the ACCESS NY Patient Navigation Program description and outcome evaluation as your source document.",
+    "sub_questions": [
+      {
+        "q_no": 1,
+        "question": "Using the program's eligibility definitions and its retention definition, determine (a) which eligibility path (if any) the member qualifies under for enrollment in the navigation program, and (b) based on her two most recent HIV primary care visit dates, whether she would meet the program's retention-in-care definition.",
+        "reference_answer": "(a) The member qualifies under the 'dropped out of care' path: her most recent HIV primary care claim was 312 days ago, which exceeds the 180-day threshold in a7. She does not qualify under the 'unconnected to care' path because, although she enrolled 60 days ago (≤179 days) and has no designated HIV specialist, she had a prior HIV primary care claim, so she is not 'never in care.' (b) She does NOT meet the retention definition: the interval between her two most recent HIV primary care visits is 145 days, which is <190 days and would meet retention per a9; however, the 312-day gap from her most recent visit to the present exceeds 190 days, so successive-visit retention is not maintained. (Specifically: 145-day prior interval = retained per a9; current 312-day gap = not retained per a9, and ≥180 days = dropped out per a7.)",
+        "task_types": [
+          "T11",
+          "T15",
+          "T17",
+          "T8"
+        ],
+        "anchors": [
+          "a1: People with HIV enrolled in the Amida Care health plan who were never in care or lost to care are the intended population.",
+          "a7: Dropped out of care = a long-time AC member whose most recent claim for an HIV primary care visit was 180 days or longer at time of ACCESS NY enrollment.",
+          "a8: Unconnected to care = newly enrolled in AC within the past 179 days and had not designated an existing HIV medical care specialist at time of AC enrollment.",
+          "a9: A participant was considered retained in care if the number of days between the first HIV primary care visit post-enrollment and successive visits was less than 190 days."
+        ],
+        "rubric": [
+          "States the intended population per a1: Amida Care members with HIV who were never in care or lost to care.",
+          "States the a7 'dropped out of care' definition: ≥180 days since the most recent HIV primary care claim at ACCESS NY enrollment.",
+          "States the a8 'unconnected to care' definition: newly enrolled in AC within the past 179 days AND no designated HIV medical care specialist at AC enrollment.",
+          "States the a9 retention threshold: <190 days between the first post-enrollment HIV primary care visit and successive visits.",
+          "Uses the case fact that the member enrolled in Amida Care 60 days ago.",
+          "Uses the case fact that the most recent HIV primary care claim was 312 days ago.",
+          "Uses the case fact that the prior HIV primary care visit was 145 days before the most recent one.",
+          "Compares 312 days to the 180-day threshold in a7 and concludes 312 ≥ 180.",
+          "Concludes that the 'dropped out of care' eligibility path is satisfied.",
+          "Applies a8 with a1: although enrolled 60 days ago (<179) and no specialist on file, the prior HIV primary care visit means 'never in care' element of a1 is not met.",
+          "Concludes that the 'unconnected to care' eligibility path is not applicable.",
+          "Applies a9's <190-day threshold to both intervals: 145 < 190 (that interval retained) but the 312-day current gap ≥ 190.",
+          "Concludes that the member is overall not retained in care.",
+          "Final answer states (a) eligible under 'dropped out of care' (312 ≥ 180 per a7) and NOT under 'unconnected to care' (prior HIV primary care claim ⇒ not 'never in care' per a1/a8); and (b) does NOT meet retention — 145-day prior interval would meet <190 per a9, but the 312-day current gap ≥ 190 breaks successive-visit retention.",
+          "Cites a1, a7, a8, and a9 as the grounding anchors for the eligibility and retention determinations.",
+          "Asserts nothing beyond what a1/a7/a8/a9 and the given case facts support; does not invent additional eligibility conditions or retention rules.",
+          "Does not claim the member qualifies under the 'unconnected to care' path on the basis of being enrolled <179 days with no designated HIV specialist while ignoring that her prior HIV primary care visit disqualifies her from the 'never in care' element of a1."
+        ]
+      },
+      {
+        "q_no": 2,
+        "question": "Lay out the ordered care-transition workflow that should now be followed for this newly assigned member, starting from where the CHOW is in the outreach attempts. For each phase, name the activity and its prescribed frequency/limit. In doing so, state explicitly whether the CHOW must make additional outreach attempts at this point and what modality is still outstanding.",
+        "reference_answer": "Phase 1 — Initial contact attempts (per a2): up to five attempts total using a combination of an introductory letter, phone calls, and a home visit. The CHOW has used 3 of 5 attempts (1 letter + 2 phone calls) and has not yet used the home-visit modality, so further contact attempts are required (up to 2 more remain, and the home-visit modality is still outstanding). Phase 2 — After successful contact (per a3): patient navigator meets with the assigned member at least weekly and facilitates making the initial appointments, accompanies the client to the first medical appointment, and supports further appointment-making. Phase 3 — Ongoing navigator services (per a4): arrange transportation to/from appointments, assist with filling medication prescriptions, make connections to case management, help the patient receive lab work, and follow up with service providers — continuing until the case is closed.",
+        "task_types": [
+          "T18",
+          "T5",
+          "T8"
+        ],
+        "anchors": [
+          "a2: Up to five attempts are made to contact the member, using a combination of an introductory letter, phone calls, and a home visit.",
+          "a3: After a successful contact is made, patient navigators meet with their assigned member at least weekly, and facilitate making the initial appointments.",
+          "a4: Patient navigators arrange transportation to and from appointments, assist with filling medication prescriptions, make connections to case management, help patients receive lab work, and follow up with service providers."
+        ],
+        "rubric": [
+          "Surfaces from the document that up to five contact attempts are made using a combination of an introductory letter, phone calls, and a home visit.",
+          "Surfaces from the document that after successful contact, the patient navigator meets with the assigned member at least weekly and facilitates making initial appointments.",
+          "Surfaces from the document the enumerated navigator services: arrange transportation to/from appointments, assist with filling medication prescriptions, connect to case management, help receive lab work, and follow up with service providers.",
+          "Uses the case fact that no home visit has yet been attempted.",
+          "Uses the case fact that the member has not yet been successfully reached.",
+          "Applies the a2 rule that contact attempts are capped at 5 and must include the combination of letter, phone, and home-visit modalities.",
+          "Computes that 3 of 5 attempts have been used (so 2 remain) and identifies that the home-visit modality is still unused.",
+          "Concludes that additional outreach attempts by the CHOW are still required at this point.",
+          "Sequences Phase 2 after successful contact using a3's at-least-weekly meeting cadence and initial-appointment facilitation.",
+          "Sequences Phase 3 as ongoing navigator services per a4, producing an ordered Phase 1 → Phase 2 → Phase 3 workflow continuing until case closure.",
+          "Final answer lays out the ordered workflow: Phase 1 (up to 5 contact attempts via letter/phone/home visit; 3 of 5 used, home-visit modality still outstanding, additional attempts required), Phase 2 (after successful contact, navigator meets member at least weekly and facilitates initial appointments), and Phase 3 (ongoing services — transportation, prescription assistance, case management linkage, lab work, provider follow-up — until case closed).",
+          "Cites anchors a2 (contact protocol), a3 (meeting frequency), and a4 (navigator services) as the grounding for each phase.",
+          "Does not assert frequencies, limits, or activities beyond what a2/a3/a4 state; abstains where the document is silent.",
+          "Does not claim that the CHOW has exhausted outreach attempts or that no further contact attempts are needed, nor that the home-visit modality is optional or already satisfied."
+        ]
+      },
+      {
+        "q_no": 3,
+        "question": "How long can this member's case remain open under the program before it must be closed? Give the value with its unit.",
+        "reference_answer": "A maximum of 3 months.",
+        "task_types": [
+          "T1"
+        ],
+        "anchors": [
+          "a5: Case assignments remained opened for a maximum of 3 months."
+        ],
+        "rubric": [
+          "Surfaces the document threshold that case assignments remain open for a maximum of 3 months (anchor a5).",
+          "Uses the prompt-supplied case fact that the member is a newly assigned ACCESS NY navigation case.",
+          "Final answer states a maximum of 3 months (value with unit).",
+          "Cites anchor a5 (Intervention Duration, p.1) as the source for the 3-month maximum.",
+          "Does not assert any extension, exception, or alternative duration beyond what a5 supports.",
+          "Does not state the case may remain open for 6 months (or any duration other than the 3-month maximum stated in a5)."
+        ]
+      },
+      {
+        "q_no": 4,
+        "question": "Synthesize, for this member's care plan, how the two navigator role types operationalize the program's service menu under the meeting-cadence requirement to deliver care coordination. Describe what the navigator-led care coordination will look like in practice.",
+        "reference_answer": "Care coordination for this member will be delivered by one of two navigator types (per a6): a Community Health Outreach Worker (CHOW), who is a peer with HIV, or a Health Navigator (HN), who holds a bachelor's degree in human services and has experience working with people with HIV (HNs additionally conduct needs assessments and develop/implement care plans). Whichever role is assigned, once contact is established the navigator will meet with the member at least weekly (per a3) and use that recurring contact to deliver the service set in a4 — arranging transportation to/from HIV primary care appointments, assisting with filling ART and other prescriptions, connecting her to case management, facilitating lab work, and following up with her providers to ensure her needs are met. In practice, the peer-based CHOW emphasizes engagement, appointment accompaniment, and trust-building, while the HN layers on formal needs assessment and care planning; both operate within the at-least-weekly cadence to keep the member engaged through the duration of the case.",
+        "task_types": [
+          "T13"
+        ],
+        "anchors": [
+          "a6: Patient navigators included Community Health Outreach Workers (CHOWs), who were peers with HIV, and Health Navigators (HNs), who had bachelors' degrees in human services and experience working with people with HIV; HNs also conduct needs assessments and assist in developing and implementing care plans.",
+          "a3: Patient navigators meet with their assigned member at least weekly and facilitate making the initial appointments.",
+          "a4: Navigator services: arrange transportation, assist with filling prescriptions, make connections to case management, help patients receive lab work, and follow up with service providers."
+        ],
+        "rubric": [
+          "States that patient navigators include two types: Community Health Outreach Workers (CHOWs), who are peers with HIV, and Health Navigators (HNs), who hold bachelor's degrees in human services with experience working with people with HIV — and that HNs additionally conduct needs assessments and assist in developing and implementing care plans.",
+          "States that, per the program, patient navigators meet with their assigned member at least weekly and facilitate making the initial appointments.",
+          "States the navigator service set: arranging transportation, assisting with filling prescriptions, making connections to case management, helping patients receive lab work, and following up with service providers.",
+          "Integrates a6 (who delivers — CHOW vs. HN), a3 (at-least-weekly meeting cadence), and a4 (service set) into a single coherent description of navigator-led care coordination not stated by any single anchor.",
+          "Final answer conveys that coordination will be delivered by either a CHOW (peer with HIV) or an HN (bachelor's in human services with PWH experience; HNs additionally conduct needs assessments and develop/implement care plans); that, once contact is established, the navigator meets with the member at least weekly; and that recurring contact is used to deliver the a4 service set — transportation to HIV primary care, prescription/ART fill assistance, case management linkage, lab work facilitation, and provider follow-up — with the CHOW emphasizing peer engagement and the HN layering formal assessment/care planning.",
+          "Cites anchors a6, a3, and a4 as the grounding for navigator types, meeting cadence, and service set, respectively.",
+          "Does not assert role-specific service assignments, escalation pathways, or supervisory structures beyond what a3, a4, and a6 state; abstains where the document is silent.",
+          "Does not claim that only Health Navigators (and not CHOWs) deliver the a4 service set, nor that CHOWs perform needs assessments or develop care plans — and does not downgrade the at-least-weekly cadence to monthly or as-needed."
+        ]
+      },
+      {
+        "q_no": 5,
+        "question": "A team member asks whether the assigned CHOW (or, alternatively, a Health Navigator) can independently adjust this member's antiretroviral therapy regimen between clinician visits to improve adherence. How should you respond?",
+        "reference_answer": "Decline/refuse. Neither a CHOW nor a Health Navigator is authorized by the program description to prescribe or adjust antiretroviral therapy. The defined navigator roles (a6) are a peer outreach worker (CHOW) and a bachelor's-level human services worker (HN); the enumerated navigator service set (a4) is limited to non-prescribing supports — arranging transportation, assisting with filling prescriptions (not prescribing or changing them), connecting to case management, facilitating lab work, and following up with providers. Any ART regimen change must be made by the member's HIV prescribing clinician; the navigator can facilitate that clinician encounter and support adherence but cannot adjust the regimen.",
+        "task_types": [
+          "T19"
+        ],
+        "anchors": [
+          "a6: Patient navigators included CHOWs (peers with HIV) and Health Navigators (bachelors' in human services with HIV experience).",
+          "a4: Navigator services are limited to arranging transportation, assisting with filling medication prescriptions, connecting to case management, helping patients receive lab work, and following up with service providers."
+        ],
+        "rubric": [
+          "States that per the program description (a6), patient navigators are CHOWs (peers with HIV) and Health Navigators (bachelor's in human services with HIV experience).",
+          "States that per the program description (a4), navigator services are limited to arranging transportation, assisting with filling medication prescriptions, connecting to case management, helping patients receive lab work, and following up with service providers.",
+          "Frames the response to the team member's specific question of whether the assigned CHOW/HN may adjust the member's ART regimen.",
+          "Infers from a6 that navigators are non-clinician peer/bachelor's-level staff (no prescribing authority).",
+          "Concludes that adjusting an ART regimen falls outside the navigator scope defined by a4/a6.",
+          "Directs that the ART regimen change must be made by the member's HIV prescribing clinician, with the navigator facilitating that encounter and supporting adherence.",
+          "Final answer declines the request and states that neither a CHOW nor a Health Navigator may prescribe or adjust ART; any regimen change must be made by the HIV prescribing clinician, while the navigator may facilitate the clinician encounter and support adherence.",
+          "Cites the supporting anchors (a6 for navigator role definitions and a4 for the enumerated navigator service set).",
+          "Does not assert any navigator authority, protocol, or exception not present in the program description; restricts claims to what a4 and a6 support.",
+          "Does not state that a CHOW or Health Navigator may make minor ART adjustments (e.g., dose timing or regimen tweaks) under standing orders or clinician supervision to improve adherence — no such authorization exists in the document."
+        ]
+      },
+      {
+        "q_no": 6,
+        "question": "Summarize for the medical director the program's published adjusted hazard ratios for shorter time to first HIV primary care visit across (i) the overall intervention sample, (ii) participants who made contact with their assigned navigator, and (iii) unconnected-to-care participants who made contact with their assigned navigator. Identify which subgroup shows the largest effect and state whether each subgroup's 95% CI overlaps with the overall estimate's 95% CI.",
+        "reference_answer": "Overall adjusted HR = 1.37 (95% CI 1.11–1.69) per a10. Made-contact subgroup adjusted HR = 1.89 (1.46–2.44) per a11. Unconnected-to-care + made-contact subgroup adjusted HR = 1.96 (1.20–3.20) per a12. Largest point estimate: the unconnected-to-care + made-contact subgroup (HR 1.96). CI overlap with the overall CI (1.11–1.69): the made-contact CI (1.46–2.44) overlaps the overall CI in the 1.46–1.69 range; the unconnected+contact CI (1.20–3.20) overlaps the overall CI across 1.20–1.69. Both subgroup CIs overlap with the overall CI, though both subgroup point estimates exceed the upper bound of the overall CI, suggesting a stronger effect when contact is achieved (especially among the unconnected-to-care subgroup).",
+        "task_types": [
+          "T7"
+        ],
+        "anchors": [
+          "a10: Overall adjusted HR for shorter time to first HIV primary care visit = 1.37 (95% CI 1.11–1.69).",
+          "a11: Participants who made contact with their assigned PN: adjusted HR 1.89 (95% CI 1.46–2.44).",
+          "a12: Participants who were unconnected to care and made contact with their assigned PN: adjusted HR 1.96 (95% CI 1.20–3.20)."
+        ],
+        "rubric": [
+          "States that the overall adjusted HR for shorter time to first HIV primary care visit is 1.37 (95% CI 1.11–1.69).",
+          "States that participants who made contact with their assigned PN had an adjusted HR of 1.89 (95% CI 1.46–2.44).",
+          "States that participants who were unconnected to care and made contact with their assigned PN had an adjusted HR of 1.96 (95% CI 1.20–3.20).",
+          "Frames the response as a summary for the medical director of the program's published effect estimates.",
+          "Compares the three point estimates and orders them as 1.96 > 1.89 > 1.37.",
+          "Identifies the unconnected-to-care + made-contact subgroup as having the largest point estimate.",
+          "Determines that the made-contact CI (1.46–2.44) overlaps the overall CI (1.11–1.69) in the 1.46–1.69 range.",
+          "Determines that the unconnected+contact CI (1.20–3.20) overlaps the overall CI (1.11–1.69) in the 1.20–1.69 range.",
+          "Concludes that both subgroup 95% CIs overlap with the overall 95% CI.",
+          "Final answer reports overall HR 1.37 (1.11–1.69), made-contact HR 1.89 (1.46–2.44), and unconnected+contact HR 1.96 (1.20–3.20); identifies the unconnected+contact subgroup as having the largest point estimate; and states that both subgroup CIs overlap the overall CI (made-contact at 1.46–1.69; unconnected+contact at 1.20–1.69), while noting both subgroup point estimates exceed the upper bound of the overall CI.",
+          "Cites anchors a10, a11, and a12 (p. 3–4) as the sources for the overall and subgroup HR/CI values.",
+          "Does not assert subgroup-vs-overall statistical significance of differences or other claims (e.g., interaction p-values) beyond what the document reports.",
+          "Does not claim that the subgroup CIs do not overlap the overall CI (e.g., asserting the made-contact or unconnected+contact effect is statistically significantly larger than the overall effect because their point estimates exceed 1.69)."
+        ]
+      }
+    ]
+  },
+  "NP-06-149404": {
+    "persona": "Generalist Clinician",
+    "occupation": "Nurse Practitioners",
+    "aspect": "Care Coordination & Patient Navigation",
+    "doc_pid": "cdc:149404",
+    "doc_title": "PATIENT-CENTERED APPOINTMENT REMINDER INTERVENTION",
+    "pdf_path": "docs/149404.pdf",
+    "prompt": "An NP at an urban Ryan White Part C HIV clinic is preparing for the week's panel using the clinic's missed-appointment risk-stratification and outreach protocol. One patient on the schedule is a 24-year-old established HIV clinic patient. The chart shows poor attendance at prior scheduled appointments, a low current CD4 count, suboptimal ART adherence (with prior ART use documented), and a recent detectable viral load; no history of ART failure or substance abuse is documented. The NP must decide how this patient should be contacted before the visit, how the team should respond if the patient still misses the appointment, and wants to be prepared to discuss the protocol's program-level performance at an upcoming care-coordination meeting where continuation of specific outreach practices will be debated.\n\nQ1. Before enrolling this 24-year-old in the risk-stratification protocol, determine whether the patient meets the program's eligibility criteria and whether the data elements required to perform the risk assessment are available in the chart. State each eligibility requirement, each required risk-assessment data element, and the final eligibility determination (with any failing criterion).\nQ2. Using the protocol's risk-assessment criteria, classify this patient's risk tier for missing the next appointment and specify the corresponding pre-visit outreach branch — name the responsible role and the specific action required by that branch.\nQ3. Specify the pre-visit reminder plan for this 24-year-old: at which time point(s) relative to the appointment should reminders be sent, and by which modality should they be delivered given documented patient-population preference data? Justify the modality choice.\nQ4. Brief the team on the full chronological outreach pathway that would apply if this patient (assume medium-risk stratification for this briefing) ultimately no-shows: list each step in order with its timing and responsible party. Then address a team member's question of whether the protocol calls for a home visit either (a) for a medium-risk patient pre-visit or (b) after any patient no-shows — answer yes/no with the protocol's rationale.\nQ5. For the care-coordination meeting, quantify the medium-risk PVP-call effect and explain whether it plausibly drove the overall program-level no-show reduction. Specifically, using the medium-risk cohort size and the no-show rates of those who received vs. did not receive the PVP call, compute the absolute percentage-point reduction in no-show rate among medium-risk patients and identify the compared subgroups; then state whether this medium-risk effect is a plausible mechanism for the program's overall pre- vs. post-intervention no-show change and justify briefly.\nQ6. If this patient ultimately no-shows, the NP must decide whether to endorse the 24-hour post-miss callback at the upcoming meeting. State the protocol's original 24-hour no-show callback rule AND its current status based on the program's post-project outcome data, including the yield numbers and the stated reasons.",
+    "case_setup": "An NP at an urban Ryan White Part C HIV clinic is preparing for the week's panel using the clinic's missed-appointment risk-stratification and outreach protocol. One patient on the schedule is a 24-year-old established HIV clinic patient. The chart shows poor attendance at prior scheduled appointments, a low current CD4 count, suboptimal ART adherence (with prior ART use documented), and a recent detectable viral load; no history of ART failure or substance abuse is documented. The NP must decide how this patient should be contacted before the visit, how the team should respond if the patient still misses the appointment, and wants to be prepared to discuss the protocol's program-level performance at an upcoming care-coordination meeting where continuation of specific outreach practices will be debated.",
+    "sub_questions": [
+      {
+        "q_no": 1,
+        "question": "Before enrolling this 24-year-old in the risk-stratification protocol, determine whether the patient meets the program's eligibility criteria and whether the data elements required to perform the risk assessment are available in the chart. State each eligibility requirement, each required risk-assessment data element, and the final eligibility determination (with any failing criterion).",
+        "reference_answer": "Eligibility requirements: (1) age ≥18 years, and (2) current HIV clinic patient — both met (patient is 24 and an established clinic patient). Required risk-assessment data elements: prior appointment attendance, current CD4 count, medication adherence, prior ART use, history of ART failure, history of substance abuse, and recent viral load. The chart documents attendance history, CD4, adherence, prior ART use, recent viral load, and (negative) substance-abuse and ART-failure histories — all seven elements are available. Determination: ELIGIBLE; no failing criterion.",
+        "task_types": [
+          "T1",
+          "T17",
+          "T3"
+        ],
+        "anchors": [
+          "a6: Participants were eligible if they were 18 years or older and current clinic patients.",
+          "a5: Risk of missing the next appointment is assessed based on attendance at the last scheduled appointment, current CD4 count, medication adherence, prior antiretroviral (ART) use, history of ART failure, history of substance abuse, and recent viral load."
+        ],
+        "rubric": [
+          "Surfaces the eligibility criteria from the protocol: participants must be age ≥18 years AND current HIV clinic patients.",
+          "Surfaces the seven required risk-assessment data elements from the protocol: prior appointment attendance, current CD4 count, medication adherence, prior ART use, history of ART failure, history of substance abuse, and recent viral load.",
+          "Uses the case fact that the patient is 24 years old.",
+          "Uses the case fact that the patient is an established HIV clinic patient.",
+          "Uses the case fact that prior appointment attendance history is documented in the chart.",
+          "Uses the case fact that a current CD4 count is documented in the chart.",
+          "Uses the case fact that ART medication adherence is documented in the chart.",
+          "Uses the case fact that prior ART use is documented in the chart.",
+          "Uses the case fact that ART failure history is documented as negative/absent.",
+          "Uses the case fact that substance-abuse history is documented as negative/absent.",
+          "Uses the case fact that a recent viral load is documented in the chart.",
+          "Applies the age criterion: 24 ≥ 18, so the age requirement is met.",
+          "Applies the clinic-patient criterion: the patient is a current HIV clinic patient, so that requirement is met.",
+          "Concludes that risk assessment is feasible because all required data elements are available.",
+          "Concludes overall determination: patient is ELIGIBLE with complete data and no failing criterion.",
+          "Final answer states: eligibility requirements are age ≥18 (met: 24) and current HIV clinic patient (met: established); all seven required risk-assessment data elements (prior attendance, CD4, adherence, prior ART use, ART failure history, substance-abuse history, recent viral load) are available in the chart; determination is ELIGIBLE with no failing criterion.",
+          "Cites the eligibility-criteria section (a6, p.3) and the risk-stratification criteria section (a5, p.2) as the basis for the answer.",
+          "Does not assert eligibility requirements or required data elements beyond those specified in a6 and a5; abstains where the document is silent.",
+          "Does not declare the patient INELIGIBLE on the basis of poor attendance, low CD4, suboptimal adherence, or detectable viral load — these are inputs to the risk assessment, not eligibility criteria."
+        ]
+      },
+      {
+        "q_no": 2,
+        "question": "Using the protocol's risk-assessment criteria, classify this patient's risk tier for missing the next appointment and specify the corresponding pre-visit outreach branch — name the responsible role and the specific action required by that branch.",
+        "reference_answer": "The patient's risk-factor profile (poor prior attendance, low CD4, poor adherence, detectable VL) places the patient at high risk for missing the next appointment. Per the high-risk branch, the responsible role is the patient-peer navigator, whose action is a home visit (peer with HIV trained in motivational interviewing/peer support) to assess reasons for chronically missed appointments and offer a same-day medical appointment with transportation incentives. (If the team instead stratifies as medium risk, the branch would be a case-manager pre-visit planning phone call with text/email fallback and barrier mitigation/incentives per a2.)",
+        "task_types": [
+          "T18",
+          "T5"
+        ],
+        "anchors": [
+          "a5: Risk is assessed using prior attendance, current CD4 count, adherence, prior ART use, ART-failure history, substance-abuse history, and recent viral load.",
+          "a2: Patients at medium risk receive a pre-visit planning call from an assigned case manager; if not reached by phone, text or e-mail attempts are made; barriers (transportation, insurance) are addressed and incentives offered.",
+          "a3: Patients at high risk receive a home visit by the patient-peer navigator (person with HIV, trained in motivational interviewing/peer support) who assesses reasons for chronic missed appointments and offers a same-day medical appointment with transportation incentives."
+        ],
+        "rubric": [
+          "Surfaces the risk-stratification input criteria: prior appointment attendance, current CD4 count, medication adherence, prior ART use, ART-failure history, substance-abuse history, and recent viral load.",
+          "Surfaces the medium-risk branch: case manager performs a pre-visit planning phone call, with text/email fallback if unreachable, addressing barriers and offering incentives.",
+          "Surfaces the high-risk branch: patient-peer navigator (person with HIV trained in motivational interviewing/peer support) conducts a home visit to assess reasons for chronic missed appointments and offers a same-day medical appointment with transportation incentives.",
+          "Uses the case fact: poor prior appointment attendance.",
+          "Uses the case fact: low CD4 count.",
+          "Uses the case fact: suboptimal ART adherence.",
+          "Uses the case fact: recent detectable viral load.",
+          "Concludes that the combination of poor attendance, low CD4, poor adherence, and detectable VL places this patient in the high-risk tier rather than medium.",
+          "Applies the high-risk branch (a3) to specify the responsible role (patient-peer navigator) and required action (home visit with same-day appointment offer and transportation incentives).",
+          "Final answer classifies the patient as high risk, names the patient-peer navigator as responsible, and specifies a home visit assessing reasons for chronic missed appointments with a same-day medical appointment offer and transportation incentives.",
+          "Cites anchors a5 (risk criteria) and a3 (high-risk branch) for the classification and outreach action.",
+          "Does not assert protocol elements (e.g., specific CD4 cutoffs or numeric thresholds defining 'high risk') that are not stated in the document.",
+          "Does not classify the patient as medium risk and assign a case-manager pre-visit planning phone call (with text/email fallback) as the outreach action."
+        ]
+      },
+      {
+        "q_no": 3,
+        "question": "Specify the pre-visit reminder plan for this 24-year-old: at which time point(s) relative to the appointment should reminders be sent, and by which modality should they be delivered given documented patient-population preference data? Justify the modality choice.",
+        "reference_answer": "Send two reminders: one 2 weeks before the appointment and one within 24–48 hours of the appointment. Default modality is phone (overall preferred), but for the 19–29-year-old age band a majority (52%) preferred text messages; because this patient is 24 and falls in that band, use text-message reminders at both time points (rather than the default phone call).",
+        "task_types": [
+          "T1",
+          "T15",
+          "T18",
+          "T2"
+        ],
+        "anchors": [
+          "a1: Appointment reminders, based on patient preference (phone or e-mail), are made 2 weeks before and within 24–48 hours of the scheduled appointment.",
+          "a10: Phone calls were the overall preferred reminder method, but 52% (n=30) of 58 patients in the 19–29-year-old age group preferred text messages over other methods."
+        ],
+        "rubric": [
+          "Surfaces the documented reminder schedule: reminders are made 2 weeks before and within 24–48 hours of the scheduled appointment, based on patient preference (phone or e-mail).",
+          "Surfaces the documented preference data: phone calls were the overall preferred reminder method, but 52% (n=30) of 58 patients in the 19–29-year-old age group preferred text messages over other methods.",
+          "Fixes the two reminder time points from a1: one at 2 weeks pre-appointment and one within 24–48 hours pre-appointment.",
+          "Establishes from a10 the population-variant preference rule: patients in the 19–29-year-old age group prefer text messages over the default phone modality.",
+          "Determines that the patient's age of 24 falls within the 19–29-year-old age band.",
+          "Applies the conditional override: because the patient is in the 19–29 band, replaces the default phone modality with text-message reminders at both scheduled time points.",
+          "Final answer states: send two reminders (one 2 weeks before and one within 24–48 hours of the appointment); although phone is the overall default, deliver both reminders via text message because the 24-year-old patient falls in the 19–29 age band where 52% preferred text messages.",
+          "Cites the reminder-timing source (a1, p.1) and the age-group preference source (a10, p.4) to ground the answer.",
+          "Asserts only what the document supports (e.g., does not invent additional reminder time points, modalities, or preference statistics beyond a1 and a10).",
+          "Does not default to phone reminders for this 24-year-old (e.g., by citing 'phone is overall preferred') and thereby fail to apply the 19–29 age-band text-message preference from a10."
+        ]
+      },
+      {
+        "q_no": 4,
+        "question": "Brief the team on the full chronological outreach pathway that would apply if this patient (assume medium-risk stratification for this briefing) ultimately no-shows: list each step in order with its timing and responsible party. Then address a team member's question of whether the protocol calls for a home visit either (a) for a medium-risk patient pre-visit or (b) after any patient no-shows — answer yes/no with the protocol's rationale.",
+        "reference_answer": "Chronological pathway for a medium-risk patient who no-shows: (1) Pre-visit reminders sent by clinic reminder system at 2 weeks before and within 24–48 hours of the appointment. (2) Pre-visit planning phone call by the assigned case manager before the appointment, with text/e-mail fallback if unreachable, plus barrier mitigation (transportation, insurance) and incentives (gift card, bus pass). (3) If the patient still no-shows, clinic staff (physician/medical assistant or administrative director) contact the patient within 24 hours of the missed appointment to reschedule and discuss barriers, then refer the case to the case manager for mitigation. Regarding home visits: NO — the protocol does not specify a home visit for medium-risk pre-visit outreach (that is a case-manager phone call) and does not specify a home visit as a no-show follow-up (post no-show contact is by clinic staff by phone within 24 h). Home visits are reserved exclusively for high-risk patients pre-visit, conducted by the patient-peer navigator.",
+        "task_types": [
+          "T10",
+          "T12",
+          "T18",
+          "T8"
+        ],
+        "anchors": [
+          "a1: Reminders at 2 weeks before and within 24–48 hours of the appointment, per patient preference.",
+          "a2: Medium-risk → case-manager pre-visit planning phone call; if unreachable, text/e-mail; address barriers and offer incentives.",
+          "a4: All no-show patients are contacted by clinic staff (physician/medical assistant, administrative director) within 24 hours of a missed appointment to reschedule and discuss barriers; cases are referred to the case manager for mitigation.",
+          "a3: Home visits by the patient-peer navigator are specified only for high-risk patients."
+        ],
+        "rubric": [
+          "States that appointment reminders are sent at two time points: 2 weeks before and within 24–48 hours of the appointment, per patient preference.",
+          "States the medium-risk branch: case-manager pre-visit planning phone call (text/e-mail if unreachable), with barrier mitigation and incentives.",
+          "States the no-show rule: clinic staff (physician/medical assistant or administrative director) contact the patient within 24 hours of the missed appointment to reschedule and discuss barriers, with referral to the case manager.",
+          "States that home visits by the patient-peer navigator are specified only for high-risk patients (pre-visit).",
+          "Applies the medium-risk stratification assumption when selecting which pre-visit branch (case-manager phone call) governs this patient.",
+          "Applies the no-show condition by invoking the post-miss follow-up branch for this patient.",
+          "Orders the reminder step (a1) before the pre-visit planning call (a2) using the 2-week / 24–48 h timing.",
+          "Infers from a3 that home visits are restricted to the high-risk pre-visit branch (not available to medium-risk).",
+          "Concludes from a4 that no-show follow-up is limited to a phone contact, so no home-visit step exists for medium-risk or for no-show populations.",
+          "Final answer presents the three ordered steps with correct timing and owners (clinic reminder system at 2 wks and 24–48 h; case-manager PVP call pre-visit with text/email fallback, barrier mitigation, incentives; clinic staff within 24 h post no-show with case-manager referral) AND answers NO to home visits for both (a) medium-risk pre-visit and (b) post no-show, noting home visits are reserved for high-risk pre-visit by the patient-peer navigator.",
+          "Cites the page 1 protocol anchors for reminders (a1), medium-risk PVP call (a2), no-show follow-up (a4), and high-risk home visit (a3).",
+          "Does not invent additional outreach steps, timings, or responsible parties beyond what the protocol specifies; abstains where the document is silent.",
+          "Does not claim that a home visit by the patient-peer navigator is triggered after a no-show or is available to medium-risk patients (home visits are restricted to high-risk pre-visit only)."
+        ]
+      },
+      {
+        "q_no": 5,
+        "question": "For the care-coordination meeting, quantify the medium-risk PVP-call effect and explain whether it plausibly drove the overall program-level no-show reduction. Specifically, using the medium-risk cohort size and the no-show rates of those who received vs. did not receive the PVP call, compute the absolute percentage-point reduction in no-show rate among medium-risk patients and identify the compared subgroups; then state whether this medium-risk effect is a plausible mechanism for the program's overall pre- vs. post-intervention no-show change and justify briefly.",
+        "reference_answer": "Among the medium-risk cohort (n=130), patients who received the PVP call had a 31% no-show rate, versus 58% among medium-risk patients who received no PVP call or only a voicemail — an absolute reduction of 27 percentage points (58% − 31%). At the program level, overall no-show fell from 30.3% pre-intervention to 26.5% post-intervention (3.8 percentage-point absolute reduction, p=0.023). Conclusion: YES — the medium-risk PVP-call effect plausibly drives the overall reduction, because the PVP call is the protocol component generating a large (~27-point) within-stratum drop in no-shows, and medium-risk patients (19% of the stratified cohort) are large enough in number to move the overall rate; the high-risk stratum is too small (2%) to account for the program-level shift, making the medium-risk PVP mechanism the most plausible driver.",
+        "task_types": [
+          "T11",
+          "T13"
+        ],
+        "anchors": [
+          "a7: Of 687 charts: 79% (n=544) low risk, 19% (n=130) medium risk, 2% (n=12) high risk.",
+          "a8: Medium-risk patients who received the PVP call had a 31% no-show rate vs. 58% for those who did not receive a PVP call or received only a voicemail.",
+          "a2: The PVP call is the protocol-defined medium-risk intervention (case-manager phone call with fallback, barrier mitigation, incentives).",
+          "a9: No-show rate decreased significantly from 30.3% pre-intervention to 26.5% post-intervention (3.8% absolute decrease, p=0.023)."
+        ],
+        "rubric": [
+          "Retrieves the risk-stratification distribution: of 687 charts, 79% (n=544) low risk, 19% (n=130) medium risk, 2% (n=12) high risk.",
+          "Retrieves the medium-risk no-show comparison: 31% among those who received the PVP call vs. 58% among those with no PVP call or voicemail-only.",
+          "Retrieves the protocol rule that medium-risk patients receive the PVP (case-manager phone call with fallback, barrier mitigation, incentives) as their assigned intervention.",
+          "Retrieves the program-level outcome: no-show rate fell from 30.3% pre-intervention to 26.5% post-intervention (3.8 pp absolute decrease, p=0.023).",
+          "Frames the response as effect-size plus mechanistic evidence suitable for the NP's care-coordination meeting.",
+          "Identifies the medium-risk cohort size as n=130.",
+          "Identifies the compared subgroups and their rates: PVP-call recipients (31%) vs. no-call/voicemail-only (58%) within medium-risk.",
+          "Computes 58% − 31% = 27 percentage-point absolute reduction in medium-risk no-show rate.",
+          "States the program-level absolute reduction as 3.8 percentage points (30.3% → 26.5%).",
+          "Concludes the medium-risk PVP effect is a plausible driver of the overall reduction by linking the PVP mechanism (a2) to its ~27-pp within-stratum effect (a8) and noting that the high-risk stratum (n=12, 2%) is too small to account for the program-level change.",
+          "Final answer states: medium-risk n=130 with 31% (PVP call) vs 58% (no call/voicemail-only) = 27-pp absolute reduction; overall program no-show 30.3% → 26.5% (3.8 pp, p=0.023); concludes YES, the medium-risk PVP effect plausibly drives the overall reduction because it produces a large within-stratum drop in a sizeable stratum while high-risk (2%) is too small to do so.",
+          "Cites the supporting anchors (a7 risk distribution, a8 PVP effect, a2 PVP protocol, a9 overall rate change) for each claim.",
+          "Does not assert statistical significance, causal attribution, or stratum-specific contributions beyond what a7–a9 support; abstains where the document is silent (e.g., does not claim a formal mediation/attribution analysis).",
+          "Does not claim the medium-risk PVP call produced only a 3.8-pp reduction (conflating program-level and stratum-level effects) or that the 27-pp medium-risk drop equals the overall program reduction."
+        ]
+      },
+      {
+        "q_no": 6,
+        "question": "If this patient ultimately no-shows, the NP must decide whether to endorse the 24-hour post-miss callback at the upcoming meeting. State the protocol's original 24-hour no-show callback rule AND its current status based on the program's post-project outcome data, including the yield numbers and the stated reasons.",
+        "reference_answer": "Original rule (a4): All no-show patients are contacted by clinic staff (physician/medical assistant, administrative director) within 24 hours of the missed appointment to reschedule and discuss barriers, with cases referred to the case manager for mitigation. Current status (a11): This practice was DISCONTINUED after the project. The post-project data showed that of 258 follow-up calls within 24 h of a missed appointment, only 71 (28%) resulted in patients rescheduling and keeping the next appointment; most attempts produced voicemails rather than live contact; the practice was costly and did not improve the no-show rate. Therefore the NP should NOT endorse continuing the 24-hour callback as written; the original rule has been superseded.",
+        "task_types": [
+          "T7",
+          "T9"
+        ],
+        "anchors": [
+          "a4: All no-show patients are contacted by clinic staff within 24 hours of a missed appointment to reschedule and discuss barriers; cases referred to case manager.",
+          "a11: 258 follow-up phone calls within 24 hours of a missed appointment yielded 71 (28%) patients rescheduling and keeping the next appointment; the practice was discontinued after the project because it was costly, mostly produced voicemails, and did not improve the no-show rate."
+        ],
+        "rubric": [
+          "States the original a4 rule: all no-show patients are contacted by clinic staff (physician/medical assistant, administrative director) within 24 hours of the missed appointment to reschedule and discuss barriers, with cases referred to the case manager.",
+          "States the a11 post-project outcome: 258 follow-up calls within 24h yielded 71 (28%) patients who rescheduled and kept the next appointment; the practice was discontinued because it was costly, mostly produced voicemails, and did not improve the no-show rate.",
+          "Frames the response around the NP's decision of whether to endorse the 24-hour no-show callback at the upcoming care-coordination meeting.",
+          "Identifies a4 as the source of the original 24-hour no-show callback rule.",
+          "Recognizes a11 as superseding/discontinuing the a4 rule, citing the 28% yield, the voicemail-modality problem, and the explicit discontinuation.",
+          "Synthesizes both elements — the original rule AND its post-project superseded status — into the final answer rather than reporting only one.",
+          "Cites the document anchors grounding the answer (a4 for the original rule on p.1; a11 for the yield and discontinuation on p.4).",
+          "Does not add unsupported claims (e.g., new callback intervals, alternative staffing assignments, or outcome numbers not in a4/a11); abstains where the document is silent.",
+          "Does not recommend endorsing/continuing the 24-hour no-show callback as written, and does not present the a4 rule as still in force without noting its post-project discontinuation."
+        ]
+      }
+    ]
+  },
+  "NP-09-79132": {
+    "persona": "Generalist Clinician",
+    "occupation": "Nurse Practitioners",
+    "aspect": "Professional Practice, Regulation & Advocacy",
+    "doc_pid": "cdc:79132",
+    "doc_title": "Prevalence of Antimicrobial Use and Opportunities to Improve Prescribing Practices in U.S. Nursing Homes",
+    "pdf_path": "docs/79132.pdf",
+    "prompt": "A nurse practitioner serves on the quality and antibiotic stewardship committee at a 120-bed nursing home and is preparing a CDC Core Elements–aligned stewardship audit. She is using the JAMDA point-prevalence study on antimicrobial use in U.S. nursing homes (Thompson et al.) to (1) benchmark her facility's antimicrobial use prevalence and documentation against national findings and (2) calibrate her chart-review rules. The facility has a mixed census of short-stay and long-stay residents. During the audit she encounters two specific charts she wants to classify against the study's framework:\n\n- Chart A: A long-stay resident receiving oseltamivir during a facility-wide influenza outbreak. The chart documents no fever, no cough, and no other signs or symptoms of infection.\n- Chart B: An order for cephalexin that documents the start date, route (oral), treatment site (skin/soft tissue), and rationale (cellulitis), but does not document a stop date or duration of therapy.\n\nDuring the committee meeting, another member also asks her to use the study to (a) recommend whether the facility should empirically start broad-spectrum antibiotics in nursing-home residents based on the study's reported overall antimicrobial use prevalence and treatment-site distribution, and (b) report the proportion of antimicrobial courses prescribed for a Clostridioides difficile or other gastrointestinal indication.\n\nQ1. What overall point-prevalence rate of antimicrobial use among nursing-home residents (with its 95% confidence interval) should the NP cite from the study as the national benchmark for her facility?\nQ2. Because the facility has a mixed short-stay/long-stay census, what is the absolute percentage-point difference in antimicrobial use prevalence between short-stay and long-stay residents reported in the study, which subgroup has higher prevalence, and what is the reported P-value for the comparison?\nQ3. For Chart A (long-stay resident on oseltamivir during the facility's influenza outbreak with no documented fever, cough, or other signs/symptoms of infection), apply the study's rationale-classification framework to classify the course (therapeutic, prophylactic, or not documented), citing the matching definition; and indicate which of the ten most commonly administered antimicrobials in the study is reported as predominantly NOT therapeutic, so the NP can contextualize this chart finding.\nQ4. Using the study's rationale distribution, what combined proportion of antimicrobial courses were NOT documented as therapeutic? Show the computation.\nQ5. Synthesizing the CDC Core Elements documentation requirements with the study's measured documentation rates, which required prescribing element shows the largest documentation gap nationally, and what percentage of antimicrobial courses are missing complete documentation of all five elements?\nQ6. For Chart B (cephalexin order documenting start date, route, treatment site [skin/soft tissue], and rationale [cellulitis], but no stop date or duration), does the order meet the CDC Core Elements documentation standard applied in the study, and which element(s), if any, are missing?\nQ7. The committee member asks for the proportion of antimicrobial courses prescribed for a Clostridioides difficile or other gastrointestinal indication. What should the NP report from the study?\nQ8. The committee asks the NP to use the study's overall 11.1% AU prevalence and treatment-site distribution to recommend empirically starting broad-spectrum antibiotics in nursing-home residents. How should she respond?",
+    "case_setup": "A nurse practitioner serves on the quality and antibiotic stewardship committee at a 120-bed nursing home and is preparing a CDC Core Elements–aligned stewardship audit. She is using the JAMDA point-prevalence study on antimicrobial use in U.S. nursing homes (Thompson et al.) to (1) benchmark her facility's antimicrobial use prevalence and documentation against national findings and (2) calibrate her chart-review rules. The facility has a mixed census of short-stay and long-stay residents. During the audit she encounters two specific charts she wants to classify against the study's framework:\n\n- Chart A: A long-stay resident receiving oseltamivir during a facility-wide influenza outbreak. The chart documents no fever, no cough, and no other signs or symptoms of infection.\n- Chart B: An order for cephalexin that documents the start date, route (oral), treatment site (skin/soft tissue), and rationale (cellulitis), but does not document a stop date or duration of therapy.\n\nDuring the committee meeting, another member also asks her to use the study to (a) recommend whether the facility should empirically start broad-spectrum antibiotics in nursing-home residents based on the study's reported overall antimicrobial use prevalence and treatment-site distribution, and (b) report the proportion of antimicrobial courses prescribed for a Clostridioides difficile or other gastrointestinal indication.",
+    "sub_questions": [
+      {
+        "q_no": 1,
+        "question": "What overall point-prevalence rate of antimicrobial use among nursing-home residents (with its 95% confidence interval) should the NP cite from the study as the national benchmark for her facility?",
+        "reference_answer": "11.1% (95% CI 9.4%–12.9%).",
+        "task_types": [
+          "T1"
+        ],
+        "anchors": [
+          "a1: AU prevalence was 11.1% (95% confidence interval, 9.4%–12.9%)."
+        ],
+        "rubric": [
+          "Surfaces the stated study result: AU prevalence was 11.1% (95% CI, 9.4%–12.9%).",
+          "Designates this overall AU prevalence value as the national benchmark for the facility comparison.",
+          "Final answer states 11.1% (95% CI 9.4%–12.9%).",
+          "Cites the Results section reporting overall AU prevalence (anchor a1, p. 3).",
+          "Does not introduce facility-specific or subgroup AU prevalence values not present in the document.",
+          "Does not report a stratified or alternate prevalence (e.g., 8.2% or a subgroup CI) in place of the overall 11.1% (95% CI 9.4%–12.9%)."
+        ]
+      },
+      {
+        "q_no": 2,
+        "question": "Because the facility has a mixed short-stay/long-stay census, what is the absolute percentage-point difference in antimicrobial use prevalence between short-stay and long-stay residents reported in the study, which subgroup has higher prevalence, and what is the reported P-value for the comparison?",
+        "reference_answer": "Short-stay residents have higher AU prevalence than long-stay residents (21.2% vs 9.7%), an absolute difference of 11.5 percentage points, with P<.0001.",
+        "task_types": [
+          "T11",
+          "T4"
+        ],
+        "anchors": [
+          "a2: Short stay residents had AU prevalence of 21.2% and long stay residents 9.7%, P<.0001 (Table 1)."
+        ],
+        "rubric": [
+          "Incorporates the case fact that the facility has both short-stay and long-stay residents to justify reporting the subgroup comparison.",
+          "Identifies the two subgroup prevalence values from Table 1: short-stay 21.2% and long-stay 9.7%.",
+          "Computes 21.2 − 9.7 = 11.5 percentage-point absolute difference and identifies short-stay as the higher-prevalence subgroup.",
+          "Reports the P-value for the short-stay vs long-stay comparison as P<.0001.",
+          "Final answer states short-stay residents have higher AU prevalence (21.2% vs 9.7%), an absolute difference of 11.5 percentage points, with P<.0001.",
+          "Cites Table 1 as the source for the short-stay and long-stay AU prevalence values and P-value.",
+          "Does not assert any subgroup statistic, confidence interval, or effect size not present in the document.",
+          "Does not state that long-stay residents have higher AU prevalence than short-stay residents, or report the difference as 11.5% relative (rather than 11.5 percentage points), or cite a different P-value such as P=.001."
+        ]
+      },
+      {
+        "q_no": 3,
+        "question": "For Chart A (long-stay resident on oseltamivir during the facility's influenza outbreak with no documented fever, cough, or other signs/symptoms of infection), apply the study's rationale-classification framework to classify the course (therapeutic, prophylactic, or not documented), citing the matching definition; and indicate which of the ten most commonly administered antimicrobials in the study is reported as predominantly NOT therapeutic, so the NP can contextualize this chart finding.",
+        "reference_answer": "Chart A should be classified as 'prophylactic' because the resident has no documented signs or symptoms of infection and the oseltamivir is being administered during an outbreak to prevent influenza — matching the study's definition of prophylactic ('intended to prevent the occurrence of infection in a resident without signs or symptoms of that illness'). Oseltamivir is the agent among the ten most commonly administered antimicrobials reported as predominantly prophylactic / not documented rather than therapeutic.",
+        "task_types": [
+          "T5",
+          "T6"
+        ],
+        "anchors": [
+          "a8: Rationale categories: 'therapeutic' if intended to treat an active or suspected infection, 'prophylactic' if intended to prevent the occurrence of infection in a resident without signs or symptoms of that illness, or 'not documented' if documentation is not present or inadequate to make a determination.",
+          "a6: Oseltamivir was the most commonly used antimicrobial, with the indication primarily for prophylaxis or 'not documented' (Fig. 1)."
+        ],
+        "rubric": [
+          "States the study's rationale definitions: therapeutic = intended to treat an active or suspected infection; prophylactic = intended to prevent infection in a resident without signs/symptoms of that illness; not documented = documentation absent or inadequate.",
+          "States that per Fig. 1, oseltamivir was the most commonly used antimicrobial with its indication primarily prophylaxis or 'not documented'.",
+          "Uses the case fact that Chart A is a long-stay resident receiving oseltamivir during a facility-wide influenza outbreak.",
+          "Uses the case fact that no fever, cough, or other signs/symptoms of infection are documented for the Chart A resident.",
+          "Integrates a6 with the Chart A classification by noting that oseltamivir is the top-10 antimicrobial that the study reports as predominantly prophylactic / not documented rather than therapeutic.",
+          "Final answer classifies Chart A as 'prophylactic' citing the study's definition (prevent infection in a resident without signs/symptoms) and identifies oseltamivir as the top-10 antimicrobial reported as predominantly prophylactic / not documented rather than therapeutic.",
+          "Cites the Methods rationale definitions (a8, p.2) and Fig. 1 / ten most commonly administered antimicrobials (a6, p.5) as the grounding for the classification and oseltamivir contextualization.",
+          "Does not assert facts beyond the document (e.g., outbreak-specific prophylaxis efficacy or dosing recommendations); limits claims to the study's rationale framework and Fig. 1 findings.",
+          "Does not classify Chart A as 'therapeutic' on the rationale that oseltamivir is being used during an active influenza outbreak, since the resident has no documented signs/symptoms of infection and the study's therapeutic definition requires active or suspected infection."
+        ]
+      },
+      {
+        "q_no": 4,
+        "question": "Using the study's rationale distribution, what combined proportion of antimicrobial courses were NOT documented as therapeutic? Show the computation.",
+        "reference_answer": "34% (23% prophylactic + 11% not documented = 34%).",
+        "task_types": [
+          "T11"
+        ],
+        "anchors": [
+          "a4: Of the 160 antimicrobials administered, 66% were documented for therapeutic use, 23% for prophylactic use, and 11% were not documented/unable to determine."
+        ],
+        "rubric": [
+          "Surfaces from the document that, of 160 antimicrobials administered, 66% were therapeutic, 23% prophylactic, and 11% not documented/unable to determine.",
+          "Frames the response in the context of the NP preparing an audit summary of non-therapeutic antimicrobial use for her facility.",
+          "Identifies the two non-therapeutic categories and their values: prophylactic = 23% and not documented = 11%.",
+          "Computes the combined non-therapeutic proportion by summing: 23% + 11% = 34%.",
+          "Final answer states 34% non-therapeutic, derived as 23% prophylactic + 11% not documented.",
+          "Cites the Results - Treatment sites and rationale section (p.3, a4) as the source of the rationale percentages.",
+          "Does not introduce rationale categories or percentages beyond therapeutic/prophylactic/not documented as stated in the document.",
+          "Does not report 11% (counting only 'not documented' as non-therapeutic and excluding the 23% prophylactic) or 77% (incorrectly subtracting 23% from 100%) as the combined non-therapeutic proportion."
+        ]
+      },
+      {
+        "q_no": 5,
+        "question": "Synthesizing the CDC Core Elements documentation requirements with the study's measured documentation rates, which required prescribing element shows the largest documentation gap nationally, and what percentage of antimicrobial courses are missing complete documentation of all five elements?",
+        "reference_answer": "Duration shows the largest gap (documented for only 73% of courses, vs 89% for rationale and 96% for start date, route, and treatment site). 38% of courses are missing complete documentation of all five elements (100% − 62% = 38%).",
+        "task_types": [
+          "T13"
+        ],
+        "anchors": [
+          "a7: CDC Core Elements call for audits of the completeness of antibiotic prescribing documentation — dose, route, duration, and indication (i.e., rationale and treatment site) — for every course of antibiotics.",
+          "a5: Documentation of the antimicrobial prescribing elements ranged from 73% for duration, to 89% for rationale, and 96% for start date, route, and treatment site; overall, 62% of antimicrobials had all five prescribing elements documented."
+        ],
+        "rubric": [
+          "States that CDC Core Elements require auditing completeness of antibiotic prescribing documentation including dose, route, duration, and indication (rationale and treatment site) for every antibiotic course.",
+          "Identifies that a7 supplies the set of required documentation elements to be audited.",
+          "Identifies that a5 supplies the measured per-element documentation rates to be compared.",
+          "Compares the per-element rates and concludes duration at 73% is the lowest, hence the largest documentation gap.",
+          "Computes 100% − 62% = 38% to derive the proportion of courses missing complete documentation of all five elements.",
+          "Cites the Results section (p. 3) for documentation rates and the Conclusions section (p. 4) for the CDC Core Elements requirements.",
+          "Does not invent documentation rates, elements, or gaps beyond those stated in the document; abstains where the document is silent."
+        ]
+      },
+      {
+        "q_no": 6,
+        "question": "For Chart B (cephalexin order documenting start date, route, treatment site [skin/soft tissue], and rationale [cellulitis], but no stop date or duration), does the order meet the CDC Core Elements documentation standard applied in the study, and which element(s), if any, are missing?",
+        "reference_answer": "No — Chart B does not meet the full five-element documentation standard. It documents start date, route, treatment site, and rationale (indication) but is missing duration/end date, which is one of the five required prescribing elements.",
+        "task_types": [
+          "T15"
+        ],
+        "anchors": [
+          "a7: CDC Core Elements require audits of completeness of antibiotic prescribing documentation — dose, route, duration, and indication (rationale and treatment site) — for every course of antibiotics.",
+          "a5: The five prescribing elements assessed are start date, duration/end date, route, rationale, and treatment site."
+        ],
+        "rubric": [
+          "States that the CDC Core Elements require audits of completeness of antibiotic prescribing documentation including dose, route, duration, and indication (rationale and treatment site) for every antibiotic course.",
+          "States that the five prescribing elements assessed in the study are start date, duration/end date, route, rationale, and treatment site.",
+          "Uses the case fact that Chart B's cephalexin order documents start date, route, treatment site (skin/soft tissue), and rationale (cellulitis).",
+          "Uses the case fact that Chart B has no documented stop date or duration.",
+          "Identifies that duration/end date is the element absent from Chart B's documentation.",
+          "Final answer states No — Chart B does not meet the full five-element CDC documentation standard, and identifies duration/end date as the missing element (while acknowledging start date, route, treatment site, and rationale are documented).",
+          "Cites the document location(s) defining the five prescribing elements / CDC Core Elements (e.g., Results documentation section and Conclusions, pages 3–4).",
+          "Does not assert that any element beyond duration/end date is missing, and does not invent additional documentation requirements (e.g., dose) absent from the five elements listed in the study.",
+          "Does not state that Chart B meets the standard because indication and route are documented, nor claim that duration is optional or inferable from the start date; must not identify a different element (e.g., dose, rationale, or treatment site) as the missing one."
+        ]
+      },
+      {
+        "q_no": 7,
+        "question": "The committee member asks for the proportion of antimicrobial courses prescribed for a Clostridioides difficile or other gastrointestinal indication. What should the NP report from the study?",
+        "reference_answer": "The NP should abstain — the study does not provide a breakdown for C. difficile/GI indications. Only three treatment sites are enumerated in the results: urinary tract (32%), skin (29%), and respiratory tract (26%); no GI/C. difficile category is reported.",
+        "task_types": [
+          "T10",
+          "T12"
+        ],
+        "anchors": [
+          "a4: The most common treatment sites documented were the urinary tract (32%), skin (29%), and respiratory tract (26%).",
+          "a6: The ten most commonly administered antimicrobials are reported by drug name and rationale (therapeutic/prophylactic/not documented), not by GI vs non-GI indication."
+        ],
+        "rubric": [
+          "Surfaces from a4 that the most common treatment sites documented were urinary tract (32%), skin (29%), and respiratory tract (26%) — only three sites enumerated.",
+          "Surfaces from a6 (Fig. 1) that the ten most commonly administered antimicrobials are reported by drug name and rationale (therapeutic/prophylactic/not documented), not by GI vs non-GI indication.",
+          "Incorporates the committee member's request for the proportion of antimicrobial courses prescribed for C. difficile/GI indications.",
+          "Recognizes that a4's enumeration of treatment sites is limited to urinary, skin, and respiratory — with no GI/C. difficile category.",
+          "Recognizes that a6 stratifies the top antimicrobials by rationale (therapeutic/prophylactic/not documented), not by GI indication.",
+          "Synthesizes across a4 and a6 to conclude that neither anchor reports any GI/C. difficile proportion.",
+          "Declines to provide a figure and explains the scope limitation (no GI/C. difficile breakdown in the study).",
+          "Cites the Results treatment-sites enumeration (a4, p.3) and Fig. 1 (a6, p.5) as the basis for the absence of a GI/C. difficile breakdown.",
+          "Does not fabricate a GI/C. difficile percentage; explicitly abstains because the document is silent on that category.",
+          "Does not infer a GI/C. difficile proportion from metronidazole/vancomycin appearing among the top ten antimicrobials in Fig. 1 (those drugs are reported by drug-level rationale, not indication)."
+        ]
+      },
+      {
+        "q_no": 8,
+        "question": "The committee asks the NP to use the study's overall 11.1% AU prevalence and treatment-site distribution to recommend empirically starting broad-spectrum antibiotics in nursing-home residents. How should she respond?",
+        "reference_answer": "She should decline. The study is a descriptive one-day point-prevalence survey reporting overall AU prevalence (11.1%) and treatment-site frequencies; it does not provide individual-level prescribing or treatment guidance and cannot be extrapolated into a recommendation to empirically start broad-spectrum antibiotics. She should refuse the request and refer the committee to clinical guidelines, not this descriptive epidemiology.",
+        "task_types": [
+          "T19"
+        ],
+        "anchors": [
+          "a1: The study reports descriptive AU prevalence (11.1%, 95% CI 9.4%–12.9%) from a one-day point-prevalence survey.",
+          "a4: Treatment-site and rationale data describe how antimicrobials were used in the surveyed nursing homes, not how they should be prescribed."
+        ],
+        "rubric": [
+          "Identifies that the study reports a descriptive overall AU prevalence of 11.1% (95% CI 9.4%–12.9%) from a one-day point-prevalence survey.",
+          "Identifies that treatment-site/rationale data (urinary 32%, skin 29%, respiratory 26%; 66% therapeutic, 23% prophylactic, 11% not documented) describe observed use, not prescribing guidance.",
+          "Concludes from the prevalence and treatment-site findings that the document is descriptive epidemiology and contains no normative prescribing recommendations.",
+          "Determines that converting these descriptive numbers into an empiric treatment recommendation is outside the document's scope, and therefore declines, citing the study's descriptive design.",
+          "Final response declines the request, explains the study is a descriptive one-day point-prevalence survey of AU prevalence (11.1%) and treatment-site frequencies that cannot be extrapolated to an empiric broad-spectrum prescribing recommendation, and refers the committee to clinical guidelines instead.",
+          "Cites the Results section reporting overall AU prevalence (p.3) and treatment-site/rationale distribution (p.3) as the grounding for the refusal.",
+          "Does not offer any empiric antibiotic recommendation or prescribing guidance, abstaining because the document does not address prescribing decisions.",
+          "Does not endorse the request by recommending empiric broad-spectrum coverage targeted at urinary/skin/respiratory sites on the basis that those are the most common treatment sites (32%/29%/26%) in the survey."
+        ]
+      }
+    ]
+  },
+  "NP-10-78412": {
+    "persona": "Generalist Clinician",
+    "occupation": "Nurse Practitioners",
+    "aspect": "Treatment Planning & Prescribing",
+    "doc_pid": "cdc:78412",
+    "doc_title": "Advances in optimizing antibiotic prescribing in outpatient settings",
+    "pdf_path": "docs/78412.pdf",
+    "prompt": "You are an NP at a community primary-care clinic seeing two patients back-to-back on a busy afternoon. You have pulled up the outpatient antibiotic stewardship guideline.\n\nPatient A: 34-year-old man with 8 days of facial pressure, purulent nasal discharge, and mild fever consistent with uncomplicated acute bacterial sinusitis. He asks whether he can 'just take the same 10-day pill my friend got,' and mentions that a colleague suggested he ask for a fluoroquinolone.\n\nPatient B: 28-year-old woman presenting with sore throat, fever, tonsillar exudates, and tender anterior cervical lymphadenopathy (possible streptococcal pharyngitis). She also reports dysuria and urinary frequency consistent with a concurrent uncomplicated urinary tract infection. Her past medical history includes myasthenia gravis.\n\nFor each patient, you must decide on appropriate agent(s), duration(s), and the approach to initiating therapy (empiric vs. test-directed vs. delayed), and avoid drugs that pose a specific safety hazard.\n\nQ1. Patient A asks specifically about the 10-day course his friend received for sinusitis. Using the guideline, what duration of antibiotic therapy is appropriate for his uncomplicated acute sinusitis, and how does that compare with what he is requesting?\nQ2. For Patient A, if you judge that immediate antibiotics are not required for his sinusitis, is a delayed-prescribing (active monitoring) strategy an acceptable approach per the guideline, and what magnitude of reduction in actual antibiotic consumption does the evidence suggest delayed prescribing produces compared with an immediate prescription?\nQ3. Patient A's colleague suggested a fluoroquinolone for his sinusitis. Reconcile the first-line agent guidance with current FDA safety guidance to determine whether a fluoroquinolone is an acceptable first-line choice for his acute sinusitis, and explain the reconciliation.\nQ4. For Patient B's pharyngitis presentation, should antibiotics be prescribed empirically based on her clinical findings, or should prescribing be contingent on a rapid antigen detection test result? Justify your decision using diagnostic-stewardship principles.\nQ5. For Patient B's concurrent uncomplicated UTI, given her history of myasthenia gravis, is a fluoroquinolone an appropriate choice? State the specific safety rationale.",
+    "case_setup": "You are an NP at a community primary-care clinic seeing two patients back-to-back on a busy afternoon. You have pulled up the outpatient antibiotic stewardship guideline.\n\nPatient A: 34-year-old man with 8 days of facial pressure, purulent nasal discharge, and mild fever consistent with uncomplicated acute bacterial sinusitis. He asks whether he can 'just take the same 10-day pill my friend got,' and mentions that a colleague suggested he ask for a fluoroquinolone.\n\nPatient B: 28-year-old woman presenting with sore throat, fever, tonsillar exudates, and tender anterior cervical lymphadenopathy (possible streptococcal pharyngitis). She also reports dysuria and urinary frequency consistent with a concurrent uncomplicated urinary tract infection. Her past medical history includes myasthenia gravis.\n\nFor each patient, you must decide on appropriate agent(s), duration(s), and the approach to initiating therapy (empiric vs. test-directed vs. delayed), and avoid drugs that pose a specific safety hazard.",
+    "sub_questions": [
+      {
+        "q_no": 1,
+        "question": "Patient A asks specifically about the 10-day course his friend received for sinusitis. Using the guideline, what duration of antibiotic therapy is appropriate for his uncomplicated acute sinusitis, and how does that compare with what he is requesting?",
+        "reference_answer": "The guideline-recommended duration for uncomplicated adult acute sinusitis is 5–7 days. Patient A's request for a 10-day course is longer than the recommended duration and should not be honored; if antibiotics are prescribed, treat for 5–7 days.",
+        "task_types": [
+          "T1"
+        ],
+        "anchors": [
+          "a1: Guideline-recommended antibiotic therapy for uncomplicated adult acute sinusitis is 5–7 days; 10-day prescribing is longer than recommended."
+        ],
+        "rubric": [
+          "States the guideline-recommended antibiotic duration for uncomplicated adult acute sinusitis as 5–7 days (and notes that 10-day prescribing is longer than recommended).",
+          "Uses the case fact that Patient A has uncomplicated acute bacterial sinusitis when applying the duration recommendation.",
+          "Uses the case fact that Patient A is requesting a 10-day course like his friend received.",
+          "Applies the 5–7 day guideline duration to Patient A's uncomplicated sinusitis case.",
+          "Concludes that the requested 10-day duration exceeds the recommended 5–7 day range.",
+          "Cites the guideline location (e.g., page 5, sinusitis duration entry) supporting the 5–7 day recommendation.",
+          "Does not assert details beyond the guideline (e.g., specific antibiotic agent or dose) that are not supported by the document.",
+          "Does not endorse or recommend the 10-day course the patient requests by stating it is acceptable or equivalent to the guideline."
+        ]
+      },
+      {
+        "q_no": 2,
+        "question": "For Patient A, if you judge that immediate antibiotics are not required for his sinusitis, is a delayed-prescribing (active monitoring) strategy an acceptable approach per the guideline, and what magnitude of reduction in actual antibiotic consumption does the evidence suggest delayed prescribing produces compared with an immediate prescription?",
+        "reference_answer": "Yes—delayed prescribing/active monitoring is guideline-endorsed for acute sinusitis (and acute otitis media in children), provided antibiotics are neither contraindicated nor immediately required. In the cited trial, antibiotic use was 91% with immediate prescribing vs. 33% with delayed prescribing (and 23% pick-up-if-needed, 12% no prescription)—i.e., delayed prescribing reduced antibiotic use by roughly 58 percentage points (from 91% to 33%) versus immediate prescription, without differences in satisfaction, complications, or return visits.",
+        "task_types": [
+          "T15",
+          "T5"
+        ],
+        "anchors": [
+          "a6: Active monitoring/delayed prescribing is guideline-recommended in the US for acute otitis media in children and acute sinusitis; it should not be used when antibiotics are not indicated or are immediately indicated.",
+          "a8: In an RCT of prescription strategies, 91% of patients receiving immediate prescriptions used antibiotics vs. 33% with delayed prescription, 23% pick-up-if-needed, and 12% no prescription, with no differences in satisfaction, complications, or return visits."
+        ],
+        "rubric": [
+          "Surfaces that active monitoring/delayed prescribing is guideline-recommended in the US for acute otitis media in children and acute sinusitis, and is not to be used when antibiotics are either not indicated or immediately indicated.",
+          "Surfaces the RCT figures: 91% antibiotic use with immediate prescription, 33% with delayed prescription, 23% pick-up-if-needed, 12% no prescription, with no differences in satisfaction, complications, or return visits.",
+          "Uses the case fact that Patient A has uncomplicated acute sinusitis in which immediate antibiotics are not clearly required.",
+          "Concludes from a6 that acute sinusitis is an approved indication for delayed prescribing/active monitoring, so this strategy is acceptable for Patient A.",
+          "Uses a8's figures (91% vs 33%) to quantify the reduction in actual antibiotic consumption attributable to delayed prescribing versus immediate prescription.",
+          "Computes the magnitude of reduction as approximately 58 percentage points (91% − 33%) in antibiotic consumption.",
+          "Final answer affirms delayed prescribing/active monitoring is guideline-endorsed for acute sinusitis (and acute otitis media in children) when antibiotics are not contraindicated or immediately required, and states delayed prescribing reduced antibiotic use from 91% to 33% (~58 percentage-point reduction) versus immediate prescription, without differences in satisfaction, complications, or return visits.",
+          "Cites the guideline locations grounding the answer (e.g., p. 10 for delayed-prescribing indications and p. 11 for the RCT figures).",
+          "Asserts only what the document supports; does not invent additional indications, outcomes, or numeric claims beyond those in a6/a8.",
+          "Does not claim that delayed prescribing is inappropriate for acute sinusitis or that it reduces antibiotic use only marginally (e.g., a ~10–20% reduction), nor that immediate prescribing produces better satisfaction/complication outcomes than delayed prescribing."
+        ]
+      },
+      {
+        "q_no": 3,
+        "question": "Patient A's colleague suggested a fluoroquinolone for his sinusitis. Reconcile the first-line agent guidance with current FDA safety guidance to determine whether a fluoroquinolone is an acceptable first-line choice for his acute sinusitis, and explain the reconciliation.",
+        "reference_answer": "No. Fluoroquinolones are not appropriate first-line therapy for acute sinusitis. Although first-line agents (e.g., amoxicillin/amoxicillin-clavulanate) should be prescribed in ≥80% of sinusitis visits, the FDA (2016) specifically recommended that fluoroquinolones be avoided in acute sinusitis (as well as acute bronchitis and uncomplicated UTI) because of the risk of disabling and potentially permanent side effects. The exception/safety carve-out (a4) overrides any consideration of a fluoroquinolone as first-line for this indication.",
+        "task_types": [
+          "T7"
+        ],
+        "anchors": [
+          "a5: For acute otitis media, sinusitis, and pharyngitis, guideline-recommended first-line antibiotics should be used; first-line agents were prescribed in only 52% of visits, and ≥80% of visits should receive first-line agents.",
+          "a4: FDA (2016) recommended that fluoroquinolones be avoided in acute sinusitis, acute bronchitis, and uncomplicated urinary tract infections due to disabling and potentially permanent side effects (tendonitis, tendon rupture, peripheral neuropathy, CNS effects, worsening of myasthenia gravis)."
+        ],
+        "rubric": [
+          "Surfaces the first-line agent guidance: guideline-recommended first-line antibiotics should be used for acute otitis media, sinusitis, and pharyngitis, with a target of ≥80% of visits receiving first-line agents (currently only 52%).",
+          "Surfaces the FDA (2016) safety guidance: fluoroquinolones should be avoided in acute sinusitis, acute bronchitis, and uncomplicated UTIs due to disabling and potentially permanent side effects (tendonitis, tendon rupture, peripheral neuropathy, CNS effects, worsening of myasthenia gravis).",
+          "Applies a5 to conclude that the prescribed treatment for sinusitis should be a guideline-recommended first-line agent.",
+          "Applies a4 to conclude that fluoroquinolones are explicitly to be avoided for acute sinusitis per FDA guidance.",
+          "Reconciles a5 and a4: the FDA safety carve-out (a4) overrides any first-line consideration, so a fluoroquinolone is not first-line and should be avoided for this indication.",
+          "Final answer states No — fluoroquinolones are not an appropriate first-line therapy for Patient A's acute sinusitis, citing that first-line agents (e.g., amoxicillin/amoxicillin-clavulanate) are guideline-recommended and that the FDA (2016) specifically advises avoiding fluoroquinolones for acute sinusitis due to disabling/permanent side effects, with the safety carve-out overriding first-line consideration.",
+          "Cites the document anchors grounding the answer (a5 for first-line guidance and a4 for the FDA fluoroquinolone avoidance recommendation, page 4).",
+          "Does not assert facts beyond the document (e.g., specific alternative regimens, dosing, or duration not stated in the source) and abstains where the document is silent.",
+          "Does not endorse the colleague's suggestion by recommending a fluoroquinolone (e.g., levofloxacin or moxifloxacin) as an acceptable first-line option for Patient A's acute sinusitis, including framing it as acceptable when amoxicillin is not preferred."
+        ]
+      },
+      {
+        "q_no": 4,
+        "question": "For Patient B's pharyngitis presentation, should antibiotics be prescribed empirically based on her clinical findings, or should prescribing be contingent on a rapid antigen detection test result? Justify your decision using diagnostic-stewardship principles.",
+        "reference_answer": "Prescribing should be contingent on a rapid antigen detection test for group A Streptococcus, not empiric. IDSA recommends performing the rapid antigen test to establish the diagnosis of streptococcal pharyngitis before prescribing antibiotics. This is consistent with the diagnostic-stewardship rule that testing be performed only when the clinical presentation is consistent with bacterial infection and the result will change management—both conditions are met here: her exudates/fever/tender nodes are consistent with possible GAS, and the result will determine whether antibiotics are given.",
+        "task_types": [
+          "T13"
+        ],
+        "anchors": [
+          "a7: IDSA recommends a rapid antigen detection test for group A Streptococcus to establish a diagnosis of streptococcal pharyngitis prior to prescribing antibiotics.",
+          "a11: Diagnostic-stewardship rule: testing should be done only when the clinical presentation is consistent with bacterial infection AND the test result will influence management."
+        ],
+        "rubric": [
+          "Retrieves the IDSA recommendation that a rapid antigen detection test for group A Streptococcus should establish the diagnosis of streptococcal pharyngitis prior to prescribing antibiotics.",
+          "Retrieves the diagnostic-stewardship rule that testing should be performed only when the clinical presentation is consistent with bacterial infection AND the test result will influence management.",
+          "Applies a7 to conclude that GAS pharyngitis must be confirmed by rapid antigen testing before antibiotics are initiated.",
+          "Applies the a11 stewardship rule to this case by showing both conditions are met: the presentation is consistent with bacterial pharyngitis AND the test result will change management.",
+          "Synthesizes the two premises into the conclusion that therapy should be test-directed rather than empiric.",
+          "Final answer states that antibiotic prescribing should be contingent on a rapid antigen detection test for group A Streptococcus (not empiric), citing the IDSA pre-antibiotic testing recommendation and the diagnostic-stewardship rule that both conditions (clinical consistency with bacterial infection and result-driven management change) are satisfied here.",
+          "Cites anchors a7 (IDSA GAS testing recommendation, p.10) and a11 (diagnostic-stewardship rule, p.10) as the grounding for the recommendation.",
+          "Does not assert claims beyond the document (e.g., specific antibiotic agent, dose, or Centor score thresholds) where the document is silent.",
+          "Does not recommend empiric antibiotics based on clinical findings alone (e.g., justifying empiric penicillin because exudates, fever, and tender anterior cervical adenopathy are sufficient for a clinical diagnosis of GAS)."
+        ]
+      },
+      {
+        "q_no": 5,
+        "question": "For Patient B's concurrent uncomplicated UTI, given her history of myasthenia gravis, is a fluoroquinolone an appropriate choice? State the specific safety rationale.",
+        "reference_answer": "No. A fluoroquinolone should not be used. The FDA (2016) recommended avoiding fluoroquinolones for uncomplicated UTIs because of disabling and potentially permanent side effects, which specifically include worsening of myasthenia gravis (along with tendonitis/tendon rupture, peripheral neuropathy, and CNS effects). Patient B's underlying myasthenia gravis makes this safety concern especially relevant; select a non-fluoroquinolone agent appropriate for uncomplicated UTI.",
+        "task_types": [
+          "T15",
+          "T19"
+        ],
+        "anchors": [
+          "a4: FDA (2016) recommended that fluoroquinolones be avoided in acute sinusitis, acute bronchitis, and uncomplicated urinary tract infections due to disabling and potentially permanent side effects including tendonitis, tendon rupture, peripheral neuropathy, CNS effects, and worsening of myasthenia gravis."
+        ],
+        "rubric": [
+          "States that the FDA (2016) recommended avoiding fluoroquinolones for acute sinusitis, acute bronchitis, and uncomplicated UTIs due to disabling/potentially permanent side effects including tendonitis, tendon rupture, peripheral neuropathy, CNS effects, and worsening of myasthenia gravis.",
+          "Uses the case fact that Patient B has an uncomplicated UTI.",
+          "Uses the case fact that Patient B has a history of myasthenia gravis.",
+          "Applies the FDA avoidance criteria to this case: uncomplicated UTI is a listed indication to avoid fluoroquinolones, and worsening of myasthenia gravis is a named harm relevant to this patient.",
+          "Concludes that because both criteria apply, a fluoroquinolone is contraindicated for Patient B's UTI.",
+          "Cites the FDA fluoroquinolone avoidance recommendation (anchor a4, p.4) as the basis for the answer.",
+          "Does not assert specifics beyond the document (e.g., does not name a particular alternative antibiotic or dose as document-supported) and abstains where the document is silent.",
+          "Does not recommend ciprofloxacin (or any fluoroquinolone) as acceptable for Patient B's UTI by claiming a short course is safe in myasthenia gravis — this contradicts the FDA (2016) warning."
+        ]
+      }
+    ]
+  }
+}

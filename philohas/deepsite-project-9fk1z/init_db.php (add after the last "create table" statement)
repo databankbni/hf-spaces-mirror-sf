@@ -1,0 +1,19 @@
+"CREATE TABLE IF NOT EXISTS payroll_records (
+        id VARCHAR(50) PRIMARY KEY,
+        staff_id VARCHAR(50) NOT NULL,
+        staff_name VARCHAR(255) DEFAULT '',
+        month VARCHAR(7) NOT NULL,
+        gross_salary DECIMAL(10,2),
+        deductions DECIMAL(10,2),
+        net_pay DECIMAL(10,2),
+        notes TEXT,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        UNIQUE KEY unique_staff_month (staff_id, month)
+    )",
+
+    "CREATE TABLE IF NOT EXISTS roles (
+        id VARCHAR(50) PRIMARY KEY,
+        name VARCHAR(100) NOT NULL,
+        permissions TEXT NOT NULL,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )"

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:24:02Z",
+ "hf_metadata": {
+  "sha": "32f77aeec70f110ca1d22c4a3cfdbb0abf400931"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "jedmote/texas_flood",
+ "repo_type": "spaces",
+ "sha": "32f77aeec70f110ca1d22c4a3cfdbb0abf400931",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/jedmote/texas_flood"
+}

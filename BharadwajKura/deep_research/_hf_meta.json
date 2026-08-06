@@ -1,0 +1,108 @@
+{
+ "captured_at": "2026-08-04T15:14:37Z",
+ "hf_metadata": {
+  "_id": "6a4c1b1e805c0738d123008f",
+  "author": "BharadwajKura",
+  "cardData": {
+   "app_file": "app.py",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "deep_research"
+  },
+  "createdAt": "2026-07-06T21:16:14.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://bharadwajkura-deep-research.hf.space",
+  "id": "BharadwajKura/deep_research",
+  "lastModified": "2026-07-06T21:30:15.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "bharadwajkura-deep-research.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "21c793232f6d7079e46149a60183af66518e7851",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "__pycache__/planner_agent.cpython-312.pyc"
+   },
+   {
+    "rfilename": "__pycache__/push_agent.cpython-312.pyc"
+   },
+   {
+    "rfilename": "__pycache__/research_planner.cpython-312.pyc"
+   },
+   {
+    "rfilename": "__pycache__/search_agent.cpython-312.pyc"
+   },
+   {
+    "rfilename": "__pycache__/writer_agent.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "planner_agent.py"
+   },
+   {
+    "rfilename": "push_agent.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "research_planner.py"
+   },
+   {
+    "rfilename": "search_agent.py"
+   },
+   {
+    "rfilename": "writer_agent.py"
+   }
+  ],
+  "subdomain": "bharadwajkura-deep-research",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "BharadwajKura/deep_research",
+ "repo_type": "spaces",
+ "sha": "21c793232f6d7079e46149a60183af66518e7851",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/BharadwajKura/deep_research"
+}

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:50Z",
+ "hf_metadata": {
+  "sha": "11bcc294f0825c6a0e655186b535cdbbadc9d17a"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "waghelad/ds-rag-embedder-demo",
+ "repo_type": "spaces",
+ "sha": "11bcc294f0825c6a0e655186b535cdbbadc9d17a",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/waghelad/ds-rag-embedder-demo"
+}

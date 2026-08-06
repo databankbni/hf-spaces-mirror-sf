@@ -1,0 +1,124 @@
+# uz+ru code-switch sentence bank for fine-tuning.
+# Format: Uzbek in Latin script, Russian embedded words in Cyrillic.
+# One sentence per line. Lines starting with # are comments (skipped by the recorder).
+# Read each line naturally, the way you'd actually mix the two languages.
+
+# --- Work / business ---
+Ertaga soat o'nda важная встреча bor, kechikma iltimos.
+Начальник aytdiki, отчёт bugun kechgacha tayyor bo'lishi kerak.
+Bu проект bo'yicha менеджер bilan gaplashishim kerak.
+Клиент qo'ng'iroq qildi, договор haqida сомневается.
+Bugun совещание uzoq davom etdi, hech narsaga ulgurmadim.
+Yangi сотрудник juda мотивированный, tez o'rganyapti.
+Зарплата kechikyapti, бухгалтерия bilan gaplashdim.
+Bu задача juda срочный, дедлайн ertaga tugaydi.
+Директор командировкага ketdi, keyingi hafta qaytadi.
+Презентация tayyor, lekin слайдларни tuzatishim kerak.
+Резюме yubordim, lekin hali ответ kelmadi.
+Собеседование yaxshi o'tdi, deb o'ylayman.
+Bu bo'yicha руководство bilan kelishishimiz kerak.
+Отпуск olmoqchiman, lekin график juda зан.
+Партнёр bilan сделка deyarli tayyor bo'ldi.
+
+# --- Money / banking ---
+Bu oyning конца gacha kredit uchun пул to'lashim kerak.
+Карта bloklanib qoldi, банкга borishim kerak.
+Наличные yo'q, переводом yuborsang bo'ladimi?
+Проценты juda baland, bu кредитни olmayman.
+Ипотека uchun справка yig'yapman hozir.
+Счёт to'lamagan ekanman, штраф keldi.
+Валюта kursi ko'tarildi, доллар qimmatlashdi.
+Bu narsa скидка bilan ancha arzon bo'ldi.
+Наличкани bankomatдан yechib oldim.
+Расход ko'p bo'lyapti, бюджет tuzishim kerak.
+
+# --- Tech / internet ---
+Интернет sekin ishlayapti, видео umuman yuklanmayapti.
+Компьютер osilib qoldi, перезагрузка qilishim kerak.
+Пароль esimdan chiqdi, восстановление orqali kirdim.
+Bu приложение doim вылетает, jahlim chiqyapti.
+Обновление o'rnatdim, endi telefon tez ishlayapti.
+Файлни otvarib bo'lmayapti, формат noto'g'ri shekilli.
+Wi-Fi o'chib qoldi, роутерни qayta yoqdim.
+Ekran yorug'ligi baland, настройкалардан kamaytirdim.
+Bu ссылка ochilmayapti, xatolik chiqyapti.
+Зарядка ishlamayapti, наверное кабель buzilgan.
+Флешкага скинуть qilib bering, keyin ko'raman.
+Аккаунт взломать qilishibdi, срочно пароль o'zgartirdim.
+
+# --- Family / home ---
+Bolalar мультики ko'rishyapti, men esa ужин tayyorlayapman.
+Do'stim свадьба qilyapti, biz подарок olishimiz kerak.
+Ремонт boshladik, kvartira hozir ostin-ustun.
+Kечка родители keladi, uyni yig'ishtirishim kerak.
+Bola болеет, врачга ko'rsatishim kerak.
+Соседлар shovqin qilyapti, ухом kirmayapti.
+Bu выходной dam olamiz, hech qayerga bormaymiz.
+Свекровь keldi, hafta bo'lyapti mehmon.
+Bugun годовщина, restoranga borishni rejalashtirdik.
+Kоммуналка uchun счётlar keldi, ko'payib ketibdi.
+
+# --- Health ---
+Shifokor aytdiki, витамины ichishim va ko'proq отдых kerak.
+Boshim juda og'riyapti, таблетка ichdim.
+Анализ topshirdim, натижа ertaga tayyor bo'ladi.
+Prostuda bo'ldim shekilli, температура bor.
+Стоматологга yozildim, tishim og'riyapti.
+Спортзалга yozildim, форма ushlashim kerak.
+Давление ko'tarilib ketdi, dam olyapman.
+Bu dori рецепт bilan sotiladi ekan.
+Больницага bordim, очередь juda uzun edi.
+Диета tutyapman, шоколад yemayapman hozir.
+
+# --- Food / shopping ---
+Kecha магазинга bordim, lekin нужный товар yo'q ekan.
+Bozordan свежий сабзавот oldim, arzon ekan.
+Ужинга что-нибудь вкусное pishirmoqchiman.
+Продукты tugadi, доставка buyurtma qildim.
+Bu кафе da кофе juda mazali ekan.
+Очередь uzun edi, касса bittasi ochiq edi.
+Bu qandaydin акция bor, ikki olsang bittasi бесплатно.
+Мясо olib keldim, шашлык qilamiz kechqurun.
+Xolodильник bo'sh, завтра bozorga boraman.
+Официант kech keldi, заказ almashib ketdi.
+
+# --- Transport / travel ---
+Mashina сломалась, shuning uchun такси chaqirdim.
+Пробка juda katta, ishga kechikyapman.
+Билет oldim, поезд ertaga soat uchda jo'naydi.
+Bu рейс задержка bo'ldi, аэропортда kutyapman.
+Бензин tugab qoldi, заправкага burildim.
+Метрода толпа ko'p edi, zo'rg'a chiqdim.
+Права yangiladim, endi mashina haydasam bo'ladi.
+Bu yo'l ремонт да, объезд orqali yuraman.
+Отпускка Turkияга uchmoqchimiz, путёвка qidiryapman.
+Штраф keldi, скорость oshirib yuborgan ekanman.
+
+# --- Time / scheduling ---
+Zavtra soat uchda важная встреча bor, ne opazdivay.
+Bu hafta juda загруженный, hech vaqtim yo'q.
+Через час qaytaman, kutib tur iltimos.
+Расписание o'zgardi, пара bekor bo'ldi.
+Bugun выходной, hech qanday план yo'q.
+Vaqt тянется, скорее bo'lsin ish tugasa.
+Позже qo'ng'iroq qilaman, hozir занят man.
+Bu срок juda qisqa, ulgurmasligim mumkin.
+Утром erta turdim, kún productив o'tdi.
+Kechga кино ga чиптa oldik.
+
+# --- Emotions / social ---
+Uzr, telefonim разрядился, shuning uchun javob bera olmadim.
+Слушай, menga sening помощь kerak, yordam bera olasanmi?
+Bu проект juda qiziqarli, lekin времени очень мало qoldi.
+Rostini aytsam, устал bo'ldim bu haftadan.
+Настроение yaxshi emas, hech narsa qilgim kelmayapti.
+Поздравляю, seni bilan juda faxrlanaman!
+Не переживай, hammasi yaxshi bo'ladi иншааллах.
+Bu yangilik meni удивил, kutmagandim.
+Спасибо katta, sen bo'lmasang qiynalardim.
+Извини, kecha jahl bilan gapirib yubordim.
+Bugun juda charchadim, keyin позвоню тебе, xop mi?
+Ishdan keyin спортзалга boramiz, keyin вместе kофе ichamiz.
+Bu haftada погода yomon bo'ladi, зонтик olib yur.
+Do'stlar keldi, вместе ovqatlanamiz.
+Sog'inib ketdim, скоро uchrashamizmi?

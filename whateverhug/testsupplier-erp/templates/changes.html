@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Change Feed — TestSupplier{% endblock %}
+{% block content %}
+<h1>Change Feed</h1>
+<p class="muted">{{ events|length }} events, newest first · machine-readable at
+<a href="/api/v1/changes">/api/v1/changes</a> (poll incrementally with
+<code>?since=&lt;seq&gt;</code>). Re-issued documents keep the same URL — compare
+<code>sha256</code> / <code>last_modified</code> in the
+<a href="/api/v1/documents">document manifest</a> to catch silent changes.</p>
+<table id="changes">
+  <thead>
+  <tr><th>Seq</th><th>Timestamp (UTC)</th><th>Entity</th><th>ID</th>
+      <th>Change</th><th>Fields</th><th>Note</th></tr>
+  </thead>
+  <tbody>
+  {% for e in events %}
+  <tr>
+    <td>{{ e.seq }}</td>
+    <td>{{ e.timestamp }}</td>
+    <td><span class="pill">{{ e.entity_type }}</span></td>
+    <td>{% if e.entity_type == 'order' %}<a href="/orders/{{ e.entity_id }}">{{ e.entity_id }}</a>{% else %}{{ e.entity_id }}{% endif %}</td>
+    <td>{{ e.change_type }}</td>
+    <td>{{ e.fields_changed | join(', ') }}</td>
+    <td>{{ e.note }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% if not events %}<p class="muted">No changes yet — use the
+<a href="/generator">Data Generator</a>'s "Simulate 1 Day of Activity" button.</p>{% endif %}
+{% endblock %}

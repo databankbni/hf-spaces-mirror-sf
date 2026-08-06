@@ -1,0 +1,63 @@
+model_list:
+  # ─── Modelo principal (owl-alpha) ────────────────────────
+  - model_name: owl-alpha
+    litellm_params:
+      model: openrouter/owl-alpha
+      api_base: https://openrouter.ai/api/v1
+      api_key: ${OPENROUTER_API_KEY}
+      max_tokens: 262144
+
+  # ─── Fallbacks: mejores modelos gratis de OpenRouter ─────
+  - model_name: nemotron-3-super
+    litellm_params:
+      model: openrouter/nvidia/nemotron-3-super-120b-a12b:free
+      api_base: https://openrouter.ai/api/v1
+      api_key: ${OPENROUTER_API_KEY}
+      max_tokens: 262144
+
+  - model_name: nemotron-3-ultra
+    litellm_params:
+      model: openrouter/nvidia/nemotron-3-ultra-550b-a55b:free
+      api_base: https://openrouter.ai/api/v1
+      api_key: ${OPENROUTER_API_KEY}
+      max_tokens: 65536
+
+  - model_name: gemma-4-31b
+    litellm_params:
+      model: openrouter/google/gemma-4-31b-it:free
+      api_base: https://openrouter.ai/api/v1
+      api_key: ${OPENROUTER_API_KEY}
+      max_tokens: 8192
+
+  - model_name: gemma-4-26b
+    litellm_params:
+      model: openrouter/google/gemma-4-26b-a4b-it:free
+      api_base: https://openrouter.ai/api/v1
+      api_key: ${OPENROUTER_API_KEY}
+      max_tokens: 32768
+
+  - model_name: qwen3-coder
+    litellm_params:
+      model: openrouter/qwen/qwen3-coder:free
+      api_base: https://openrouter.ai/api/v1
+      api_key: ${OPENROUTER_API_KEY}
+      max_tokens: 262000
+
+server:
+  host: 0.0.0.0
+  port: 8080
+  workers: 1
+
+# Fallback automático
+fallbacks:
+  - model_name: owl-alpha
+    fallback_models:
+      - nemotron-3-super
+      - gemma-4-31b
+
+cache:
+  type: memory
+  ttl: 300
+
+logging:
+  level: WARNING

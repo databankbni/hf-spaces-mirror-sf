@@ -1,0 +1,200 @@
+[
+  {
+    "id": "glutathione-beauty-booster",
+    "type": "im_therapy",
+    "name": "Glutathione Beauty Booster",
+    "status": "active",
+    "price_from": "$39",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": true,
+    "fs_id": "Zmds7uOsDsE1LQw7BAM1",
+    "description": "Glutathione antioxidant booster for beauty and skin.",
+    "keywords": [
+      "glutathione beauty booster",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "mic-b-12-booster",
+    "type": "im_therapy",
+    "name": "MIC B-12 Booster",
+    "status": "active",
+    "price_from": "$39",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "6HQpOsDco5MTNRgip9fI",
+    "description": "B12 for metabolism, energy, appetite and mood.",
+    "keywords": [
+      "mic b-12 booster",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "mic-b6",
+    "type": "im_therapy",
+    "name": "MIC B6",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "A1umwVYycdh9iqebE1Be",
+    "description": "MIC B6 intramuscular booster shot.",
+    "keywords": [
+      "mic b6",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "nad",
+    "type": "im_therapy",
+    "name": "NAD+",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "wze6QjCp1J3b6ppuuLnd",
+    "description": "NAD+ intramuscular booster for cellular energy and longevity.",
+    "keywords": [
+      "nad+",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "semaglutide",
+    "type": "im_therapy",
+    "name": "Semaglutide",
+    "status": "active",
+    "price_from": "$199",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "1zBYjMTH1XLwVaL2wOwI",
+    "description": "Semaglutide intramuscular injection for metabolic support.",
+    "keywords": [
+      "semaglutide",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "sermorelin",
+    "type": "im_therapy",
+    "name": "Sermorelin",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "wzAxc7K7t1htCClKR89R",
+    "description": "Growth hormone secretagogue peptide booster.",
+    "keywords": [
+      "sermorelin",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "tesamorelin",
+    "type": "im_therapy",
+    "name": "Tesamorelin",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "sLuzoLxbEXo9wFVcjf0b",
+    "description": "GHRH analog for growth hormone support.",
+    "keywords": [
+      "tesamorelin",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "testosterone-cypionate",
+    "type": "im_therapy",
+    "name": "Testosterone Cypionate",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "cfo7oRqlsxJdyD7n3pqa",
+    "description": "Testosterone cypionate intramuscular injection.",
+    "keywords": [
+      "testosterone cypionate",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "tirzepatide",
+    "type": "im_therapy",
+    "name": "Tirzepatide",
+    "status": "active",
+    "price_from": "$299",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "cwp2BmIoK8saTulvTs8c",
+    "description": "Tirzepatide intramuscular injection for metabolic and weight goals.",
+    "keywords": [
+      "tirzepatide",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "vitamin-b12-cyanocobalamin",
+    "type": "im_therapy",
+    "name": "Vitamin B12 (Cyanocobalamin)",
+    "status": "active",
+    "price_from": "Ask us",
+    "price_status": "price_on_consultation",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "tkyl4R5kRGRiQG9GQDqF",
+    "description": "Cyanocobalamin B12 injection for energy and metabolic support.",
+    "keywords": [
+      "vitamin b12 (cyanocobalamin)",
+      "im",
+      "booster",
+      "injection"
+    ]
+  },
+  {
+    "id": "weight-loss-mic-booster",
+    "type": "im_therapy",
+    "name": "Weight Loss MIC Booster",
+    "status": "active",
+    "price_from": "$39",
+    "price_status": "fixed",
+    "url": "https://aryvv-staging.web.app/shop/im-therapy",
+    "featured": false,
+    "fs_id": "DZePEB51wl00gmqmMI4u",
+    "description": "MIC vitamin blend for energy, fat metabolism, appetite, and mood support alongside a weight plan.",
+    "keywords": [
+      "weight loss mic booster",
+      "im",
+      "booster",
+      "injection"
+    ]
+  }
+]

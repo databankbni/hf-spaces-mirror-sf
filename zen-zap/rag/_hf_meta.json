@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T17:15:19Z",
+ "hf_metadata": {
+  "sha": "f9667f1ce615cd7a5984572dabfc704041a03a6b"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "zen-zap/rag",
+ "repo_type": "spaces",
+ "sha": "f9667f1ce615cd7a5984572dabfc704041a03a6b",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/zen-zap/rag"
+}

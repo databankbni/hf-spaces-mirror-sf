@@ -1,0 +1,147 @@
+{
+ "captured_at": "2026-08-04T15:31:52Z",
+ "hf_metadata": {
+  "_id": "6a4d13b3bdc0b70f66ad3dad",
+  "author": "Vinitsinghjashh",
+  "createdAt": "2026-07-07T14:56:51.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://vinitsinghjashh-my-stream-bot.hf.space",
+  "id": "Vinitsinghjashh/my-stream-bot",
+  "lastModified": "2026-07-11T04:33:15.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "domains": [
+    {
+     "domain": "vinitsinghjashh-my-stream-bot.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Missing configuration in README",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "CONFIG_ERROR"
+  },
+  "sha": "8150fc1b41f03ff78c37586df624f76cfcf50ef6",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "package-lock.json"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "serviceAccountKey.json"
+   },
+   {
+    "rfilename": "src/config/config.js"
+   },
+   {
+    "rfilename": "src/database/database.js"
+   },
+   {
+    "rfilename": "src/handlers/access.js"
+   },
+   {
+    "rfilename": "src/handlers/admin.js"
+   },
+   {
+    "rfilename": "src/handlers/ads.js"
+   },
+   {
+    "rfilename": "src/handlers/broadcast.js"
+   },
+   {
+    "rfilename": "src/handlers/forcejoin.js"
+   },
+   {
+    "rfilename": "src/handlers/links.js"
+   },
+   {
+    "rfilename": "src/handlers/payments.js"
+   },
+   {
+    "rfilename": "src/handlers/settings.js"
+   },
+   {
+    "rfilename": "src/handlers/shortlinks.js"
+   },
+   {
+    "rfilename": "src/handlers/stats.js"
+   },
+   {
+    "rfilename": "src/handlers/user.js"
+   },
+   {
+    "rfilename": "src/index.js"
+   },
+   {
+    "rfilename": "src/middlewares/access.js"
+   },
+   {
+    "rfilename": "src/middlewares/auth.js"
+   },
+   {
+    "rfilename": "src/middlewares/rateLimit.js"
+   },
+   {
+    "rfilename": "src/public/ad.html"
+   },
+   {
+    "rfilename": "src/services/accessService.js"
+   },
+   {
+    "rfilename": "src/services/dbService.js"
+   },
+   {
+    "rfilename": "src/services/deliveryService.js"
+   },
+   {
+    "rfilename": "src/services/fileService.js"
+   },
+   {
+    "rfilename": "src/services/paymentService.js"
+   },
+   {
+    "rfilename": "src/services/userService.js"
+   },
+   {
+    "rfilename": "src/test-firebase.js"
+   },
+   {
+    "rfilename": "src/utils/helpers.js"
+   },
+   {
+    "rfilename": "src/utils/logger.js"
+   }
+  ],
+  "subdomain": "vinitsinghjashh-my-stream-bot",
+  "tags": [
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [],
+ "renamed_gitattributes": [],
+ "repo_id": "Vinitsinghjashh/my-stream-bot",
+ "repo_type": "spaces",
+ "sha": "8150fc1b41f03ff78c37586df624f76cfcf50ef6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Vinitsinghjashh/my-stream-bot"
+}

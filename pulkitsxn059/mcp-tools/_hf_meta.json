@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:45:10Z",
+ "hf_metadata": {
+  "sha": "4fec73d171e3e8769d8479f1a3a9e82d67452076"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "pulkitsxn059/mcp-tools",
+ "repo_type": "spaces",
+ "sha": "4fec73d171e3e8769d8479f1a3a9e82d67452076",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/pulkitsxn059/mcp-tools"
+}

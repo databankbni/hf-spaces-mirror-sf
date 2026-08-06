@@ -1,0 +1,341 @@
+﻿
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant Recommender</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #171717;
+      color: #f4f7fb;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      width: min(930px, calc(100vw - 32px));
+      margin: 10px auto 28px;
+    }
+
+    .panel {
+      background: #242424;
+      border: 1px solid #363636;
+      border-radius: 16px;
+      margin-bottom: 18px;
+      padding: 28px 30px;
+    }
+
+    .label {
+      margin-bottom: 20px;
+      color: #9da1a7;
+      font-size: 18px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 14px;
+    }
+
+    .chip {
+      min-height: 46px;
+      padding: 0 22px;
+      border: 1px solid #44484d;
+      border-radius: 999px;
+      background: transparent;
+      color: #edf2fb;
+      font-size: 19px;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: #27734f;
+      border-color: #27734f;
+      color: white;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      height: 59px;
+      border: 1px solid #3d4147;
+      border-radius: 11px;
+      background: #1d1d1d;
+      color: white;
+      padding: 0 22px;
+      font-size: 20px;
+      box-sizing: border-box;
+    }
+
+    .sliders {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .slider-label {
+      margin-bottom: 20px;
+      color: #cbd0d7;
+      font-size: 19px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: #e7e7e7;
+    }
+
+    .scale {
+      display: flex;
+      justify-content: space-between;
+      color: #63676d;
+      font-size: 16px;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 116px;
+      gap: 15px;
+      margin-bottom: 18px;
+    }
+
+    .action {
+      height: 66px;
+      border: 1px solid #45484d;
+      border-radius: 11px;
+      background: #222;
+      color: white;
+      font-size: 21px;
+      cursor: pointer;
+    }
+
+    .secondary {
+      background: #303030;
+    }
+
+    .results {
+      background: #242424;
+      border: 1px solid #363636;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .results-title {
+      padding: 22px 30px 18px;
+      color: #9da1a7;
+      font-size: 20px;
+      border-bottom: 1px solid #343434;
+    }
+
+    .results-body {
+      min-height: 126px;
+      padding: 28px 30px;
+    }
+
+    .message {
+      color: #6e7278;
+      font-size: 20px;
+      text-align: center;
+      padding: 22px 0;
+    }
+
+    .restaurant {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid #333;
+    }
+
+    .restaurant h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .meta {
+      color: #9da1a7;
+      font-size: 15px;
+    }
+
+    .score {
+      color: #35a06b;
+      font-weight: bold;
+    }
+
+    .parent-container-class {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @media (max-width: 720px) {
+      main {
+        width: calc(100vw - 24px);
+        margin: 12px auto 24px;
+      }
+
+      .sliders,
+      .actions {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <section class="panel">
+      <div class="label">🍽️ Preferred cuisines <span>(pick one or more)</span></div>
+
+      <div class="chips" id="cuisines">
+        <button class="chip active">Indian</button>
+        <button class="chip active">North Indian</button>
+        <button class="chip active">Chinese</button>
+        <button class="chip active"> Mughlai</button>
+        <button class="chip">Japanese</button>
+        <button class="chip">Fast Food</button>
+        <button class="chip">Cafe</button>
+        <button class="chip active">Seafood</button>
+        <button class="chip active">Bakery</button>
+        <button class="chip">Continental</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="label">🏙️ City</div>
+      <input id="city" type="text" value="new delhi" />
+    </section>
+
+    <section class="panel">
+      <div class="sliders">
+        <div>
+          <div class="slider-label">⭐ Min rating — <b id="ratingValue">2.6</b></div>
+          <input id="rating" type="range" min="0" max="5" step="0.1" value="2.6" />
+          <div class="scale">
+            <span>0</span>
+            <span>5</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="slider-label">$ Max price range — <b id="priceValue">3</b></div>
+          <input id="price" type="range" min="1" max="4" step="1" value="3" />
+          <div class="scale">
+            <span>Budget</span>
+            <span>Fine dining</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="action" id="find">Find restaurants ↗</button>
+      <button class="action secondary" id="reset">Reset</button>
+    </div>
+
+    <section class="results">
+      <div class="results-title">Top 10 matches</div>
+      <div class="results-body" id="results">
+        <div class="message">Choose preferences, then find restaurants.</div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const chips = document.querySelectorAll(".chip");
+    const city = document.getElementById("city");
+    const rating = document.getElementById("rating");
+    const price = document.getElementById("price");
+    const ratingValue = document.getElementById("ratingValue");
+    const priceValue = document.getElementById("priceValue");
+    const results = document.getElementById("results");
+
+    chips.forEach(chip => {
+      chip.addEventListener("click", () => {
+        chip.classList.toggle("active");
+      });
+    });
+
+    rating.addEventListener("input", () => {
+      ratingValue.textContent = Number(rating.value).toFixed(1);
+    });
+
+    price.addEventListener("input", () => {
+      priceValue.textContent = price.value;
+    });
+
+    document.getElementById("find").addEventListener("click", async () => {
+      const selectedCuisines = [...chips]
+        .filter(chip => chip.classList.contains("active"))
+        .map(chip => chip.textContent)
+        .join(", ");
+
+      results.innerHTML = `<div class="message">Finding restaurants...</div>`;
+
+      try {
+        const response = await fetch("/recommend", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            city: city.value,
+            cuisines: selectedCuisines,
+            rating: rating.value,
+            price: price.value
+          })
+        });
+
+        if (!response.ok) {
+          throw new Error("Internal Server Error");
+        }
+
+        const data = await response.json();
+        const restaurants = data.recommendations || [];
+
+        if (restaurants.length === 0) {
+          results.innerHTML = `<div class="message">No restaurants found.</div>`;
+          return;
+        }
+
+        results.innerHTML = restaurants.map(item => `
+          <div class="restaurant">
+            <div>
+              <h3>${item.restaurant_name}</h3>
+              <div class="meta">
+                ${item.city} • ${item.cuisines} • Rating ${item.rating} • Price ${item.price_range}
+              </div>
+            </div>
+            <div class="score">${item.match_percent}%</div>
+          </div>
+        `).join("");
+
+      } catch (error) {
+        results.innerHTML = `
+          <div class="message">
+            Unable to load recommendations. ${error.message}
+          </div>
+        `;
+      }
+    });
+
+    document.getElementById("reset").addEventListener("click", () => {
+      chips.forEach(chip => chip.classList.remove("active"));
+
+      ["Indian", "Chinese", "Italian", "Mexican", "Seafood", "American"].forEach(name => {
+        [...chips].find(chip => chip.textContent === name).classList.add("active");
+      });
+
+      city.value = "new delhi";
+      rating.value = "2.6";
+      price.value = "3";
+      ratingValue.textContent = "2.6";
+      priceValue.textContent = "3";
+
+      results.innerHTML = `<div class="message">Choose preferences, then find restaurants.</div>`;
+    });
+  </script>
+</body>
+</html>

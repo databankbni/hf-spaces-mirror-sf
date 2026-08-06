@@ -1,0 +1,288 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #05070c;
+  color: #f4f4f4;
+}
+
+.app {
+  width: min(1280px, 96vw);
+  margin: 0 auto;
+  padding-bottom: 36px;
+}
+
+.hidden {
+  display: none;
+}
+
+.mock-banner {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  margin: 0 auto 14px;
+  padding: 14px 18px;
+  background: #ffcc00;
+  color: #111;
+  font-weight: 900;
+  text-align: center;
+  letter-spacing: 0.08em;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+.hero-image {
+  min-height: 420px;
+  margin-top: 0;
+  background:
+    linear-gradient(180deg, rgba(5,7,12,0.15), rgba(5,7,12,0.95)),
+    url("francesdell.JPG");
+  background-size: cover;
+  background-position: center;
+  border-bottom-left-radius: 28px;
+  border-bottom-right-radius: 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  left: 34px;
+  bottom: 42px;
+}
+
+.eyebrow {
+  color: #2f7cff;
+  letter-spacing: 0.55em;
+  font-size: 1rem;
+  margin: 0 0 18px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(4rem, 11vw, 8.5rem);
+  line-height: 0.8;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+}
+
+h3 {
+  margin-top: 0;
+  font-size: 1.35rem;
+}
+
+.status-panel {
+  width: min(900px, 90%);
+  margin: -70px auto 28px;
+  padding: 30px 32px;
+  background: rgba(13, 18, 31, 0.96);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 26px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+  position: relative;
+  z-index: 5;
+}
+
+.status-head {
+  margin-bottom: 26px;
+}
+
+.status-head p {
+  margin: 14px 0 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 1.55rem;
+  font-weight: 900;
+}
+
+.status-badge::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  display: inline-block;
+  background: currentColor;
+}
+
+.status-badge.no_data {
+  color: #22d36f;
+}
+
+.status-badge.airborne {
+  color: #80ffba;
+}
+
+.status-badge.on_ground {
+  color: #9dceff;
+}
+
+.status-badge.error {
+  color: #ff7474;
+}
+
+.status-badge.unknown {
+  color: #d0d6e0;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+.quick-card {
+  background: #10182a;
+  border-radius: 16px;
+  padding: 18px;
+  min-height: 100px;
+}
+
+.quick-card span {
+  display: block;
+  color: #a9bff0;
+  letter-spacing: 0.25em;
+  font-size: 0.78rem;
+  margin-bottom: 16px;
+}
+
+.quick-card strong {
+  display: block;
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.small-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 22px;
+  color: #aab3c5;
+  flex-wrap: wrap;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 18px;
+}
+
+.card {
+  background: #141a28;
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.22);
+}
+
+.data-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 12px 0;
+}
+
+.data-row span {
+  color: #aab3c5;
+}
+
+.data-row strong {
+  text-align: right;
+}
+
+.map-placeholder,
+.map {
+  margin-top: 18px;
+  height: 320px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.map-placeholder {
+  border: 1px dashed rgba(255,255,255,0.25);
+  display: grid;
+  place-items: center;
+  color: #aab3c5;
+  background: rgba(255,255,255,0.04);
+  text-align: center;
+  padding: 20px;
+}
+
+.map {
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.leaflet-container {
+  background: #10131a;
+}
+
+.log-card {
+  margin-top: 18px;
+}
+
+#eventLog {
+  padding-left: 20px;
+  color: #d7dbea;
+}
+
+#eventLog li {
+  margin: 8px 0;
+}
+
+@media (max-width: 900px) {
+  .quick-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .status-panel {
+    margin-top: -45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-image {
+    min-height: 330px;
+  }
+
+  .hero-overlay {
+    left: 22px;
+    bottom: 34px;
+  }
+
+  .eyebrow {
+    letter-spacing: 0.25em;
+    font-size: 0.78rem;
+  }
+
+  .quick-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .status-panel {
+    padding: 24px 20px;
+  }
+
+  .data-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .data-row strong {
+    text-align: left;
+  }
+}

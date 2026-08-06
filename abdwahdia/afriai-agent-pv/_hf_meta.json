@@ -1,0 +1,111 @@
+{
+ "captured_at": "2026-08-04T15:34:41Z",
+ "hf_metadata": {
+  "_id": "69f91e79b94e2540eca0cee6",
+  "author": "abdwahdia",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "blue",
+   "emoji": "📝",
+   "pinned": false,
+   "python_version": "3.11",
+   "sdk": "gradio",
+   "sdk_version": "6.13.0",
+   "title": "PV Writer — AfriAI Solutions"
+  },
+  "createdAt": "2026-05-04T22:32:25.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://abdwahdia-afriai-agent-pv.hf.space",
+  "id": "abdwahdia/afriai-agent-pv",
+  "lastModified": "2026-07-06T22:44:41.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "abdwahdia-afriai-agent-pv.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "dee3426042ce9e3fd9917cf7dae12d03940063db",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "agents.py"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "assets/logo_afriai.jpg"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "crew.py"
+   },
+   {
+    "rfilename": "exporter.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "schemas.py"
+   },
+   {
+    "rfilename": "tasks.py"
+   }
+  ],
+  "subdomain": "abdwahdia-afriai-agent-pv",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "abdwahdia/afriai-agent-pv",
+ "repo_type": "spaces",
+ "sha": "dee3426042ce9e3fd9917cf7dae12d03940063db",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/abdwahdia/afriai-agent-pv"
+}

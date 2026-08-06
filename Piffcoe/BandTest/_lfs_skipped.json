@@ -1,0 +1,27 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "abe4e15cf86c30ff13bf730ea0e4ef8d5307974b9fff46283d967185d55552ef",
+   "path": "static/audio/激昂音乐.mp3",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YWJlNGUxNWNmODZjMzBmZjEzYmY3MzBlYTBlNGVmOGQ1MzA3OTc0YjlmZmY0NjI4M2Q5NjcxODVkNTU1NTJlZgpzaXplIDIxNTU3OTEK",
+   "size": 2155791,
+   "url": "https://huggingface.co/spaces/Piffcoe/BandTest/resolve/32f1a8a6ef73ee731ec7eb8dfa5e56a93bb99c41/static/audio/%E6%BF%80%E6%98%82%E9%9F%B3%E4%B9%90.mp3"
+  },
+  {
+   "oid": "dd3fa8e3d3956d64aa650760dd85724f8c5d0002af47224bba06c35b4238ab00",
+   "path": "static/audio/舒缓音乐.mp3",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGQzZmE4ZTNkMzk1NmQ2NGFhNjUwNzYwZGQ4NTcyNGY4YzVkMDAwMmFmNDcyMjRiYmEwNmMzNWI0MjM4YWIwMApzaXplIDEyNDkxOTU3Cg==",
+   "size": 12491957,
+   "url": "https://huggingface.co/spaces/Piffcoe/BandTest/resolve/32f1a8a6ef73ee731ec7eb8dfa5e56a93bb99c41/static/audio/%E8%88%92%E7%BC%93%E9%9F%B3%E4%B9%90.mp3"
+  },
+  {
+   "oid": "83a5c2ceb1538221336f19bac1b31cd3f208f8e7404d526bcd472df6a00a9d1d",
+   "path": "static/video/混剪视频.mp4",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODNhNWMyY2ViMTUzODIyMTMzNmYxOWJhYzFiMzFjZDNmMjA4ZjhlNzQwNGQ1MjZiY2Q0NzJkZjZhMDBhOWQxZApzaXplIDE2OTA4NzEwCg==",
+   "size": 16908710,
+   "url": "https://huggingface.co/spaces/Piffcoe/BandTest/resolve/32f1a8a6ef73ee731ec7eb8dfa5e56a93bb99c41/static/video/%E6%B7%B7%E5%89%AA%E8%A7%86%E9%A2%91.mp4"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

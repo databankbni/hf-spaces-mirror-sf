@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:20:55Z",
+ "hf_metadata": {
+  "sha": "a2a8bf66c1935720947ed29d007c086ea8b568d7"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "gramajo/nouns_proposal_check",
+ "repo_type": "spaces",
+ "sha": "a2a8bf66c1935720947ed29d007c086ea8b568d7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/gramajo/nouns_proposal_check"
+}

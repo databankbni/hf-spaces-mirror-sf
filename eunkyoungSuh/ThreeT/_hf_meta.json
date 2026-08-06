@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:45Z",
+ "hf_metadata": {
+  "sha": "f7ee966efe440e8f5ae8dd4a8d8cb62543051cb6"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "eunkyoungSuh/ThreeT",
+ "repo_type": "spaces",
+ "sha": "f7ee966efe440e8f5ae8dd4a8d8cb62543051cb6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/eunkyoungSuh/ThreeT"
+}

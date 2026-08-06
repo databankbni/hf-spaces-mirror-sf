@@ -1,0 +1,38 @@
+# ============================================================
+# Secrets - NUNCA subir al repo (el Space los lee de HF Secrets/env)
+# ============================================================
+.env
+.env.*
+.secrets
+*.key
+*.pem
+*.token
+*.log
+*.deb
+*.tmp
+*.swp
+.DS_Store
+
+# Tokens / estado local
+auto-heal/.bridge_token
+auto-heal/.budget_state.json
+openclaw-workspace-state.json
+vm_space_info.log
+nul
+
+# Caches / temporales
+__pycache__/
+*.pyc
+.cache/
+.logs/
+logs/
+node_modules/
+workspace/.cache/
+workspace/.temp/
+
+# Binarios / artefactos grandes
+cloudflared.deb
+
+# Archivos de estado de agente (no son del Space)
+agentes-env
+.agentes-env

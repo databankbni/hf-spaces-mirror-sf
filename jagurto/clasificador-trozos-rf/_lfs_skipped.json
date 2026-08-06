@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "425eca329fba0908ab9566107e957442c02f5b942ee987e2bb9883c34e1ae030",
+   "path": "modelo_rf_diametro_largo_curvatura.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDI1ZWNhMzI5ZmJhMDkwOGFiOTU2NjEwN2U5NTc0NDJjMDJmNWI5NDJlZTk4N2UyYmI5ODgzYzM0ZTFhZTAzMApzaXplIDQxNDE4OTQ1Nwo=",
+   "size": 414189457,
+   "url": "https://huggingface.co/spaces/jagurto/clasificador-trozos-rf/resolve/8cd2555edca1b44e7930d9d093d99b94af73e2c3/modelo_rf_diametro_largo_curvatura.pkl"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

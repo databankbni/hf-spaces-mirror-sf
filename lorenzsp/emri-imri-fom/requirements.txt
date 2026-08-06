@@ -1,0 +1,6 @@
+gradio>=5.0.0
+numpy
+matplotlib
+scipy
+h5py
+flask

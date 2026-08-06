@@ -1,0 +1,76 @@
+{
+ "captured_at": "2026-08-06T02:53:24Z",
+ "hf_metadata": {
+  "_id": "6a6e81b0c1742c4f9025127e",
+  "author": "CreaConIA",
+  "cardData": {
+   "colorFrom": "green",
+   "colorTo": "purple",
+   "emoji": "📈",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "static",
+   "short_description": "GRC Company – Crea con IA: audio, texto, imágenes y video.",
+   "title": "GRC.Company"
+  },
+  "createdAt": "2026-08-01T23:30:56.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://creaconia-grc-company.static.hf.space",
+  "id": "CreaConIA/GRC.Company",
+  "lastModified": "2026-08-05T15:02:28.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "00607d01a0edb3f2a443dcf06cfaec5c844e0d39",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "creaconia-grc-company",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "CreaConIA/GRC.Company",
+ "repo_type": "spaces",
+ "sha": "00607d01a0edb3f2a443dcf06cfaec5c844e0d39",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/CreaConIA/GRC.Company"
+}

@@ -1,0 +1,17 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "whoamisec-cyber"
+main = ".open-next/worker.js"
+compatibility_date = "2025-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "whoamisec-db"
+database_id = "f99c3b81-e0e0-403d-a263-bcdb43e54232"

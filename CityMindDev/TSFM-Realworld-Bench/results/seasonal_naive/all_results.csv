@@ -1,0 +1,15 @@
+dataset,model,eval_metrics/MSE[mean],eval_metrics/MSE[0.5],eval_metrics/MAE[0.5],eval_metrics/MASE[0.5],eval_metrics/MAPE[0.5],eval_metrics/sMAPE[0.5],eval_metrics/MSIS,eval_metrics/RMSE[mean],eval_metrics/NRMSE[mean],eval_metrics/ND[0.5],eval_metrics/mean_weighted_sum_quantile_loss,domain,num_variates,prediction_length
+binance_btcusdt_1h_close/1h/short,Seasonal-Naive,1.4457346470595647,1.4457346470595647,nan,nan,0.009644644172201866,nan,nan,1.202387062080911,nan,nan,0.7817159281041771,Finance,1,24
+coingecko_bitcoin_7d_price_usd/1h/short,Seasonal-Naive,0.423041225920173,0.423041225920173,nan,nan,0.006630019192383367,nan,nan,0.6504161943864659,nan,nan,0.47004627101100765,Finance,1,24
+data_gov_sg_sgx_equities_turnover_monthly_turnover_value_million_sgd/1mo/short,Seasonal-Naive,36436.1429036395,36436.1429036395,152.79166432221731,1.6109556133900285,0.8264244641534466,1.5187046461435552,64.32233589831223,190.88253692687422,1.1751439790441005,0.9406423828344558,0.9402466648974208,Finance,1,12
+data_gov_sg_singapore_rainfall_5min_rainfall_5min_total/5min/short,Seasonal-Naive,0.0,0.0,nan,nan,nan,nan,nan,0.0,nan,nan,0.0,Climate,1,36
+data_gov_sg_singapore_taxi_availability_available_taxi_count/5min/short,Seasonal-Naive,0.0,0.0,nan,nan,nan,nan,nan,0.0,nan,nan,0.0,Transportation,1,12
+nasa_power_shanghai_hourly_T2M/1h/short,Seasonal-Naive,0.0186742116220626,0.0186742116220626,nan,nan,0.00860422784088782,nan,nan,0.1366536191326911,nan,nan,0.08935932131652284,Weather,1,24
+noaa_coops_sf_water_level_water_level/6min/short,Seasonal-Naive,0.8672717069410016,0.8672717069410016,nan,nan,3.4018761898403294,nan,nan,0.9312742383106072,nan,nan,0.7734728938335165,Ocean,1,60
+noaa_ndbc_46013_realtime_wave_height/10min/short,Seasonal-Naive,0.7788658622922371,0.7788658622922371,nan,nan,0.09933218295318674,nan,nan,0.8825337740235425,nan,nan,0.6576013201399485,Ocean,1,72
+nws_ksfo_observations_temperature/1h/short,Seasonal-Naive,1.4220830567678604,1.4220830567678604,1.1374998887379963,0.8231154973782487,0.06849731872919221,0.06598468274623316,18.192842105640498,1.1925112396819832,0.07131889016436462,0.06802890147057772,0.06090870857230404,Weather,1,24
+open_meteo_shanghai_air_quality_hourly_pm2_5/1h/short,Seasonal-Naive,0.004394217724999168,0.004394217724999168,nan,nan,0.08609199944596312,nan,nan,0.066288895940415,nan,nan,0.0520500002838495,Air Quality,1,24
+open_meteo_shanghai_hourly_temperature_2m/1h/short,Seasonal-Naive,0.11851038390193695,0.11851038390193695,nan,nan,0.024696175902715906,nan,nan,0.3442533716638618,nan,nan,0.21007152419268454,Weather,1,24
+usgs_earthquake_all_week_hourly_earthquake_count/1h/short,Seasonal-Naive,1.5004302530104183,1.5004302530104183,nan,nan,0.5787619239921872,nan,nan,1.2249205088537045,nan,nan,1.0055182378667242,Hazards,1,24
+usgs_potomac_iv_usgs_00060/15min/short,Seasonal-Naive,2.311301038366772,2.311301038366772,nan,nan,0.041225284985789194,nan,nan,1.5202963653073607,nan,nan,1.1460427701074762,Hydrology,1,24
+wikimedia_time_series_hourly_pageviews/1D/short,Seasonal-Naive,1.1956686926031785,1.1956686926031785,nan,nan,0.24653455434324129,nan,nan,1.0934663655564256,nan,nan,0.8509378537691182,Web,1,7

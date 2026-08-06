@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+**/__pycache__/
+20260705_backupfolder/
+data/
+storage/
+ground_truth_remap_key.json
+smoke.py
+run.bat
+*.md
+!README_HF.md
+helio_source_erp_build_brief.md

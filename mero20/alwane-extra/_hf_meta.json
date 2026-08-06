@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:41:03Z",
+ "hf_metadata": {
+  "sha": "05c7578691d29e3998e8f952fecadb3c600df551"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "mero20/alwane-extra",
+ "repo_type": "spaces",
+ "sha": "05c7578691d29e3998e8f952fecadb3c600df551",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/mero20/alwane-extra"
+}

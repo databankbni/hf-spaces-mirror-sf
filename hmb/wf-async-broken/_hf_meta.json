@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:21:03Z",
+ "hf_metadata": {
+  "sha": "df34274ca416216cb16f9228f368519716d48586"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "hmb/wf-async-broken",
+ "repo_type": "spaces",
+ "sha": "df34274ca416216cb16f9228f368519716d48586",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/hmb/wf-async-broken"
+}

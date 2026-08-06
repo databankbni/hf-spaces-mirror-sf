@@ -1,0 +1,702 @@
+{
+ "captured_at": "2026-08-06T03:14:30Z",
+ "hf_metadata": {
+  "_id": "6a39ac8ee62d7b9f51ace473",
+  "author": "englergz",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🗺️",
+   "license": "other",
+   "license_link": "LICENSE",
+   "license_name": "PolyForm Noncommercial 1.0.0",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Nómada.AI"
+  },
+  "createdAt": "2026-06-22T21:43:42.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://englergz-nomadaai.hf.space",
+  "id": "englergz/nomadaai",
+  "lastModified": "2026-08-05T00:53:53.000Z",
+  "likes": 1,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "englergz-nomadaai.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "70e3feaf82d9bb0bbf1bd4101172ac309a7aa321",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "70e3feaf82d9bb0bbf1bd4101172ac309a7aa321",
+  "siblings": [
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "apps/mobile/.claude/settings.json"
+   },
+   {
+    "rfilename": "apps/mobile/.gitignore"
+   },
+   {
+    "rfilename": "apps/mobile/.vscode/extensions.json"
+   },
+   {
+    "rfilename": "apps/mobile/.vscode/settings.json"
+   },
+   {
+    "rfilename": "apps/mobile/AGENTS.md"
+   },
+   {
+    "rfilename": "apps/mobile/CLAUDE.md"
+   },
+   {
+    "rfilename": "apps/mobile/README.md"
+   },
+   {
+    "rfilename": "apps/mobile/app.json"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/android-icon-background.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/android-icon-foreground.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/android-icon-monochrome.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/favicon.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/icon.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/logo-wordless.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/splash-blank.png"
+   },
+   {
+    "rfilename": "apps/mobile/assets/images/splash-icon.png"
+   },
+   {
+    "rfilename": "apps/mobile/package.json"
+   },
+   {
+    "rfilename": "apps/mobile/plugins/with-abi-splits.js"
+   },
+   {
+    "rfilename": "apps/mobile/plugins/with-clean-permissions.js"
+   },
+   {
+    "rfilename": "apps/mobile/src/__tests__/__stubs__/native.js"
+   },
+   {
+    "rfilename": "apps/mobile/src/__tests__/alerts.test.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/__tests__/desvio.test.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/__tests__/reanudacion.test.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/app/_layout.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/app/index.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/app/map.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/app/sso-callback.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/app/welcome.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/animated-splash.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/boot-screen.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/brand.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/city-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/help-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/ios-switch.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/legal-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/notifications-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/palette-ramp.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/picker-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/privacy-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/profile-section.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/protection-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/protection-slider.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/report-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/risk-map.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/risk-map.types.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/risk-map.web.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/settings-sheet.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/themed-text.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/themed-view.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/components/vehicle-sprite.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/constants/countries.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/constants/map.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/constants/theme.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/global.css"
+   },
+   {
+    "rfilename": "apps/mobile/src/hooks/use-color-scheme.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/hooks/use-color-scheme.web.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/hooks/use-keyboard-height.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/hooks/use-theme.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/alert-log.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/alerts.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/api.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/auth.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/background-trip.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/connectivity.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/data-deletion.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/geo.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/geocode.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/history.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/i18n.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/notify.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/ota.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/settings.tsx"
+   },
+   {
+    "rfilename": "apps/mobile/src/lib/uid.ts"
+   },
+   {
+    "rfilename": "apps/mobile/src/types.d.ts"
+   },
+   {
+    "rfilename": "apps/mobile/tsconfig.json"
+   },
+   {
+    "rfilename": "apps/web/.env.example"
+   },
+   {
+    "rfilename": "apps/web/index.html"
+   },
+   {
+    "rfilename": "apps/web/package.json"
+   },
+   {
+    "rfilename": "apps/web/public/apple-touch-icon.png"
+   },
+   {
+    "rfilename": "apps/web/public/favicon-32.png"
+   },
+   {
+    "rfilename": "apps/web/public/favicon.png"
+   },
+   {
+    "rfilename": "apps/web/public/icon-192.png"
+   },
+   {
+    "rfilename": "apps/web/public/icon-512.png"
+   },
+   {
+    "rfilename": "apps/web/public/logo-rounded.png"
+   },
+   {
+    "rfilename": "apps/web/public/logo.png"
+   },
+   {
+    "rfilename": "apps/web/public/manifest.webmanifest"
+   },
+   {
+    "rfilename": "apps/web/src/App.tsx"
+   },
+   {
+    "rfilename": "apps/web/src/components/AdminPanel.tsx"
+   },
+   {
+    "rfilename": "apps/web/src/components/ProtectionBar.tsx"
+   },
+   {
+    "rfilename": "apps/web/src/index.css"
+   },
+   {
+    "rfilename": "apps/web/src/lib/api.ts"
+   },
+   {
+    "rfilename": "apps/web/src/lib/mapStyle.ts"
+   },
+   {
+    "rfilename": "apps/web/src/lib/riskStyle.ts"
+   },
+   {
+    "rfilename": "apps/web/src/main.tsx"
+   },
+   {
+    "rfilename": "apps/web/src/vite-env.d.ts"
+   },
+   {
+    "rfilename": "apps/web/tsconfig.json"
+   },
+   {
+    "rfilename": "apps/web/vite.config.ts"
+   },
+   {
+    "rfilename": "db/etl/README.md"
+   },
+   {
+    "rfilename": "db/etl/load_corridors.py"
+   },
+   {
+    "rfilename": "db/migrations/001_init_postgis.sql"
+   },
+   {
+    "rfilename": "db/migrations/002_sim_effectiveness.sql"
+   },
+   {
+    "rfilename": "docker-compose.yml"
+   },
+   {
+    "rfilename": "docs/ARCHITECTURE.md"
+   },
+   {
+    "rfilename": "docs/COMANDOS.md"
+   },
+   {
+    "rfilename": "docs/CRITICA_Y_MEJORAS.md"
+   },
+   {
+    "rfilename": "docs/CUMPLIMIENTO.md"
+   },
+   {
+    "rfilename": "docs/CUMPLIMIENTO_Y_PENDIENTES.md"
+   },
+   {
+    "rfilename": "docs/DEPLOY.md"
+   },
+   {
+    "rfilename": "docs/DISENO_FUTURO.md"
+   },
+   {
+    "rfilename": "docs/HALLAZGOS_Y_DESAFIOS.md"
+   },
+   {
+    "rfilename": "docs/METODOLOGIA.md"
+   },
+   {
+    "rfilename": "docs/MODELO_PREDICCION.md"
+   },
+   {
+    "rfilename": "docs/MODELO_RIESGO.md"
+   },
+   {
+    "rfilename": "docs/PLAN_PRODUCTO.md"
+   },
+   {
+    "rfilename": "docs/REFERENCIAS.md"
+   },
+   {
+    "rfilename": "docs/ROADMAP_SESIONES.md"
+   },
+   {
+    "rfilename": "docs/VALIDACION_RIESGO.md"
+   },
+   {
+    "rfilename": "docs/img/eval_alerta_anticipada.png"
+   },
+   {
+    "rfilename": "docs/img/homicidios_dia_semana.png"
+   },
+   {
+    "rfilename": "docs/img/replica_cali_vs_tumaco.png"
+   },
+   {
+    "rfilename": "docs/img/riesgo_antes_despues.png"
+   },
+   {
+    "rfilename": "docs/img/riesgo_config_comparativa.png"
+   },
+   {
+    "rfilename": "docs/img/risk_hour_curve.png"
+   },
+   {
+    "rfilename": "docs/img/sweep_alerta.png"
+   },
+   {
+    "rfilename": "docs/img/tumaco_riesgo.png"
+   },
+   {
+    "rfilename": "docs/img/tumaco_riesgo_rtm.png"
+   },
+   {
+    "rfilename": "docs/img/tumaco_tendencias.png"
+   },
+   {
+    "rfilename": "docs/img/tumaco_zonas.png"
+   },
+   {
+    "rfilename": "docs/tesis/PLAN_REDACCION.md"
+   },
+   {
+    "rfilename": "logo app.png"
+   },
+   {
+    "rfilename": "package-lock.json"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "packages/shared/package.json"
+   },
+   {
+    "rfilename": "packages/shared/src/client.ts"
+   },
+   {
+    "rfilename": "packages/shared/src/help.ts"
+   },
+   {
+    "rfilename": "packages/shared/src/index.ts"
+   },
+   {
+    "rfilename": "packages/shared/src/legal.ts"
+   },
+   {
+    "rfilename": "packages/shared/src/protection.ts"
+   },
+   {
+    "rfilename": "packages/shared/src/risk.ts"
+   },
+   {
+    "rfilename": "packages/shared/src/types.ts"
+   },
+   {
+    "rfilename": "scripts/ios.sh"
+   },
+   {
+    "rfilename": "services/api/.dockerignore"
+   },
+   {
+    "rfilename": "services/api/Dockerfile"
+   },
+   {
+    "rfilename": "services/api/README.md"
+   },
+   {
+    "rfilename": "services/api/app/__init__.py"
+   },
+   {
+    "rfilename": "services/api/app/core/__init__.py"
+   },
+   {
+    "rfilename": "services/api/app/core/auth.py"
+   },
+   {
+    "rfilename": "services/api/app/core/config.py"
+   },
+   {
+    "rfilename": "services/api/app/core/geo.py"
+   },
+   {
+    "rfilename": "services/api/app/data/__init__.py"
+   },
+   {
+    "rfilename": "services/api/app/data/appconfig.py"
+   },
+   {
+    "rfilename": "services/api/app/data/corridors.py"
+   },
+   {
+    "rfilename": "services/api/app/data/history.py"
+   },
+   {
+    "rfilename": "services/api/app/data/incidents.py"
+   },
+   {
+    "rfilename": "services/api/app/data/risk.py"
+   },
+   {
+    "rfilename": "services/api/app/main.py"
+   },
+   {
+    "rfilename": "services/api/app/ml/__init__.py"
+   },
+   {
+    "rfilename": "services/api/app/ml/destination.py"
+   },
+   {
+    "rfilename": "services/api/app/ml/router.py"
+   },
+   {
+    "rfilename": "services/api/app/ml/routing.py"
+   },
+   {
+    "rfilename": "services/api/app/models/__init__.py"
+   },
+   {
+    "rfilename": "services/api/app/models/schemas.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/__init__.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/admin.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/corridors.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/evaluation.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/health.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/history.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/pois.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/predict.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/risk.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/route.py"
+   },
+   {
+    "rfilename": "services/api/app/routers/trajectories.py"
+   },
+   {
+    "rfilename": "services/api/app/state.py"
+   },
+   {
+    "rfilename": "services/api/artifacts/data/trajectories_xy.parquet"
+   },
+   {
+    "rfilename": "services/api/artifacts/eval/eval_alerta_anticipada.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/eval/oe2_homicidios_tumaco.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/eval/oe4_od_sweep.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/eval/sweep_alerta.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/neighbors_frechet_mot.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/pois/tumaco_pois.geojson"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/cali_riesgo_horario.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/cali_zonas_riesgo_v2.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/risk_config.tumaco.anterior.json"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/risk_config.tumaco.json"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/tumaco_pois_riesgo.json"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/tumaco_police.json"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/tumaco_riesgo_horario.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/tumaco_riesgo_meta.json"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/tumaco_zonas_riesgo_rtm.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/risk/tumaco_zonas_riesgo_v2.csv"
+   },
+   {
+    "rfilename": "services/api/artifacts/traclus_segments_wgs84.geojson.gz"
+   },
+   {
+    "rfilename": "services/api/requirements.txt"
+   },
+   {
+    "rfilename": "services/api/scripts/GOLDEN.md"
+   },
+   {
+    "rfilename": "services/api/scripts/golden.sha256"
+   },
+   {
+    "rfilename": "services/api/scripts/oe2_valida_riesgo.py"
+   },
+   {
+    "rfilename": "services/api/scripts/oe4_od_sweep.py"
+   },
+   {
+    "rfilename": "services/api/scripts/rebuild_risk.py"
+   },
+   {
+    "rfilename": "services/api/scripts/rebuild_risk_city.py"
+   },
+   {
+    "rfilename": "services/api/scripts/rebuild_risk_full.py"
+   }
+  ],
+  "subdomain": "englergz-nomadaai",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 13363277
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": "apps/mobile/.gitignore",
+   "stored_as": "apps/mobile/_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "englergz/nomadaai",
+ "repo_type": "spaces",
+ "sha": "70e3feaf82d9bb0bbf1bd4101172ac309a7aa321",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/englergz/nomadaai"
+}

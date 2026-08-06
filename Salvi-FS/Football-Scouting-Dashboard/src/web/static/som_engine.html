@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOM Player Similarity Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/som_style.css?v=5">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+    <style>
+        /* Choices.js dark theme overrides */
+        .choices__inner {
+            background-color: rgba(0,0,0,0.3) !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            border-radius: 8px !important;
+            min-height: 40px;
+        }
+        .choices__list--dropdown, .choices__list[aria-expanded] {
+            background-color: #1a1e23 !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            color: #fff !important;
+            z-index: 9999 !important;
+        }
+        .choices__item--choice {
+            color: #fff !important;
+        }
+        .choices__item--choice.is-highlighted {
+            background-color: rgba(255,255,255,0.1) !important;
+        }
+        .choices__input {
+            background-color: transparent !important;
+            color: #fff !important;
+        }
+        .choices__item--selectable {
+            color: #fff !important;
+        }
+        .choices[data-type*=select-multiple] .choices__button {
+            border-left: 1px solid rgba(255,255,255,0.2) !important;
+        }
+        .choices__item[data-item] {
+            background-color: var(--accent-secondary) !important;
+            border: 1px solid rgba(0,0,0,0.2) !important;
+            border-radius: 4px !important;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+    <!-- Main App -->
+    <div id="app">
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header" style="display: flex; flex-direction: column; align-items: flex-start;">
+                <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.9rem; margin-bottom: 15px; display: inline-block; white-space: nowrap;">&#8592; Back to Hub</a>
+                <h2 style="margin-top: 0; margin-bottom: 10px; font-weight: 800; font-size: 2.0rem; background: linear-gradient(135deg, #e0e0e0 0%, #9e9e9e 50%, #e0e0e0 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px; text-transform: uppercase;">SOM Scouting</h2>
+            </div>
+
+            <div class="filter-group">
+                <label for="target-season-select">Target Player Season</label>
+                <div class="select-wrapper">
+                    <select id="target-season-select" disabled>
+                        <option value="">Search a player first...</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label for="target-team-select">Target Player Team</label>
+                <div class="select-wrapper">
+                    <select id="target-team-select" disabled>
+                        <option value="">Select season first...</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label for="top-n-input">Top N Results</label>
+                <input type="number" id="top-n-input" value="50" min="1" max="100">
+            </div>
+
+            <div class="filter-group">
+                <label>Match Algorithm</label>
+                <div class="toggle-container">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="hybrid-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="toggle-label">Use Hybrid Index</span>
+                </div>
+                <small class="helper-text">Combines similarity percentage with statistical magnitude.</small>
+            </div>
+            
+            <div class="filter-group">
+                <label class="toggle-label" for="coeff-toggle" title="Adjust SOM weights based on league coefficients">
+                    <span>League Coeff Adjustment</span>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="coeff-toggle">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="filter-group" style="display: none;">
+                <label>Match Algorithm</label>
+                <div class="toggle-container">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="cluster-weights-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="toggle-label">Cluster-Weighted Similarity</span>
+                </div>
+                <small class="helper-text">Adjusts metric weights dynamically based on the tactical cluster of the player (Mahalanobis style).</small>
+            </div>
+            
+            <div class="filter-group" style="display: none;">
+                <div class="toggle-container">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="archetype-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="toggle-label" style="color: #10b981; font-weight: bold;">🎯 Encontrar Arquétipo</span>
+                </div>
+                <small class="helper-text">Ignora as métricas exatas do jogador e procura o perfil ideal / purista do mesmo estilo (100% Core Match).</small>
+            </div>
+
+            <div class="filter-group">
+                <label for="position-filter">Position Group</label>
+                <div class="select-wrapper">
+                    <select id="position-filter">
+                        <option value="">All Positions</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label>Competitions (Smart Search)</label>
+                <select id="smart-competitions" class="search-input" multiple style="padding: 8px; border-radius: 6px; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); color: var(--text-primary);"></select>
+                <small style="color:var(--text-muted); font-size: 0.75rem;">Type a Continent, Country, Tier, or League.</small>
+            </div>
+
+            <div class="filter-group">
+                <label for="age-min">Age Range</label>
+                <div class="range-inputs">
+                    <input type="number" id="age-min" placeholder="Min" min="15" max="45">
+                    <span>-</span>
+                    <input type="number" id="age-max" placeholder="Max" min="15" max="45">
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label for="height-min">Height Range (cm)</label>
+                <div class="range-inputs">
+                    <input type="number" id="height-min" placeholder="Min" min="150" max="220">
+                    <span>-</span>
+                    <input type="number" id="height-max" placeholder="Max" min="150" max="220">
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label for="foot-filter">Preferred Foot</label>
+                <div class="select-wrapper">
+                    <select id="foot-filter">
+                        <option value="">Any Foot</option>
+                        <option value="left">Left</option>
+                        <option value="right">Right</option>
+                        <option value="both">Both</option>
+                        <option value="unknown">Unknown</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label for="min-minutes">Min. Minutes Played</label>
+                <input type="number" id="min-minutes" placeholder="e.g. 900" min="0" max="5000">
+            </div>
+
+            <div class="filter-group">
+                <label for="season-filter">Filter Results by Season</label>
+                <input type="text" id="season-filter" placeholder="e.g. 23-24 (Optional)">
+            </div>
+
+            <div class="filter-group" id="contract-filter-group" style="display:none;">
+                <label for="contract-filter">Contract Expires Before</label>
+                <input type="date" id="contract-filter" placeholder="e.g. 2026-06-30">
+                <small class="helper-text">Show only players whose contract expires by this date.</small>
+            </div>
+
+            <button id="apply-filters-btn" class="sidebar-btn" disabled>Apply Filters</button>
+
+            <div class="sidebar-footer">
+                <p>Self-Organizing Map powered player modeling.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="search-header glass-panel">
+                <div class="search-container">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <input type="text" id="player-search" autocomplete="off"
+                        placeholder="Search for a player globally...">
+                    <div id="search-dropdown" class="search-dropdown glass-panel hidden">
+                        <!-- Search results populate here -->
+                    </div>
+                </div>
+                <div class="header-controls" style="display:flex; gap:15px; align-items:center; margin-left: 20px;">
+                    <div class="select-wrapper" style="width: 200px;">
+                        <select id="model-select">
+                            <option value="" disabled selected>Loading models...</option>
+                        </select>
+                    </div>
+                    <label class="toggle-label" for="top-leagues-toggle" title="Filter to leagues with >0.75 coefficient" style="display:flex; align-items:center; gap:8px;">
+                        <span style="color:var(--text-main); font-size:14px;">Top Leagues</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="top-leagues-toggle">
+                            <span class="slider"></span>
+                        </div>
+                    </label>
+                </div>
+            </header>
+
+            <section class="results-container">
+                <div id="target-player-info" class="target-player-card glass-panel hidden">
+                    <!-- Target player info populates here -->
+                </div>
+
+                <div class="results-header hidden" id="results-title-container">
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <h3>Most Similar Profiles</h3>
+                        <div class="view-toggle" id="view-toggle">
+                            <button class="view-toggle-btn active" data-view="rows" title="Row view">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="3" y1="6" x2="21" y2="6" />
+                                    <line x1="3" y1="12" x2="21" y2="12" />
+                                    <line x1="3" y1="18" x2="21" y2="18" />
+                                </svg>
+                            </button>
+                            <button class="view-toggle-btn" data-view="cards" title="Card view">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                                </svg>
+                            </button>
+                            <button class="view-toggle-btn" data-view="map" title="SOM Map view">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="results-actions">
+                        <div id="results-count" class="results-count"></div>
+                        <button id="export-selected-btn" class="export-btn glass-panel hidden">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M9 11l3 3L22 4" />
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                            </svg>
+                            Export Selected (<span id="selected-count">0</span>)
+                        </button>
+                        <button id="export-pdf-btn" class="export-btn glass-panel hidden">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+                            </svg>
+                            Export PDF
+                        </button>
+                    </div>
+                </div>
+
+                <div id="loading-spinner" class="spinner-container hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing somenode embeddings...</p>
+                </div>
+
+                <div id="results-list" class="results-list">
+                    <!-- List rows populate here -->
+                </div>
+
+                <!-- Infinite Scroll Sentinel -->
+                <div id="scroll-sentinel" class="scroll-sentinel hidden"></div>
+
+                <!-- Map View Container -->
+                <div id="som-map-container" class="som-map-container hidden glass-panel">
+                    <div class="som-map-header">
+                        <h3>Self-Organizing Map</h3>
+                        <p class="som-map-subtitle">Visual representation of player archetypes. Hover to see cluster labels. Click to view players.</p>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="som-map-canvas"></canvas>
+                        <!-- Canvas Tooltip -->
+                        <div id="som-map-tooltip" class="som-map-tooltip hidden"></div>
+                        <!-- Target Player Marker overlay -->
+                        <div id="som-target-marker" class="som-target-marker hidden"></div>
+                    </div>
+                </div>
+
+                <div class="placeholder-state" id="placeholder">
+                    <div class="blob blob-1"></div>
+                    <div class="blob blob-2"></div>
+                    <h2>Discover Twin Profiles</h2>
+                    <p>Search for a player to find their closest statistical matches using the SOM engine.</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Model Loading Overlay -->
+        <div id="model-loading-overlay" class="model-loading-overlay hidden">
+            <div class="model-loading-card glass-panel">
+                <div class="model-loading-spinner"></div>
+                <h3 id="model-loading-title">Loading Model…</h3>
+                <p id="model-loading-subtitle" class="model-loading-sub">Deserializing SOM weights and building search
+                    index</p>
+                <div class="model-loading-bar-bg">
+                    <div id="model-loading-bar" class="model-loading-bar-fill"></div>
+                </div>
+                <span id="model-loading-status" class="model-loading-status">This may take a moment for large
+                    models</span>
+            </div>
+        </div>
+
+        <!-- Cluster Explorer Modal -->
+        <div id="cluster-modal" class="cluster-modal hidden">
+            <div class="cluster-modal-content glass-panel">
+                <div class="cluster-modal-header">
+                    <h3 id="cluster-modal-title">Cluster Explorer</h3>
+                    <button id="cluster-modal-close" class="cluster-modal-close">&times;</button>
+                </div>
+                <div id="cluster-modal-body" class="cluster-modal-body">
+                    <!-- Cluster players populate here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Explain Difference Modal -->
+        <div id="explain-modal" class="explain-modal hidden">
+            <div class="explain-modal-content glass-panel">
+                <div class="explain-modal-header">
+                    <h3 id="explain-modal-title">Feature Breakdown</h3>
+                    <button id="explain-modal-close" class="cluster-modal-close">&times;</button>
+                </div>
+                <div id="explain-modal-body" class="explain-modal-body">
+                    <!-- Feature breakdown populates here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+    <script src="js/competition_filter.js?v=3"></script>
+    <script src="js/som_app.js?v=3"></script>
+
+
+    <script>
+        // Hide sidebar if requested by Player Hub
+        const urlParamsPH = new URLSearchParams(window.location.search);
+        if (urlParamsPH.get('hide_sidebar') === 'true') {
+            const sidebar = document.querySelector('.sidebar');
+            if (sidebar) sidebar.style.display = 'none';
+            const mainContent = document.querySelector('.main-content');
+            if (mainContent) mainContent.style.marginLeft = '0';
+        }
+        if (urlParamsPH.get('athlete_mode') === 'true') {
+            const searchContainer = document.querySelector('.search-container');
+            if (searchContainer) searchContainer.style.display = 'none';
+        }
+    </script>
+</body>
+
+
+</html>
+
+
+
+

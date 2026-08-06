@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:07:20Z",
+ "hf_metadata": {
+  "sha": "b0fc4b456bec4830f410e5bfc9f02fcac3830ad2"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "debajyotidasgupta/eu-halt-demo",
+ "repo_type": "spaces",
+ "sha": "b0fc4b456bec4830f410e5bfc9f02fcac3830ad2",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/debajyotidasgupta/eu-halt-demo"
+}

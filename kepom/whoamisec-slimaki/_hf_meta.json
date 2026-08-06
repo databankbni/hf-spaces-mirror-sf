@@ -1,0 +1,22 @@
+{
+ "captured_at": "2026-08-04T16:24:17Z",
+ "hf_metadata": {
+  "sha": "190d518a245bf13fe554dbcf3baf2c4599c21f16"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": "saas-slim/.gitignore",
+   "stored_as": "saas-slim/_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "kepom/whoamisec-slimaki",
+ "repo_type": "spaces",
+ "sha": "190d518a245bf13fe554dbcf3baf2c4599c21f16",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/kepom/whoamisec-slimaki"
+}

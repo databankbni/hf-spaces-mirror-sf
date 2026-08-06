@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:56Z",
+ "hf_metadata": {
+  "sha": "cd5b6ccd2164a316d8321f2359e0d47e3c2f5e1e"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "wrice/repro-flexrank-dk0kvnnelx",
+ "repo_type": "spaces",
+ "sha": "cd5b6ccd2164a316d8321f2359e0d47e3c2f5e1e",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/wrice/repro-flexrank-dk0kvnnelx"
+}

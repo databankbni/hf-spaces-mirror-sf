@@ -1,0 +1,46 @@
+{
+  "fuente_pdf": "ENR 1.2.pdf",
+  "nota": "Diccionario curado de la aplicacion practica colombiana de los minimos VMC (ENR 1.2, Reglas de Vuelo Visual) -- complementa clases_espacio_aereo.json (que trae la tabla generica OACI por clase A-G) con la regla especifica de Colombia sobre que nivel de referencia usar (segun la altitud de transicion nacional de 18.000 FT, ver niveles_crucero.json) y con la tabla de aerodromos con minimos VMC NO estandar por condiciones topograficas dificiles. El Yopal no aparece en esa lista de 13 aerodromos, por lo que usa la regla por defecto (techo 1500 FT, visibilidad 5 Km) -- un dato que conecta el eje de informacion general con el caso de estudio de Yopal. La fila de Medellin (SKMD) en la tabla original tiene una sub-fila dentro de la misma pagina (no partida entre paginas) con dos valores de visibilidad segun una columna marcada 'A-B' / 'C' sin mayor explicacion en el texto -- se transcribe tal como aparece impreso (probablemente categorias de aeronave por performance de aproximacion) en vez de adivinar su significado exacto.",
+  "reglas_generales": [
+    {
+      "id": "regla_nivel_referencia_vmc",
+      "pagina": 2,
+      "texto": "En Colombia se ha establecido una altitud común de transición de 18.000 FT para todas las áreas de control terminal. El nivel de referencia para determinar la visibilidad mínima VMC es: en TMA y CTR, 10.000 FT AMSL; en CTA y FIR, FL-100."
+    },
+    {
+      "id": "regla_visibilidad_bajo_referencia",
+      "pagina": 2,
+      "texto": "Por debajo de una altitud de 10.000 FT o FL-100 (según corresponda), la visibilidad mínima para operar en condiciones VMC en Colombia es de 5 Km."
+    },
+    {
+      "id": "regla_vmc_helicopteros",
+      "pagina": 2,
+      "texto": "Los mínimos VMC en vuelo para helicópteros en Colombia, tanto dentro como fuera de espacio aéreo controlado, son: visibilidad mínima en vuelo 1.500 M, y distancia de las nubes: libre de nubes y a la vista de la superficie."
+    },
+    {
+      "id": "regla_vmc_helicopteros_ctr_atz",
+      "pagina": 2,
+      "texto": "Para aterrizar o despegar en aeródromos dentro de una zona de control (CTR) o zona de tránsito de aeródromo (ATZ) en Colombia, los helicópteros operarán con mínimos de visibilidad longitudinal de 1.500 M y techo de 300 FT."
+    },
+    {
+      "id": "regla_minimos_default",
+      "pagina": 4,
+      "texto": "Los aeródromos colombianos que no figuran en la tabla de mínimos VMC operacionales no estándar (ENR 1.2) operan con la regla por defecto: techo 1.500 FT y visibilidad 5 Km. El Yopal (SKYP) no figura en esa tabla, por lo que aplica este mínimo por defecto."
+    }
+  ],
+  "aerodromos_no_estandar": [
+    {"aerodromo": "Corozal", "id": "SKCZ", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Coveñas", "id": "SKCV", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Cúcuta", "id": "SKCC", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Guaymaral", "id": "SKGY", "techo": "2000 FT", "visibilidad": "6 Km"},
+    {"aerodromo": "Manizales", "id": "SKMZ", "techo": "1500 FT", "visibilidad": "7 Km"},
+    {"aerodromo": "Medellín", "id": "SKMD", "techo": "3000 FT", "visibilidad": "6 Km (categoría A-B) u 8 Km (categoría C)"},
+    {"aerodromo": "Ocaña", "id": "SKOC", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Pasto", "id": "SKPS", "techo": "2000 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Pitalito", "id": "SKPI", "techo": "2000 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Popayán", "id": "SKPP", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Providencia", "id": "SKPV", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Saravena", "id": "SKSA", "techo": "1500 FT", "visibilidad": "8 Km"},
+    {"aerodromo": "Velásquez", "id": "SKVL", "techo": "1500 FT", "visibilidad": "8 Km"}
+  ]
+}

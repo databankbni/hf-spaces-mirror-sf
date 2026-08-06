@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='data.binance.vision', port=443): Max retries exceeded with url: /data/spot/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-05-22.zip (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

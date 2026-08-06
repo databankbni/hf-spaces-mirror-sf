@@ -1,0 +1,1 @@
+{"max_len": 16, "idx_to_label": {"0": 0, "1": 1, "2": 2}, "label_names": {"0": "hate speech", "1": "offensive language", "2": "neither"}}

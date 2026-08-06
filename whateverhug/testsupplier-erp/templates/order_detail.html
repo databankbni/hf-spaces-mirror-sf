@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}{{ po_number }} — Order Confirmation — TestSupplier{% endblock %}
+{% block content %}
+<h1>Order Confirmation {{ oc }} <span class="muted">(PO {{ po_number }})</span></h1>
+{% if pdf_url %}<p><a href="{{ pdf_url }}">Download confirmation PDF</a> ·
+<a href="/api/v1/orders/{{ po_number }}">JSON</a></p>{% endif %}
+
+<h2>Header</h2>
+<table id="header">
+  {% for k, v in header.items() %}
+  <tr><th style="width:220px">{{ k }}</th><td>{{ v }}</td></tr>
+  {% endfor %}
+</table>
+
+<h2>Line items</h2>
+<table id="lines">
+  <thead>
+  <tr>{% for c in line_cols %}<th>{{ c }}</th>{% endfor %}</tr>
+  </thead>
+  <tbody>
+  {% for ln in lines %}
+  <tr>{% for c in line_cols %}<td>{% if c == 'material_code' and ln.get(c) %}<a href="/materials/{{ ln.get(c) }}">{{ ln.get(c) }}</a>{% else %}{{ ln.get(c, '') }}{% endif %}</td>{% endfor %}</tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<h2>Related documents</h2>
+<table id="docs">
+  <tr><th>Material</th><th>Lot</th><th>Documents</th></tr>
+  {% for d in docs %}
+  <tr>
+    <td>{% if d.material_code %}<a href="/materials/{{ d.material_code }}">{{ d.material_code }}</a>{% endif %}</td>
+    <td>{{ d.lot_no or '' }}</td>
+    <td>{% for label, url in d.links %}<a href="{{ url }}">{{ label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</td>
+  </tr>
+  {% endfor %}
+</table>
+<p><a href="/orders">&laquo; back to all orders</a></p>
+{% endblock %}

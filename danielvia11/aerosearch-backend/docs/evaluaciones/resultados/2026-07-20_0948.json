@@ -1,0 +1,2038 @@
+[
+  {
+    "id": "def-notam",
+    "consulta": "que es un NOTAM",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "AIP Colombia — GEN 3.1 (Sección General)",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "Un NOTAM (Notice to Airmen) es un aviso que contiene información relativa al establecimiento, condición o modificación de cualquier instalación, servicio, procedimiento o riesgo que pueda afectar la seguridad de las operaciones aéreas.\n\nSegún la Fuente 1: Aeronáutica Civil — Circular 17 de 2020, un NOTAM es un notice distribuido por medios de telecomunicaciones que contiene información relativa al establecimiento, condición o modificación de cualquier aeronautical facility.\n\nLa Fuente 2: OACI Doc 8400 — Abreviaturas y Códigos, proporciona más detalles sobre el contenido de un NOTAM, mencionando que incluye información sobre iluminación, peligros a que están expuestas las aeronaves, o instalaciones y servicios de búsqueda y salvamento.\n\nLa Fuente 3: OACI Doc 8400 — Abreviaturas y Códigos, también describe el código NOTAM, que tiene por objeto permitir el cifrado de informes relativos al establecimiento, condiciones o modificaciones de las radioayudas, instalaciones de aeródromo e iluminación, peligros a que están expuestas las aeronaves, o instalaciones y servicios de búsqueda y salvamento.\n\nLa Fuente 4: AIP Colombia — GEN 3.1 (Sección General), menciona que la responsabilidad de la oficina NOTAM internacional (NOF) es verificar y distribuir los NOTAM en formato NOTAM Sistema, en cuatro series, incluyendo la Serie A de distribución Internacional, que contiene información relativa al establecimiento, situación o modificación de cualquier instalación, servicio, procedimiento o riesgo.\n\nFinalmente, la Fuente 5: Manual de Fraseología Aeronáutica 2020, define un NOTAM como un aviso que contiene información relativa al establecimiento, condición o modificación de cualquier instalación, servicio, procedimiento o riesgo.\n\nEn resumen, un NOTAM es un aviso que proporciona información importante para la seguridad de las operaciones aéreas, y su contenido puede incluir información sobre instalaciones, servicios, procedimientos y riesgos que pueden afectar la seguridad de las aeronaves.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "def-incursion-pista",
+    "consulta": "procedimiento de incursion en pista",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9643 — Operaciones en Pistas Paralelas",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "La consulta sobre el procedimiento de incursión en pista requiere analizar los fragmentos proporcionados para identificar pasos o medidas específicas relacionadas con la prevención o manejo de incursiones en la pista. A continuación, se presentan los hallazgos relevantes:\n\n1. **Definición de Incursión en Pista**: Según el OACI Doc 9870, una incursión en la pista se define como \"Todo suceso en un aeródromo que suponga la presencia incorrecta de una aeronave\" (Fuente 1). Esta definición es crucial para entender el contexto de las incursiones en pista.\n\n2. **Medidas para Reducir Incursiones**: El OACI Doc 4444 menciona la importancia de formular disposiciones para la observación visual o radar adecuada del área de maniobra y establecer procedimientos para minimizar la posibilidad de incursiones inadvertdas en la pista (Fuente 2). Esto sugiere que la vigilancia y los procedimientos adecuados son clave para prevenir incursiones.\n\n3. **Identificación de Peligros y Evaluación de Riesgos**: El OACI Doc 9870 (Fuente 3) destaca la necesidad de identificar cualquier peligro y evaluar los riesgos asociados con la aplicación de procedimientos para mejorar la capacidad de las aeronaves y reducir incursiones. Esto implica un enfoque proactivo en la identificación y mitigación de riesgos.\n\n4. **Procedimientos Especiales**: El OACI Doc 9643 (Fuente 4) menciona la existencia de procedimientos especiales promulgados en algunos Estados para manejar situaciones específicas, como aproximaciones en pistas paralelas, y subraya la importancia de evaluar cuidadosamente el entorno de movimientos en la superficie para determinar cómo utilizar determinadas pistas de manera segura.\n\n5. **Lista de Verificación para la Prevención de Incursiones**: El OACI Doc 9870 (Fuente 5) proporciona una lista de verificación que incluye cumplir estrictamente con las normas, métodos recomendados, procedimientos y textos de orientación de la OACI. Esto sugiere que seguir las guías establecidas es fundamental para prevenir incursiones en pista.\n\nEn cuanto a un procedimiento específico para incursiones en pista, los fragmentos proporcionados no ofrecen un conjunto de pasos numerados o una secuencia de acciones detallada para manejar o prevenir incursiones en pista. Sin embargo, enfatizan la importancia de la vigilancia, el seguimiento de procedimientos establecidos, la identificación de peligros y la evaluación de riesgos para minimizar la ocurrencia de incursiones.\n\nEn resumen, aunque no se proporciona un procedimiento detallado para incursiones en pista, los fragmentos destacan la necesidad de medidas preventivas, como la vigilancia, el cumplimiento de normas y procedimientos, y la evaluación de riesgos para asegurar la seguridad en los aeródromos.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "def-pbn",
+    "consulta": "que es la navegacion basada en performance PBN",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "La navegación basada en performance (PBN) se define como la navegación de área basada en requisitos de performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, en un procedimiento de aproximación por instrumentos o en un espacio aéreo designado. Esta definición se encuentra en varios fragmentos de los manuales proporcionados, incluyendo el OACI Doc 9613 — Manual de Navegación Basada en Performance (Página 24), el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 35), el OACI Doc 9931 — Operaciones de Descenso Continuo (Página 18) y otro fragmento del OACI Doc 9613 (Página 116).\n\nEn general, la PBN se enfoca en los requisitos de performance que deben cumplir las aeronaves para operar de manera segura y eficiente en diferentes entornos aéreos. Los requisitos de performance se expresan en función de la capacidad de la aeronave para seguir rutas y procedimientos específicos, lo que permite una mayor flexibilidad y eficiencia en la navegación aérea.\n\nEs importante destacar que la PBN se aplica a diferentes tipos de operaciones aéreas, incluyendo rutas ATS, procedimientos de aproximación por instrumentos y espacios aéreos designados. Esto sugiere que la PBN es un concepto amplio que abarca various aspectos de la navegación aérea y no se limita a un tipo específico de operación.\n\nEn resumen, la navegación basada en performance (PBN) es un concepto que se enfoca en los requisitos de performance de las aeronaves para operar de manera segura y eficiente en diferentes entornos aéreos, y se aplica a various tipos de operaciones aéreas, incluyendo rutas ATS, procedimientos de aproximación por instrumentos y espacios aéreos designados.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "def-espacio-aereo-controlado",
+    "consulta": "que es el espacio aereo controlado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "El espacio aéreo controlado se define como un espacio aéreo de dimensiones definidas dentro del cual se facilita servicio de control de tránsito aéreo, de conformidad con la clasificación del espacio aéreo. Esta definición se encuentra en varias fuentes, incluyendo el RAC 91 — Reglas Generales de Vuelo y Operación, el OACI Doc 10019 — Manual sobre RPAS, y el OACI Doc 4444 — Gestión del Tránsito Aéreo.\n\nSe menciona que el espacio aéreo controlado es una expresión genérica que abarca las clases A, B, C, D y E del espacio aéreo ATS, según se describe en el Anexo 11, 2.6. Esto se repite en varias fuentes, lo que sugiere que esta clasificación es ampliamente reconocida y utilizada en la aviación civil.\n\nNo se proporciona información adicional sobre las características específicas de cada clase de espacio aéreo controlado, ni sobre los procedimientos para su gestión y control. Sin embargo, se menciona que el espacio aéreo controlado se proporciona dentro de dimensiones definidas, lo que sugiere que existen límites y restricciones específicas para su uso.\n\nEn resumen, el espacio aéreo controlado se define como un espacio aéreo de dimensiones definidas donde se facilita servicio de control de tránsito aéreo, y abarca las clases A, B, C, D y E del espacio aéreo ATS. No se proporciona información adicional sobre las características específicas de cada clase o los procedimientos para su gestión y control.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "ad-yopal-limite-vertical",
+    "consulta": "cual es el limite vertical del espacio aereo de la torre de control de yopal",
+    "categoria": "dato_tabular",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 6.4 (Espacio Aéreo)",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 6.2 (Espacio Aéreo)"
+    ],
+    "respuesta": "Desafortunadamente, no se encuentra información específica sobre el límite vertical del espacio aéreo de la torre de control de Yopal en los fragmentos proporcionados. Los fragmentos mencionan aspectos generales del espacio aéreo, procedimientos y características de diferentes aeropuertos y espacios aéreos, pero no proporcionan detalles específicos sobre el límite vertical del espacio aéreo de la torre de control de Yopal.\n\nEn el fragmento de la Fuente 1, se menciona la frecuencia de la torre de control de Olaya Herrera, pero no se proporciona información sobre Yopal. En el fragmento de la Fuente 2, se menciona el área de Control Terminal El Yopal, pero solo se proporciona información sobre los procedimientos para entrar al área y la frecuencia de comunicación, sin mencionar los límites verticales. En el fragmento de la Fuente 3, se proporcionan características de un espacio aéreo, pero no se menciona específicamente la torre de control de Yopal.\n\nEn resumen, no hay información disponible en los fragmentos proporcionados que permita determinar el límite vertical del espacio aéreo de la torre de control de Yopal.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "ad-yopal-clasificacion-espacio",
+    "consulta": "cual es la clasificacion del espacio aereo CTR Yopal",
+    "categoria": "dato_tabular",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "Aeronáutica Civil — Circular 08 de 2024",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "La clasificación del espacio aéreo CTR Yopal se encuentra en la Fuente 1: AIP Colombia — AD2 SKYP Aeropuerto El Yopal - Página 10, que establece que la clasificación del espacio aéreo es D, desde ND (nivel del suelo) hasta 4000 FT AGL (pies sobre el nivel del suelo).\n\nSin embargo, es importante destacar que la Fuente 2: AIP Colombia — ENR 2.1 (Espacio Aéreo) - Página 71, describe la clasificación del TMA (Área de Control Terminal) de El Yopal, que es un espacio aéreo controlado Clase \"D\" desde 2.000 FT AGL hasta 17.500 FT y Clase \"A\" desde 17.500 FT hasta FL­245. Es importante tener en cuenta que el TMA y el CTR son entidades de espacio aéreo distintas, por lo que la clasificación del TMA no necesariamente es la misma que la del CTR.\n\nEn resumen, la clasificación del espacio aéreo CTR Yopal es D, según la Fuente 1, pero no se encuentra información específica sobre la clasificación del CTR en los demás fragmentos, que se refieren a la clasificación del TMA o a otros temas.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "ad-yopal-altitud-transicion",
+    "consulta": "cual es la altitud de transicion del aeropuerto de yopal",
+    "categoria": "dato_tabular",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "Desafortunadamente, no se encuentra información específica sobre la altitud de transición del aeropuerto de Yopal en los fragmentos proporcionados. Los fragmentos mencionan altitudes de cruce para rutas normalizadas VFR y procedimientos de salida y llegada, pero no proporcionan información directa sobre la altitud de transición.\n\nEn los fragmentos, se mencionan altitudes como 2000 FT y 2500 FT para cruces de corredores en rutas VFR, y altitudes de 3000 FT en procedimientos de salida (SID), pero no se define explícitamente como altitud de transición. La altitud de transición es un parámetro importante que define la altura a la cual se cambia del uso de altitud (en pies) al uso de nivel de vuelo (en mils de pies) o viceversa, pero esta información no está disponible en los fragmentos proporcionados.\n\nPor lo tanto, no es posible proporcionar una respuesta precisa a la consulta sobre la altitud de transición del aeropuerto de Yopal basándose únicamente en la información contenida en los fragmentos proporcionados.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "ad-yopal-frecuencia-aproximacion",
+    "consulta": "cual es la frecuencia de aproximacion APP del aeropuerto el yopal",
+    "categoria": "dato_tabular",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "La frecuencia de aproximación APP del aeropuerto El Yopal se encuentra en varios fragmentos de los manuales proporcionados. \n\nSegún el fragmento de la [Fuente 1: AIP Colombia — AD2 SKYP Aeropuerto El Yopal - Página 22], la frecuencia de aproximación El Yopal es 126.8 MHz.\n\nSin embargo, en la [Fuente 2: AIP Colombia — AD2 SKYP Aeropuerto El Yopal - Página 10], se menciona que la frecuencia y canal para el servicio APP (Aproximación) es 125.200 MHz, con horas de funcionamiento específicas.\n\nAdemás, la [Fuente 3: AIP Colombia — ENR 2.1 (Espacio Aéreo) - Página 19] proporciona información sobre la unidad ATS APP EL YOPAL, indicando que la frecuencia es 125.20 MHz, con una frecuencia alternativa de 126.80 MHz.\n\nEn las [Fuente 4: AIP Colombia — AD2 SKYP Aeropuerto El Yopal - Página 16] y [Fuente 5: AIP Colombia — AD2 SKYP Aeropuerto El Yopal - Página 16], se menciona la frecuencia 126.8 MHz como la frecuencia de aproximación El Yopal en el contexto de rutas normalizadas VFR.\n\nEn resumen, las frecuencias de aproximación APP del aeropuerto El Yopal son:\n\n- 126.8 MHz (mencionada en las fuentes 1, 4 y 5)\n- 125.200 MHz (mencionada en las fuentes 2 y 3, con 126.80 MHz como frecuencia alternativa en la fuente 3)\n\nEs importante tener en cuenta que la información sobre frecuencias puede variar dependiendo del contexto y de la fuente específica.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "ad-yopal-distintivo-torre",
+    "consulta": "cual es el indicativo de llamada de la torre de control de yopal",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "El indicativo de llamada de la torre de control de Yopal es \"El Yopal TWR\". Esta información se encuentra en el fragmento de la página 11 del documento AD2 SKYP Aeropuerto El Yopal.\n\nEs importante destacar que los fragmentos proporcionados también mencionan el indicativo de llamada \"El Yopal Aproximacion\" y \"El Yopal APP\", pero estos corresponden a la aproximación y no a la torre de control. La torre de control tiene un indicativo de llamada específico, que es \"El Yopal TWR\", y opera en las frecuencias 118.300 MHZ y 118.550 MHZ, con horas de funcionamiento de 0000 a 0200 y de 1100 a 2359.\n\nNo hay información adicional relevante en los fragmentos proporcionados que pueda complementar o modificar esta respuesta. Por lo tanto, el indicativo de llamada de la torre de control de Yopal es \"El Yopal TWR\", según el fragmento de la página 11 del documento AD2 SKYP Aeropuerto El Yopal.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "neg-fuera-de-corpus",
+    "consulta": "cual es el telefono de contacto de la torre de control del aeropuerto de Madrid Barajas",
+    "categoria": "negativo_anti_alucinacion",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)"
+    ],
+    "respuesta": "No se encuentra información sobre el teléfono de contacto de la torre de control del aeropuerto de Madrid Barajas en los fragmentos proporcionados. Todos los fragmentos mencionan aeropuertos y torres de control en Colombia, pero no hay referencia a Madrid Barajas. Por lo tanto, no es posible proporcionar el teléfono de contacto solicitado con la información disponible.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-accidente",
+    "consulta": "que se considera un accidente",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "Según los fragmentos proporcionados, un accidente se considera como \"Todo suceso relacionado con la utilización de una aeronave\" que ocurre dentro de un período específico para aeronaves tripuladas, desde el momento en que una persona entra a bordo con la intención de realizar un vuelo. \n\nLa definición exacta de accidente se encuentra en el Fragmento 3: \"Accidente. Todo suceso relacionado con la utilización de una aeronave que, en el caso de una aeronave tripulada, ocurre entre el momento en que una persona entra a bordo de la aeronave, con la intención de realizar un vuelo\".\n\nEs importante destacar que, aunque los fragmentos mencionan incidentes y su relación con la seguridad de las operaciones, la definición específica de accidente se centra en el suceso relacionado con la utilización de una aeronave dentro de un contexto temporal específico para aeronaves tripuladas.\n\nNo se proporciona una definición detallada de los criterios específicos que definen un accidente en términos de daño o consecuencias, pero se enfatiza su relación con la seguridad de las operaciones. Los fragmentos también mencionan la existencia de listas y estudios relacionados con incidentes y accidentes, pero no proporcionan detalles adicionales sobre la definición de accidente más allá de lo mencionado en el Fragmento 3.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-interferencia-ilicita",
+    "consulta": "cuales son los actos de interferencia ilicita",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "Según la información proporcionada en los fragmentos, los actos de interferencia ilícita se definen y se mencionan en varias partes de los manuales. A continuación, se presentan los detalles relevantes encontrados en cada uno de los fragmentos:\n\n1. **Definición de Actos de Interferencia Ilícita**: En el fragmento de la página 8 del RAC 91, se define \"Actos de interferencia ilícita\" como \"Actos, o tentativas, destinados a comprometer la seguridad de la\" aviación, aunque el fragmento parece estar incompleto.\n\n2. **Mención en Contexto de Emergencia**: En la página 214 del RAC 91, se menciona que una aeronave \"Que está siendo objeto de un acto de interferencia ilícita\" en el contexto de procedimientos de emergencia y coordinación entre dependencias de control de interceptación y servicios de tránsito aéreo.\n\n3. **Informe sobre Actos de Interferencia Ilícita**: La página 148 del RAC 91 indica que en caso de un acto de interferencia ilícita, el piloto al mando debe presentar un informe sobre dicho acto a la autoridad local competente.\n\n4. **Prohibición de Interferir a la Tripulación de Vuelo**: Aunque no define directamente los actos de interferencia ilícita, la página 148 del RAC 91 también menciona la prohibición de agredir, amenazar, intimidar o interferir a un tripulante de vuelo, lo que puede estar relacionado con la seguridad y la prevención de actos de interferencia ilícita.\n\n5. **Definición Específica en el Manual de Fraseología Aeronáutica**: En la página 10 del Manual de Fraseología Aeronáutica 2020, se define \"INTERFERENCIA ILÍCITA (UNLAWFUL INTERFERENCE)\" como el \"Apoderamiento ilícito de una aeronave\". Esta definición es específica y clara sobre lo que constituye una interferencia ilícita.\n\nEn resumen, los actos de interferencia ilícita incluyen cualquier intento de comprometer la seguridad de la aviación, y específicamente, el apoderamiento ilícito de una aeronave, según el Manual de Fraseología Aeronáutica. Además, se mencionan en el contexto de procedimientos de emergencia y se enfatiza la importancia de reportar tales incidentes a las autoridades competentes. La prohibición de interferir con la tripulación de vuelo también está relacionada con la seguridad y la prevención de actos que podrían considerarse como interferencia ilícita.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aerodino",
+    "consulta": "que es un aerodino",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "Según los fragmentos proporcionados, un aerodino se define de la siguiente manera:\n\n- En la Fuente 1: RAC 91 — Reglas Generales de Vuelo y Operación (Página 8), se establece que un aerodino es \"Toda aeronave que principalmente se sostiene en el aire en virtud de fuerzas aerodinámicas\".\n- En la Fuente 2: RAC 91 — Reglas Generales de Vuelo y Operación (Página 258), se reitera la definición de que un aerodino es \"Toda aeronave que, principalmente, se sostiene en el aire en virtud de fuerzas aerodinámicas\".\n- En la Fuente 3: RAC 91 — Reglas Generales de Vuelo y Operación (Página 12), se menciona un tipo específico de aerodino, el aeroplano, como \"Aerodino propulsado por motor, que debe su sustentación en vuelo principalmente a reacciones aerodinámicas ejercidas sobre superficies que permanecen fijas en determinadas condiciones de vuelo\".\n- En la Fuente 4: Manual de Fraseología Aeronáutica 2020 (Página 9), se define al helicóptero como un tipo de aerodino, especificando que es \"Aerodino que se mantiene en vuelo principalmente en virtud de la reacción del aire sobre uno o más rotores propulsados por motor, que giran alrededor de ejes verticales o casi verticales\".\n\nEn resumen, un aerodino es cualquier aeronave que se sostiene en el aire principalmente debido a fuerzas aerodinámicas, lo que incluye pero no se limita a aviones y helicópteros.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aerodromo",
+    "consulta": "cual es la definicion de aerodromo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 17 de 2020"
+    ],
+    "respuesta": "La definición de aeródromo se encuentra en varios fragmentos de los manuales proporcionados. Según estos, un aeródromo se define como:\n\n- \"Área definida de tierra o de agua (que incluye todas sus edificaciones, instalaciones y equipos) destinada total o parcialmente a la llegada, salida y movimiento en superficie de aeronaves.\" (Fuente 1: OACI Doc 9734, Fuente 3: RAC 91, y Fuente 4: RAC 91).\n\nEsta definición se repite en diferentes fuentes, lo que indica una consistencia en la forma en que se define un aeródromo en el contexto de la aviación civil. No se encontraron definiciones contradictorias o adicionales en los fragmentos proporcionados.\n\nEs importante destacar que la definición de aeródromo se centra en la función del espacio como área para la llegada, salida y movimiento de aeronaves, y abarca no solo la superficie terrestre o acuática sino también las edificaciones, instalaciones y equipos asociados con estas actividades.\n\nAdemás, se menciona el concepto de \"aeródromo controlado\" en la Fuente 4: RAC 91, que se refiere a un aeródromo en el que se facilita servicio de control de tránsito aéreo para el tránsito del aeródromo. Sin embargo, esta es una clasificación específica dentro de la categoría más amplia de aeródromos.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aerodromo-alterno",
+    "consulta": "que es un aerodromo alterno",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.10 (Espacio Aéreo)",
+      "Aeronáutica Civil — Circular 28 de 2012",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "Un aeródromo alterno se refiere a un aeródromo en el que una aeronave podría aterrizar si fuera imposible o no fuera aconsejable aterrizar en el aeródromo de aterrizaje previsto. Esto se define en varios fragmentos de los manuales proporcionados.\n\nSegún el RAC 91 — Reglas Generales de Vuelo y Operación (Página 9), un aeródromo de alternativa de destino es aquel en el que podría aterrizar una aeronave si fuera imposible o no fuera aconsejable aterrizar en el aeródromo de aterrizaje previsto. También se menciona que el aeródromo del que despega un vuelo también puede ser aeródromo de alternativa en ruta o aeródromo de alternativa de destino para dicho vuelo.\n\nLa OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 26) proporciona una definición similar, indicando que un aeródromo de alternativa es aquel en el que podría aterrizar una aeronave si fuera imposible o no fuera aconsejable aterrizar en el aeródromo de aterrizaje previsto. También se menciona la posibilidad de que el aeródromo de origen sea considerado como aeródromo de alternativa en ruta o de destino.\n\nAdemás, en el RAC 91 — Reglas Generales de Vuelo y Operación (Página 61), se establece que el nuevo aeródromo de destino o alterno deberá estar dentro del territorio nacional y dentro del rango de combustible remanente de la aeronave.\n\nLa AIP Colombia — ENR 1.10 (Espacio Aéreo) (Página 13) proporciona información sobre cómo especificar el aeródromo de alternativa en el plan de vuelo, indicando que se puede enlistar el aeródromo de origen como aeródromo de alternativa de destino en la casilla 16 del plan de vuelo.\n\nLa Aeronáutica Civil — Circular 28 de 2012 (Página 5) también menciona la consideración de aeródromos alternos de despegue, de destino y/o ruta en situaciones de urgencia.\n\nEn resumen, un aeródromo alterno es un aeródromo que puede ser utilizado como alternativa en caso de que no sea posible o aconsejable aterrizar en el aeródromo previsto, y debe cumplir con ciertos requisitos como estar dentro del territorio nacional y del rango de combustible remanente de la aeronave.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aerodromo-despegue",
+    "consulta": "un aerodromo de despegue",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — AD 1.1 (Aeródromos)",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "Un aeródromo de despegue se refiere a un lugar desde el cual las aeronaves pueden despegar. A continuación, se presentan los detalles relevantes encontrados en los fragmentos proporcionados:\n\n1. **Definición de Aeródromo de Alternativa en el Despegue**: Según el fragmento de la OACI Doc 4444 (Página 25), un aeródromo de alternativa en el despegue es aquel en el que podría aterrizar una aeronave si esto fuera necesario poco después del despegue y no fuera posible utilizar el aeródromo de salida.\n\n2. **Instrucciones para el Despegue**: El fragmento de la AIP Colombia — AD 1.1 (Aeródromos) (Página 10) menciona que las instrucciones para el despegue incluirán instrucciones del Control de Aeródromo para despegar o cruzar la trayectoria de la pista y posteriormente proceder a interceptar una de las rutas VFR publicadas del aeropuerto o el corredor KOPTER más cercano en caso de estar publicado o respectiva instrucción del ATC.\n\n3. **Aeródromo de Alternativa de Despegue**: El fragmento de la AIP Colombia — AD2 SKYP Aeropuerto El Yopal (Página 18) define un aeródromo de alternativa de despegue para bi-motores como aquel que se encuentra a no más de una hora del aeropuerto de salida a velocidad de crucero normal en aire calmado.\n\n4. **Seguridad en el Despegue**: La OACI Doc 4444 (Página 176) menciona la importancia del controlador del aeródromo en advertir cualquier incursión en la pista o la inminencia de que se produzca, o la existencia de cualquier obstáculo en la pista o en su proximidad que pondría probablemente en peligro la seguridad de un despegue o aterrizaje.\n\n5. **Consideraciones para Aviones Terrestres**: El fragmento del RAC 91 — Reglas Generales de Vuelo y Operación (Página 117) advierte sobre los riesgos de despegar o aterrizar en un aeródromo donde la trayectoria de despegue o la de aproximación estén dispuestas sobre el agua, lo que podría resultar en un amaraje forzoso en caso de un contratiempo.\n\nEn resumen, un aeródromo de despegue debe considerar factores de seguridad, alternativas en caso de emergencia, y seguir instrucciones específicas del control de tráfico aéreo para garantizar un despegue seguro y eficiente. Sin embargo, no se encontraron fragmentos que definan explícitamente un \"aeródromo de despegue\" en sí mismo, sino más bien aspectos relacionados con el despegue y la seguridad en los aeródromos.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aerodromo-alterno-nota",
+    "consulta": "el aerodromo del que despega un vuelo tambien puede ser aerodromo alterno en ruta o aerodromo alterno de destino para dicho vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 28 de 2012",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La afirmación de que el aeródromo del que despega un vuelo también puede ser aeródromo alterno en ruta o aeródromo alterno de destino para dicho vuelo se encuentra respaldada por varios fragmentos de los manuales proporcionados.\n\nSegún el fragmento de la RAC 91 — Reglas Generales de Vuelo y Operación (Página 9), se establece que \"El aeródromo del que despega un vuelo también puede ser aeródromo de alternativa en ruta o aeródromo de alternativa de destino para dicho vuelo\". Esta misma afirmación se repite en el fragmento del OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 26), lo que indica una consistencia en la definición y el tratamiento de los aeródromos alternos en diferentes contextos regulatorios.\n\nAdemás, el fragmento de la Aeronáutica Civil — Circular 28 de 2012 (Página 5) menciona \"aeródromos alternos de despegue, de destino y/o ruta\", aunque no profundiza en la relación específica entre el aeródromo de despegue y su posible función como alternativa en ruta o de destino.\n\nLa RAC 91 — Reglas Generales de Vuelo y Operación (Página 9) también proporciona definiciones para los diferentes tipos de aeródromos alternos, incluyendo el \"aeródromo de alternativa en ruta\" como aquel en el que podría aterrizar una aeronave si fuera necesario desviarse mientras se encuentra en ruta, y el \"aeródromo de alternativa de destino\" como aquel en el que podría aterrizar una aeronave si fuera imposible o no fuera aconsejable aterrizar en el aeródromo de aterrizaje previsto.\n\nEn resumen, según los fragmentos proporcionados, el aeródromo del que despega un vuelo puede servir también como aeródromo alterno en ruta o como aeródromo alterno de destino para ese vuelo, lo que ofrece flexibilidad en la planificación y ejecución de los vuelos en caso de necesidad.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aeronave-estado",
+    "consulta": "que es una aeronave de estado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "AIP Colombia — ENR 1.10 (Espacio Aéreo)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "Una aeronave de Estado se refiere a una aeronave destinada a servicios militares, de aduana o de policía. Según el fragmento de la RAC 91 — Reglas Generales de Vuelo y Operación (Página 9), una aeronave de Estado es aquella que está destinada a estos servicios y, generalmente, no le son aplicables las normas propias de la aviación civil.\n\nEs importante destacar que, según el mismo fragmento, una aeronave civil explotada por cualquier entidad estatal, siempre que no esté destinada a servicios militares, de aduana o de policía, se considera como una aeronave civil y no como una aeronave de Estado.\n\nAdemás, en el fragmento de la RAC 91 — Reglas Generales de Vuelo y Operación (Página 319), se menciona que las aeronaves de Estado son aquellas que se utilizan en servicios militares, de aduanas y de policía, y que para estas aeronaves en vuelo o que operen en un aeropuerto civil, rigen las normas sobre tránsito aéreo que determine la autoridad aeronáutica.\n\nEn cuanto a la definición de aeronave de Estado, también se encuentra en el fragmento de la AIP Colombia — ENR 1.10 (Espacio Aéreo) (Página 3), que la describe como una aeronave civil explotada por cualquier entidad estatal, siempre que no esté destinada a servicios militares, de aduana o de policía, y también menciona que hay aeronaves de Estado con un estatus definido (STS) que son operadas por la fuerza aérea colombiana.\n\nNo se encontraron definiciones adicionales o contradictorias en los fragmentos proporcionados. En resumen, una aeronave de Estado es una aeronave destinada a servicios militares, de aduana o de policía, y no está sujeta a las normas de la aviación civil.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-rpa",
+    "consulta": "que es una aeronave pilotada a distancia RPA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "Una aeronave pilotada a distancia, también conocida como RPA (Remotely Piloted Aircraft), se define como una aeronave no tripulada que es pilotada desde una estación de pilotaje a distancia. Esto significa que la aeronave es controlada por un piloto remoto que se encuentra fuera de la aeronave, en un lugar como tierra, barco, otra aeronave o incluso en el espacio.\n\nSegún los fragmentos proporcionados, una RPA es una aeronave que vuela sin piloto a bordo, pero que permite la intervención del piloto en la gestión del vuelo a través de una estación de pilotaje a distancia. El piloto remoto monitorea la aeronave en todo momento y puede controlar su vuelo de manera remota.\n\nEs importante destacar que una RPA se diferencia de otras aeronaves no tripuladas en que permite la intervención del piloto en la gestión del vuelo, lo que la hace más versátil y segura en ciertas operaciones.\n\nEn resumen, una aeronave pilotada a distancia (RPA) es una aeronave no tripulada que es pilotada desde una estación de pilotaje a distancia por un piloto remoto, lo que permite la intervención del piloto en la gestión del vuelo y la monitoreo constante de la aeronave.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aerovia",
+    "consulta": "que es una aerovia",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "Una aerovía se define como un área de control o parte de ella dispuesta en forma de corredor. Esta definición es consistente en varias fuentes, incluyendo el RAC 91 — Reglas Generales de Vuelo y Operación (Página 9), el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 26), y nuevamente en el RAC 91 (Página 9) y el OACI Doc 4444 (Página 26).\n\nAdemás, según el Manual de Fraseología Aeronáutica 2020 (Página 7), una aerovía también se define como un área de control o parte de ella dispuesta en forma de corredor y equipada con radioayudas para la navegación. Esta definición agrega un detalle adicional sobre el equipamiento de la aerovía, lo que sugiere que puede tener características específicas para facilitar la navegación aérea.\n\nEn resumen, una aerovía es un corredor dentro de un área de control, y puede estar equipada con radioayudas para la navegación, según las definiciones encontradas en los fragmentos proporcionados.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-rvr",
+    "consulta": "que es alcance visual en la pista RVR",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "AIP Colombia — Circular de Información Aeronáutica 10/2025",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "El alcance visual en la pista RVR se refiere a la distancia hasta la cual el piloto de una aeronave que se encuentra sobre el eje de una pista puede ver las señales de superficie de la pista o las luces que la delimitan o que identifican su eje. Esta definición se encuentra en varios fragmentos de los manuales proporcionados, incluyendo el Manual de Fraseología Aeronáutica 2020 (Página 7) y el RAC 91 — Reglas Generales de Vuelo y Operación (Página 9).\n\nAdemás, se menciona en otros fragmentos que el alcance visual en la pista RVR es un factor importante en la categorización de los sistemas de aterrizaje instrumental. Por ejemplo, en la AIP Colombia — Circular de Información Aeronáutica 10/2025 (Página 4), se establece que para la Categoría II (CAT II), el alcance visual en la pista RVR no debe ser inferior a 550 m. También se menciona en el RAC 91 — Reglas Generales de Vuelo y Operación (Página 89) que existen diferentes categorías de aterrizaje instrumental, incluyendo la Categoría IIIC (CAT IIIC), que no tiene altura de decisión ni limitaciones de alcance visual en la pista.\n\nEn resumen, el alcance visual en la pista RVR es una medida de la distancia hasta la cual el piloto puede ver las señales de superficie de la pista o las luces que la delimitan, y es un factor importante en la categorización de los sistemas de aterrizaje instrumental. Las definiciones y menciones de RVR se encuentran en los siguientes fragmentos:\n\n- Manual de Fraseología Aeronáutica 2020 (Página 7)\n- RAC 91 — Reglas Generales de Vuelo y Operación (Página 9)\n- AIP Colombia — Circular de Información Aeronáutica 10/2025 (Página 4)\n- RAC 91 — Reglas Generales de Vuelo y Operación (Página 89)",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-altitud",
+    "consulta": "definicion de altitud",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 08 de 2013",
+      "Aeronáutica Civil — Circular 03 de 2022"
+    ],
+    "respuesta": "La definición de altitud se encuentra en el Fragmento 1: RAC 91 — Reglas Generales de Vuelo y Operación - Página 9, que establece que la altitud es la \"Distancia vertical entre un nivel, punto u objeto considerado como punto y el nivel medio del mar (MSL)\".\n\nAdemás, se menciona en el Fragmento 1 que la altitud de decisión (DA) o altura de decisión (DH) es la \"Altitud o altura especificada en una operación\". Esta definición se amplía en el Fragmento 5: Aeronáutica Civil — Circular 03 de 2022 - Página 2, que establece que la altitud de decisión (DH) es la \"altitud specified altitude or height in a 3D instrument approach operation at which a miss approach must be initiated if the required visual reference to continue the approach has not\".\n\nEs importante destacar que la altitud se diferencia de la altura, como se menciona en el Fragmento 3: OACI Doc 4444 — Gestión del Tránsito Aéreo - Página 35, que establece que los términos \"altitud” y \"altura\" se refieren a alturas y altitudes altimétricas más bien que alturas y altitudes geométricas.\n\nEn cuanto a la relación entre altitud y altura, se menciona en el Fragmento 2: RAC 91 — Reglas Generales de Vuelo y Operación - Página 48, que establece que la posición de la aeronave en el plano vertical debe expresarse en niveles de vuelo durante el ascenso y en altitudes durante el descenso, cuando se atraviesa la capa de transición.\n\nEn resumen, la definición de altitud se refiere a la distancia vertical entre un nivel, punto u objeto y el nivel medio del mar, y se utiliza en diferentes contextos, como la altitud de decisión en operaciones de aproximación por instrumentos.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-altitud-decision",
+    "consulta": "que es altitud de decision DA o altura de decision DH",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La altitud de decisión (DA) o altura de decisión (DH) se refiere a la altitud o altura especificada en una operación de aproximación por instrumentos 3D, a la cual debe iniciarse una maniobra de aproximación frustrada si no se ha establecido la referencia visual requerida para continuar la aproximación.\n\nSegún los fragmentos proporcionados, esta definición se encuentra en varias fuentes, incluyendo el RAC 91 — Reglas Generales de Vuelo y Operación (Página 9), el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 26), y la Aeronáutica Civil — Circular 03 de 2022 (Página 2). Todas estas fuentes coinciden en que la altitud de decisión (DA) o altura de decisión (DH) es un valor crítico en la aproximación por instrumentos, y que debe ser utilizada para determinar si se puede continuar con la aproximación o si es necesario iniciar una maniobra de aproximación frustrada.\n\nAdemás, el RAC 91 — Reglas Generales de Vuelo y Operación (Página 73) proporciona más información sobre la altitud de decisión (DA) o altura de decisión (DH), indicando que cuando el procedimiento de aproximación utilizado provea y requiera el uso de una DA/DH o MDA, será la más alta de cualquiera de las siguientes: la DA/DH o MDA prescrita por el procedimiento de aproximación.\n\nEn resumen, la altitud de decisión (DA) o altura de decisión (DH) es un valor importante en la aproximación por instrumentos, y se refiere a la altitud o altura a la cual debe iniciarse una maniobra de aproximación frustrada si no se ha establecido la referencia visual requerida para continuar la aproximación. Esta definición se encuentra en varias fuentes, y se utiliza para determinar si se puede continuar con la aproximación o si es necesario iniciar una maniobra de aproximación frustrada.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-referencia-visual-requerida",
+    "consulta": "que significa la referencia visual requerida",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La referencia visual requerida se define de manera consistente en varios fragmentos de los manuales proporcionados. Según estas definiciones, la referencia visual requerida significa aquella sección de las ayudas visuales o del área de aproximación que debería haber estado a la vista durante tiempo suficiente para que el piloto pudiera hacer una evaluación de la posición y de la rapidez del cambio de su aeronave en relación con la trayectoria de vuelo deseada.\n\nEn específico, se menciona en los fragmentos de las fuentes 1, 2, 3 y 4 que la referencia visual requerida implica que el piloto debe tener a la vista durante tiempo suficiente las ayudas visuales o el área de aproximación para poder evaluar su posición y la rapidez del cambio de su aeronave. \n\nAdemás, en la fuente 5, se proporciona información adicional sobre la referencia visual requerida en operaciones de Categoría III con altura de decisión, donde se especifica que la referencia visual requerida es aquella especificada para el procedimiento y operación particulares. También se menciona que, en el caso de la aproximación en circuito, la referencia visual requerida es el entorno de la pista.\n\nEn resumen, la referencia visual requerida se refiere a la capacidad del piloto para visualizar las ayudas visuales o el área de aproximación durante el tiempo suficiente para evaluar su posición y la rapidez del cambio de su aeronave, lo que es crucial para una aproximación y aterrizaje seguros.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-oca-och",
+    "consulta": "que es altitud de franqueamiento de obstaculos OCA o altura de franqueamiento de obstaculos OCH",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)"
+    ],
+    "respuesta": "La altitud de franqueamiento de obstáculos (OCA) o altura de franqueamiento de obstáculos (OCH) se define como la altitud más baja o la altura más baja por encima de la elevación del umbral de la pista pertinente o por encima de la elevación del aeródromo, según corresponda, utilizada para respetar los correspondientes criterios de franqueamiento de obstáculos.\n\nSegún la Fuente 1: Aeronáutica Civil — Circular 03 de 2022, la OCH se define como \"la altitud más baja o la altura más baja por encima de la elevación del umbral de la pista pertinente\".\n\nLa Fuente 2: OACI Doc 4444 — Gestión del Tránsito Aéreo, proporciona una definición similar, indicando que la OCA o OCH es \"la altitud más baja o la altura más baja por encima de la elevación del umbral de la pista pertinente o por encima de la elevación del aeródromo, según corresponda, utilizada para respetar los correspondientes criterios de franqueamiento de obstáculos\".\n\nLa Fuente 3: RAC 91 — Reglas Generales de Vuelo y Operación, define la OCA/H como \"Altitud/altura de franqueamiento de obstáculos\" y la OCH como \"Altura de franqueamiento de obstáculos\".\n\nLa Fuente 4: RAC 91 — Reglas Generales de Vuelo y Operación, proporciona una definición adicional, indicando que la altitud de franqueamiento de obstáculos (OCA) o altura de franqueamiento de obstáculos (OCH) es \"la altitud más baja o la altura más baja por encima de la elevación del umbral de la pista\".\n\nLa Fuente 5: AIP Colombia — GEN 2.2 (Sección General), define la OCA como \"Altitud de franqueamiento de obstáculos\" y la OCH como \"Altura de franqueamiento de obstáculos\".\n\nEn resumen, la altitud de franqueamiento de obstáculos (OCA) o altura de franqueamiento de obstáculos (OCH) se refiere a la altitud o altura mínima necesaria para franquear obstáculos en el área de operación de un aeródromo, y se define como la altitud más baja o la altura más baja por encima de la elevación del umbral de la pista pertinente o por encima de la elevación del aeródromo.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-och-circuito",
+    "consulta": "para la altura de franqueamiento de obstaculos en procedimientos de aproximacion en circuito que se toma como referencia",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "Para la altura de franqueamiento de obstáculos en procedimientos de aproximación en circuito, se toma como referencia la elevación del aeródromo, según se establece en las fuentes 1 y 2. \n\nEn la fuente 1, específicamente en la página 26 del OACI Doc 4444, se menciona que \"Para la altura de franqueamiento de obstáculos en procedimientos de aproximación en circuito se toma como referencia la elevación del aeródromo.\"\n\nDe manera similar, en la fuente 2, página 10 del RAC 91, se reitera que \"Para la altura de franqueamiento de obstáculos en procedimientos de aproximación en circuito, se toma como referencia la elevación del aeródromo.\"\n\nAdemás, en la fuente 3, también página 10 del RAC 91, se proporciona información adicional sobre el tema, indicando que \"para la altura de franqueamiento de obstáculos la elevación del umbral, o en el caso de procedimientos de aproximación que no son de precisión, la elevación del aeródromo o la elevación del umbral, si este estuviera a más de 2 m (7 ft) por debajo de la elevación del aeródromo.\"\n\nEn las fuentes 4 y 5, se repite la información sobre la referencia para la altura de franqueamiento de obstáculos en procedimientos de aproximación en circuito, destacando que se toma como referencia la elevación del umbral o, en casos específicos, la elevación del aeródromo.\n\nEn resumen, según las fuentes proporcionadas, la elevación del aeródromo es la referencia para la altura de franqueamiento de obstáculos en procedimientos de aproximación en circuito.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-altitud-transicion",
+    "consulta": "que es altitud de transicion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 6.1 (Espacio Aéreo)",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.7 (Espacio Aéreo)",
+      "AIP Colombia — Suplemento 01/2026 SKBO"
+    ],
+    "respuesta": "La altitud de transición se define como la altitud a la cual, o por debajo de la cual, se controla la posición vertical de una aeronave por referencia a altitudes. Esto se establece en los fragmentos de la Fuente 2: OACI Doc 4444 y la Fuente 3: RAC 91.\n\nEn cuanto a la altitud de transición específica para el territorio colombiano, según la Fuente 1: AIP Colombia — ENR 6.1 y la Fuente 4: AIP Colombia — ENR 1.7, la altitud de transición es de 18.000 pies. Esto se aplica a todo el territorio colombiano, incluyendo el espacio aéreo de San Andrés y Providencia, y tiene aplicación dentro de los espacios aéreos controlados.\n\nNo se encontraron diferencias significativas en las definiciones o valores de la altitud de transición entre los fragmentos proporcionados. La Fuente 5: AIP Colombia — Suplemento 01/2026 SKBO menciona la altitud de transición como 18.000, pero parece ser parte de una descripción específica de un espacio aéreo o procedimiento, sin agregar nueva información general sobre la definición o el valor de la altitud de transición.\n\nEn resumen, la altitud de transición es un punto de referencia para controlar la posición vertical de las aeronaves por debajo del cual se utilizan altitudes, y en Colombia, este valor está establecido en 18.000 pies.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-mda-mdh",
+    "consulta": "que es altitud minima de descenso MDA o altura minima de descenso MDH",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La altitud mínima de descenso (MDA) o altura mínima de descenso (MDH) se refiere a una altitud o altura específica en una operación de aproximación por instrumentos 2D o en una operación de aproximación en circuito, por debajo de la cual no debe efectuarse el descenso sin la referencia visual requerida.\n\nSegún la Fuente 1 y la Fuente 2, la MDA o MDH es una altitud o altura especificada en una operación de aproximación por instrumentos 2D o en una operación de aproximación en circuito.\n\nLa Fuente 3 proporciona más detalles sobre la referencia para la MDA y la MDH. La altitud mínima de descenso (MDA) se toma como referencia el nivel medio del mar, mientras que la altura mínima de descenso (MDH) se toma como referencia la elevación del aeródromo o la elevación del umbral, si éste estuviera a más de 2 m (7 ft) por debajo de la elevación del aeródromo.\n\nLa Fuente 4 proporciona definiciones para MDA y MDH, donde se establece que la MDA es la \"Altitud mínima de descenso\" y la MDH es la \"Altura mínima de descenso\".\n\nFinalmente, la Fuente 5 menciona que en una operación de aproximación por instrumentos, se determinarán estableciendo una altitud mínima de descenso (MDA) o una altura mínima de descenso (MDH), visibilidad mínima y, de ser necesario, condiciones de nubosidad.\n\nEn resumen, la altitud mínima de descenso (MDA) o altura mínima de descenso (MDH) es una altitud o altura específica en una operación de aproximación por instrumentos 2D o en una operación de aproximación en circuito, por debajo de la cual no debe efectuarse el descenso sin la referencia visual requerida, y se toma como referencia el nivel medio del mar para la MDA y la elevación del aeródromo o la elevación del umbral para la MDH.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-altitud-vuelo",
+    "consulta": "que es altitud de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.7 (Espacio Aéreo)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La \"altitud de vuelo\" se define en el Fragmento 1: RAC 91 — Reglas Generales de Vuelo y Operación - Página 343, como \"la altitud por encima del nivel medio del mar en la cual el avión está siendo operado\". \n\nAdemás, se menciona en el Fragmento 3: RAC 91 — Reglas Generales de Vuelo y Operación - Página 48, que la posición de la aeronave en el plano vertical debe expresarse en niveles de vuelo cuando estén en el nivel de transición o por encima de éste, y en altitudes cuando estén a la altitud de transición o por debajo de ella.\n\nEn el Fragmento 4: OACI Doc 4444 — Gestión del Tránsito Aéreo - Página 336, se menciona la \"altitud de vuelo mínima\" en el contexto de un aviso de baja altitud, pero no se proporciona una definición específica de \"altitud de vuelo\" en este fragmento.\n\nEn el Fragmento 2: AIP Colombia — ENR 1.7 (Espacio Aéreo) - Página 3, se menciona la expresión de altitudes en miles de pies, pero no se define explícitamente \"altitud de vuelo\".\n\nEn el Fragmento 5: RAC 91 — Reglas Generales de Vuelo y Operación - Página 153, se proporciona información sobre la clase de espacio aéreo y las condiciones de vuelo, pero no se define \"altitud de vuelo\" en este contexto.\n\nEn resumen, la \"altitud de vuelo\" se refiere a la altitud por encima del nivel medio del mar en la que el avión está siendo operado, y se expresa en diferentes unidades dependiendo de la altitud de transición y el nivel de vuelo.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-altura",
+    "consulta": "que es altura",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La altura se refiere a una medida vertical en el contexto de la aviación. Según los fragmentos proporcionados, hay varias definiciones y conceptos relacionados con la altura:\n\n1. **Altitud**: Se define como la distancia vertical entre un nivel, punto u objeto considerado como punto y el nivel medio del mar (MSL), según el fragmento de la RAC 91 — Reglas Generales de Vuelo y Operación.\n\n2. **Altitud de decisión (DA) o altura de decisión (DH)**: Es la altitud o altura especificada en una operación, según el fragmento de la RAC 91 — Reglas Generales de Vuelo y Operación. También se menciona en el fragmento de la OACI Doc 4444, donde se refiere a la altitud/altura de decisión y se abrevia como \"DA/H\".\n\n3. **Altitud de franqueamiento de obstáculos (OCA) o altura de franqueamiento de obstáculos (OCH)**: La OACI Doc 4444 define la altitud más baja como la altitud de franqueamiento de obstáculos.\n\nEn resumen, la altura en el contexto de la aviación se refiere a medidas verticales específicas, como la altitud, que es la distancia vertical desde el nivel medio del mar, y también se utiliza en conceptos como la altitud o altura de decisión y la altitud o altura de franqueamiento de obstáculos. La información proporcionada se basa exclusivamente en los fragmentos de los manuales de la OACI Doc 4444 y la RAC 91.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-altura-vs-altitud",
+    "consulta": "cual es la diferencia entre altura y altitud de vuelo",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.7 (Espacio Aéreo)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.7 (Espacio Aéreo)"
+    ],
+    "respuesta": "La diferencia entre altura y altitud de vuelo se puede entender a partir de la información proporcionada en los fragmentos. \n\nEn primer lugar, es importante destacar que los términos \"altura\" y \"altitud\" a menudo se utilizan de manera intercambiable en el lenguaje común, pero en el contexto de la aviación, \"altitud\" se refiere específicamente a la medida de la altura de un avión sobre el nivel medio del mar.\n\nSegún el Fragmento 1 de RAC 91, la \"altitud de vuelo\" se define como la altitud por encima del nivel medio del mar en la cual el avión está siendo operado. Esto implica que la altitud de vuelo es una medida específica de la altura a la que se encuentra el avión en relación con el nivel del mar.\n\nPor otro lado, no se encuentra una definición explícita de \"altura\" en los fragmentos proporcionados. Sin embargo, se menciona la \"altitud de presión de cabina\", que se refiere a la presión correspondiente a la altitud de presión que existe en el interior de la cabina del avión, lo que sugiere que la altitud se mide en relación con la presión atmosférica.\n\nEn cuanto a la expresión de la posición vertical de la aeronave, los Fragmentos 2, 3 y 4 establecen que la posición se expresa en \"altitud\" cuando el vuelo se efectúa por debajo de la altitud de transición, y en \"niveles de vuelo\" cuando se encuentra en o por encima de la altitud de transición. Esto sugiere que la altitud se utiliza para medir la altura en relación con el nivel del mar, mientras que los niveles de vuelo se utilizan para medir la posición vertical en relación con la altitud de transición.\n\nEn resumen, aunque no se encuentra una definición explícita de \"altura\" en los fragmentos, se puede inferir que la altitud se refiere a la medida de la altura de un avión sobre el nivel medio del mar, y se expresa en altitud cuando se encuentra por debajo de la altitud de transición y en niveles de vuelo cuando se encuentra en o por encima de ella. La diferencia entre altura y altitud de vuelo parece radicar en que la altitud se refiere específicamente a la medida de la altura en relación con el nivel del mar, mientras que la altura podría ser un término más general que se refiere a la medida de la distancia vertical en cualquier contexto. Sin embargo, debido a la falta de una definición explícita de \"altura\" en los fragmentos, no se puede proporcionar una respuesta más detallada.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aprobacion-especifica",
+    "consulta": "que es aprobacion especifica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "La aprobación específica se refiere a una autorización otorgada por la Autoridad Aeronáutica del Estado de matrícula para realizar operaciones aéreas que requieren una evaluación y verificación especial. Según los fragmentos proporcionados, la aprobación específica es necesaria para ciertas operaciones, como las operaciones de aproximación o MNPS (Figura 17-1, RAC 91, Página 310).\n\nLa aprobación específica tiene un formato normalizado que contiene la información mínima requerida en la plantilla de aprobación específica (RAC 91, Página 309). El propósito y alcance de las aprobaciones específicas es establecer un estándar para la evaluación y verificación de las operaciones aéreas que requieren una aprobación especial.\n\nEl piloto al mando no puede realizar operaciones que requieran una aprobación específica a menos que dicha aprobación haya sido emitida por la Autoridad Aeronáutica del Estado de matrícula (RAC 91, Página 44). La solicitud para una aprobación específica puede referirse a créditos operacionales para sistemas que no incluyen un sistema de visión (RAC 91, Página 300).\n\nAdemás, la especificación para la navegación proporciona los criterios técnicos y operacionales para la aprobación específica (OACI Doc 9613, Página 49). La aprobación específica puede lograrse mediante un documento de aprobación específico.\n\nEn resumen, la aprobación específica es una autorización necesaria para realizar operaciones aéreas que requieren una evaluación y verificación especial, y se otorga mediante un documento de aprobación específico que contiene la información mínima requerida. La aprobación específica es necesaria para garantizar la seguridad y la eficiencia de las operaciones aéreas.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-cdfa",
+    "consulta": "que es aproximacion final en descenso continuo CDFA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La aproximación final en descenso continuo (CDFA) se refiere a una técnica de vuelo que se utiliza en procedimientos de aproximación que no son de precisión. Según la Fuente 1: RAC 91 — Reglas Generales de Vuelo y Operación - Página 11, la CDFA es una técnica de vuelo congruente con los procedimientos de aproximación estabilizada, para el tramo de aproximación final siguiendo los procedimientos de aproximación por instrumentos que no es de precisión en descenso continuo.\n\nLa Fuente 2: OACI Doc 4444 — Gestión del Tránsito Aéreo - Página 37, proporciona más información sobre la CDFA, indicando que los procedimientos de aproximación que no son de precisión pueden ejecutarse aplicando la técnica de aproximación final en descenso continuo (CDFA). Además, se menciona que la CDFA con avisos de guía VNAV calculada con los equipos de a bordo se considera una operación de aproximación por instrumentos 3D.\n\nLa Fuente 3: Aeronáutica Civil — Circular 03 de 2022 - Página 6, define la CDFA como \"Aproximación Final de Descenso Continuo\" y recomienda a los explotadores de aeronaves que utilicen técnicas de CDFA con sus tripulaciones para reducir el riesgo de control de tráfico aéreo.\n\nLa Fuente 4: RAC 91 — Reglas Generales de Vuelo y Operación - Página 90, proporciona orientación para aplicar la técnica de vuelo de aproximación final en descenso continuo (CDFA) en procedimientos de aproximación que no son de precisión, según el documento OACI 8168 (PANS-OPS) Vol. I, sección 1.7.\n\nEn resumen, la aproximación final en descenso continuo (CDFA) es una técnica de vuelo que se utiliza en procedimientos de aproximación que no son de precisión, y se considera una operación de aproximación por instrumentos 3D cuando se utiliza con avisos de guía VNAV calculada con los equipos de a bordo. La CDFA es recomendada por la Aeronáutica Civil para reducir el riesgo de control de tráfico aéreo.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-congestionada",
+    "consulta": "cual es la definicion de area congestionada",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-aterrizaje",
+    "consulta": "que es area de aterrizaje",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — GEN 1.5 (Sección General)",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "Según la información proporcionada en los fragmentos de manuales disponibles, el concepto de \"área de aterrizaje\" se define de la siguiente manera:\n\n- En el RAC 91 — Reglas Generales de Vuelo y Operación (Página 11), se establece que el área de aterrizaje es \"Parte del área de movimiento destinada al aterrizaje o despegue de aeronaves\".\n- En el OACI Doc 10019 — Manual sobre RPAS (Página 16), se proporciona una definición idéntica: \"Área de aterrizaje. Parte del área de movimiento destinada al aterrizaje o despegue de aeronaves\".\n- En el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 27), también se encuentra la misma definición: \"Área de aterrizaje. Parte del área de movimiento destinada al aterrizaje o despegue de aeronaves\".\n\nAdemás, en el OACI Doc 4444 (Página 27), se menciona que el área de movimiento, de la cual forma parte el área de aterrizaje, es \"Parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de aeronaves, integrada por el área de maniobras y las plataformas\".\n\nEn la AIP Colombia — GEN 1.5 (Sección General) (Página 4), se hace referencia al área de aterrizaje en el contexto de requisitos para helicópteros, pero no se proporciona una definición adicional.\n\nEn resumen, según los fragmentos proporcionados, el área de aterrizaje se define como la parte del área de movimiento destinada al aterrizaje o despegue de aeronaves. Esta definición es consistente en varios documentos, lo que refuerza su precisión en el contexto de la aviación civil y el control de tráfico aéreo.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-control",
+    "consulta": "definicion de area de control",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "La definición de área de control se encuentra en varios fragmentos de los manuales proporcionados. Según estos fragmentos, el área de control se define como:\n\n* \"Espacio aéreo controlado que se extiende hacia arriba desde un límite especificado sobre el terreno\" (Fuente 1: OACI Doc 4444, Página 27; Fuente 2: RAC 91, Página 11; Fuente 5: OACI Doc 10019, Página 16).\n\nEstas definiciones son idénticas en los tres fragmentos, lo que sugiere que la definición de área de control es consistente en diferentes fuentes.\n\nNo se encontraron diferencias significativas en las definiciones de área de control en los fragmentos proporcionados. Sin embargo, es importante destacar que el concepto de área de control se relaciona con el espacio aéreo controlado y su extensión hacia arriba desde un límite especificado sobre el terreno.\n\nEn resumen, la definición de área de control es clara y consistente en los fragmentos proporcionados, y se refiere a un espacio aéreo controlado que se extiende hacia arriba desde un límite especificado sobre el terreno.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-control-terminal",
+    "consulta": "que es area de control terminal",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 1.6 (Espacio Aéreo)",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)"
+    ],
+    "respuesta": "La consulta se refiere a la definición de \"Área de Control Terminal\" (CTR). \n\nSegún el Fragmento 1: RAC 91, una \"Área de control terminal\" se define como un área de control establecida generalmente en la confluencia de rutas ATS en las inmediaciones de uno o más aeródromos principales.\n\nEl Fragmento 2: OACI Doc 4444, proporciona una definición similar, definiendo el \"Área de control terminal (TMA)\" como un área de control establecida generalmente en la confluencia de rutas ATS en las inmediaciones de uno o más aeródromos principales.\n\nEs importante destacar que, aunque el Fragmento 2 menciona \"Área de control terminal (TMA)\", la sigla \"TMA\" se refiere específicamente a \"Terminal Control Area\" o \"Área de Control Terminal\", pero en el contexto de la pregunta, ambas definiciones se refieren al mismo concepto.\n\nLos Fragmentos 3, 4 y 5 proporcionan información adicional sobre áreas de control terminal específicas, como la \"Barranquilla terminal control area\" y la \"TMA Bogotá sector\", pero no ofrecen definiciones alternativas o adicionales para el concepto de \"Área de Control Terminal\" en general.\n\nEn resumen, según la información disponible en los fragmentos, una \"Área de Control Terminal\" se refiere a un espacio aéreo controlado establecido en las inmediaciones de uno o más aeródromos principales, generalmente en la confluencia de rutas ATS.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-maniobras",
+    "consulta": "que es area de maniobras",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "Aeronáutica Civil — Circular 17 de 2020"
+    ],
+    "respuesta": "Según la información proporcionada en los fragmentos, el concepto de \"área de maniobras\" se refiere a una parte específica del aeródromo. A continuación, se presentan las definiciones y descripciones encontradas en los fragmentos:\n\n- En el OACI Doc 10019 (Página 16), se define el área de maniobras como \"Parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de las aeronaves, excluyendo las plataformas\".\n- En el OACI Doc 4444 (Página 27), se proporciona una definición similar, indicando que el área de maniobras es \"Parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de aeronaves, excluyendo las plataformas\".\n- La Aeronáutica Civil en su Circular 17 de 2020 (Página 15) menciona el área de maniobras en el contexto de servicios de guía y apoyo a la gestión de la Torre de Control, pero no proporciona una definición explícita.\n- El Manual de Fraseología Aeronáutica 2020 (Página 26) hace referencia al control en el área de maniobras, mencionando que no solo se ejerce control sobre las aeronaves, sino también sobre el movimiento de vehículos y obstáculos en el área.\n\nEn resumen, el área de maniobras se entiende como la parte del aeródromo destinada a las operaciones de despegue, aterrizaje y rodaje de aeronaves, excluyendo las áreas de plataforma. Esta área es crucial para la seguridad y eficiencia de las operaciones aéreas, y su gestión y control son fundamentales para prevenir accidentes y asegurar el flujo ordenado del tráfico aéreo.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-movimiento",
+    "consulta": "que es area de movimiento",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "Según la información proporcionada en los fragmentos, el área de movimiento se define de la siguiente manera:\n\n- En el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 27), se establece que el área de movimiento es \"parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de aeronaves, integrada por el área de maniobras y las plataformas\".\n- En el Manual de Fraseología Aeronáutica 2020 (Página 7), se define como \"la parte del aeródromo que ha de utilizarse para el despegue, el aterrizaje y el rodaje de aeronaves, y está integrada por el área de maniobras y la(s) plataforma(s)\".\n- En el RAC 91 — Reglas Generales de Vuelo y Operación (Página 11), se menciona que es \"parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de aeronaves, excluyendo las plataformas\", aunque también se proporciona una definición similar a la del OACI Doc 4444, incluyendo el área de maniobras y las plataformas.\n- En el OACI Doc 10019 — Manual sobre RPAS (Página 16), se define como \"parte del aeródromo que ha de utilizarse para el despegue, aterrizaje, rodaje de aeronaves\", aunque no se menciona explícitamente la integración con el área de maniobras y las plataformas.\n\nEn resumen, el área de movimiento es la parte del aeródromo destinada al despegue, aterrizaje y rodaje de aeronaves, y generalmente se considera que incluye el área de maniobras y las plataformas. Sin embargo, algunas fuentes parecen excluir las plataformas de esta definición, lo que podría indicar una variación en la interpretación dependiendo del contexto o la fuente específica.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-maniobras-vs-movimiento",
+    "consulta": "cual es la diferencia entre area de maniobras y area de movimiento",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La diferencia entre el área de maniobras y el área de movimiento se puede determinar a partir de las definiciones proporcionadas en los fragmentos de los manuales.\n\nEl área de maniobras se define como la parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de aeronaves, excluyendo las plataformas. Esta definición se encuentra en los fragmentos de las fuentes 2, 3, 4 y 5.\n\nPor otro lado, el área de movimiento se define como la parte del aeródromo que ha de utilizarse para el despegue, aterrizaje y rodaje de aeronaves, y está integrada por el área de maniobras y la(s) plataforma(s). Esta definición se encuentra en los fragmentos de las fuentes 3, 4 y 5.\n\nEn resumen, la principal diferencia entre el área de maniobras y el área de movimiento es que el área de maniobras excluye las plataformas, mientras que el área de movimiento incluye tanto el área de maniobras como las plataformas.\n\nEn otras palabras, el área de movimiento es un concepto más amplio que abarca tanto el área de maniobras como las plataformas, mientras que el área de maniobras se refiere específicamente a la parte del aeródromo utilizada para el despegue, aterrizaje y rodaje de aeronaves, sin incluir las plataformas.\n\nEs importante destacar que la fuente 1 no proporciona una definición clara de estas áreas, pero sí menciona que el área de movimiento es distinta del área de maniobras. Sin embargo, las definiciones proporcionadas en las fuentes 2, 3, 4 y 5 permiten establecer con claridad la diferencia entre estas dos áreas.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-senales",
+    "consulta": "que es area de senales",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-ascenso-crucero",
+    "consulta": "que es ascenso en crucero",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 9993 — Operaciones de Ascenso Continuo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "Según los fragmentos proporcionados, el ascenso en crucero se define de la siguiente manera:\n\n- En el OACI Doc 4444 (Página 28), se describe como \"Técnica de crucero de un avión, que resulta en un incremento neto de altitud a medida que disminuye la masa del avión.\"\n- En el RAC 91 (Página 11), se define de manera similar como \"Técnica de crucero de un avión, que resulta en un incremento neto de altitud a medida que disminuye el peso (masa) del avión.\"\n- En el RAC 91 (Página 70), se menciona el ascenso en crucero en relación con la elección de niveles de crucero, pero no proporciona una definición adicional.\n\nEn cuanto a la planificación y ejecución del ascenso en crucero, el OACI Doc 4444 (Página 425) proporciona información sobre cómo se puede expresar en un plan de vuelo, incluyendo el punto de inicio, la velocidad mantenida y otros detalles.\n\nEn resumen, el ascenso en crucero se refiere a una técnica de vuelo en la que un avión aumenta su altitud a medida que disminuye su masa (o peso) durante el vuelo en crucero. Esto se logra mediante la reducción del combustible y otros factores que afectan el peso de la aeronave. La planificación y ejecución del ascenso en crucero involucran la selección de niveles de crucero adecuados y la consideración de factores como la velocidad y el punto de inicio del ascenso.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-asesoramiento-anticolision",
+    "consulta": "que es asesoramiento anticolision",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "El asesoramiento anticolisión se define de manera consistente en los fragmentos proporcionados como el asesoramiento prestado por una dependencia de servicios de tránsito aéreo. Este asesoramiento incluye indicaciones de maniobras específicas para ayudar al piloto a evitar una colisión.\n\nSe encuentra mencionado en los siguientes fragmentos:\n\n- En el fragmento de la Fuente 1: RAC 91 — Reglas Generales de Vuelo y Operación (Página 11), se describe como \"Asesoramiento anticolisión. Asesoramiento prestado por una dependencia de servicios de tránsito aéreo, con indicación de maniobras específicas para ayudar al piloto a evitar una colisión.\"\n\n- En el fragmento de la Fuente 2: OACI Doc 10019 — Manual sobre RPAS (Página 16), se define de manera similar como \"Asesoramiento anticolisión. Asesoramiento prestado por una dependencia de los servicios de tránsito aéreo con indicación de maniobras específicas para ayudar al piloto a evitar una colisión.\"\n\n- En el fragmento de la Fuente 3: OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 28), se menciona nuevamente como \"Asesoramiento anticolisión. Asesoramiento prestado por una dependencia de servicios de tránsito aéreo, con indica-\"\n\nEs importante destacar que, aunque el fragmento de la Fuente 4: RAC 91 — Reglas Generales de Vuelo y Operación (Página 30) menciona sistemas y servicios relacionados con la seguridad aérea, como el \"Sistema anticolisión de a bordo (ACAS)\", no proporciona una definición adicional del asesoramiento anticolisión.\n\nEn resumen, el asesoramiento anticolisión es un servicio proporcionado por dependencias de servicios de tránsito aéreo para asistir a los pilotos en la evitación de colisiones, mediante el ofrecimiento de maniobras específicas. Esta definición se mantiene consistente a lo largo de los fragmentos proporcionados.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-aterrizaje-forzoso-seguro",
+    "consulta": "que se considera un aterrizaje forzoso seguro",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "Un aterrizaje forzoso seguro se considera como un aterrizaje o amaraje inevitable con una previsión razonable de que no se producirán lesiones a las personas en la aeronave ni en la superficie, según lo establecido en el RAC 91, página 11.\n\nAdemás, se menciona en el RAC 91, página 16, que un entorno no hostil es aquel en el que un aterrizaje forzoso seguro puede realizarse porque la superficie y el entorno circundante son adecuados. Esto sugiere que la seguridad del aterrizaje forzoso depende de factores como la superficie y el entorno circundante.\n\nEn resumen, un aterrizaje forzoso seguro se define como un aterrizaje inevitable con una previsión razonable de que no se producirán lesiones, y se considera factible en entornos no hostiles con superficies y entornos circundantes adecuados.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autoridad-aeronautica",
+    "consulta": "quien es la autoridad aeronautica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "AIP Colombia — GEN 3.5 (Sección General)",
+      "AIP Colombia — Circular de Información Aeronáutica 13/2025",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 11 de 2021",
+      "AIP Colombia — GEN 1.1 (Sección General)"
+    ],
+    "respuesta": "La autoridad aeronáutica en Colombia es la Unidad Administrativa Especial de Aeronáutica Civil (UAEAC), también conocida como Aerocivil. Esta entidad estatal es la responsable de regular y vigilar various aspectos relacionados con la aviación civil en el país.\n\nSegún la información proporcionada en los fragmentos, la Unidad Administrativa Especial de Aeronáutica Civil es la autoridad en materia de:\n\n* Información Aeronáutica en el territorio nacional (Fuente 2: AIP Colombia — Circular de Información Aeronáutica 13/2025)\n* Servicio meteorológico para la navegación aérea a nivel nacional (Fuente 1: AIP Colombia — GEN 3.5)\n* Materia aeronáutica y aeroportuaria en la República de Colombia (Fuente 3: RAC 91 — Reglas Generales de Vuelo y Operación)\n\nAdemás, se menciona que la Unidad Administrativa Especial de Aeronáutica Civil es la autoridad aeronáutica designada para facilitar la navegación aérea internacional (Fuente 5: AIP Colombia — GEN 1.1).\n\nEn resumen, la Unidad Administrativa Especial de Aeronáutica Civil (UAEAC) o Aerocivil es la autoridad aeronáutica en Colombia, responsable de various aspectos relacionados con la aviación civil en el país.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autoridad-ats-competente",
+    "consulta": "que es la autoridad ATS competente",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La autoridad ATS competente se refiere a la entidad responsable de proporcionar los servicios de tránsito aéreo en un espacio aéreo determinado. Según los fragmentos proporcionados, se puede definir de la siguiente manera:\n\n- La autoridad ATS competente es la autoridad designada por el Estado que preste servicios sobre alta mar, normalmente el ANSP (Proveedor de Servicios de Navegación Aérea) designado para ese volumen de espacio aéreo (Fuente 1: OACI Doc 10019, Página 41).\n- En el contexto del espacio aéreo asignado a Colombia, la autoridad ATS competente es la Dirección de Servicios a la Navegación Aérea, según acuerdos regionales de Navegación Aérea (Fuente 2: RAC 91, Página 12).\n- La autoridad ATS competente también se define como la autoridad apropiada designada por el Estado responsable de proporcionar los servicios de tránsito aéreo en el espacio aéreo de que se trate (Fuente 3: OACI Doc 10019, Página 16).\n- En el espacio aéreo sobre el cual tenga soberanía o jurisdicción el Estado colombiano, o aquel que le sea asignado mediante acuerdos regionales de navegación aérea, la autoridad ATS competente es la exclusiva responsable del suministro de los servicios de tránsito aéreo (Fuente 5: RAC 91, Página 46).\n\nEn resumen, la autoridad ATS competente es la entidad designada por el Estado para proporcionar servicios de tránsito aéreo en un espacio aéreo específico, y puede variar dependiendo del contexto y la jurisdicción. La información proporcionada por las fuentes 1, 2, 3 y 5 ofrece una visión completa de la definición y el papel de la autoridad ATS competente en diferentes contextos.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autoridad-competente",
+    "consulta": "cual es la autoridad competente",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La autoridad competente se define de diferentes manuales de la siguiente manera:\n\n- En cuanto a los vuelos sobre alta mar, la autoridad competente es la autoridad apropiada del Estado de matrícula, según se establece en el OACI Doc 10019 — Manual sobre RPAS (Página 16) y en el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 28).\n\n- En cuanto a los vuelos que no sean sobre alta mar, la autoridad competente es la autoridad apropiada del Estado que tenga soberanía sobre el territorio sobrevolado, según se establece en el OACI Doc 10019 — Manual sobre RPAS (Página 16) y en el OACI Doc 4444 — Gestión del Tránsito Aéreo (Página 28).\n\nAdemás, se menciona que la autoridad ATS competente es la autoridad designada por el Estado que preste dichos servicios sobre alta mar, y normalmente es el ANSP designado para ese volumen de espacio aéreo, según el OACI Doc 10019 — Manual sobre RPAS (Página 41).\n\nEn el contexto de aeronaves de Estado extranjeras en Colombia, las autoridades competentes que normalmente intervienen en relación con el sobrevuelo y/o aterrizaje son el Ministerio de Relaciones Exteriores, el Ministerio de Defensa Nacional y la Fuerza Aérea Colombiana, según el RAC 91 — Reglas Generales de Vuelo y Operación (Página 325).\n\nEn resumen, la autoridad competente varía dependiendo del tipo de vuelo (sobre alta mar o no) y del territorio sobrevolado, y puede incluir autoridades nacionales o internacionales según el contexto específico.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autoridad-aero-vs-ats",
+    "consulta": "cual es la diferencia entre autoridad aeronautica y autoridad ATS competente",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La diferencia entre autoridad aeronáutica y autoridad ATS competente se puede inferir de los fragmentos proporcionados, aunque no se define explícitamente la autoridad aeronáutica en ellos. Sin embargo, se puede entender que la autoridad ATS competente se refiere específicamente a la entidad responsable de proporcionar servicios de tránsito aéreo en un espacio aéreo determinado.\n\nSegún el Fragmento 1 de la OACI Doc 10019, la autoridad ATS competente es \"la autoridad apropiada designada por el Estado responsable de proporcionar los servicios de tránsito aéreo en el espacio aéreo de que se trate\". Esto sugiere que la autoridad ATS competente es una entidad específica designada por el Estado para gestionar y proporcionar servicios de tránsito aéreo en un área determinada.\n\nEn el Fragmento 3 del RAC 91, se menciona que la autoridad ATS competente es \"la autoridad responsable del suministro de los Servicios de Tránsito Aéreo en el espacio aéreo asignado a Colombia\", lo que reitera la idea de que esta autoridad es responsable de proporcionar servicios de tránsito aéreo en un espacio aéreo específico.\n\nEn cuanto a la autoridad aeronáutica, no se encuentra una definición explícita en los fragmentos proporcionados. Sin embargo, se puede inferir que la autoridad aeronáutica podría ser una entidad más amplia que abarca no solo la gestión de los servicios de tránsito aéreo, sino también otros aspectos de la aviación civil.\n\nEn resumen, aunque no se define explícitamente la autoridad aeronáutica, se puede entender que la autoridad ATS competente se refiere a la entidad responsable de proporcionar servicios de tránsito aéreo en un espacio aéreo determinado, mientras que la autoridad aeronáutica podría ser una entidad más amplia que abarca otros aspectos de la aviación civil. Sin embargo, es importante destacar que la información proporcionada no es suficiente para establecer una diferencia clara y explícita entre ambas autoridades.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autorizacion",
+    "consulta": "definicion de autorizacion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 6.3 (Espacio Aéreo)",
+      "AIP Colombia — ENR 6.3 (Espacio Aéreo)",
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "La definición de autorización se encuentra en varios fragmentos de los manuales proporcionados. A continuación, se presentan las definiciones y menciones relevantes:\n\n1. **Fuente 1: AIP Colombia — ENR 6.3 (Espacio Aéreo) - Página 54**: En este fragmento, se menciona \"autorización\" en el contexto de la comunicación efectiva entre la dependencia de control pertinente y la acción del ART (no se especifica qué es ART en este contexto) para mantener la separación de naves.\n\n2. **Fuente 2: AIP Colombia — ENR 6.3 (Espacio Aéreo) - Página 57**: Similar al fragmento anterior, se hace mención a \"ida autorización\" en relación con la comunicación efectiva y la separación de naves, aunque el texto parece estar incompleto o truncado.\n\n3. **Fuente 3: OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional - Página 47**: Este fragmento proporciona una definición más clara de \"Persona autorizada\", que es alguien autorizado por escrito por el Director General de Aviación Civil (DGAC) o Jefe de Estado para actuar en virtud de la disposición en que figura la expresión. Aunque no define directamente \"autorización\", se relaciona con el concepto de tener permiso o facultad para realizar ciertas acciones.\n\n4. **Fuente 4: RAC 91 — Reglas Generales de Vuelo y Operación - Página 12**: En este fragmento, se explica que la forma abreviada \"autorización\" puede ser seguida de palabras específicas como \"de rodaje\", \"de despegue\", \"de salida\", \"en ruta\", \"de aproximación\" o \"de aterrizaje\" para indicar la parte concreta del vuelo a la que se refiere. Esto sugiere que una autorización se refiere a un permiso o aprobación específica para una fase particular de un vuelo.\n\nEn resumen, aunque no hay una definición única y clara de \"autorización\" en los fragmentos proporcionados, se puede inferir que se refiere a un permiso, aprobación o facultad otorgada por una autoridad competente (como el control de tráfico aéreo o la aviación civil) para realizar ciertas acciones o fases de un vuelo. La definición más cercana a una explicación formal se encuentra en el contexto de \"Persona autorizada\" en el OACI Doc 9734.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autorizacion-atc",
+    "consulta": "que es una autorizacion del control de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "Una autorización del control de tránsito aéreo se define como una autorización para que una aeronave proceda en condiciones especificadas por una dependencia de control de tránsito aéreo. Esta definición se encuentra en varios fragmentos de manuales, incluyendo el Manual de Fraseología Aeronáutica 2020 (Fuente 1), la Circular 17 de 2020 de la Aeronáutica Civil (Fuente 2), el Manual sobre RPAS de la OACI (Fuente 3) y las Reglas Generales de Vuelo y Operación (Fuente 4).\n\nEn cuanto al alcance y objetivo de las autorizaciones del control de tránsito aéreo, el documento OACI Doc 4444 — Gestión del Tránsito Aéreo (Fuente 5) establece que las autorizaciones se expiden únicamente para acelerar y separar el tránsito aéreo y se basan en las condiciones conocidas del tránsito que afectan a la seguridad de las operaciones.\n\nEn resumen, una autorización del control de tránsito aéreo es una autorización para que una aeronave proceda en condiciones especificadas por una dependencia de control de tránsito aéreo, con el objetivo de acelerar y separar el tránsito aéreo y garantizar la seguridad de las operaciones. Esta definición y alcance se encuentran respaldados por varias fuentes de información.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-avion",
+    "consulta": "que es un avion aeroplano",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98639, Requested 1539. Please try again in 2m33.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-avion-grande",
+    "consulta": "que es un avion grande",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98634, Requested 1722. Please try again in 5m7.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-srvsop",
+    "consulta": "que es SRVSOP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 16 de 2011",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98627, Requested 1768. Please try again in 5m41.28s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-base-operacion",
+    "consulta": "que es base de operacion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "Según el fragmento de la Fuente 1: RAC 91 — Reglas Generales de Vuelo y Operación, página 12, la \"Base de operación\" se define como el lugar desde el cual se ejerce el control operacional. \n\nAdemás, se menciona que normalmente, la base de operación es el sitio donde trabaja el personal que participa en la operación del avión y donde se encuentran los registros asociados a la operación. También se destaca que la base de operación tiene un grado de permanencia superior al de un punto de escala normal.\n\nEn resumen, la base de operación es el lugar central desde el cual se gestionan y controlan las operaciones de vuelo, y es donde se encuentran los recursos y personal necesarios para llevar a cabo estas operaciones de manera efectiva.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-calle-rodaje",
+    "consulta": "que es calle de rodaje",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99507, Requested 1709. Please try again in 17m30.624s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-centro-control-area",
+    "consulta": "que es centro de control de area",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99500, Requested 1776. Please try again in 18m22.464s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-centro-informacion-vuelo",
+    "consulta": "que es centro de informacion de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99493, Requested 1794. Please try again in 18m31.967999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-certificado-aeronavegabilidad",
+    "consulta": "que es certificado de aeronavegabilidad",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "AIP Colombia — GEN 1.6 (Sección General)",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 9868 — Competencias para Controladores ATC"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99488, Requested 1721. Please try again in 17m24.576s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-clases-espacio-aereo",
+    "consulta": "cuales son las clases de espacio aereo de los servicios de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99480, Requested 2647. Please try again in 30m37.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-pbc",
+    "consulta": "que es comunicacion basada en la performance PBC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99475, Requested 2666. Please try again in 30m49.823999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-enlace-datos",
+    "consulta": "que es comunicaciones por enlace de datos",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99469, Requested 1511. Please try again in 14m6.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-cpdlc",
+    "consulta": "que es comunicaciones por enlace de datos controlador piloto CPDLC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99463, Requested 1882. Please try again in 19m22.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-cpdlc-acronimo",
+    "consulta": "que significa el acronimo CPDLC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99457, Requested 2652. Please try again in 30m22.176s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-condicion-aeronavegabilidad",
+    "consulta": "que significa o cual es la definicion de condicion de aeronavegabilidad",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99450, Requested 1836. Please try again in 18m31.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-imc",
+    "consulta": "cuales son las condiciones meteorologicas de vuelo por instrumentos IMC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99444, Requested 2702. Please try again in 30m54.144s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-vmc",
+    "consulta": "que son las condiciones meteorologicas de vuelo visual VMC",
+    "categoria": "vocabulario_oaci",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99439, Requested 1863. Please try again in 18m44.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-credito-operacional",
+    "consulta": "que es un credito operacional",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99433, Requested 2644. Please try again in 29m54.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-datos-seguridad-operacional",
+    "consulta": "que son los datos sobre seguridad operacional",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99426, Requested 1456. Please try again in 12m42.048s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-declaracion-combustible-minimo",
+    "consulta": "que es una declaracion de combustible minimo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99421, Requested 1501. Please try again in 13m16.608s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-mayday-combustible",
+    "consulta": "que es una declaracion de MAYDAY combustible",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99415, Requested 2677. Please try again in 30m7.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-dependencia-control-aproximacion",
+    "consulta": "que es una dependencia de control de aproximacion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99410, Requested 1820. Please try again in 17m42.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-dependencia-control-transito-aereo",
+    "consulta": "que es dependencia de control de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99404, Requested 1510. Please try again in 13m9.696s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-dependencia-servicios-transito-aereo",
+    "consulta": "que es dependencia de servicios de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99398, Requested 1881. Please try again in 18m25.056s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-derrota",
+    "consulta": "definicion de derrota",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99388, Requested 1100. Please try again in 7m1.632s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-detectar-evitar",
+    "consulta": "que significa detectar y evitar",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99381, Requested 1499. Please try again in 12m40.32s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-asda",
+    "consulta": "que es distancia disponible aceleracion parada ASDA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99373, Requested 1414. Please try again in 11m19.968s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-lda",
+    "consulta": "que es distancia de aterrizaje disponible LDA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99366, Requested 1526. Please try again in 12m50.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-toda",
+    "consulta": "que es distancia de despegue disponible TODA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99360, Requested 1511. Please try again in 12m32.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-duracion-total-prevista",
+    "consulta": "que es duracion total prevista",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99352, Requested 1480. Please try again in 11m58.848s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-entorno-hostil",
+    "consulta": "que se considera un entorno hostil",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99346, Requested 1190. Please try again in 7m43.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-clases-entorno-hostil",
+    "consulta": "cuantas clases de entorno hostil hay",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-entorno-no-hostil",
+    "consulta": "que es un entorno no hostil",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99333, Requested 1060. Please try again in 5m39.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-ase",
+    "consulta": "que es error del sistema altimetrico ASE",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99326, Requested 1510. Please try again in 12m2.304s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-tve",
+    "consulta": "que es error vertical total TVE",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99318, Requested 1890. Please try again in 17m23.712s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rvsm",
+    "consulta": "que es espacio aereo con separacion vertical minima reducida RVSM",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99310, Requested 1560. Please try again in 12m31.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-espacio-servicio-asesoramiento",
+    "consulta": "que es espacio aereo con servicio de asesoramiento",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99304, Requested 1818. Please try again in 16m9.408s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rcp",
+    "consulta": "que es especificacion de performance de comunicacion requerida RCP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99299, Requested 1827. Please try again in 16m12.863999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rsp",
+    "consulta": "que es especificacion de performance de vigilancia requerida RSP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99292, Requested 1490. Please try again in 11m15.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-especificacion-navegacion",
+    "consulta": "que son las especificacion para la navegacion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99286, Requested 1481. Please try again in 11m2.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-clases-especificacion-navegacion",
+    "consulta": "cuantas clases de especificaciones para la navegacion existen",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 26 de 2014",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9993 — Operaciones de Ascenso Continuo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99280, Requested 1429. Please try again in 10m12.576s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rnp",
+    "consulta": "que es o en que consiste la especificacion para la performance de navegacion requerida RNP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "Aeronáutica Civil — Circular 26 de 2014",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99273, Requested 2667. Please try again in 27m56.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rnav",
+    "consulta": "que es o en que consiste la especificacion para navegacion de area RNAV",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "Aeronáutica Civil — Circular 08 de 2013"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99266, Requested 2674. Please try again in 27m56.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rnp-vs-rnav",
+    "consulta": "cual es la diferencia entre especificacion para la performance de navegacion requerida RNP y la especificacion para navegacion de area RNAV",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99260, Requested 1507. Please try again in 11m2.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-estacion-aeronautica",
+    "consulta": "que es una estacion aeronautica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99255, Requested 2642. Please try again in 27m19.008s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-estacion-radio-aeroterrestre",
+    "consulta": "que es una estacion de radio de control aeroterrestre",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99248, Requested 1730. Please try again in 14m4.992s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-estacion-radio-vs-dependencia",
+    "consulta": "cual es la diferencia entre una estacion de radio de control terrestre y una dependencia de control de transito aereo",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99243, Requested 2698. Please try again in 27m57.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-explotador-aeronave",
+    "consulta": "quien es el explotador de aeronave",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99237, Requested 1852. Please try again in 15m40.896s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-explotador-rpas",
+    "consulta": "quien es un explotador de RPAS",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99233, Requested 2683. Please try again in 27m35.424s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fases-criticas-vuelo",
+    "consulta": "cuales son las fases criticas de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99227, Requested 1504. Please try again in 10m31.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fase-aproximacion-aterrizaje-heli",
+    "consulta": "cual es la fase de aproximacion y aterrizaje helicopteros",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99221, Requested 2658. Please try again in 27m3.456s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fase-despegue-ascenso-heli",
+    "consulta": "cual es fase de despegue y ascenso inicial de un helicoptero",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99215, Requested 1503. Please try again in 10m20.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fase-en-ruta",
+    "consulta": "que es la fase en ruta",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-globo-libre-no-tripulado",
+    "consulta": "que es globo libre no tripulado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99203, Requested 1904. Please try again in 15m56.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helicoptero",
+    "consulta": "cual es la definicion de helicoptero",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99198, Requested 1861. Please try again in 15m14.976s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-heliplataforma",
+    "consulta": "que es una heliplataforma",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99190, Requested 2202. Please try again in 20m2.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto",
+    "consulta": "que es un helipuerto",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 0.1 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99184, Requested 2687. Please try again in 26m56.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto-aislado",
+    "consulta": "que es un helipuerto aislado o remoto",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99179, Requested 2231. Please try again in 20m18.24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto-alterno",
+    "consulta": "que es un helipuerto alterno",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.10 (Espacio Aéreo)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99172, Requested 2322. Please try again in 21m30.816s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-tipos-helipuerto-alterno",
+    "consulta": "cuantos tipos de helipuerto alternos hay y cuales son",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD 1.1 (Aeródromos)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99166, Requested 2233. Please try again in 20m8.736s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto-elevado",
+    "consulta": "que es un helipuerto elevado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99160, Requested 2230. Please try again in 20m0.96s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-prevista-aproximacion",
+    "consulta": "cual es la definicion de hora prevista de aproximacion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99154, Requested 2637. Please try again in 25m47.424s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-prevista-fuera-calzos",
+    "consulta": "cual es la hora prevista de fuera calzos",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99146, Requested 2610. Please try again in 25m17.184s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-prevista-llegada",
+    "consulta": "que es la hora prevista de llegada",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — GEN 2.2 (Sección General)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99140, Requested 2621. Please try again in 25m21.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-aprox-vs-llegada",
+    "consulta": "cual es la diferencia entre hora prevista de aproximacion y hora prevista de llegada",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99134, Requested 2673. Please try again in 26m1.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-ifr",
+    "consulta": "que significa la sigla del ingles IFR",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99122, Requested 2671. Please try again in 25m49.152s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-imc-sigla",
+    "consulta": "que significa la sigla del ingles IMC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99110, Requested 2217. Please try again in 19m6.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-informacion-transito",
+    "consulta": "que es informacion de transito",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99104, Requested 2654. Please try again in 25m18.911999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-incidente",
+    "consulta": "que es un incidente",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99097, Requested 2603. Please try again in 24m28.8s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-informacion-seguridad-operacional",
+    "consulta": "en que consiste la informacion sobre seguridad operacional",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99091, Requested 2580. Please try again in 24m3.744s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-informacion-meteorologica",
+    "consulta": "que es la informacion meteorologica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — Circular de Información Aeronáutica 01/2026",
+      "AIP Colombia — Circular de Información Aeronáutica 01/2026",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99086, Requested 2637. Please try again in 24m48.671999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-instalaciones-navegacion-aerea",
+    "consulta": "que se considera instalaciones y servicios de navegacion aerea",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9993 — Operaciones de Ascenso Continuo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99080, Requested 2654. Please try again in 24m58.176s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-lesion-grave",
+    "consulta": "que es lesion grave",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-libro-a-bordo",
+    "consulta": "que es libro de a bordo bitacora de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 1.5 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99064, Requested 2485. Please try again in 22m18.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-limite-autorizacion",
+    "consulta": "que es limite de autorizacion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99058, Requested 2570. Please try again in 23m26.591999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-mel",
+    "consulta": "que es listado de equipo minimo MEL",
+    "categoria": "vocabulario_oaci",
+    "paso": null,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99051, Requested 2600. Please try again in 23m46.464s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  }
+]

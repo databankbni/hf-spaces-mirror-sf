@@ -1,0 +1,6 @@
+async deletePoster(id) {
+        if (!this.hasPermission('delete_posters')) {
+            this.showToast('You do not have permission to delete posters', 'error');
+            return;
+        }
+        if (confirm('Delete this poster?')) {

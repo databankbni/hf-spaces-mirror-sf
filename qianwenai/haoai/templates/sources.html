@@ -1,0 +1,766 @@
+{% extends "base.html" %}
+
+{% block title %}Sources - Proxy Pool Manager{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">订阅源列表</span>
+        <div class="actions">
+            <button class="btn btn-success btn-sm" onclick="refreshAllSources(event)">Refresh All</button>
+            <button class="btn btn-primary btn-sm" onclick="openAddModal()">+ Add Source</button>
+        </div>
+    </div>
+    <div id="sourcesContainer">
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>URL</th>
+                        <th>Interval</th>
+                        <th>Dedup</th>
+                        <th>Status</th>
+                        <th>Last Update</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="sourcesBody"></tbody>
+            </table>
+        </div>
+        <div id="emptyState" class="empty-state" style="display: none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+            </svg>
+            <p>No subscription sources configured</p>
+            <button class="btn btn-primary" onclick="openAddModal()">Add Your First Source</button>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">代理列表源</span>
+        <div class="actions">
+            <button class="btn btn-success btn-sm" onclick="refreshAllProxyLists(event)">Refresh All</button>
+            <button class="btn btn-primary btn-sm" onclick="openAddProxyListModal()">+ Add Proxy List</button>
+        </div>
+    </div>
+    <div id="proxyListsContainer">
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>URL</th>
+                        <th>Protocol</th>
+                        <th>Interval</th>
+                        <th>Dedup</th>
+                        <th>Status</th>
+                        <th>Last Update</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="proxyListsBody"></tbody>
+            </table>
+        </div>
+        <div id="proxyListsEmptyState" class="empty-state" style="display: none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            <p>No proxy list sources configured</p>
+            <button class="btn btn-primary" onclick="openAddProxyListModal()">Add Your First Proxy List</button>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">验证设置</span>
+    </div>
+    <form id="validationForm" class="form-row">
+        <div class="form-group">
+            <label class="form-label">Enable Validation</label>
+            <select id="valEnabled" class="form-select">
+                <option value="true">Enabled</option>
+                <option value="false">Disabled</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Validation Interval (minutes)</label>
+            <input type="number" id="valInterval" class="form-input" min="1" max="1440" value="15">
+        </div>
+        <div class="form-group" style="display: flex; align-items: flex-end;">
+            <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+    </form>
+</div>
+
+<div id="addModal" class="modal-overlay">
+    <div class="modal">
+        <div class="modal-header">
+            <span class="modal-title">Add Subscription Source</span>
+            <button class="modal-close" onclick="closeAddModal()">&times;</button>
+        </div>
+        <form id="addSourceForm">
+            <div class="form-group">
+                <label class="form-label">URL *</label>
+                <input type="url" id="sourceUrl" class="form-input" required placeholder="https://example.com/subscribe">
+            </div>
+            <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" id="sourceName" class="form-input" placeholder="My Subscription">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Interval (min)</label>
+                    <input type="number" id="sourceInterval" class="form-input" value="15" min="1" max="1440">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Deduplication</label>
+                    <select id="sourceDedup" class="form-select">
+                        <option value="true">Enabled</option>
+                        <option value="false">Disabled</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Enabled</label>
+                <select id="sourceEnabled" class="form-select">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </div>
+            <div class="actions" style="margin-top: 24px;">
+                <button type="submit" class="btn btn-primary" style="flex: 1;">Add Source</button>
+                <button type="button" class="btn btn-outline" onclick="closeAddModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="editModal" class="modal-overlay">
+    <div class="modal">
+        <div class="modal-header">
+            <span class="modal-title">Edit Subscription Source</span>
+            <button class="modal-close" onclick="closeEditModal()">&times;</button>
+        </div>
+        <form id="editSourceForm">
+            <input type="hidden" id="editId">
+            <div class="form-group">
+                <label class="form-label">URL</label>
+                <input type="url" id="editUrl" class="form-input" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" id="editName" class="form-input" placeholder="My Subscription">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Interval (min)</label>
+                    <input type="number" id="editInterval" class="form-input" min="1" max="1440">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Deduplication</label>
+                    <select id="editDedup" class="form-select">
+                        <option value="true">Enabled</option>
+                        <option value="false">Disabled</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Enabled</label>
+                <select id="editEnabled" class="form-select">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </div>
+            <div class="actions" style="margin-top: 24px;">
+                <button type="submit" class="btn btn-primary" style="flex: 1;">Save Changes</button>
+                <button type="button" class="btn btn-outline" onclick="closeEditModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="addProxyListModal" class="modal-overlay">
+    <div class="modal">
+        <div class="modal-header">
+            <span class="modal-title">Add Proxy List Source</span>
+            <button class="modal-close" onclick="closeAddProxyListModal()">&times;</button>
+        </div>
+        <form id="addProxyListForm">
+            <div class="form-group">
+                <label class="form-label">URL *</label>
+                <input type="url" id="proxyListUrl" class="form-input" required placeholder="https://example.com/proxies.txt">
+            </div>
+            <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" id="proxyListName" class="form-input" placeholder="My Proxy List">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Default Protocol</label>
+                    <select id="proxyListProtocol" class="form-select">
+                        <option value="http">HTTP</option>
+                        <option value="https">HTTPS</option>
+                        <option value="socks5">SOCKS5</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Interval (min)</label>
+                    <input type="number" id="proxyListInterval" class="form-input" value="15" min="1" max="1440">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Deduplication</label>
+                    <select id="proxyListDedup" class="form-select">
+                        <option value="true">Enabled</option>
+                        <option value="false">Disabled</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Enabled</label>
+                    <select id="proxyListEnabled" class="form-select">
+                        <option value="true">Yes</option>
+                        <option value="false">No</option>
+                    </select>
+                </div>
+            </div>
+            <div class="actions" style="margin-top: 24px;">
+                <button type="submit" class="btn btn-primary" style="flex: 1;">Add Proxy List</button>
+                <button type="button" class="btn btn-outline" onclick="closeAddProxyListModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="editProxyListModal" class="modal-overlay">
+    <div class="modal">
+        <div class="modal-header">
+            <span class="modal-title">Edit Proxy List Source</span>
+            <button class="modal-close" onclick="closeEditProxyListModal()">&times;</button>
+        </div>
+        <form id="editProxyListForm">
+            <input type="hidden" id="editProxyListId">
+            <div class="form-group">
+                <label class="form-label">URL</label>
+                <input type="url" id="editProxyListUrl" class="form-input" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" id="editProxyListName" class="form-input" placeholder="My Proxy List">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Default Protocol</label>
+                    <select id="editProxyListProtocol" class="form-select">
+                        <option value="http">HTTP</option>
+                        <option value="https">HTTPS</option>
+                        <option value="socks5">SOCKS5</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Interval (min)</label>
+                    <input type="number" id="editProxyListInterval" class="form-input" min="1" max="1440">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Deduplication</label>
+                    <select id="editProxyListDedup" class="form-select">
+                        <option value="true">Enabled</option>
+                        <option value="false">Disabled</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Enabled</label>
+                    <select id="editProxyListEnabled" class="form-select">
+                        <option value="true">Yes</option>
+                        <option value="false">No</option>
+                    </select>
+                </div>
+            </div>
+            <div class="actions" style="margin-top: 24px;">
+                <button type="submit" class="btn btn-primary" style="flex: 1;">Save Changes</button>
+                <button type="button" class="btn btn-outline" onclick="closeEditProxyListModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="toast" class="toast" style="display: none;"></div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+        let sourcesData = [];
+        let proxyListsData = [];
+        
+        async function loadSources() {
+            try {
+                const resp = await fetch('/api/sources');
+                const data = await resp.json();
+                sourcesData = data.sources || [];
+                renderSources();
+            } catch (e) {
+                showToast('Failed to load sources', 'error');
+            }
+        }
+        
+        async function loadValidationConfig() {
+            try {
+                const resp = await fetch('/api/validation/config');
+                const config = await resp.json();
+                document.getElementById('valEnabled').value = config.enabled ? 'true' : 'false';
+                document.getElementById('valInterval').value = config.interval || 15;
+            } catch (e) {
+                console.error('Failed to load validation config');
+            }
+        }
+        
+        async function loadProxyLists() {
+            try {
+                const resp = await fetch('/api/proxy-lists');
+                const data = await resp.json();
+                proxyListsData = data.sources || [];
+                renderProxyLists();
+            } catch (e) {
+                showToast('Failed to load proxy lists', 'error');
+            }
+        }
+        
+        function renderProxyLists() {
+            const tbody = document.getElementById('proxyListsBody');
+            const emptyState = document.getElementById('proxyListsEmptyState');
+            const table = document.querySelector('#proxyListsContainer table');
+            
+            if (!proxyListsData || proxyListsData.length === 0) {
+                table.style.display = 'none';
+                emptyState.style.display = 'block';
+                return;
+            }
+            
+            table.style.display = 'table';
+            emptyState.style.display = 'none';
+            
+            tbody.innerHTML = proxyListsData.map(s => `
+                <tr>
+                    <td><strong>${escapeHtml(s.name || '-')}</strong></td>
+                    <td class="url-cell" title="${escapeHtml(s.url)}">${escapeHtml(s.url)}</td>
+                    <td>${escapeHtml(s.protocol || 'http').toUpperCase()}</td>
+                    <td>${s.interval || 15} min</td>
+                    <td><span class="badge ${s.dedup_enabled ? 'badge-enabled' : 'badge-disabled'}">${s.dedup_enabled ? 'ON' : 'OFF'}</span></td>
+                    <td><span class="badge ${s.enabled ? 'badge-enabled' : 'badge-disabled'}">${s.enabled ? 'Enabled' : 'Disabled'}</span></td>
+                    <td>${s.last_update ? new Date(s.last_update).toLocaleString() : 'Never'}</td>
+                    <td>
+                        <div class="actions">
+                            <button class="btn btn-success btn-sm" onclick="refreshProxyList(${s.id}, event)">Refresh</button>
+                            <button class="btn btn-warning btn-sm" onclick="openEditProxyListModal(${s.id})">Edit</button>
+                            <button class="btn btn-danger btn-sm" onclick="deleteProxyList(${s.id})">Delete</button>
+                        </div>
+                    </td>
+                </tr>
+            `).join('');
+        }
+        
+        function renderSources() {
+            const tbody = document.getElementById('sourcesBody');
+            const emptyState = document.getElementById('emptyState');
+            const table = document.querySelector('#sourcesContainer table');
+            
+            if (!sourcesData || sourcesData.length === 0) {
+                table.style.display = 'none';
+                emptyState.style.display = 'block';
+                return;
+            }
+            
+            table.style.display = 'table';
+            emptyState.style.display = 'none';
+            
+            tbody.innerHTML = sourcesData.map(s => `
+                <tr>
+                    <td><strong>${escapeHtml(s.name || '-')}</strong></td>
+                    <td class="url-cell" title="${escapeHtml(s.url)}">${escapeHtml(s.url)}</td>
+                    <td>${s.interval || 15} min</td>
+                    <td><span class="badge ${s.dedup_enabled ? 'badge-enabled' : 'badge-disabled'}">${s.dedup_enabled ? 'ON' : 'OFF'}</span></td>
+                    <td><span class="badge ${s.enabled ? 'badge-enabled' : 'badge-disabled'}">${s.enabled ? 'Enabled' : 'Disabled'}</span></td>
+                    <td>${s.last_update ? new Date(s.last_update).toLocaleString() : 'Never'}</td>
+                    <td>
+                        <div class="actions">
+                            <button class="btn btn-success btn-sm" onclick="refreshSource(${s.id}, event)">Refresh</button>
+                            <button class="btn btn-warning btn-sm" onclick="openEditModal(${s.id})">Edit</button>
+                            <button class="btn btn-danger btn-sm" onclick="deleteSource(${s.id})">Delete</button>
+                        </div>
+                    </td>
+                </tr>
+            `).join('');
+        }
+        
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text || '';
+            return div.innerHTML;
+        }
+        
+        function openAddModal() {
+            document.getElementById('addModal').classList.add('show');
+            document.getElementById('addSourceForm').reset();
+            document.getElementById('sourceInterval').value = 15;
+            document.getElementById('sourceEnabled').value = 'true';
+            document.getElementById('sourceDedup').value = 'true';
+        }
+        
+        function closeAddModal() {
+            document.getElementById('addModal').classList.remove('show');
+        }
+        
+        function openEditModal(id) {
+            const source = sourcesData.find(s => s.id === id);
+            if (!source) return;
+
+            document.getElementById('editId').value = source.id;
+            document.getElementById('editUrl').value = source.url;
+            document.getElementById('editName').value = source.name || '';
+            document.getElementById('editInterval').value = source.interval || 15;
+            document.getElementById('editDedup').value = source.dedup_enabled ? 'true' : 'false';
+            document.getElementById('editEnabled').value = source.enabled ? 'true' : 'false';
+            document.getElementById('editModal').classList.add('show');
+        }
+        
+        function closeEditModal() {
+            document.getElementById('editModal').classList.remove('show');
+        }
+        
+        function openAddProxyListModal() {
+            document.getElementById('addProxyListModal').classList.add('show');
+            document.getElementById('addProxyListForm').reset();
+            document.getElementById('proxyListInterval').value = 15;
+            document.getElementById('proxyListEnabled').value = 'true';
+            document.getElementById('proxyListDedup').value = 'true';
+            document.getElementById('proxyListProtocol').value = 'http';
+        }
+        
+        function closeAddProxyListModal() {
+            document.getElementById('addProxyListModal').classList.remove('show');
+        }
+        
+        function openEditProxyListModal(id) {
+            const source = proxyListsData.find(s => s.id === id);
+            if (!source) return;
+
+            document.getElementById('editProxyListId').value = source.id;
+            document.getElementById('editProxyListUrl').value = source.url;
+            document.getElementById('editProxyListName').value = source.name || '';
+            document.getElementById('editProxyListProtocol').value = source.protocol || 'http';
+            document.getElementById('editProxyListInterval').value = source.interval || 15;
+            document.getElementById('editProxyListDedup').value = source.dedup_enabled ? 'true' : 'false';
+            document.getElementById('editProxyListEnabled').value = source.enabled ? 'true' : 'false';
+            document.getElementById('editProxyListModal').classList.add('show');
+        }
+        
+        function closeEditProxyListModal() {
+            document.getElementById('editProxyListModal').classList.remove('show');
+        }
+        
+        document.getElementById('addSourceForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const url = document.getElementById('sourceUrl').value;
+            const name = document.getElementById('sourceName').value;
+            const interval = parseInt(document.getElementById('sourceInterval').value) || 15;
+            const enabled = document.getElementById('sourceEnabled').value === 'true';
+            const dedup_enabled = document.getElementById('sourceDedup').value === 'true';
+
+            try {
+                const resp = await fetch(`/api/sources?url=${encodeURIComponent(url)}&name=${encodeURIComponent(name)}&enabled=${enabled}&dedup_enabled=${dedup_enabled}&interval=${interval}`, { method: 'POST' });
+                if (resp.ok) {
+                    showToast('Source added successfully', 'success');
+                    closeAddModal();
+                    loadSources();
+                } else {
+                    const err = await resp.json();
+                    showToast(err.detail || 'Failed to add source', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        });
+        
+        document.getElementById('editSourceForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const id = parseInt(document.getElementById('editId').value);
+            const name = document.getElementById('editName').value;
+            const interval = parseInt(document.getElementById('editInterval').value) || 15;
+            const enabled = document.getElementById('editEnabled').value === 'true';
+            const dedup_enabled = document.getElementById('editDedup').value === 'true';
+
+            try {
+                const resp = await fetch(`/api/sources/${id}?name=${encodeURIComponent(name)}&enabled=${enabled}&dedup_enabled=${dedup_enabled}&interval=${interval}`, { method: 'PUT' });
+                if (resp.ok) {
+                    showToast('Source updated successfully', 'success');
+                    closeEditModal();
+                    loadSources();
+                } else {
+                    const err = await resp.json();
+                    showToast(err.detail || 'Failed to update source', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        });
+        
+        document.getElementById('addProxyListForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const url = document.getElementById('proxyListUrl').value;
+            const name = document.getElementById('proxyListName').value;
+            const protocol = document.getElementById('proxyListProtocol').value;
+            const interval = parseInt(document.getElementById('proxyListInterval').value) || 15;
+            const enabled = document.getElementById('proxyListEnabled').value === 'true';
+            const dedup_enabled = document.getElementById('proxyListDedup').value === 'true';
+
+            try {
+                const resp = await fetch(`/api/proxy-lists?url=${encodeURIComponent(url)}&name=${encodeURIComponent(name)}&protocol=${protocol}&enabled=${enabled}&dedup_enabled=${dedup_enabled}&interval=${interval}`, { method: 'POST' });
+                if (resp.ok) {
+                    showToast('Proxy list added successfully', 'success');
+                    closeAddProxyListModal();
+                    loadProxyLists();
+                } else {
+                    const err = await resp.json();
+                    showToast(err.detail || 'Failed to add proxy list', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        });
+        
+        document.getElementById('editProxyListForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const id = parseInt(document.getElementById('editProxyListId').value);
+            const name = document.getElementById('editProxyListName').value;
+            const protocol = document.getElementById('editProxyListProtocol').value;
+            const interval = parseInt(document.getElementById('editProxyListInterval').value) || 15;
+            const enabled = document.getElementById('editProxyListEnabled').value === 'true';
+            const dedup_enabled = document.getElementById('editProxyListDedup').value === 'true';
+
+            try {
+                const resp = await fetch(`/api/proxy-lists/${id}?name=${encodeURIComponent(name)}&protocol=${protocol}&enabled=${enabled}&dedup_enabled=${dedup_enabled}&interval=${interval}`, { method: 'PUT' });
+                if (resp.ok) {
+                    showToast('Proxy list updated successfully', 'success');
+                    closeEditProxyListModal();
+                    loadProxyLists();
+                } else {
+                    const err = await resp.json();
+                    showToast(err.detail || 'Failed to update proxy list', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        });
+        
+        async function deleteSource(id) {
+            if (!confirm('Are you sure you want to delete this source?')) return;
+            
+            try {
+                const resp = await fetch(`/api/sources/${id}`, { method: 'DELETE' });
+                if (resp.ok) {
+                    showToast('Source deleted', 'success');
+                    loadSources();
+                } else {
+                    showToast('Failed to delete source', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        }
+        
+        async function deleteProxyList(id) {
+            if (!confirm('Are you sure you want to delete this proxy list source?')) return;
+            
+            try {
+                const resp = await fetch(`/api/proxy-lists/${id}`, { method: 'DELETE' });
+                if (resp.ok) {
+                    showToast('Proxy list deleted', 'success');
+                    loadProxyLists();
+                } else {
+                    showToast('Failed to delete proxy list', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        }
+        
+        async function refreshProxyList(id, event) {
+            const btn = event.currentTarget;
+            btn.classList.add('loading');
+            btn.textContent = '...';
+
+            try {
+                const resp = await fetch(`/api/proxy-lists/${id}/refresh`, { method: 'POST' });
+                if (!resp.ok) {
+                    throw new Error(`HTTP ${resp.status}: ${resp.statusText}`);
+                }
+                let data;
+                const contentType = resp.headers.get('content-type');
+                if (contentType && contentType.includes('application/json')) {
+                    data = await resp.json();
+                } else {
+                    const text = await resp.text();
+                    throw new Error(`服务器返回了非JSON响应: ${text.substring(0, 100)}`);
+                }
+                if (resp.ok) {
+                    showToast(data.message, 'success');
+                    loadProxyLists();
+                } else {
+                    showToast(data.detail || '刷新失败', 'error');
+                }
+            } catch (e) {
+                console.error('Refresh proxy list error:', e);
+                showToast('错误: ' + e.message, 'error');
+            } finally {
+                btn.classList.remove('loading');
+                btn.textContent = 'Refresh';
+            }
+        }
+        
+        async function refreshAllProxyLists(event) {
+            const btn = event.currentTarget;
+            btn.classList.add('loading');
+            btn.textContent = 'Refreshing...';
+
+            try {
+                const resp = await fetch('/api/proxy-lists/refresh-all');
+                if (!resp.ok) {
+                    throw new Error(`HTTP ${resp.status}: ${resp.statusText}`);
+                }
+                let data;
+                const contentType = resp.headers.get('content-type');
+                if (contentType && contentType.includes('application/json')) {
+                    data = await resp.json();
+                } else {
+                    const text = await resp.text();
+                    throw new Error(`服务器返回了非JSON响应: ${text.substring(0, 100)}`);
+                }
+                if (resp.ok) {
+                    showToast(data.message, 'success');
+                    loadProxyLists();
+                } else {
+                    showToast(data.detail || '刷新失败', 'error');
+                }
+            } catch (e) {
+                console.error('Refresh all proxy lists error:', e);
+                showToast('错误: ' + e.message, 'error');
+            } finally {
+                btn.classList.remove('loading');
+                btn.textContent = 'Refresh All';
+            }
+        }
+        
+        async function refreshSource(id, event) {
+            const btn = event.currentTarget;
+            btn.classList.add('loading');
+            btn.textContent = '...';
+
+            try {
+                const resp = await fetch(`/api/sources/${id}/refresh`, { method: 'POST' });
+
+                // 检查响应状态
+                if (!resp.ok) {
+                    throw new Error(`HTTP ${resp.status}: ${resp.statusText}`);
+                }
+
+                // 安全解析JSON
+                let data;
+                const contentType = resp.headers.get('content-type');
+                if (contentType && contentType.includes('application/json')) {
+                    data = await resp.json();
+                } else {
+                    const text = await resp.text();
+                    throw new Error(`服务器返回了非JSON响应: ${text.substring(0, 100)}`);
+                }
+
+                if (resp.ok) {
+                    showToast(data.message, 'success');
+                    loadSources();
+                } else {
+                    showToast(data.detail || '刷新失败', 'error');
+                }
+            } catch (e) {
+                console.error('Refresh source error:', e);
+                showToast('错误: ' + e.message, 'error');
+            } finally {
+                btn.classList.remove('loading');
+                btn.textContent = 'Refresh';
+            }
+        }
+        
+        async function refreshAllSources(event) {
+            const btn = event.currentTarget;
+            btn.classList.add('loading');
+            btn.textContent = 'Refreshing...';
+
+            try {
+                const resp = await fetch('/api/sources/refresh-all');
+
+                // 检查响应状态
+                if (!resp.ok) {
+                    throw new Error(`HTTP ${resp.status}: ${resp.statusText}`);
+                }
+
+                // 安全解析JSON
+                let data;
+                const contentType = resp.headers.get('content-type');
+                if (contentType && contentType.includes('application/json')) {
+                    data = await resp.json();
+                } else {
+                    const text = await resp.text();
+                    throw new Error(`服务器返回了非JSON响应: ${text.substring(0, 100)}`);
+                }
+
+                if (resp.ok) {
+                    showToast(data.message, 'success');
+                    loadSources();
+                } else {
+                    showToast(data.detail || '刷新失败', 'error');
+                }
+            } catch (e) {
+                console.error('Refresh all sources error:', e);
+                showToast('错误: ' + e.message, 'error');
+            } finally {
+                btn.classList.remove('loading');
+                btn.textContent = 'Refresh All';
+            }
+        }
+        
+        document.getElementById('validationForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const enabled = document.getElementById('valEnabled').value === 'true';
+            const interval = parseInt(document.getElementById('valInterval').value) || 15;
+            
+            try {
+                const resp = await fetch(`/api/validation/config?enabled=${enabled}&interval=${interval}`, { method: 'PUT' });
+                if (resp.ok) {
+                    showToast('Validation settings saved', 'success');
+                } else {
+                    showToast('Failed to save settings', 'error');
+                }
+            } catch (e) {
+                showToast('Error: ' + e.message, 'error');
+            }
+        });
+
+        function showToast(message, type) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.className = 'toast toast-' + type;
+            toast.style.display = 'block';
+            setTimeout(() => { toast.style.display = 'none'; }, 3000);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadSources();
+            loadProxyLists();
+            loadValidationConfig();
+        });
+    </script>
+{% endblock %}

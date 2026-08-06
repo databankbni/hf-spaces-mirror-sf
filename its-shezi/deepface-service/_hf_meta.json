@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:23:58Z",
+ "hf_metadata": {
+  "sha": "e826a24783ff8976f699a8e03bf60c8822437dde"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "its-shezi/deepface-service",
+ "repo_type": "spaces",
+ "sha": "e826a24783ff8976f699a8e03bf60c8822437dde",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/its-shezi/deepface-service"
+}

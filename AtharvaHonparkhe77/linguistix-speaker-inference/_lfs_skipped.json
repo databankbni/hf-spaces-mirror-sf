@@ -1,0 +1,33 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "4a6eebd08e189744cad8f4a1ea4971c4e4625e1f81181a26a2e7477eedf8a5a2",
+   "path": "ml_website/models/ann_model.pth",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGE2ZWViZDA4ZTE4OTc0NGNhZDhmNGExZWE0OTcxYzRlNDYyNWUxZjgxMTgxYTI2YTJlNzQ3N2VlZGY4YTVhMgpzaXplIDIxNDMyNzcK",
+   "size": 2143277,
+   "url": "https://huggingface.co/spaces/AtharvaHonparkhe77/linguistix-speaker-inference/resolve/a833962547bde94f9fd9ef33a74f8e7d8ce865be/ml_website/models/ann_model.pth"
+  },
+  {
+   "oid": "d6ba1cd15ab68bcdd75a191930ca67c2ba72d9518eda18712725ff14340df111",
+   "path": "ml_website/models/classical_models.joblib",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDZiYTFjZDE1YWI2OGJjZGQ3NWExOTE5MzBjYTY3YzJiYTcyZDk1MThlZGExODcxMjcyNWZmMTQzNDBkZjExMQpzaXplIDEwMzY2MjkyCg==",
+   "size": 10366292,
+   "url": "https://huggingface.co/spaces/AtharvaHonparkhe77/linguistix-speaker-inference/resolve/a833962547bde94f9fd9ef33a74f8e7d8ce865be/ml_website/models/classical_models.joblib"
+  },
+  {
+   "oid": "89e7d7eac6e7154d4500ae58cd8df9e3191361ee042575a5b7f32f705210eb7a",
+   "path": "ml_website/models/encoder.onnx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODllN2Q3ZWFjNmU3MTU0ZDQ1MDBhZTU4Y2Q4ZGY5ZTMxOTEzNjFlZTA0MjU3NWE1YjdmMzJmNzA1MjEwZWI3YQpzaXplIDg5MzkwMTIK",
+   "size": 8939012,
+   "url": "https://huggingface.co/spaces/AtharvaHonparkhe77/linguistix-speaker-inference/resolve/a833962547bde94f9fd9ef33a74f8e7d8ce865be/ml_website/models/encoder.onnx"
+  },
+  {
+   "oid": "821236dfc8b367950a1b9af5bf525942ffd9bd59cfc1e9afa5bc4e74744b8e8b",
+   "path": "ml_website/models/encoder.pt",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODIxMjM2ZGZjOGIzNjc5NTBhMWI5YWY1YmY1MjU5NDJmZmQ5YmQ1OWNmYzFlOWFmYTViYzRlNzQ3NDRiOGU4YgpzaXplIDkwMTM4MDMK",
+   "size": 9013803,
+   "url": "https://huggingface.co/spaces/AtharvaHonparkhe77/linguistix-speaker-inference/resolve/a833962547bde94f9fd9ef33a74f8e7d8ce865be/ml_website/models/encoder.pt"
+  }
+ ],
+ "oversize_not_stored": []
+}

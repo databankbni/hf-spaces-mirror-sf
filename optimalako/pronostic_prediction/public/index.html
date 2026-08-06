@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pronostics — Coupe du monde 2026</title>
+<style>
+  :root {
+    --bg: #F7F8F6; --surface: #FFFFFF; --surface-2: #EFF2EE;
+    --ink: #17201B; --muted: #5C6961; --line: #DDE3DD;
+    --accent: #146B45; --accent-ink: #FFFFFF;
+    --safe-bg: #E1F0E7; --safe-fg: #146B45;
+    --med-bg: #F7ECD4; --med-fg: #8A5A08;
+    --risk-bg: #F9E3DE; --risk-fg: #A93A26;
+    --premium-bg: #1B2420; --premium-fg: #E5C36A;
+    --shadow: 0 1px 2px rgba(23,32,27,.05), 0 4px 16px rgba(23,32,27,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101613; --surface: #18211C; --surface-2: #1F2A24;
+      --ink: #E8EDE9; --muted: #93A198; --line: #2A362F;
+      --accent: #4CC08A; --accent-ink: #0C130F;
+      --safe-bg: #17301F; --safe-fg: #6ED9A0;
+      --med-bg: #332912; --med-fg: #E5B85C;
+      --risk-bg: #38201B; --risk-fg: #EF9080;
+      --premium-bg: #2A2415; --premium-fg: #E5C36A;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 56px; }
+  header.site { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand .mark { width: 40px; height: 40px; border-radius: 10px; background: var(--accent);
+    color: var(--accent-ink); display: grid; place-items: center; flex: none; }
+  .brand h1 { font-size: 1.35rem; margin: 0; letter-spacing: -.01em; }
+  .brand .sub { margin: 0; color: var(--muted); font-size: .85rem; }
+  .live-chip { display: inline-flex; align-items: center; gap: 8px; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: .82rem; color: var(--muted); }
+  .live-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .disclaimer { display: flex; gap: 12px; align-items: flex-start; background: var(--surface-2);
+    border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 22px 0 6px;
+    color: var(--muted); font-size: .88rem; }
+  .disclaimer svg { flex: none; margin-top: 2px; color: var(--accent); }
+  .disclaimer strong { color: var(--ink); font-weight: 600; }
+  h2.section { font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--muted); margin: 34px 0 14px; display: flex; align-items: center; gap: 10px; }
+  h2.section::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; }
+  .card-head { padding: 17px 20px 14px; border-bottom: 1px solid var(--line); }
+  .stage-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+  .stage { font-size: .7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
+  .kickoff { color: var(--muted); font-size: .78rem; }
+  .teams { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .teams .team { font-size: 1.16rem; font-weight: 700; letter-spacing: -.01em; min-width: 0; }
+  .teams .vs { font-family: ui-monospace, "SF Mono", Consolas, monospace; color: var(--muted); font-size: .85rem; flex: none;
+    font-variant-numeric: tabular-nums; }
+  .state-row { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .state { display: inline-flex; align-items: center; gap: 6px; font-size: .73rem; font-weight: 600;
+    padding: 4px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--surface-2); }
+  ul.preds { list-style: none; margin: 0; padding: 6px 0; }
+  ul.preds li { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 11px 20px; }
+  ul.preds li + li { border-top: 1px solid var(--line); }
+  .pred-label { font-size: .78rem; color: var(--muted); }
+  .pred-value { font-weight: 650; font-size: .95rem; }
+  .pred-value.score { font-family: ui-monospace, "SF Mono", Consolas, monospace;
+    font-size: 1.12rem; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .pill { justify-self: end; font-size: .72rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
+  .pill.safe { background: var(--safe-bg); color: var(--safe-fg); }
+  .pill.medium { background: var(--med-bg); color: var(--med-fg); }
+  .pill.risky { background: var(--risk-bg); color: var(--risk-fg); }
+  .verdict { display: inline-flex; align-items: center; gap: 4px; font-size: .72rem; font-weight: 700;
+    margin-left: 8px; vertical-align: 1px; }
+  .verdict.ko { color: var(--risk-fg); }
+  .verdict.ok { color: var(--safe-fg); }
+  li.premium-row { background: var(--premium-bg); }
+  li.premium-row .pred-label { color: var(--premium-fg); opacity: .75; }
+  li.premium-row .pred-value { color: var(--premium-fg); }
+  .premium-tag { font-size: .66rem; font-weight: 800; letter-spacing: .1em; color: var(--premium-fg);
+    border: 1px solid currentColor; border-radius: 5px; padding: 1px 6px; margin-left: 8px; vertical-align: 1px; }
+  .results-scroll { overflow-x: auto; border-radius: 14px; }
+  table.results { width: 100%; border-collapse: collapse; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+  table.results th, table.results td { padding: 11px 16px; text-align: left; font-size: .88rem; }
+  table.results th { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--muted); border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  table.results tr + tr td { border-top: 1px solid var(--line); }
+  td.score-cell { font-family: ui-monospace, "SF Mono", Consolas, monospace;
+    font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+  td.date-cell, td.stage-cell { color: var(--muted); font-size: .8rem; white-space: nowrap; }
+  footer.legal { margin-top: 36px; color: var(--muted); font-size: .78rem; text-align: center; }
+  .loading { color: var(--muted); padding: 40px 0; text-align: center; }
+  @media (prefers-reduced-motion: no-preference) {
+    .live-chip .dot { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .35; } }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+      </div>
+      <div>
+        <h1>Pronostics</h1>
+        <p class="sub">Coupe du monde 2026 · analyses générées par agents, données officielles</p>
+      </div>
+    </div>
+    <span class="live-chip"><span class="dot"></span><span id="chip">Chargement…</span></span>
+  </header>
+
+  <div class="disclaimer">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    <span><strong>Ce sont des prédictions, pas des certitudes.</strong> Elles sont produites en analysant les matchs et performances de chaque équipe depuis le début de la compétition. Aucun résultat n'est garanti — pariez de façon responsable, réservé aux plus de 18 ans.</span>
+  </div>
+
+  <h2 class="section">Matchs à venir</h2>
+  <div class="grid" id="upcoming"><div class="loading">Chargement…</div></div>
+
+  <h2 class="section">Prédictions vérifiées</h2>
+  <div class="grid" id="verified"></div>
+
+  <h2 class="section">Résultats récents</h2>
+  <div class="results-scroll">
+    <table class="results">
+      <thead><tr><th>Date</th><th>Tour</th><th>Match</th><th>Score</th></tr></thead>
+      <tbody id="results"></tbody>
+    </table>
+  </div>
+
+  <footer class="legal">
+    Prédictions générées par analyse statistique et agents — aucune garantie de gain.
+    Jouer comporte des risques : endettement, isolement, dépendance. Appelez le 09 74 75 13 13 (appel non surtaxé).
+  </footer>
+</div>
+
+<script>
+const FR = {
+  'Switzerland': 'Suisse', 'Colombia': 'Colombie', 'France': 'France', 'Morocco': 'Maroc',
+  'Spain': 'Espagne', 'Belgium': 'Belgique', 'Norway': 'Norvège', 'England': 'Angleterre',
+  'Argentina': 'Argentine', 'Egypt': 'Égypte', 'Portugal': 'Portugal', 'Brazil': 'Brésil',
+  'Germany': 'Allemagne', 'Italy': 'Italie', 'Netherlands': 'Pays-Bas', 'Mexico': 'Mexique',
+  'United States': 'États-Unis', 'Canada': 'Canada', 'Japan': 'Japon', 'Ghana': 'Ghana',
+  'Australia': 'Australie', 'Austria': 'Autriche', 'Algeria': 'Algérie', 'Qatar': 'Qatar',
+  'Jordan': 'Jordanie', 'Cape Verde Islands': 'Cap-Vert', 'Cape Verde': 'Cap-Vert',
+  'Iran': 'Iran', 'New Zealand': 'Nouvelle-Zélande', 'Uzbekistan': 'Ouzbékistan',
+  'Congo DR': 'RD Congo', 'Bosnia-Herzegovina': 'Bosnie-Herzégovine', 'Paraguay': 'Paraguay',
+  'Uruguay': 'Uruguay', 'Croatia': 'Croatie', 'Senegal': 'Sénégal', 'Scotland': 'Écosse',
+};
+const fr = (n) => FR[n] || n;
+const STAGE = {
+  GROUP_STAGE: 'Phase de groupes', LAST_32: 'Seizième de finale', LAST_16: 'Huitième de finale',
+  QUARTER_FINALS: 'Quart de finale', SEMI_FINALS: 'Demi-finale',
+  THIRD_PLACE: 'Petite finale', FINAL: 'Finale',
+};
+const PILL = { safe: 'Sûre', medium: 'Moyenne', risky: 'Risquée' };
+const TYPE_LABEL = { winner: 'Vainqueur', over_1_5: 'Total de buts', over_2_5: 'Total de buts',
+  scorer: 'Buteur', exact_score: 'Score exact' };
+
+function predValue(p, m) {
+  switch (p.type) {
+    case 'winner':
+      return p.value === 'domicile' ? fr(m.home) : p.value === 'exterieur' ? fr(m.away) : 'Nul (90 min)';
+    case 'over_1_5': return p.value === 'oui' ? 'Plus de 1,5 but' : 'Moins de 1,5 but';
+    case 'over_2_5': return p.value === 'oui' ? 'Plus de 2,5 buts' : 'Moins de 2,5 buts';
+    case 'exact_score': return p.value.replace('-', ' – ');
+    default: return p.value;
+  }
+}
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+function kickoffLabel(iso) {
+  return new Date(iso).toLocaleString('fr-FR', {
+    weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit',
+  });
+}
+function finalScore(m) {
+  const tab = m.duration === 'PENALTY_SHOOTOUT' ? ` (tab ${m.home_penalties} – ${m.away_penalties})`
+    : m.duration === 'EXTRA_TIME' ? ' (ap)' : '';
+  return `${m.home_score} – ${m.away_score}${tab}`;
+}
+
+function card(m, finished) {
+  const preds = (m.predictions || []).map((p) => {
+    const premium = p.tier === 'premium';
+    const verdict = p.outcome === 'correct'
+      ? '<span class="verdict ok"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Validée</span>'
+      : p.outcome === 'incorrect'
+      ? '<span class="verdict ko"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>Manquée</span>'
+      : '';
+    return `<li${premium ? ' class="premium-row"' : ''}>
+      <span>
+        <span class="pred-label">${TYPE_LABEL[p.type] || p.type}${premium ? '<span class="premium-tag">Premium</span>' : ''}</span><br>
+        <span class="pred-value${p.type === 'exact_score' ? ' score' : ''}">${esc(predValue(p, m))}</span>${verdict}
+      </span>
+      <span class="pill ${p.confidence}">${PILL[p.confidence] || p.confidence}</span>
+    </li>`;
+  }).join('');
+  const locked = (m.predictions || []).some((p) => p.locked);
+  const states = finished
+    ? `<span class="state">Terminé ${finalScore(m)}</span>`
+    : (m.predictions || []).length === 0
+    ? '<span class="state">Prédiction en préparation (à J-2)</span>'
+    : locked
+    ? '<span class="state">Verrouillé au coup d’envoi</span>'
+    : '<span class="state">Révisable jusqu’au coup d’envoi</span>';
+  const mid = finished
+    ? `<span class="vs">${finalScore(m)}</span>`
+    : '<span class="vs">—</span>';
+  return `<article class="card">
+    <div class="card-head">
+      <div class="stage-row">
+        <span class="stage">${STAGE[m.stage] || m.stage}</span>
+        <span class="kickoff">${kickoffLabel(m.utc_date)}</span>
+      </div>
+      <div class="teams"><span class="team">${esc(fr(m.home))}</span>${mid}<span class="team" style="text-align:right">${esc(fr(m.away))}</span></div>
+      <div class="state-row">${states}</div>
+    </div>
+    <ul class="preds">${preds || '<li><span class="pred-label">Aucune prédiction pour ce match</span></li>'}</ul>
+  </article>`;
+}
+
+async function load() {
+  const res = await fetch('/api/board');
+  const b = await res.json();
+  document.getElementById('chip').textContent =
+    `Base synchronisée · ${b.stats.teams} équipes · ${b.stats.matches} matchs · ${b.stats.upcoming} à venir`;
+  document.getElementById('upcoming').innerHTML =
+    b.upcoming.map((m) => card(m, false)).join('') || '<div class="loading">Aucun match à venir.</div>';
+  document.getElementById('verified').innerHTML =
+    b.verified.map((m) => card(m, true)).join('') || '<div class="loading">Rien de vérifié pour l’instant.</div>';
+  document.getElementById('results').innerHTML = b.results.map((m) => `<tr>
+    <td class="date-cell">${new Date(m.utc_date).toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit' })}</td>
+    <td class="stage-cell">${STAGE[m.stage] || m.stage}</td>
+    <td>${esc(fr(m.home))} – ${esc(fr(m.away))}</td>
+    <td class="score-cell">${finalScore(m)}</td>
+  </tr>`).join('');
+}
+load().catch(() => {
+  document.getElementById('upcoming').innerHTML =
+    '<div class="loading">Impossible de charger les données. Réessayez dans un instant.</div>';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:02:00Z",
+ "hf_metadata": {
+  "sha": "f464ad0cf0120a10778572ea59a05759297ce92c"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "cbcodershop/bin-api",
+ "repo_type": "spaces",
+ "sha": "f464ad0cf0120a10778572ea59a05759297ce92c",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/cbcodershop/bin-api"
+}

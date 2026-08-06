@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moneyball Engine | Elemento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css"/>
+    
+    <link rel="stylesheet" href="css/style.css">
+<style>
+        .sidebar {
+            width: 420px; /* Wider for all the controls */
+            overflow-y: auto;
+        }
+        .main-content {
+            padding: 40px;
+        }
+        
+        /* Form controls */
+        .form-control, select {
+            background: rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-primary);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            width: 100%;
+            outline: none;
+            transition: border-color 0.2s;
+            box-sizing: border-box;
+        }
+        
+        .form-control:focus, select:focus {
+            border-color: var(--accent-secondary);
+        }
+
+        select option {
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 8px;
+        }
+        
+        /* Choices.js dark theme overrides */
+        .choices__inner {
+            background-color: rgba(0,0,0,0.3) !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            border-radius: 8px !important;
+            min-height: 40px;
+        }
+        .choices__list--dropdown, .choices__list[aria-expanded] {
+            background-color: #1a1e23 !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            color: #fff !important;
+            z-index: 9999 !important;
+        }
+        .choices__item--choice {
+            color: #fff !important;
+        }
+        .choices__item--choice.is-highlighted {
+            background-color: rgba(255,255,255,0.1) !important;
+        }
+        .choices__input {
+            background-color: transparent !important;
+            color: #fff !important;
+        }
+        .choices__item--selectable {
+            color: #fff !important;
+        }
+        .choices[data-type*=select-multiple] .choices__button {
+            border-left: 1px solid rgba(255,255,255,0.2) !important;
+        }
+        .choices__item[data-item] {
+            background-color: var(--accent-secondary) !important;
+            border: 1px solid rgba(0,0,0,0.2) !important;
+            border-radius: 4px !important;
+        }
+        
+        /* Buttons */
+        .btn {
+            padding: 12px 20px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: var(--accent-primary);
+            color: white;
+            border: none;
+            font-family: 'Inter', sans-serif;
+        }
+        .btn:hover {
+            background: var(--accent-secondary);
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1px dashed rgba(255,255,255,0.3);
+            color: var(--text-primary);
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        .btn-outline:hover {
+            border-color: var(--accent-secondary);
+            color: var(--accent-secondary);
+            background: rgba(255,255,255,0.05);
+        }
+        
+        /* Metrics list */
+        .metrics-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .metric-item {
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .metric-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--accent-secondary);
+        }
+        .metric-controls {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .metric-controls label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .weight-input {
+            width: 70px !important;
+            text-align: right;
+            padding: 6px 10px !important;
+        }
+        .metric-remove {
+            color: #ef4444;
+            cursor: pointer;
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+        .metric-remove:hover {
+            color: #dc2626;
+        }
+        
+
+        /* Tabs */
+        .mb-tabs { display: flex; gap: 10px; margin-bottom: 25px; }
+        .mb-tab { flex: 1; text-align: left; padding: 10px; background: rgba(0,0,0,0.2); border-radius: 8px; cursor: pointer; border: 1px solid rgba(255,255,255,0.05); font-weight: 600; font-size: 0.9rem; transition: all 0.2s; color: var(--text-muted); }
+        .mb-tab.active { background: var(--accent-secondary); color: white; border-color: rgba(255,255,255,0.2); }
+        .mb-tab:hover:not(.active) { background: rgba(255,255,255,0.05); }
+
+        /* Player Cards */
+        .cards-list { display: grid; gap: 15px; }
+        .player-card { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.05); border-radius: 12px; padding: 15px 20px; display: flex; align-items: center; gap: 20px; cursor: pointer; transition: all 0.2s; position: relative; overflow: hidden; }
+        .player-card:hover { transform: translateY(-3px); border-color: var(--accent-secondary); background: rgba(255,255,255,0.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .pc-rank { font-size: 1.2rem; font-weight: 800; color: rgba(255,255,255,0.2); width: 30px; text-align: left; }
+        .pc-photo { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,0.1); background: #1a1a1a; }
+        .pc-info { flex: 1; }
+        .pc-name { font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+        .pc-pos-badge { font-size: 0.7rem; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; color: var(--text-muted); }
+        .pc-team { font-size: 0.85rem; color: var(--text-muted); }
+        .pc-stats { display: flex; gap: 30px; text-align: right; }
+        .stat-block { display: flex; flex-direction: column; }
+        .stat-label { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 2px; }
+        .stat-val { font-size: 1.1rem; font-weight: 700; color: var(--accent-secondary); }
+        .pc-bar-container { position: absolute; bottom: 0; left: 0; height: 3px; background: rgba(255,255,255,0.05); width: 100%; }
+        .pc-bar { height: 100%; background: var(--accent-secondary); width: 0%; transition: width 1s ease-out; }
+        .pc-bar.elite { background: #10b981; } /* Green */
+        .pc-bar.good { background: #f59e0b; } /* Orange */
+
+        /* Table */
+
+        .table-container {
+            background: var(--bg-panel);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        th {
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: rgba(0,0,0,0.2);
+            position: sticky;
+            top: 0;
+        }
+        tr:hover {
+            background: rgba(255,255,255,0.02);
+        }
+        .rank-badge {
+            background: var(--accent-secondary);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+    
+        body {
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+            flex-direction: row;
+        }
+        
+        .main-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 40px;
+        }
+        
+        .player-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .player-img {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .player-name {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .player-team {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+    
+    </style>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-header" style="position: sticky; top: 0; background: var(--bg-panel, #0f172a); z-index: 10; padding-top: 20px; padding-bottom: 15px; margin-top: -20px; border-bottom: 1px solid rgba(255,255,255,0.05); margin-bottom: 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 5px;">
+            <div style="margin-bottom: 15px;">
+                <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.9rem; white-space: nowrap;">&#8592; Back to Hub</a>
+            </div>
+            <h2 style="margin: 0; font-weight: 800; font-size: 2.2rem; background: linear-gradient(135deg, #e0e0e0 0%, #9e9e9e 50%, #e0e0e0 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px; text-transform: uppercase;">Moneyball</h2>
+        </div>
+
+        <div class="mb-tabs">
+            <div class="mb-tab active" data-tab="proactive">Hidden Gems</div>
+            <div class="mb-tab" data-tab="philosophies">Philosophies</div>
+        </div>
+        
+        <p id="hidden-gems-desc" style="color: rgba(255,255,255,0.85); font-size: 1.0rem; margin-bottom: 25px; text-align: left; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.5;">The Hidden Gems algorithm proactively scans the database to uncover highly undervalued players. It identifies profiles outperforming their peers in key output metrics, highlighting market inefficiencies and uncovering talent in lower-tier leagues.</p>
+
+        <div id="tab-philosophies" class="hidden">
+            <div class="control-group">
+                <label>Data Science Model</label>
+                <select id="mode-select">
+                    <option value="B">Expected Threat (Graham Model)</option>
+                    <option value="C">Spatial Control (Soccermatics)</option>
+                    <option value="D">Volume vs. Efficiency Unicorns</option>
+                    <option value="E">Expected vs. Actual (Regression)</option>
+                    <option value="F">The Press-Resistant Anchor (Pass + Dribble)</option>
+                    <option value="G">High-Intensity Disruptor (Gegenpressing)</option>
+                    <option value="H">The Vertical Threat (Prog Runs + Shots)</option>
+                    <option value="I">The Foul Magnet (Dribbles + Fouls Suffered)</option>
+                    <option value="J">The Two-Way Engine (PAdj Int + npxG + xA)</option>
+                    <option value="K">The Transition Monster (PAdj Int + Prog Runs)</option>
+                    <option value="L">The Spatial Invader (Rec Passes + Box Touches)</option>
+                    <option value="M">The Danger Zone Sniper (Goalie Box Crosses)</option>
+                    <option value="N">The Anti-Press Sweeper (GK: Exits + Passes)</option>
+                    <option value="O">The Ball-Playing Defender (CB: Prog Passes + Long Balls)</option>
+                    <option value="VOL_ANOM">Volume & Spatial Awareness (Touches in Box + npxG)</option>
+                    <option value="SNIPER">The Clinical Sniper (Conv % + Shots on target %)</option>
+                    <option value="OFF_ANCHOR">The Offensive Anchor (Rec Passes + Off Duels + Acc Passes)</option>
+                    <option value="BOX_CRASH">The Box Crasher (Prog Runs + Dribbles + Box Touches)</option>
+                    <option value="FIRST_DEF">The First Defender (Tackles/Int + Def Duels + Fouls Suffered)</option>
+                    <option value="MANUAL">Custom Manual Query</option>
+                </select>
+                </div>
+<div id="philosophy-scale-info" style="margin-top: 25px; margin-bottom: 25px; padding: 16px; border-radius: 8px; background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(99, 102, 241, 0.3); font-size: 1.05rem; line-height: 1.6; color: var(--text-secondary); display: none;"></div>
+        
+        
+
+            <div class="control-group hidden" id="metric1-group">
+                <label id="metric1-label">Target Metric</label>
+                <select id="metric1-select"></select>
+            </div>
+
+            <div class="control-group hidden" id="metric2-group">
+                <label id="metric2-label">Secondary Metric</label>
+                <select id="metric2-select"></select>
+            </div>
+            
+            <div class="toggle-container" style="margin-bottom: 20px;">
+                <input type="checkbox" id="apply-coefficient">
+                <label for="apply-coefficient" style="margin-bottom: 0;">Apply League Coefficient Penalty</label>
+            </div>
+        </div>
+        
+        <!-- Global Filters (apply to both tabs) -->
+        <div class="control-group" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px;">
+            <label>Competitions (Smart Search)</label>
+            <select id="smart-competitions" class="search-input" multiple style="padding: 8px; border-radius: 6px; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); color: var(--text-primary);"></select>
+        </div>
+
+        <div class="control-group">
+            <label>Position Filter</label>
+            <select id="position-filter" style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); padding: 10px; border-radius: 6px; margin-bottom: 25px;">
+                <option value="">Any Position</option>
+                <option value="Goalkeeper">Goalkeeper</option>
+                <option value="Center Back">Center Back</option>
+                <option value="Fullback/Wingback">Fullback/Wingback</option>
+                <option value="Defensive Midfielder">Defensive Midfielder</option>
+                <option value="Central Midfielder">Central Midfielder</option>
+                <option value="Attacking Midfielder">Attacking Midfielder</option>
+                <option value="Winger">Winger</option>
+                <option value="Striker">Striker</option>
+            </select>
+
+            <label>Max Age</label>
+            <input type="number" id="max-age" value="23" min="15" max="45" style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); padding: 10px; border-radius: 6px; margin-bottom: 25px;">
+            
+            <label>Min Minutes Played</label>
+            <input type="number" id="min-minutes" value="500" min="0" step="100" style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); padding: 10px; border-radius: 6px; margin-bottom: 25px;">
+            
+            <label>Min League Coefficient</label>
+            <input type="number" id="min-coefficient" value="0.0" min="0" max="1" step="0.1" style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); padding: 10px; border-radius: 6px; margin-bottom: 25px;">
+
+            <label>Max Results</label>
+            <input type="number" id="top-n" value="25" min="1" max="500" step="5" style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); padding: 10px; border-radius: 6px; margin-bottom: 25px;">
+        </div>
+
+        <button class="btn hidden" id="run-query" style="width: 100%; margin-bottom: 15px;">
+            View Results
+        </button>
+        <button class="btn" id="suggest-btn" style="width: 100%;">
+            View Results
+        </button>
+    </div>
+
+    <div class="main-content">
+          <div style="position: sticky; top: -40px; z-index: 10; background: var(--bg-dark); padding-top: 40px; padding-bottom: 20px; margin-top: -40px; margin-bottom: 30px; display: flex; align-items: center; gap: 25px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <img src="company_logo.png" alt="Elemento" style="width: 220px; height: 220px; object-fit: contain;">
+              <div>
+                  <h2 style="margin: 0; color: var(--text-primary); font-size: 2rem;">Moneyball Results</h2>
+              </div>
+          </div>
+        <div id="cards-container" class="cards-list">
+            <div style="text-align: left; padding: 40px; color: rgba(255,255,255,0.3); border: 1px dashed rgba(255,255,255,0.1); border-radius: 12px;">
+                Configure your parameters and run the engine.
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+    <script src="js/competition_filter.js"></script>
+    <script src="/js/moneyball.js?v=7"></script>
+
+
+    <script>
+        // Hide sidebar if requested by Player Hub
+        const urlParamsPH = new URLSearchParams(window.location.search);
+        if (urlParamsPH.get('hide_sidebar') === 'true') {
+            const sidebar = document.querySelector('.sidebar');
+            if (sidebar) sidebar.style.display = 'none';
+            const mainContent = document.querySelector('.main-content');
+            if (mainContent) mainContent.style.marginLeft = '0';
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+
+

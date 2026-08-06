@@ -1,0 +1,342 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "9c229109348b57681410ae721325ea2b9e21a0f7ea3adb4343e6b766a00a7f08",
+   "path": "static/assets/glb/Abandoned village settlement.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWMyMjkxMDkzNDhiNTc2ODE0MTBhZTcyMTMyNWVhMmI5ZTIxYTBmN2VhM2FkYjQzNDNlNmI3NjZhMDBhN2YwOApzaXplIDI1NzQ3ODAwCg==",
+   "size": 25747800,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Abandoned%20village%20settlement.glb"
+  },
+  {
+   "oid": "886fd2570943a1b3d21adb3bdcb0c73b7df976d1fb3ad90de12afd9977db9e78",
+   "path": "static/assets/glb/Ancient Musk1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODg2ZmQyNTcwOTQzYTFiM2QyMWFkYjNiZGNiMGM3M2I3ZGY5NzZkMWZiM2FkOTBkZTEyYWZkOTk3N2RiOWU3OApzaXplIDE3Mjc3NDY4Cg==",
+   "size": 17277468,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Ancient%20Musk1.glb"
+  },
+  {
+   "oid": "8c8b86b903837638f47623af2ae34a6d66f3bd2210db333af099384562c8e7ae",
+   "path": "static/assets/glb/Ancient city1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGM4Yjg2YjkwMzgzNzYzOGY0NzYyM2FmMmFlMzRhNmQ2NmYzYmQyMjEwZGIzMzNhZjA5OTM4NDU2MmM4ZTdhZQpzaXplIDMyMzQ5MDMyCg==",
+   "size": 32349032,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Ancient%20city1.glb"
+  },
+  {
+   "oid": "e855ca9b9eade55d3661c18e0e7258f833457aa3a2594f96eef962b3eeb5bc37",
+   "path": "static/assets/glb/Ancient city_1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTg1NWNhOWI5ZWFkZTU1ZDM2NjFjMThlMGU3MjU4ZjgzMzQ1N2FhM2EyNTk0Zjk2ZWVmOTYyYjNlZWI1YmMzNwpzaXplIDMyMzQ4OTUyCg==",
+   "size": 32348952,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Ancient%20city_1.glb"
+  },
+  {
+   "oid": "eb165341498350701576ce0205d813753f04372b0df4cacda15105e1310e8f0a",
+   "path": "static/assets/glb/Assault rifle.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWIxNjUzNDE0OTgzNTA3MDE1NzZjZTAyMDVkODEzNzUzZjA0MzcyYjBkZjRjYWNkYTE1MTA1ZTEzMTBlOGYwYQpzaXplIDI3ODY3ODgK",
+   "size": 2786788,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Assault%20rifle.glb"
+  },
+  {
+   "oid": "2f1777a5d1c9b54de52afc1bba7fae18522196bb5041c4b829ce16c6b5d28deb",
+   "path": "static/assets/glb/Battle rifle.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmYxNzc3YTVkMWM5YjU0ZGU1MmFmYzFiYmE3ZmFlMTg1MjIxOTZiYjUwNDFjNGI4MjljZTE2YzZiNWQyOGRlYgpzaXplIDYwNjEzNzYK",
+   "size": 6061376,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Battle%20rifle.glb"
+  },
+  {
+   "oid": "4eac8f8aceda69bfa0453bac5b9d832c61dee33808cd02c92fb9a8931c5d5a7a",
+   "path": "static/assets/glb/Bill and Ted wearing the TRON uniforms playing disk golf with the Tron disk weapon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGVhYzhmOGFjZWRhNjliZmEwNDUzYmFjNWI5ZDgzMmM2MWRlZTMzODA4Y2QwMmM5MmZiOWE4OTMxYzVkNWE3YQpzaXplIDI4ODMwNjgK",
+   "size": 2883068,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Bill%20and%20Ted%20wearing%20the%20TRON%20uniforms%20playing%20disk%20golf%20with%20the%20Tron%20disk%20weapon.glb"
+  },
+  {
+   "oid": "6fd376e6130f1695fecc6121375dd05ef270a7a7ae5cd514defb85dbb0a9a420",
+   "path": "static/assets/glb/Cheech and Chong chars.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmZkMzc2ZTYxMzBmMTY5NWZlY2M2MTIxMzc1ZGQwNWVmMjcwYTdhN2FlNWNkNTE0ZGVmYjg1ZGJiMGE5YTQyMApzaXplIDE1NzI4NDg0Cg==",
+   "size": 15728484,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Cheech%20and%20Chong%20chars.glb"
+  },
+  {
+   "oid": "552ab068673eeed2fd7395b8043eb186900eb6e09eddd4b5a100d8944150605a",
+   "path": "static/assets/glb/Lag skeleton.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTUyYWIwNjg2NzNlZWVkMmZkNzM5NWI4MDQzZWIxODY5MDBlYjZlMDllZGRkNGI1YTEwMGQ4OTQ0MTUwNjA1YQpzaXplIDY3ODM2OTYK",
+   "size": 6783696,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Lag%20skeleton.glb"
+  },
+  {
+   "oid": "b9f37443d486b31c715c2438a354dcda3e22484abda12646fc803b840907b879",
+   "path": "static/assets/glb/Large MUSHROOMS outcropping.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjlmMzc0NDNkNDg2YjMxYzcxNWMyNDM4YTM1NGRjZGEzZTIyNDg0YWJkYTEyNjQ2ZmM4MDNiODQwOTA3Yjg3OQpzaXplIDgxMDA2NDQK",
+   "size": 8100644,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Large%20MUSHROOMS%20outcropping.glb"
+  },
+  {
+   "oid": "587d34694152d6b299c45c0628b523b4794ba61fff9850b86f830ffc164ba22b",
+   "path": "static/assets/glb/Mystery crate with teddy bear.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTg3ZDM0Njk0MTUyZDZiMjk5YzQ1YzA2MjhiNTIzYjQ3OTRiYTYxZmZmOTg1MGI4NmY4MzBmZmMxNjRiYTIyYgpzaXplIDE5MDMxOTI0Cg==",
+   "size": 19031924,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Mystery%20crate%20with%20teddy%20bear.glb"
+  },
+  {
+   "oid": "905c85aab24e5c96bc48a75f58ebc18a9097ece41356e2c5263b2da88912ef00",
+   "path": "static/assets/glb/Mystery crate.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OTA1Yzg1YWFiMjRlNWM5NmJjNDhhNzVmNThlYmMxOGE5MDk3ZWNlNDEzNTZlMmM1MjYzYjJkYTg4OTEyZWYwMApzaXplIDI0MzAyMDY0Cg==",
+   "size": 24302064,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Mystery%20crate.glb"
+  },
+  {
+   "oid": "2d158a87f440a8c5b7ee8a85eb61b347bb3bb7aad13f08904eca2f8a85fac078",
+   "path": "static/assets/glb/Red Tron motorcycle with back tail.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmQxNThhODdmNDQwYThjNWI3ZWU4YTg1ZWI2MWIzNDdiYjNiYjdhYWQxM2YwODkwNGVjYTJmOGE4NWZhYzA3OApzaXplIDUzMjE0ODgK",
+   "size": 5321488,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Red%20Tron%20motorcycle%20with%20back%20tail.glb"
+  },
+  {
+   "oid": "03aed756eed5597df6e730a2604923c7f9bf5590dbabfaeac65cde52f397ada7",
+   "path": "static/assets/glb/Ted throwing tron red disc weapon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDNhZWQ3NTZlZWQ1NTk3ZGY2ZTczMGEyNjA0OTIzYzdmOWJmNTU5MGRiYWJmYWVhYzY1Y2RlNTJmMzk3YWRhNwpzaXplIDUxMDAwNDQK",
+   "size": 5100044,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Ted%20throwing%20tron%20red%20disc%20weapon.glb"
+  },
+  {
+   "oid": "a79649fcd517842d0e01964e5a91f4f771e3d0d6e3b1612a0b18afec12ab1672",
+   "path": "static/assets/glb/The blue disk from Tron that used as a weapon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTc5NjQ5ZmNkNTE3ODQyZDBlMDE5NjRlNWE5MWY0Zjc3MWUzZDBkNmUzYjE2MTJhMGIxOGFmZWMxMmFiMTY3MgpzaXplIDE1NzIxNTcyCg==",
+   "size": 15721572,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/The%20blue%20disk%20from%20Tron%20that%20used%20as%20a%20weapon.glb"
+  },
+  {
+   "oid": "3d2fdfb8721bde30b79130555228167b1b415e6ebcef067b21d1cce6085b9fda",
+   "path": "static/assets/glb/The blue motorcycle from the Movie Tron.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6M2QyZmRmYjg3MjFiZGUzMGI3OTEzMDU1NTIyODE2N2IxYjQxNWU2ZWJjZWYwNjdiMjFkMWNjZTYwODViOWZkYQpzaXplIDg1MTQwMTYK",
+   "size": 8514016,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/The%20blue%20motorcycle%20from%20the%20Movie%20Tron.glb"
+  },
+  {
+   "oid": "93eccd6e5820fbc7948dfa39c9832a3d03a9e59995ce194d8fcddb249b7799c1",
+   "path": "static/assets/glb/Top half Halo character with Battle RIFFLE.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OTNlY2NkNmU1ODIwZmJjNzk0OGRmYTM5Yzk4MzJhM2QwM2E5ZTU5OTk1Y2UxOTRkOGZjZGRiMjQ5Yjc3OTljMQpzaXplIDE3MTIwNDIwCg==",
+   "size": 17120420,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/Top%20half%20Halo%20character%20with%20Battle%20RIFFLE.glb"
+  },
+  {
+   "oid": "8c8b86b903837638f47623af2ae34a6d66f3bd2210db333af099384562c8e7ae",
+   "path": "static/assets/glb/ancient_city1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGM4Yjg2YjkwMzgzNzYzOGY0NzYyM2FmMmFlMzRhNmQ2NmYzYmQyMjEwZGIzMzNhZjA5OTM4NDU2MmM4ZTdhZQpzaXplIDMyMzQ5MDMyCg==",
+   "size": 32349032,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ancient_city1.glb"
+  },
+  {
+   "oid": "e855ca9b9eade55d3661c18e0e7258f833457aa3a2594f96eef962b3eeb5bc37",
+   "path": "static/assets/glb/ancient_city_1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTg1NWNhOWI5ZWFkZTU1ZDM2NjFjMThlMGU3MjU4ZjgzMzQ1N2FhM2EyNTk0Zjk2ZWVmOTYyYjNlZWI1YmMzNwpzaXplIDMyMzQ4OTUyCg==",
+   "size": 32348952,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ancient_city_1.glb"
+  },
+  {
+   "oid": "eb165341498350701576ce0205d813753f04372b0df4cacda15105e1310e8f0a",
+   "path": "static/assets/glb/assault_rifle.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWIxNjUzNDE0OTgzNTA3MDE1NzZjZTAyMDVkODEzNzUzZjA0MzcyYjBkZjRjYWNkYTE1MTA1ZTEzMTBlOGYwYQpzaXplIDI3ODY3ODgK",
+   "size": 2786788,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/assault_rifle.glb"
+  },
+  {
+   "oid": "2f1777a5d1c9b54de52afc1bba7fae18522196bb5041c4b829ce16c6b5d28deb",
+   "path": "static/assets/glb/battle_rifle.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmYxNzc3YTVkMWM5YjU0ZGU1MmFmYzFiYmE3ZmFlMTg1MjIxOTZiYjUwNDFjNGI4MjljZTE2YzZiNWQyOGRlYgpzaXplIDYwNjEzNzYK",
+   "size": 6061376,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/battle_rifle.glb"
+  },
+  {
+   "oid": "4eac8f8aceda69bfa0453bac5b9d832c61dee33808cd02c92fb9a8931c5d5a7a",
+   "path": "static/assets/glb/bill_and_ted_wearing_the_tron_uniforms_playing_disk_golf_with_the_tron_disk_weapon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGVhYzhmOGFjZWRhNjliZmEwNDUzYmFjNWI5ZDgzMmM2MWRlZTMzODA4Y2QwMmM5MmZiOWE4OTMxYzVkNWE3YQpzaXplIDI4ODMwNjgK",
+   "size": 2883068,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/bill_and_ted_wearing_the_tron_uniforms_playing_disk_golf_with_the_tron_disk_weapon.glb"
+  },
+  {
+   "oid": "a79649fcd517842d0e01964e5a91f4f771e3d0d6e3b1612a0b18afec12ab1672",
+   "path": "static/assets/glb/disk_blue.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTc5NjQ5ZmNkNTE3ODQyZDBlMDE5NjRlNWE5MWY0Zjc3MWUzZDBkNmUzYjE2MTJhMGIxOGFmZWMxMmFiMTY3MgpzaXplIDE1NzIxNTcyCg==",
+   "size": 15721572,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/disk_blue.glb"
+  },
+  {
+   "oid": "03aed756eed5597df6e730a2604923c7f9bf5590dbabfaeac65cde52f397ada7",
+   "path": "static/assets/glb/disk_red.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDNhZWQ3NTZlZWQ1NTk3ZGY2ZTczMGEyNjA0OTIzYzdmOWJmNTU5MGRiYWJmYWVhYzY1Y2RlNTJmMzk3YWRhNwpzaXplIDUxMDAwNDQK",
+   "size": 5100044,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/disk_red.glb"
+  },
+  {
+   "oid": "4c06876a5b0b1f3d2b4bef7383b9218ee0791ca6ee9be9262048da471f891757",
+   "path": "static/assets/glb/faithful_dragon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGMwNjg3NmE1YjBiMWYzZDJiNGJlZjczODNiOTIxOGVlMDc5MWNhNmVlOWJlOTI2MjA0OGRhNDcxZjg5MTc1NwpzaXplIDMzMDc0NDQwCg==",
+   "size": 33074440,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/faithful_dragon.glb"
+  },
+  {
+   "oid": "bc51770a1e7a57d933e34354e6a20334f104ffc9030b2f668f848b60ea6ad2c0",
+   "path": "static/assets/glb/forest 3d.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmM1MTc3MGExZTdhNTdkOTMzZTM0MzU0ZTZhMjAzMzRmMTA0ZmZjOTAzMGIyZjY2OGY4NDhiNjBlYTZhZDJjMApzaXplIDEzNzYwNDI4Cg==",
+   "size": 13760428,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/forest%203d.glb"
+  },
+  {
+   "oid": "8ad04e0e339e95aae3568471c7bf555a0e3f8c88a696b5654e600e50c2b030d0",
+   "path": "static/assets/glb/greek city.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGFkMDRlMGUzMzllOTVhYWUzNTY4NDcxYzdiZjU1NWEwZTNmOGM4OGE2OTZiNTY1NGU2MDBlNTBjMmIwMzBkMApzaXplIDQzNjQ3Njk2Cg==",
+   "size": 43647696,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/greek%20city.glb"
+  },
+  {
+   "oid": "b9f37443d486b31c715c2438a354dcda3e22484abda12646fc803b840907b879",
+   "path": "static/assets/glb/large_mushrooms_outcropping.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjlmMzc0NDNkNDg2YjMxYzcxNWMyNDM4YTM1NGRjZGEzZTIyNDg0YWJkYTEyNjQ2ZmM4MDNiODQwOTA3Yjg3OQpzaXplIDgxMDA2NDQK",
+   "size": 8100644,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/large_mushrooms_outcropping.glb"
+  },
+  {
+   "oid": "905c85aab24e5c96bc48a75f58ebc18a9097ece41356e2c5263b2da88912ef00",
+   "path": "static/assets/glb/mystery_crate.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OTA1Yzg1YWFiMjRlNWM5NmJjNDhhNzVmNThlYmMxOGE5MDk3ZWNlNDEzNTZlMmM1MjYzYjJkYTg4OTEyZWYwMApzaXplIDI0MzAyMDY0Cg==",
+   "size": 24302064,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/mystery_crate.glb"
+  },
+  {
+   "oid": "1fb1ed011440ea6ebcc3a72f388aa02140607002ad38f232e98b57ea35fb3a27",
+   "path": "static/assets/glb/not bad neeed riggn.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MWZiMWVkMDExNDQwZWE2ZWJjYzNhNzJmMzg4YWEwMjE0MDYwNzAwMmFkMzhmMjMyZTk4YjU3ZWEzNWZiM2EyNwpzaXplIDQyMjgzNTIK",
+   "size": 4228352,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/not%20bad%20neeed%20riggn.glb"
+  },
+  {
+   "oid": "2d158a87f440a8c5b7ee8a85eb61b347bb3bb7aad13f08904eca2f8a85fac078",
+   "path": "static/assets/glb/red_tron_motorcycle_with_back_tail.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmQxNThhODdmNDQwYThjNWI3ZWU4YTg1ZWI2MWIzNDdiYjNiYjdhYWQxM2YwODkwNGVjYTJmOGE4NWZhYzA3OApzaXplIDUzMjE0ODgK",
+   "size": 5321488,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/red_tron_motorcycle_with_back_tail.glb"
+  },
+  {
+   "oid": "566d853a1b5c48bfc3617c450ff60a676efbbd77e1e7ecd9b7b3a00f91198241",
+   "path": "static/assets/glb/ruinz.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTY2ZDg1M2ExYjVjNDhiZmMzNjE3YzQ1MGZmNjBhNjc2ZWZiYmQ3N2UxZTdlY2Q5YjdiM2EwMGY5MTE5ODI0MQpzaXplIDI0NTI1NTY1Ngo=",
+   "size": 245255656,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ruinz.glb"
+  },
+  {
+   "oid": "566d853a1b5c48bfc3617c450ff60a676efbbd77e1e7ecd9b7b3a00f91198241",
+   "path": "static/assets/glb/ruinz1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTY2ZDg1M2ExYjVjNDhiZmMzNjE3YzQ1MGZmNjBhNjc2ZWZiYmQ3N2UxZTdlY2Q5YjdiM2EwMGY5MTE5ODI0MQpzaXplIDI0NTI1NTY1Ngo=",
+   "size": 245255656,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ruinz1.glb"
+  },
+  {
+   "oid": "b0954b85b35d5332c375e3f146f6086f4e3faae25a9c50eff344ec7887887532",
+   "path": "static/assets/glb/ruinz2.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YjA5NTRiODViMzVkNTMzMmMzNzVlM2YxNDZmNjA4NmY0ZTNmYWFlMjVhOWM1MGVmZjM0NGVjNzg4Nzg4NzUzMgpzaXplIDE3MjY1ODEyCg==",
+   "size": 17265812,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ruinz2.glb"
+  },
+  {
+   "oid": "2bed37050aa7978e8eb6b5f95e44763529d97b3246f5b6d2a6b61ff158661ac5",
+   "path": "static/assets/glb/ruinz3.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmJlZDM3MDUwYWE3OTc4ZThlYjZiNWY5NWU0NDc2MzUyOWQ5N2IzMjQ2ZjViNmQyYTZiNjFmZjE1ODY2MWFjNQpzaXplIDMyMzUxNDMyCg==",
+   "size": 32351432,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ruinz3.glb"
+  },
+  {
+   "oid": "475cb29c2904f825377ab2cba2826114fe2e087b9c3cb70941e75bc54489e307",
+   "path": "static/assets/glb/sawed off 12 GUAGE SHOTGUN WITH pump.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDc1Y2IyOWMyOTA0ZjgyNTM3N2FiMmNiYTI4MjYxMTRmZTJlMDg3YjljM2NiNzA5NDFlNzViYzU0NDg5ZTMwNwpzaXplIDUwODA5NDQK",
+   "size": 5080944,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/sawed%20off%2012%20GUAGE%20SHOTGUN%20WITH%20pump.glb"
+  },
+  {
+   "oid": "475cb29c2904f825377ab2cba2826114fe2e087b9c3cb70941e75bc54489e307",
+   "path": "static/assets/glb/shotgun_pump.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDc1Y2IyOWMyOTA0ZjgyNTM3N2FiMmNiYTI4MjYxMTRmZTJlMDg3YjljM2NiNzA5NDFlNzViYzU0NDg5ZTMwNwpzaXplIDUwODA5NDQK",
+   "size": 5080944,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/shotgun_pump.glb"
+  },
+  {
+   "oid": "f48273f503d7c15e40020da9b6d6e4a9e532c3f9e693c390a759eca845d9f832",
+   "path": "static/assets/glb/sm woods1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjQ4MjczZjUwM2Q3YzE1ZTQwMDIwZGE5YjZkNmU0YTllNTMyYzNmOWU2OTNjMzkwYTc1OWVjYTg0NWQ5ZjgzMgpzaXplIDMwOTkzMzgwCg==",
+   "size": 30993380,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/sm%20woods1.glb"
+  },
+  {
+   "oid": "f48273f503d7c15e40020da9b6d6e4a9e532c3f9e693c390a759eca845d9f832",
+   "path": "static/assets/glb/sm_woods1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjQ4MjczZjUwM2Q3YzE1ZTQwMDIwZGE5YjZkNmU0YTllNTMyYzNmOWU2OTNjMzkwYTc1OWVjYTg0NWQ5ZjgzMgpzaXplIDMwOTkzMzgwCg==",
+   "size": 30993380,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/sm_woods1.glb"
+  },
+  {
+   "oid": "787f41de6507c9053710b47d708fc253680e6b375e0c2489049250f0de19e512",
+   "path": "static/assets/glb/succubus1b.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Nzg3ZjQxZGU2NTA3YzkwNTM3MTBiNDdkNzA4ZmMyNTM2ODBlNmIzNzVlMGMyNDg5MDQ5MjUwZjBkZTE5ZTUxMgpzaXplIDcxNjIxNzYK",
+   "size": 7162176,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/succubus1b.glb"
+  },
+  {
+   "oid": "2f92ba2fc9199f41ed8e920d9146074b2f2761679ac4427c189ddeae2fcb3a9f",
+   "path": "static/assets/glb/sucubuss1.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmY5MmJhMmZjOTE5OWY0MWVkOGU5MjBkOTE0NjA3NGIyZjI3NjE2NzlhYzQ0MjdjMTg5ZGRlYWUyZmNiM2E5ZgpzaXplIDE5MDcyMjQK",
+   "size": 1907224,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/sucubuss1.glb"
+  },
+  {
+   "oid": "03aed756eed5597df6e730a2604923c7f9bf5590dbabfaeac65cde52f397ada7",
+   "path": "static/assets/glb/ted_throwing_tron_red_disc_weapon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDNhZWQ3NTZlZWQ1NTk3ZGY2ZTczMGEyNjA0OTIzYzdmOWJmNTU5MGRiYWJmYWVhYzY1Y2RlNTJmMzk3YWRhNwpzaXplIDUxMDAwNDQK",
+   "size": 5100044,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/ted_throwing_tron_red_disc_weapon.glb"
+  },
+  {
+   "oid": "a79649fcd517842d0e01964e5a91f4f771e3d0d6e3b1612a0b18afec12ab1672",
+   "path": "static/assets/glb/the_blue_disk_from_tron_that_used_as_a_weapon.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTc5NjQ5ZmNkNTE3ODQyZDBlMDE5NjRlNWE5MWY0Zjc3MWUzZDBkNmUzYjE2MTJhMGIxOGFmZWMxMmFiMTY3MgpzaXplIDE1NzIxNTcyCg==",
+   "size": 15721572,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/the_blue_disk_from_tron_that_used_as_a_weapon.glb"
+  },
+  {
+   "oid": "3d2fdfb8721bde30b79130555228167b1b415e6ebcef067b21d1cce6085b9fda",
+   "path": "static/assets/glb/the_blue_motorcycle_from_the_movie_tron.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6M2QyZmRmYjg3MjFiZGUzMGI3OTEzMDU1NTIyODE2N2IxYjQxNWU2ZWJjZWYwNjdiMjFkMWNjZTYwODViOWZkYQpzaXplIDg1MTQwMTYK",
+   "size": 8514016,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/the_blue_motorcycle_from_the_movie_tron.glb"
+  },
+  {
+   "oid": "09f9bfb26ca4aecc827a6ad112c9b1f0c9de12aa7b043d203339f21d8ec7263f",
+   "path": "static/assets/glb/welcome wench exterior.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDlmOWJmYjI2Y2E0YWVjYzgyN2E2YWQxMTJjOWIxZjBjOWRlMTJhYTdiMDQzZDIwMzMzOWYyMWQ4ZWM3MjYzZgpzaXplIDEzNTcwMjYwCg==",
+   "size": 13570260,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/welcome%20wench%20exterior.glb"
+  },
+  {
+   "oid": "f4162ca257a55f66a9ff072b424ced042583e5f654f7557d9ca80cab7c3914fe",
+   "path": "static/assets/glb/welcome wench floor 1 bar.glb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjQxNjJjYTI1N2E1NWY2NmE5ZmYwNzJiNDI0Y2VkMDQyNTgzZTVmNjU0Zjc1NTdkOWNhODBjYWI3YzM5MTRmZQpzaXplIDUwNzA2OTk2Cg==",
+   "size": 50706996,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/glb/welcome%20wench%20floor%201%20bar.glb"
+  },
+  {
+   "oid": "563663c527b28372c28c6b0f25ebb544cc512d9db635f2dab09542fe55a63e15",
+   "path": "static/assets/map01/tron_disk_basket.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTYzNjYzYzUyN2IyODM3MmMyOGM2YjBmMjVlYmI1NDRjYzUxMmQ5ZGI2MzVmMmRhYjA5NTQyZmU1NWE2M2UxNQpzaXplIDE5OTIzMjUK",
+   "size": 1992325,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/map01/tron_disk_basket.png"
+  },
+  {
+   "oid": "bd6c5e1be5f0e1924db5cea4e7122f44840564fb4cddd0e768901788981f77ce",
+   "path": "static/assets/map01/upscaled_wing.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmQ2YzVlMWJlNWYwZTE5MjRkYjVjZWE0ZTcxMjJmNDQ4NDA1NjRmYjRjZGRkMGU3Njg5MDE3ODg5ODFmNzdjZQpzaXplIDIyMDA4MjcK",
+   "size": 2200827,
+   "url": "https://huggingface.co/spaces/kirikir13/VectorVoid-Grid-Wars/resolve/7f9bda33e450eff3f066bbd362b1195e69fb2e20/static/assets/map01/upscaled_wing.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

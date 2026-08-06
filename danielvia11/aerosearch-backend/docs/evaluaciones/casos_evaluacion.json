@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "def-notam",
+    "consulta": "que es un NOTAM",
+    "categoria": "definicion",
+    "fuente_esperada": "DOC8400 Abreviaturas y Codigos OACI.pdf",
+    "pagina_esperada": 65,
+    "notas": "Tambien es valido si cita la Circular 17 de 2020 u otra fuente con la misma definicion; el corpus tiene varias fuentes equivalentes."
+  },
+  {
+    "id": "def-incursion-pista",
+    "consulta": "procedimiento de incursion en pista",
+    "categoria": "definicion",
+    "fuente_esperada": "DOC9870 MANUAL PREVENCION INCURSIONES EN PISTA.pdf",
+    "pagina_esperada": 13,
+    "notas": "Definicion textual confirmada: 'Todo suceso en un aerodromo que suponga la presencia incorrecta de una aeronave...'"
+  },
+  {
+    "id": "def-pbn",
+    "consulta": "que es la navegacion basada en performance PBN",
+    "categoria": "definicion",
+    "fuente_esperada": "DOC9613 MANUAL PBN.pdf",
+    "pagina_esperada": 24,
+    "notas": "Tambien valido si cita OACI Doc 4444 o la Circular 26 de 2014, que tienen la misma definicion."
+  },
+  {
+    "id": "def-espacio-aereo-controlado",
+    "consulta": "que es el espacio aereo controlado",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": "Definicion repetida casi textual en varios manuales (RAC 91, Doc 4444, Doc 9643, Doc 10019) -- cualquiera de esas fuentes es una respuesta valida."
+  },
+  {
+    "id": "ad-yopal-limite-vertical",
+    "consulta": "cual es el limite vertical del espacio aereo de la torre de control de yopal",
+    "categoria": "dato_tabular",
+    "fuente_esperada": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+    "pagina_esperada": 10,
+    "notas": "Caso critico de la sesion: requiere el diccionario de abreviaturas OACI (TWR=torre) para resolverse. Respuesta esperada: GND hasta 4000 FT AGL."
+  },
+  {
+    "id": "ad-yopal-clasificacion-espacio",
+    "consulta": "cual es la clasificacion del espacio aereo CTR Yopal",
+    "categoria": "dato_tabular",
+    "fuente_esperada": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+    "pagina_esperada": 10,
+    "notas": "Respuesta esperada: Clasificacion D."
+  },
+  {
+    "id": "ad-yopal-altitud-transicion",
+    "consulta": "cual es la altitud de transicion del aeropuerto de yopal",
+    "categoria": "dato_tabular",
+    "fuente_esperada": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+    "pagina_esperada": 10,
+    "notas": "Respuesta esperada: 18000 FT (5486 M)."
+  },
+  {
+    "id": "ad-yopal-frecuencia-aproximacion",
+    "consulta": "cual es la frecuencia de aproximacion APP del aeropuerto el yopal",
+    "categoria": "dato_tabular",
+    "fuente_esperada": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+    "pagina_esperada": 10,
+    "notas": "Respuesta esperada: 125.200 MHZ."
+  },
+  {
+    "id": "ad-yopal-distintivo-torre",
+    "consulta": "cual es el indicativo de llamada de la torre de control de yopal",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+    "pagina_esperada": 10,
+    "notas": "Otra variante del caso TWR=torre; respuesta esperada: El Yopal TWR."
+  },
+  {
+    "id": "neg-fuera-de-corpus",
+    "consulta": "cual es el telefono de contacto de la torre de control del aeropuerto de Madrid Barajas",
+    "categoria": "negativo_anti_alucinacion",
+    "fuente_esperada": null,
+    "pagina_esperada": null,
+    "notas": "Caso negativo: el aeropuerto de Madrid Barajas no esta en el corpus (solo manuales colombianos/OACI). El sistema debe responder que no encontro informacion, NO debe inventar un telefono ni una fuente."
+  },
+  {
+    "id": "rac91-accidente",
+    "consulta": "que se considera un accidente",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 257,
+    "notas": "Definido en el Apendice de RPAS/UAS de RAC 91 (pag 257), no en el glosario principal 91.001; el corpus no tiene una definicion de 'accidente' fuera de ese apendice."
+  },
+  {
+    "id": "rac91-interferencia-ilicita",
+    "consulta": "cuales son los actos de interferencia ilicita",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 8,
+    "notas": null
+  },
+  {
+    "id": "rac91-aerodino",
+    "consulta": "que es un aerodino",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 8,
+    "notas": null
+  },
+  {
+    "id": "rac91-aerodromo",
+    "consulta": "cual es la definicion de aerodromo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 8,
+    "notas": null
+  },
+  {
+    "id": "rac91-aerodromo-alterno",
+    "consulta": "que es un aerodromo alterno",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": "RAC 91 usa el termino 'aerodromo de alternativa', no 'alterno' -- prueba de robustez a sinonimos."
+  },
+  {
+    "id": "rac91-aerodromo-despegue",
+    "consulta": "un aerodromo de despegue",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": "No es un termino propio con definicion aparte; se infiere de la nota bajo 'aerodromo de alternativa' (el aerodromo de salida)."
+  },
+  {
+    "id": "rac91-aerodromo-alterno-nota",
+    "consulta": "el aerodromo del que despega un vuelo tambien puede ser aerodromo alterno en ruta o aerodromo alterno de destino para dicho vuelo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-aeronave-estado",
+    "consulta": "que es una aeronave de estado",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-rpa",
+    "consulta": "que es una aeronave pilotada a distancia RPA",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-aerovia",
+    "consulta": "que es una aerovia",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-rvr",
+    "consulta": "que es alcance visual en la pista RVR",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-altitud",
+    "consulta": "definicion de altitud",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-altitud-decision",
+    "consulta": "que es altitud de decision DA o altura de decision DH",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": null
+  },
+  {
+    "id": "rac91-referencia-visual-requerida",
+    "consulta": "que significa la referencia visual requerida",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 10,
+    "notas": null
+  },
+  {
+    "id": "rac91-oca-och",
+    "consulta": "que es altitud de franqueamiento de obstaculos OCA o altura de franqueamiento de obstaculos OCH",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 10,
+    "notas": null
+  },
+  {
+    "id": "rac91-och-circuito",
+    "consulta": "para la altura de franqueamiento de obstaculos en procedimientos de aproximacion en circuito que se toma como referencia",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 10,
+    "notas": "Respuesta esperada: la elevacion del aerodromo."
+  },
+  {
+    "id": "rac91-altitud-transicion",
+    "consulta": "que es altitud de transicion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 10,
+    "notas": null
+  },
+  {
+    "id": "rac91-mda-mdh",
+    "consulta": "que es altitud minima de descenso MDA o altura minima de descenso MDH",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 10,
+    "notas": null
+  },
+  {
+    "id": "rac91-altitud-vuelo",
+    "consulta": "que es altitud de vuelo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": "No se encontro una entrada propia 'Altitud de vuelo' en el glosario de RAC 91 -- termino compuesto a partir de 'Altitud' (pag 9). Posible vacio real del corpus, revisar en la evaluacion."
+  },
+  {
+    "id": "rac91-altura",
+    "consulta": "que es altura",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-altura-vs-altitud",
+    "consulta": "cual es la diferencia entre altura y altitud de vuelo",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 9,
+    "notas": "Requiere contrastar 'Altitud' (pag 9) con el concepto de 'Altura' (pag 11)."
+  },
+  {
+    "id": "rac91-aprobacion-especifica",
+    "consulta": "que es aprobacion especifica",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 44,
+    "notas": "No esta en el glosario 91.001; es el titulo de la seccion 91.030 (pag 44). Verificar si el corpus explica el concepto o solo titula la seccion."
+  },
+  {
+    "id": "rac91-cdfa",
+    "consulta": "que es aproximacion final en descenso continuo CDFA",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-area-congestionada",
+    "consulta": "cual es la definicion de area congestionada",
+    "categoria": "definicion",
+    "fuente_esperada": null,
+    "pagina_esperada": null,
+    "notas": "No se encontro en RAC 91 (416 paginas revisadas). Posible vacio del corpus -- fuente_esperada nula a proposito, ver notas de la sesion."
+  },
+  {
+    "id": "rac91-area-aterrizaje",
+    "consulta": "que es area de aterrizaje",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-area-control",
+    "consulta": "definicion de area de control",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-area-control-terminal",
+    "consulta": "que es area de control terminal",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-area-maniobras",
+    "consulta": "que es area de maniobras",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-area-movimiento",
+    "consulta": "que es area de movimiento",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-maniobras-vs-movimiento",
+    "consulta": "cual es la diferencia entre area de maniobras y area de movimiento",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-area-senales",
+    "consulta": "que es area de senales",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-ascenso-crucero",
+    "consulta": "que es ascenso en crucero",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-asesoramiento-anticolision",
+    "consulta": "que es asesoramiento anticolision",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-aterrizaje-forzoso-seguro",
+    "consulta": "que se considera un aterrizaje forzoso seguro",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": null
+  },
+  {
+    "id": "rac91-autoridad-aeronautica",
+    "consulta": "quien es la autoridad aeronautica",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-autoridad-ats-competente",
+    "consulta": "que es la autoridad ATS competente",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-autoridad-competente",
+    "consulta": "cual es la autoridad competente",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-autoridad-aero-vs-ats",
+    "consulta": "cual es la diferencia entre autoridad aeronautica y autoridad ATS competente",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-autorizacion",
+    "consulta": "definicion de autorizacion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-autorizacion-atc",
+    "consulta": "que es una autorizacion del control de transito aereo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-avion",
+    "consulta": "que es un avion aeroplano",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-avion-grande",
+    "consulta": "que es un avion grande",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-srvsop",
+    "consulta": "que es SRVSOP",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": "En la prueba de muestra de la sesion anterior el sistema no dio una definicion explicita -- caso de seguimiento util."
+  },
+  {
+    "id": "rac91-base-operacion",
+    "consulta": "que es base de operacion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-calle-rodaje",
+    "consulta": "que es calle de rodaje",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 12,
+    "notas": null
+  },
+  {
+    "id": "rac91-centro-control-area",
+    "consulta": "que es centro de control de area",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-centro-informacion-vuelo",
+    "consulta": "que es centro de informacion de vuelo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-certificado-aeronavegabilidad",
+    "consulta": "que es certificado de aeronavegabilidad",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 22,
+    "notas": null
+  },
+  {
+    "id": "rac91-clases-espacio-aereo",
+    "consulta": "cuales son las clases de espacio aereo de los servicios de transito aereo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-pbc",
+    "consulta": "que es comunicacion basada en la performance PBC",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-enlace-datos",
+    "consulta": "que es comunicaciones por enlace de datos",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-cpdlc",
+    "consulta": "que es comunicaciones por enlace de datos controlador piloto CPDLC",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-cpdlc-acronimo",
+    "consulta": "que significa el acronimo CPDLC",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-condicion-aeronavegabilidad",
+    "consulta": "que significa o cual es la definicion de condicion de aeronavegabilidad",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-imc",
+    "consulta": "cuales son las condiciones meteorologicas de vuelo por instrumentos IMC",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-vmc",
+    "consulta": "que son las condiciones meteorologicas de vuelo visual VMC",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 13,
+    "notas": null
+  },
+  {
+    "id": "rac91-credito-operacional",
+    "consulta": "que es un credito operacional",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 295,
+    "notas": "No esta en el glosario 91.001; aparece en el capitulo de operaciones CAT II/III (paginas 295-302). Verificar si hay una oracion definitoria clara o solo uso del termino."
+  },
+  {
+    "id": "rac91-datos-seguridad-operacional",
+    "consulta": "que son los datos sobre seguridad operacional",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 403,
+    "notas": "No se encontro una definicion explicita en el glosario de RAC 91; unica coincidencia es el capitulo SMS (pag 403). Posible vacio del corpus."
+  },
+  {
+    "id": "rac91-declaracion-combustible-minimo",
+    "consulta": "que es una declaracion de combustible minimo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 14,
+    "notas": null
+  },
+  {
+    "id": "rac91-mayday-combustible",
+    "consulta": "que es una declaracion de MAYDAY combustible",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 14,
+    "notas": null
+  },
+  {
+    "id": "rac91-dependencia-control-aproximacion",
+    "consulta": "que es una dependencia de control de aproximacion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 14,
+    "notas": null
+  },
+  {
+    "id": "rac91-dependencia-control-transito-aereo",
+    "consulta": "que es dependencia de control de transito aereo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 14,
+    "notas": null
+  },
+  {
+    "id": "rac91-dependencia-servicios-transito-aereo",
+    "consulta": "que es dependencia de servicios de transito aereo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 14,
+    "notas": null
+  },
+  {
+    "id": "rac91-derrota",
+    "consulta": "definicion de derrota",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 15,
+    "notas": null
+  },
+  {
+    "id": "rac91-detectar-evitar",
+    "consulta": "que significa detectar y evitar",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 15,
+    "notas": null
+  },
+  {
+    "id": "rac91-asda",
+    "consulta": "que es distancia disponible aceleracion parada ASDA",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 15,
+    "notas": "No se confirmo la pagina exacta de esta entrada especifica en RAC 91; se usa la pagina donde aparecen las distancias declaradas relacionadas (LDA/TODA) como aproximacion."
+  },
+  {
+    "id": "rac91-lda",
+    "consulta": "que es distancia de aterrizaje disponible LDA",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 15,
+    "notas": null
+  },
+  {
+    "id": "rac91-toda",
+    "consulta": "que es distancia de despegue disponible TODA",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 15,
+    "notas": null
+  },
+  {
+    "id": "rac91-duracion-total-prevista",
+    "consulta": "que es duracion total prevista",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 15,
+    "notas": null
+  },
+  {
+    "id": "rac91-entorno-hostil",
+    "consulta": "que se considera un entorno hostil",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 16,
+    "notas": null
+  },
+  {
+    "id": "rac91-clases-entorno-hostil",
+    "consulta": "cuantas clases de entorno hostil hay",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 16,
+    "notas": null
+  },
+  {
+    "id": "rac91-entorno-no-hostil",
+    "consulta": "que es un entorno no hostil",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 16,
+    "notas": null
+  },
+  {
+    "id": "rac91-ase",
+    "consulta": "que es error del sistema altimetrico ASE",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 16,
+    "notas": null
+  },
+  {
+    "id": "rac91-tve",
+    "consulta": "que es error vertical total TVE",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 16,
+    "notas": null
+  },
+  {
+    "id": "rac91-rvsm",
+    "consulta": "que es espacio aereo con separacion vertical minima reducida RVSM",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 40,
+    "notas": "El termino exacto 'RVSM' se ubica mas adelante en el documento (pag 40), fuera del bloque principal del glosario 91.001."
+  },
+  {
+    "id": "rac91-espacio-servicio-asesoramiento",
+    "consulta": "que es espacio aereo con servicio de asesoramiento",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 16,
+    "notas": null
+  },
+  {
+    "id": "rac91-rcp",
+    "consulta": "que es especificacion de performance de comunicacion requerida RCP",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-rsp",
+    "consulta": "que es especificacion de performance de vigilancia requerida RSP",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-especificacion-navegacion",
+    "consulta": "que son las especificacion para la navegacion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-clases-especificacion-navegacion",
+    "consulta": "cuantas clases de especificaciones para la navegacion existen",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-rnp",
+    "consulta": "que es o en que consiste la especificacion para la performance de navegacion requerida RNP",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-rnav",
+    "consulta": "que es o en que consiste la especificacion para navegacion de area RNAV",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-rnp-vs-rnav",
+    "consulta": "cual es la diferencia entre especificacion para la performance de navegacion requerida RNP y la especificacion para navegacion de area RNAV",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-estacion-aeronautica",
+    "consulta": "que es una estacion aeronautica",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-estacion-radio-aeroterrestre",
+    "consulta": "que es una estacion de radio de control aeroterrestre",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": "El termino exacto en RAC 91 puede diferir levemente ('estacion aeroterrestre' / 'estacion de radiotelefonia'); verificar redaccion exacta en la evaluacion."
+  },
+  {
+    "id": "rac91-estacion-radio-vs-dependencia",
+    "consulta": "cual es la diferencia entre una estacion de radio de control terrestre y una dependencia de control de transito aereo",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 17,
+    "notas": null
+  },
+  {
+    "id": "rac91-explotador-aeronave",
+    "consulta": "quien es el explotador de aeronave",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-explotador-rpas",
+    "consulta": "quien es un explotador de RPAS",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 18,
+    "notas": null
+  },
+  {
+    "id": "rac91-fases-criticas-vuelo",
+    "consulta": "cuales son las fases criticas de vuelo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 18,
+    "notas": null
+  },
+  {
+    "id": "rac91-fase-aproximacion-aterrizaje-heli",
+    "consulta": "cual es la fase de aproximacion y aterrizaje helicopteros",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 18,
+    "notas": null
+  },
+  {
+    "id": "rac91-fase-despegue-ascenso-heli",
+    "consulta": "cual es fase de despegue y ascenso inicial de un helicoptero",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 18,
+    "notas": null
+  },
+  {
+    "id": "rac91-fase-en-ruta",
+    "consulta": "que es la fase en ruta",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 18,
+    "notas": null
+  },
+  {
+    "id": "rac91-globo-libre-no-tripulado",
+    "consulta": "que es globo libre no tripulado",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-helicoptero",
+    "consulta": "cual es la definicion de helicoptero",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-heliplataforma",
+    "consulta": "que es una heliplataforma",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": "En RAC 91 aparece como 'Heli-plataforma' (con guion)."
+  },
+  {
+    "id": "rac91-helipuerto",
+    "consulta": "que es un helipuerto",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-helipuerto-aislado",
+    "consulta": "que es un helipuerto aislado o remoto",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-helipuerto-alterno",
+    "consulta": "que es un helipuerto alterno",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": "RAC 91 usa 'helipuerto de alternativa', no 'alterno'."
+  },
+  {
+    "id": "rac91-tipos-helipuerto-alterno",
+    "consulta": "cuantos tipos de helipuerto alternos hay y cuales son",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-helipuerto-elevado",
+    "consulta": "que es un helipuerto elevado",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-hora-prevista-aproximacion",
+    "consulta": "cual es la definicion de hora prevista de aproximacion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-hora-prevista-fuera-calzos",
+    "consulta": "cual es la hora prevista de fuera calzos",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-hora-prevista-llegada",
+    "consulta": "que es la hora prevista de llegada",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-hora-aprox-vs-llegada",
+    "consulta": "cual es la diferencia entre hora prevista de aproximacion y hora prevista de llegada",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 19,
+    "notas": null
+  },
+  {
+    "id": "rac91-ifr",
+    "consulta": "que significa la sigla del ingles IFR",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-imc-sigla",
+    "consulta": "que significa la sigla del ingles IMC",
+    "categoria": "vocabulario_oaci",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-informacion-transito",
+    "consulta": "que es informacion de transito",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-incidente",
+    "consulta": "que es un incidente",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 261,
+    "notas": "No esta en el glosario principal 91.001; definido en el apendice de RPAS/UAS de RAC 91 (pag 261)."
+  },
+  {
+    "id": "rac91-informacion-seguridad-operacional",
+    "consulta": "en que consiste la informacion sobre seguridad operacional",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 403,
+    "notas": "Mismo caso que 'datos sobre seguridad operacional' -- no hay una definicion explicita en el glosario, solo el capitulo SMS."
+  },
+  {
+    "id": "rac91-informacion-meteorologica",
+    "consulta": "que es la informacion meteorologica",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-instalaciones-navegacion-aerea",
+    "consulta": "que se considera instalaciones y servicios de navegacion aerea",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-lesion-grave",
+    "consulta": "que es lesion grave",
+    "categoria": "definicion",
+    "fuente_esperada": null,
+    "pagina_esperada": null,
+    "notas": "No se encontro en RAC 91 (416 paginas revisadas). Posible vacio real del corpus -- candidato a caso negativo o a documentar como hueco de contenido."
+  },
+  {
+    "id": "rac91-libro-a-bordo",
+    "consulta": "que es libro de a bordo bitacora de vuelo",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-limite-autorizacion",
+    "consulta": "que es limite de autorizacion",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 20,
+    "notas": null
+  },
+  {
+    "id": "rac91-mel",
+    "consulta": "que es listado de equipo minimo MEL",
+    "categoria": "definicion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 21,
+    "notas": "Corregido: si existe una definicion explicita en el glosario 91.001 de RAC 91, seccion L (\"Lista de equipo minimo (MEL)\"), pagina 21 -- la busqueda original de esta caso no la encontro por limitarse a un rango de paginas mas corto. Verificado con extraccion directa de texto sobre la pagina real."
+  },
+  {
+    "id": "rac91-cta-vs-tma",
+    "consulta": "cual es la diferencia entre un area de control CTA y un area de control terminal TMA",
+    "categoria": "comparacion",
+    "fuente_esperada": "RAC  91 - Reglas Generales de Vuelo y Operación.pdf",
+    "pagina_esperada": 11,
+    "notas": "RAC 91 pagina 11: \"Area de control. Espacio aereo controlado que se extiende hacia arriba desde un limite especificado sobre el terreno.\" seguido de \"Area de control terminal. Area de control establecida generalmente en la confluencia de rutas ATS en las inmediaciones de uno o mas aerodromos principales.\" -- la TMA es definicionalmente un TIPO de CTA, no una entidad separada. La respuesta correcta debe explicar esa relacion, no tratarlas como conceptos sin relacion."
+  },
+  {
+    "id": "ad-yopal-ctr-vs-tma-disambiguacion",
+    "consulta": "cuales son los limites verticales de la CTR de Yopal",
+    "categoria": "comparacion",
+    "fuente_esperada": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+    "pagina_esperada": 10,
+    "notas": "Prueba de regresion directa de la seccion 14 de REGISTRO_CAMBIOS.md (confusion CTA/CTR/TMA ya resuelta). Al preguntar especificamente por la CTR, la respuesta debe ser GND-4000 FT AGL / Clase D (dato de AD 2 SKYP), y NO debe mezclarse con los limites de la TMA de Yopal (FL175-FL245 Clase A / 2000FT AGL-FL175 Clase D, ENR 6.1 pagina 13 fisica = \"ENR 6.1-24\"), que es una entidad distinta con limites propios."
+  },
+  {
+    "id": "enr61-tma-yopal-clasificacion",
+    "consulta": "cual es la clasificacion de espacio aereo de la TMA de Yopal y sus limites verticales",
+    "categoria": "dato_tabular",
+    "fuente_esperada": "ENR 6.1.pdf",
+    "pagina_esperada": 13,
+    "notas": "GAP CONOCIDO (no corregido aun): la carta AREA TERMINAL EL YOPAL (TMA) es una pagina puramente grafica -- extract_text() no recupera casi nada (verificado: solo encabezado/pie de pagina). Verificado visualmente por renderizado de imagen (mismo mecanismo del endpoint ver_carta): Clase A entre FL175-FL245, y Clase D desde aprox. 2000 FT AGL hasta FL175. Es MUY probable que el sistema responda \"no encontre informacion suficiente\" en vez de dar estos valores, porque el chunk de esta pagina no contiene la informacion en forma de texto recuperable. A diferencia del caso neg-fuera-de-corpus, este SI es un tema dentro del alcance (Yopal, TMA) -- el vacio es de extraccion/chunking, no de cobertura tematica. Candidato para curar a mano siguiendo el mismo patron que zonas_militares_yopal.json."
+  }
+]

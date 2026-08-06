@@ -1,0 +1,281 @@
+{
+ "captured_at": "2026-08-06T03:15:39Z",
+ "hf_metadata": {
+  "_id": "69e12278425238389dfca1fc",
+  "author": "philohas",
+  "cardData": {
+   "colorFrom": "gray",
+   "colorTo": "gray",
+   "emoji": "📦",
+   "sdk": "static",
+   "tags": [
+    "deepsite-v4"
+   ],
+   "title": "TLS"
+  },
+  "createdAt": "2026-04-16T17:55:04.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://philohas-deepsite-project-9fk1z.static.hf.space",
+  "id": "philohas/deepsite-project-9fk1z",
+  "lastModified": "2026-08-05T20:31:21.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "f27c9796250a32856e9dc93c87379a60eb18ea0c",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "api.php"
+   },
+   {
+    "rfilename": "api.php (inside function handleGet, before jsonResponse($data) line)"
+   },
+   {
+    "rfilename": "api.php (inside function handlePost, before case 'send_otp_email':)"
+   },
+   {
+    "rfilename": "api.php (inside function handlePost, before the default case)"
+   },
+   {
+    "rfilename": "api.php (inside handleGet, just before the final jsonResponse, add this after fetching other tables)"
+   },
+   {
+    "rfilename": "api.php (inside handleLogin function, replace the jsonResponse success)"
+   },
+   {
+    "rfilename": "api.php (inside handleLogin, the jsonResponse success block)"
+   },
+   {
+    "rfilename": "clean_db.php"
+   },
+   {
+    "rfilename": "clean_db_v2.php"
+   },
+   {
+    "rfilename": "config.php"
+   },
+   {
+    "rfilename": "dashboard.js"
+   },
+   {
+    "rfilename": "dashboard.js (add after the constructor, before the checkLoginStatus)"
+   },
+   {
+    "rfilename": "dashboard.js (after the constructor, add this.userPermissions = [])"
+   },
+   {
+    "rfilename": "dashboard.js (after the constructor, before the init method)"
+   },
+   {
+    "rfilename": "dashboard.js (after the renderPasswordVault method, before renderAdminFinances)"
+   },
+   {
+    "rfilename": "dashboard.js (deleteBooking method, add permission check at top)"
+   },
+   {
+    "rfilename": "dashboard.js (deletePassword method, add check before confirm)"
+   },
+   {
+    "rfilename": "dashboard.js (deletePoster)"
+   },
+   {
+    "rfilename": "dashboard.js (deleteStaff method)"
+   },
+   {
+    "rfilename": "dashboard.js (generateInvoiceForBooking)"
+   },
+   {
+    "rfilename": "dashboard.js (generateQuoteForBooking)"
+   },
+   {
+    "rfilename": "dashboard.js (inside class DashboardApp, after the constructor, add before init())"
+   },
+   {
+    "rfilename": "dashboard.js (inside deletePassword)"
+   },
+   {
+    "rfilename": "dashboard.js (inside deletePoster)"
+   },
+   {
+    "rfilename": "dashboard.js (inside deleteStaff)"
+   },
+   {
+    "rfilename": "dashboard.js (inside generateInvoiceForBooking)"
+   },
+   {
+    "rfilename": "dashboard.js (inside generateQuoteForBooking)"
+   },
+   {
+    "rfilename": "dashboard.js (inside handleLogin, after the line that sets this.currentManager, but before sessionStorage.setItem)"
+   },
+   {
+    "rfilename": "dashboard.js (inside handleLogin, after this.isLoggedIn = true line, inside the try block)"
+   },
+   {
+    "rfilename": "dashboard.js (inside handleLogin, the fallback block for master credentials)"
+   },
+   {
+    "rfilename": "dashboard.js (inside handleLogin, the fallback master login)"
+   },
+   {
+    "rfilename": "dashboard.js (inside postLoginInit, after the startInactivityTimer line)"
+   },
+   {
+    "rfilename": "dashboard.js (inside saveBookingExpense)"
+   },
+   {
+    "rfilename": "dashboard.js (inside savePassword)"
+   },
+   {
+    "rfilename": "dashboard.js (inside savePoster)"
+   },
+   {
+    "rfilename": "dashboard.js (inside saveStaff, before the final try block)"
+   },
+   {
+    "rfilename": "dashboard.js (inside showStaffModal, before the closing of the form)"
+   },
+   {
+    "rfilename": "dashboard.js (saveBookingExpense)"
+   },
+   {
+    "rfilename": "dashboard.js (savePassword method)"
+   },
+   {
+    "rfilename": "dashboard.js (savePoster)"
+   },
+   {
+    "rfilename": "dashboard.js (the deleteBooking function)"
+   },
+   {
+    "rfilename": "dashboard.js (the verifyAccessAndNavigate method)"
+   },
+   {
+    "rfilename": "data-manager.js"
+   },
+   {
+    "rfilename": "data-manager.js (after deletePayment method, before exportData method)"
+   },
+   {
+    "rfilename": "data-manager.js (after the deletePayment method, before the exportData)"
+   },
+   {
+    "rfilename": "data-manager.js (inside loadData, after merging settings into this.data = { ... })"
+   },
+   {
+    "rfilename": "data-manager.js (inside loadData, after the line `this.data = { ... }`)"
+   },
+   {
+    "rfilename": "data-manager.js (inside the constructor, this.defaultData object)"
+   },
+   {
+    "rfilename": "data-manager.js (this.defaultData object – add roles array)"
+   },
+   {
+    "rfilename": "find-garbage.php"
+   },
+   {
+    "rfilename": "images/ChatGPT Image May 8, 2026, 04_45_34 PM.png"
+   },
+   {
+    "rfilename": "images/EC.png"
+   },
+   {
+    "rfilename": "images/NN.png"
+   },
+   {
+    "rfilename": "images/Screenshot 2026-04-25 195613.png"
+   },
+   {
+    "rfilename": "images/Screenshot 2026-06-04 152937.png"
+   },
+   {
+    "rfilename": "images/Screenshot 2026-06-04 153017.png"
+   },
+   {
+    "rfilename": "images/VV.png"
+   },
+   {
+    "rfilename": "images/tourluxia logo (1)_page-0001.jpg"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "index.html (just after the Admin button in mobile nav, before the closing </nav>)"
+   },
+   {
+    "rfilename": "index.html (the User Management button in sidebar)"
+   },
+   {
+    "rfilename": "index.html (the mobile bottom nav – Admin button)"
+   },
+   {
+    "rfilename": "index.html (the sidebar <nav> section – replace the Admin section)"
+   },
+   {
+    "rfilename": "init_db.php"
+   },
+   {
+    "rfilename": "init_db.php (add after the last \"create table\" statement)"
+   },
+   {
+    "rfilename": "init_db.php (in the try block, after all the addColumnIfMissing calls for AI settings)"
+   },
+   {
+    "rfilename": "init_db.php (inside the `addColumnIfMissing` calls, after last email one)"
+   },
+   {
+    "rfilename": "init_db.php (inside the try block, after all the `addColumnIfMissing` calls)"
+   },
+   {
+    "rfilename": "sample_data.php"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "philohas-deepsite-project-9fk1z",
+  "tags": [
+   "static",
+   "deepsite-v4",
+   "region:us"
+  ],
+  "usedStorage": 2137038
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "philohas/deepsite-project-9fk1z",
+ "repo_type": "spaces",
+ "sha": "f27c9796250a32856e9dc93c87379a60eb18ea0c",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/philohas/deepsite-project-9fk1z"
+}

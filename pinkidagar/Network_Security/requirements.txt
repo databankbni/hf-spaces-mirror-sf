@@ -1,0 +1,17 @@
+python-dotenv
+pandas
+numpy
+pymongo[srv]
+dnspython
+certifi
+scikit-learn
+mlflow
+pyaml
+dagshub
+fastapi
+uvicorn
+python-multipart
+jinja2
+email_validator
+##-e .
+

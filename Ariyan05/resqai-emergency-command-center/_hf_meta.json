@@ -1,0 +1,77 @@
+{
+ "captured_at": "2026-08-04T13:22:13Z",
+ "hf_metadata": {
+  "_id": "6a4691d3a585a924f9fe8a3b",
+  "author": "Ariyan05",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "yellow",
+   "colorTo": "blue",
+   "emoji": "😻",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Resqai Emergency Command Center"
+  },
+  "createdAt": "2026-07-02T16:29:07.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://ariyan05-resqai-emergency-command-center.hf.space",
+  "id": "Ariyan05/resqai-emergency-command-center",
+  "lastModified": "2026-07-05T04:03:36.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "ariyan05-resqai-emergency-command-center.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "ad364c4f65b4f766078ee28ede04e1e2146afd24",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "ariyan05-resqai-emergency-command-center",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Ariyan05/resqai-emergency-command-center",
+ "repo_type": "spaces",
+ "sha": "ad364c4f65b4f766078ee28ede04e1e2146afd24",
+ "web_url": "https://huggingface.co/spaces/Ariyan05/resqai-emergency-command-center"
+}

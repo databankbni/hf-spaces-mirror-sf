@@ -1,0 +1,177 @@
+{
+ "captured_at": "2026-08-04T14:32:53Z",
+ "hf_metadata": {
+  "_id": "6a2bee6d69d81eb60ca77613",
+  "author": "RCaz",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "purple",
+   "colorTo": "purple",
+   "emoji": "👀",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.18.0",
+   "short_description": "A Multi-Agent Research Synthesizer",
+   "title": "Dual Lens"
+  },
+  "createdAt": "2026-06-12T11:33:01.000Z",
+  "datasets": [
+   "facebook/voxpopuli"
+  ],
+  "disabled": false,
+  "gated": false,
+  "host": "https://rcaz-build-small-hackathon-thousand-tokens-world.hf.space",
+  "id": "RCaz/Build_small_hackathon_Thousand_tokens_world",
+  "lastModified": "2026-07-17T14:42:04.000Z",
+  "likes": 0,
+  "models": [
+   "CohereLabs/cohere-transcribe-03-2026",
+   "google/gemma-4-26B-A4B-it",
+   "google/gemma-4-26B-A4B-it-assistant",
+   "openbmb/VoxCPM2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "rcaz-build-small-hackathon-thousand-tokens-world.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.0",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "76c0f52aca821a115a1c123aafa8898bdbb0d4ea",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "76c0f52aca821a115a1c123aafa8898bdbb0d4ea",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".github/workflows/deploy-modal.yml"
+   },
+   {
+    "rfilename": ".github/workflows/deploy-spaces.yml"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "AGENTS.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "TODO_ME.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "config/agent.yaml"
+   },
+   {
+    "rfilename": "crew2.py"
+   },
+   {
+    "rfilename": "dev.ipynb"
+   },
+   {
+    "rfilename": "doc/doc_crewai_agent.md"
+   },
+   {
+    "rfilename": "doc/doc_crewai_production.md"
+   },
+   {
+    "rfilename": "doc/doc_crewai_skills.md"
+   },
+   {
+    "rfilename": "doc/doc_crewai_tool.md"
+   },
+   {
+    "rfilename": "doc/doc_crewai_training.md"
+   },
+   {
+    "rfilename": "doc/doc_phoenix_tracing.md"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "setup_env.sh"
+   },
+   {
+    "rfilename": "skills/gemma4-image-prompting.md"
+   },
+   {
+    "rfilename": "skills/semantic-clarification.md"
+   },
+   {
+    "rfilename": "tests/__init__.py"
+   },
+   {
+    "rfilename": "tests/test_app.py"
+   },
+   {
+    "rfilename": "tests/test_crew2.py"
+   },
+   {
+    "rfilename": "tests/test_flux_generator.py"
+   },
+   {
+    "rfilename": "tests/test_transcribe_generator.py"
+   },
+   {
+    "rfilename": "tests/test_unsloth_finetune.py"
+   },
+   {
+    "rfilename": "tests/test_vllm_inference.py"
+   },
+   {
+    "rfilename": "tests/test_voxcpm_generator.py"
+   },
+   {
+    "rfilename": "todo.md"
+   },
+   {
+    "rfilename": "transcribe_generator.py"
+   },
+   {
+    "rfilename": "vllm_inference.py"
+   },
+   {
+    "rfilename": "voxcpm_generator.py"
+   }
+  ],
+  "subdomain": "rcaz-build-small-hackathon-thousand-tokens-world",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "RCaz/Build_small_hackathon_Thousand_tokens_world",
+ "repo_type": "spaces",
+ "sha": "76c0f52aca821a115a1c123aafa8898bdbb0d4ea",
+ "web_url": "https://huggingface.co/spaces/RCaz/Build_small_hackathon_Thousand_tokens_world"
+}

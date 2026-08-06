@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:41:04Z",
+ "hf_metadata": {
+  "sha": "f792d4721acd9019ea16af23b17a948248526e68"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "meetcngh/jagmeet-portfolio",
+ "repo_type": "spaces",
+ "sha": "f792d4721acd9019ea16af23b17a948248526e68",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/meetcngh/jagmeet-portfolio"
+}

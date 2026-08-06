@@ -1,0 +1,10 @@
+constructor() {
+        this.currentPage = 'dashboard';
+        this.isLoggedIn = false;
+        this.currentManager = null;
+        this.userPermissions = [];
+        this.otpValue = null;
+        ...
+        this.analysisYear = new Date().getFullYear();
+        this.init();
+    }

@@ -1,0 +1,20 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "ea5793dabfa9d64e77345c2a4fda09c42c0fdd5827c59cdec4dd3ad5e1a2e9c1",
+   "path": "sentiment_classifier_multimodal.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWE1NzkzZGFiZmE5ZDY0ZTc3MzQ1YzJhNGZkYTA5YzQyYzBmZGQ1ODI3YzU5Y2RlYzRkZDNhZDVlMWEyZTljMQpzaXplIDI0NDQ3NDUzCg==",
+   "size": 24447453,
+   "url": "https://huggingface.co/spaces/Uris001/equity-research-platform/resolve/bbae1c8ef5c2c6d2b99210ad6bb37b8bbccd4e51/sentiment_classifier_multimodal.pkl"
+  },
+  {
+   "oid": "94654ee6fab450fde8d49de1b9f59964982fe9eacdc2e695e45878806524f0c2",
+   "path": "sentiment_clf.joblib",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OTQ2NTRlZTZmYWI0NTBmZGU4ZDQ5ZGUxYjlmNTk5NjQ5ODJmZTllYWNkYzJlNjk1ZTQ1ODc4ODA2NTI0ZjBjMgpzaXplIDEzMjA2NjAK",
+   "size": 1320660,
+   "url": "https://huggingface.co/spaces/Uris001/equity-research-platform/resolve/bbae1c8ef5c2c6d2b99210ad6bb37b8bbccd4e51/sentiment_clf.joblib"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

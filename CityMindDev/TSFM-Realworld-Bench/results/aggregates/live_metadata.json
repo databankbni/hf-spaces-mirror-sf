@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-07-30T04:35:52.403587+00:00",
+  "scope": "Canonical metrics-only release history when available; otherwise legacy release history plus latest allowlisted snapshots",
+  "release_deduplication": "One row per model, dataset, data source timestamp, and prediction length",
+  "dataset_aggregation": "Arithmetic mean over releases, then equal-weight mean over datasets",
+  "persistence": "Public aggregates contain metric rows only. Forecast/target snapshots may be retained privately for audit and are excluded from Space uploads.",
+  "metric_version": "livehouse-canonical-v1",
+  "normalization": "Context-only z-normalization for MSE/RMSE and quantile-CRPS; original-scale MAPE",
+  "mape": "Original-scale p50 MAPE; omitted when any target is too close to zero",
+  "crps": "Twice the mean pinball loss over q=0.1,...,0.9 after context-only z-normalization",
+  "rtg": "100 * (MSE_seasonal_naive - MSE_model) / (MSE_seasonal_naive + MSE_model) on metrics-only matched releases",
+  "ranking": "Dataset-balanced pairwise MSE/CRPS win rate on shared releases; eligible pairs require >=30 releases, >=5 datasets, and >=7 days of coverage; official models require >=3 opponents in the main comparison component",
+  "temporal_metrics": "Per-dataset MSE stability and Kendall tau, then equal-weight mean over datasets",
+  "num_models": 12,
+  "num_datasets": 13,
+  "num_model_releases": 27830,
+  "num_unique_releases": 2741,
+  "fixed_windows": {
+    "1d": {
+      "days": 1,
+      "num_model_releases": 180,
+      "num_unique_releases": 15,
+      "ranking_scope": "Cumulative release history through reference_time",
+      "metrics_scope": "Trailing 24 hours through reference_time"
+    },
+    "7d": {
+      "days": 7,
+      "num_model_releases": 2478,
+      "num_unique_releases": 207,
+      "ranking_scope": "Cumulative release history through reference_time",
+      "metrics_scope": "Trailing 168 hours through reference_time"
+    },
+    "30d": {
+      "days": 30,
+      "num_model_releases": 26603,
+      "num_unique_releases": 2553,
+      "ranking_scope": "Cumulative release history through reference_time",
+      "metrics_scope": "Trailing 720 hours through reference_time"
+    }
+  },
+  "protocol_counts": {
+    "historical-snapshot-recompute": 22388,
+    "prequential-v1": 5442
+  }
+}

@@ -1,0 +1,388 @@
+{% extends "base.html" %}
+
+{% block title %}Proxies - Proxy Pool Manager{% endblock %}
+
+{% block head_extra %}
+<style>
+    /* 12 列宽表：收紧字号与内边距，长文本列省略号截断，保证容器内完整可见 */
+    .proxies-table th, .proxies-table td { padding: 6px 7px; font-size: 12.5px; }
+    .proxies-table .col-name { max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .proxies-table .col-secret { max-width: 64px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .proxies-table th:last-child, .proxies-table td:last-child { text-align: right; }
+</style>
+{% endblock %}
+
+{% block content %}
+{% macro sortIndicator(column, current_sort_by, current_sort_order) -%}
+{% if current_sort_by == column %}
+<span class="sort-indicator">{{ '▲' if current_sort_order == 'asc' else '▼' }}</span>
+{% else %}
+<span class="sort-indicator" style="opacity:0.3;">⇅</span>
+{% endif %}
+{%- endmacro %}
+
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">代理列表</span>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+        <div class="toolbar-group">
+            <label>Status</label>
+            <select id="f-status" onchange="applyFilter('is_active', this.value)">
+                <option value="">All</option>
+                <option value="true" {{ 'selected' if is_active == true else '' }}>Active</option>
+                <option value="false" {{ 'selected' if is_active == false else '' }}>Inactive</option>
+            </select>
+        </div>
+        <div class="toolbar-group">
+            <label>Protocol</label>
+            <select id="f-protocol" onchange="applyFilter('protocol', this.value)">
+                <option value="">All</option>
+                <option value="http" {{ 'selected' if protocol == 'http' else '' }}>HTTP</option>
+                <option value="https" {{ 'selected' if protocol == 'https' else '' }}>HTTPS</option>
+                <option value="socks5" {{ 'selected' if protocol == 'socks5' else '' }}>SOCKS5</option>
+            </select>
+        </div>
+        <div class="toolbar-group">
+            <label>Name</label>
+            <input type="text" id="f-name" placeholder="Search..." value="{{ name or '' }}" oninput="debounceName(this.value)">
+        </div>
+        <div class="toolbar-group">
+            <label>Country</label>
+            <input type="text" id="f-country" placeholder="e.g. US" value="{{ country or '' }}" oninput="debounceCountry(this.value)">
+        </div>
+        <div class="toolbar-group">
+            <label>Source</label>
+            <input type="text" id="f-source" placeholder="Search..." value="{{ source or '' }}" oninput="debounceSource(this.value)">
+        </div>
+        <div class="toolbar-group">
+            <label>Speed</label>
+            <input type="number" id="f-speed-min" placeholder="Min" value="{{ speed_min if speed_min is not none else '' }}" min="0" step="0.1" onchange="applySpeedFilter()">
+            <span class="text-muted">~</span>
+            <input type="number" id="f-speed-max" placeholder="Max" value="{{ speed_max if speed_max is not none else '' }}" min="0" step="0.1" onchange="applySpeedFilter()">
+        </div>
+        <div class="toolbar-group">
+            <label>Per page</label>
+            <select id="f-page-size" onchange="applyFilter('page_size', this.value)">
+                <option value="10" {{ 'selected' if page_size == 10 else '' }}>10</option>
+                <option value="20" {{ 'selected' if page_size == 20 else '' }}>20</option>
+                <option value="50" {{ 'selected' if page_size == 50 else '' }}>50</option>
+                <option value="100" {{ 'selected' if page_size == 100 else '' }}>100</option>
+            </select>
+        </div>
+        <a href="/proxies" class="btn btn-sm btn-outline">Reset</a>
+    </div>
+
+    <!-- Active filter tags -->
+    <div class="filter-tags" id="filter-tags"></div>
+
+    <!-- Range info -->
+    <div class="range-info">
+        {% set total_pages = ((total / page_size)|round(0, 'ceil'))|int %}
+        Showing <strong>{{ ((page - 1) * page_size) + 1 }}</strong>–<strong>{{ [page * page_size, total]|min }}</strong> of <strong>{{ total }}</strong> proxies
+        {% if total_pages > 1 %} · Page <strong>{{ page }}</strong> / <strong>{{ total_pages }}</strong>{% endif %}
+    </div>
+
+    <div class="table-wrap">
+        <table class="proxies-table">
+            <thead>
+                <tr>
+                    <th onclick="sortBy('name')">Name {{ sortIndicator('name', sort_by, sort_order) }}</th>
+                    <th onclick="sortBy('ip')">IP {{ sortIndicator('ip', sort_by, sort_order) }}</th>
+                    <th onclick="sortBy('port')">Port {{ sortIndicator('port', sort_by, sort_order) }}</th>
+                    <th onclick="sortBy('protocol')">Protocol {{ sortIndicator('protocol', sort_by, sort_order) }}</th>
+                    <th>Password</th>
+                    <th>SNI</th>
+                    <th onclick="sortBy('country')">Country {{ sortIndicator('country', sort_by, sort_order) }}</th>
+                    <th onclick="sortBy('speed')">Speed {{ sortIndicator('speed', sort_by, sort_order) }}</th>
+                    <th onclick="sortBy('score')">Score {{ sortIndicator('score', sort_by, sort_order) }}</th>
+                    <th onclick="sortBy('is_active')">Status {{ sortIndicator('is_active', sort_by, sort_order) }}</th>
+                    <th>Verify Data</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for proxy in proxies %}
+                <tr>
+                    <td class="col-name" title="{{ proxy.name or '' }}">{{ proxy.name or '-' }}</td>
+                    <td><code>{{ proxy.ip }}</code></td>
+                    <td><strong>{{ proxy.port }}</strong></td>
+                    <td><span class="protocol-badge">{{ proxy.protocol }}</span></td>
+                    <td class="col-secret" title="{{ proxy.password or '' }}"><code>{{ proxy.password or '-' }}</code></td>
+                    <td class="col-secret" title="{{ proxy.sni or '' }}"><code>{{ proxy.sni or '-' }}</code></td>
+                    <td>{{ proxy.country or '-' }}</td>
+                    <td>
+                        {% if proxy.speed %}
+                        <span class="text-success">{{ '%.2f'|format(proxy.speed) }}s</span>
+                        {% else %}
+                        <span class="text-muted">-</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        <span class="score-bar"><span class="score-fill" style="width: {{ proxy.score }}%"></span></span>
+                        <strong>{{ proxy.score }}</strong>
+                    </td>
+                    <td>
+                        <span class="badge {{ 'badge-active' if proxy.is_active else 'badge-inactive' }}">
+                            {{ 'Active' if proxy.is_active else 'Inactive' }}
+                        </span>
+                    </td>
+                    <td>
+                        {% if proxy.is_active and proxy.verifydata %}
+                        <button class="btn btn-soft btn-sm" onclick='showVerifyData("{{ proxy.ip }}", "{{ proxy.port }}", {{ proxy.verifydata|tojson|safe }})'>View</button>
+                        {% else %}
+                        <span class="text-muted">-</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        <button class="btn btn-danger btn-sm" onclick="deleteProxy('{{ proxy.ip }}', {{ proxy.port }}, '{{ proxy.protocol }}')">Delete</button>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination-bar">
+        <div class="pagination">
+            {% set total_pages = ((total / page_size)|round(0, 'ceil'))|int %}
+            <a href="?{{ base_qs }}{% if base_qs %}&{% endif %}page={{ page - 1 }}" class="{{ 'disabled' if page <= 1 else '' }}">&laquo;</a>
+
+            {% if total_pages <= 7 %}
+                {% for p in range(1, total_pages + 1) %}
+                    {% if p == page %}
+                    <span class="active">{{ p }}</span>
+                    {% else %}
+                    <a href="?{{ base_qs }}{% if base_qs %}&{% endif %}page={{ p }}">{{ p }}</a>
+                    {% endif %}
+                {% endfor %}
+            {% else %}
+                {# Always show page 1 #}
+                {% if page == 1 %}
+                <span class="active">1</span>
+                {% else %}
+                <a href="?{{ base_qs }}{% if base_qs %}&{% endif %}page=1">1</a>
+                {% endif %}
+
+                {% if page > 3 %}
+                <span class="ellipsis">...</span>
+                {% endif %}
+
+                {% for p in range([2, page - 1]|max, [total_pages, page + 2]|min + 1) %}
+                    {% if p == page %}
+                    <span class="active">{{ p }}</span>
+                    {% else %}
+                    <a href="?{{ base_qs }}{% if base_qs %}&{% endif %}page={{ p }}">{{ p }}</a>
+                    {% endif %}
+                {% endfor %}
+
+                {% if page < total_pages - 2 %}
+                <span class="ellipsis">...</span>
+                {% endif %}
+
+                {% if page == total_pages %}
+                <span class="active">{{ total_pages }}</span>
+                {% else %}
+                <a href="?{{ base_qs }}{% if base_qs %}&{% endif %}page={{ total_pages }}">{{ total_pages }}</a>
+                {% endif %}
+            {% endif %}
+
+            <a href="?{{ base_qs }}{% if base_qs %}&{% endif %}page={{ page + 1 }}" class="{{ 'disabled' if page >= total_pages else '' }}">&raquo;</a>
+        </div>
+
+        <div class="goto-form">
+            <span>Go to</span>
+            <input type="number" id="goto-page" min="1" max="{{ total_pages }}" value="{{ page }}" onkeydown="if(event.key==='Enter')gotoPage(this.value)">
+            <button class="btn btn-sm" onclick="gotoPage(document.getElementById('goto-page').value)">Go</button>
+        </div>
+    </div>
+</div>
+
+<!-- Verify Data Modal -->
+<div id="verifyDataModal" class="modal-overlay" onclick="closeVerifyDataModal(event)">
+    <div class="modal-box" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <span class="modal-title" id="verifyDataTitle">Verify Data</span>
+            <button class="modal-close" onclick="hideVerifyDataModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <pre id="verifyDataContent"></pre>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+        // ---- URL helpers ----
+        const currentParams = new URLSearchParams(window.location.search);
+
+        function buildUrl(overrides) {
+            const params = new URLSearchParams(window.location.search);
+            for (const [k, v] of Object.entries(overrides)) {
+                if (v === '' || v === null || v === undefined) {
+                    params.delete(k);
+                } else {
+                    params.set(k, v);
+                }
+            }
+            // Remove empty values for clean URL
+            for (const [k, v] of Array.from(params.entries())) {
+                if (v === '') params.delete(k);
+            }
+            const qs = params.toString();
+            return qs ? '?' + qs : '';
+        }
+
+        function applyFilter(key, value) {
+            const overrides = { [key]: value, page: 1 };
+            window.location.href = '/proxies' + buildUrl(overrides);
+        }
+
+        function sortBy(column) {
+            let order = 'desc';
+            if (currentParams.get('sort_by') === column && currentParams.get('sort_order') !== 'asc') {
+                order = 'asc';
+            }
+            window.location.href = '/proxies' + buildUrl({ sort_by: column, sort_order: order, page: 1 });
+        }
+
+        function applySpeedFilter() {
+            const minVal = document.getElementById('f-speed-min').value;
+            const maxVal = document.getElementById('f-speed-max').value;
+            const overrides = { page: 1 };
+            if (minVal !== '') overrides.speed_min = minVal;
+            else overrides.speed_min = '';
+            if (maxVal !== '') overrides.speed_max = maxVal;
+            else overrides.speed_max = '';
+            window.location.href = '/proxies' + buildUrl(overrides);
+        }
+
+        function gotoPage(p) {
+            const totalPages = {{ ((total / page_size)|round(0, 'ceil'))|int }};
+            let page = parseInt(p, 10);
+            if (isNaN(page) || page < 1) page = 1;
+            if (page > totalPages) page = totalPages;
+            window.location.href = '/proxies' + buildUrl({ page });
+        }
+
+        // ---- Debounced real-time search ----
+        let _nameTimer = null, _countryTimer = null, _sourceTimer = null;
+
+        function debounceName(val) {
+            clearTimeout(_nameTimer);
+            _nameTimer = setTimeout(() => applyFilter('name', val), 400);
+        }
+        function debounceCountry(val) {
+            clearTimeout(_countryTimer);
+            _countryTimer = setTimeout(() => applyFilter('country', val), 400);
+        }
+        function debounceSource(val) {
+            clearTimeout(_sourceTimer);
+            _sourceTimer = setTimeout(() => applyFilter('source', val), 400);
+        }
+
+        // ---- Active filter tags ----
+        function renderFilterTags() {
+            const tags = [];
+            const params = new URLSearchParams(window.location.search);
+
+            const labelMap = {
+                is_active: { true: 'Status: Active', false: 'Status: Inactive' },
+                protocol: v => `Protocol: ${v.toUpperCase()}`,
+                name: v => `Name: ${v}`,
+                country: v => `Country: ${v}`,
+                source: v => `Source: ${v}`,
+                sort_by: v => `Sort: ${v}`,
+                speed_min: v => `Speed ≥ ${v}s`,
+                speed_max: v => `Speed ≤ ${v}s`,
+            };
+
+            for (const [key, val] of params) {
+                if (key === 'page' || key === 'page_size' || key === 'sort_order') continue;
+                let label;
+                const map = labelMap[key];
+                if (typeof map === 'function') {
+                    label = map(val);
+                } else if (map && map[val]) {
+                    label = map[val];
+                } else if (map) {
+                    label = `${key}: ${val}`;
+                } else {
+                    continue;
+                }
+
+                const removeParams = new URLSearchParams(window.location.search);
+                removeParams.delete(key);
+                removeParams.delete('page');
+                const qs = removeParams.toString();
+                const href = qs ? '?' + qs : '';
+                tags.push(`<span class="filter-tag">${label}<a href="${href}">&times;</a></span>`);
+            }
+
+            document.getElementById('filter-tags').innerHTML = tags.join('');
+        }
+
+        renderFilterTags();
+
+        // ---- Delete proxy ----
+        async function deleteProxy(ip, port, protocol) {
+            if (!confirm('Delete proxy ' + ip + ':' + port + '?')) return;
+            try {
+                const resp = await fetch('/api/proxy/' + encodeURIComponent(protocol) + '/' + ip + '/' + port, { method: 'DELETE' });
+                if (resp.ok) {
+                    location.reload();
+                } else {
+                    alert('Failed to delete proxy');
+                }
+            } catch (e) {
+                alert('Error: ' + e.message);
+            }
+        }
+
+        // ---- Verify Data Modal ----
+        function showVerifyData(ip, port, data) {
+            const modal = document.getElementById('verifyDataModal');
+            const title = document.getElementById('verifyDataTitle');
+            const content = document.getElementById('verifyDataContent');
+
+            title.textContent = 'Verify Data — ' + ip + ':' + port;
+
+            let displayText = '';
+            if (data && typeof data === 'string' && data.trim()) {
+                try {
+                    const parsed = JSON.parse(data);
+                    displayText = JSON.stringify(parsed, null, 2);
+                } catch (e) {
+                    displayText = data;
+                }
+            } else if (data && typeof data === 'object') {
+                displayText = JSON.stringify(data, null, 2);
+            } else {
+                displayText = 'No verify data available.';
+            }
+
+            content.textContent = displayText;
+            modal.classList.add('show');
+        }
+
+        function hideVerifyDataModal() {
+            document.getElementById('verifyDataModal').classList.remove('show');
+        }
+
+        function closeVerifyDataModal(event) {
+            if (event.target === document.getElementById('verifyDataModal')) {
+                hideVerifyDataModal();
+            }
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                hideVerifyDataModal();
+            }
+        });
+    </script>
+{% endblock %}

@@ -1,0 +1,222 @@
+{
+ "captured_at": "2026-08-04T13:54:13Z",
+ "hf_metadata": {
+  "_id": "6a3cff0f08968c7211dda996",
+  "author": "MF625",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "red",
+   "colorTo": "red",
+   "emoji": "🏦",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "XmovAvatar Bank Card Loss Reporting"
+  },
+  "createdAt": "2026-06-25T10:12:31.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mf625-bank-loss-report.hf.space",
+  "id": "MF625/bank-loss-report",
+  "lastModified": "2026-07-29T03:45:37.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mf625-bank-loss-report.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "12b81d00c15161183c4e7ea1b3653845e7f302c2",
+  "siblings": [
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "TECH.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "dist/assets/index-D8f7ji9f.js"
+   },
+   {
+    "rfilename": "dist/assets/index-rRM-q3pn.css"
+   },
+   {
+    "rfilename": "dist/index.html"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "src/App.vue"
+   },
+   {
+    "rfilename": "src/components/AvatarCanvas.vue"
+   },
+   {
+    "rfilename": "src/components/BottomControlBar.vue"
+   },
+   {
+    "rfilename": "src/components/ConfigDrawer.vue"
+   },
+   {
+    "rfilename": "src/components/CredentialModal.vue"
+   },
+   {
+    "rfilename": "src/components/ErrorToast.vue"
+   },
+   {
+    "rfilename": "src/components/ProgressBar.vue"
+   },
+   {
+    "rfilename": "src/components/StatusBanner.vue"
+   },
+   {
+    "rfilename": "src/components/SubtitleOverlay.vue"
+   },
+   {
+    "rfilename": "src/components/widgets/WidgetConfirm.vue"
+   },
+   {
+    "rfilename": "src/components/widgets/WidgetInput.vue"
+   },
+   {
+    "rfilename": "src/components/widgets/WidgetPicker.vue"
+   },
+   {
+    "rfilename": "src/components/widgets/WidgetText.vue"
+   },
+   {
+    "rfilename": "src/composables/useSDKStore.ts"
+   },
+   {
+    "rfilename": "src/composables/useStateMachine.ts"
+   },
+   {
+    "rfilename": "src/config/credentials.ts"
+   },
+   {
+    "rfilename": "src/config/llm-prompts.ts"
+   },
+   {
+    "rfilename": "src/config/sdk-defaults.ts"
+   },
+   {
+    "rfilename": "src/config/state-machine.ts"
+   },
+   {
+    "rfilename": "src/lib/asr/LICENSE"
+   },
+   {
+    "rfilename": "src/lib/asr/package.json"
+   },
+   {
+    "rfilename": "src/lib/asr/src/index.ts"
+   },
+   {
+    "rfilename": "src/lib/asr/src/signature.ts"
+   },
+   {
+    "rfilename": "src/lib/asr/src/types.ts"
+   },
+   {
+    "rfilename": "src/lib/asr/src/useASR.ts"
+   },
+   {
+    "rfilename": "src/lib/asr/tsconfig.json"
+   },
+   {
+    "rfilename": "src/lib/llm/LICENSE"
+   },
+   {
+    "rfilename": "src/lib/llm/package.json"
+   },
+   {
+    "rfilename": "src/lib/llm/src/client.ts"
+   },
+   {
+    "rfilename": "src/lib/llm/src/index.ts"
+   },
+   {
+    "rfilename": "src/lib/llm/src/types.ts"
+   },
+   {
+    "rfilename": "src/lib/llm/tsconfig.json"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/LICENSE"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/package.json"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/src/error-codes.ts"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/src/index.ts"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/src/types.ts"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/src/useSDK.ts"
+   },
+   {
+    "rfilename": "src/lib/sdk-core/tsconfig.json"
+   },
+   {
+    "rfilename": "src/main.ts"
+   },
+   {
+    "rfilename": "src/types/index.ts"
+   },
+   {
+    "rfilename": "src/types/widget.ts"
+   },
+   {
+    "rfilename": "src/utils/env.ts"
+   },
+   {
+    "rfilename": "tsconfig.json"
+   },
+   {
+    "rfilename": "vite.config.ts"
+   }
+  ],
+  "subdomain": "mf625-bank-loss-report",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [],
+ "repo_id": "MF625/bank-loss-report",
+ "repo_type": "spaces",
+ "sha": "12b81d00c15161183c4e7ea1b3653845e7f302c2",
+ "web_url": "https://huggingface.co/spaces/MF625/bank-loss-report"
+}

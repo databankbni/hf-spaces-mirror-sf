@@ -1,0 +1,5 @@
+manim
+gradio
+numpy<2.2.0
+arabic-reshaper
+python-bidi

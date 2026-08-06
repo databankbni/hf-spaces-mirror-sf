@@ -1,0 +1,92 @@
+{
+ "captured_at": "2026-08-04T16:00:52Z",
+ "hf_metadata": {
+  "_id": "6a4d1ebb212c7bb59cba4cb0",
+  "author": "avi1121",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "gray",
+   "colorTo": "red",
+   "emoji": "👁",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Hate Speech Detector"
+  },
+  "createdAt": "2026-07-07T15:43:55.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://avi1121-hate-speech-detector.hf.space",
+  "id": "avi1121/hate-speech-detector",
+  "lastModified": "2026-07-07T15:49:19.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "avi1121-hate-speech-detector.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "0e1ecac02a67332924cd066ea83832621313ce28",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "best_model.keras"
+   },
+   {
+    "rfilename": "deploy_config.json"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "tokenizer.pkl"
+   }
+  ],
+  "subdomain": "avi1121-hate-speech-detector",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 23447456
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "avi1121/hate-speech-detector",
+ "repo_type": "spaces",
+ "sha": "0e1ecac02a67332924cd066ea83832621313ce28",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/avi1121/hate-speech-detector"
+}

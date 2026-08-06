@@ -1,0 +1,28 @@
+// Process roles: decode permissions JSON
+            let rolesData = (safe.roles || []).map(r => {
+                if (typeof r.permissions === 'string') {
+                    try {
+                        r.permissions = JSON.parse(r.permissions);
+                    } catch (e) {
+                        r.permissions = [];
+                    }
+                }
+                return r;
+            });
+
+            this.data = {
+                bookings: bookings,
+                tours: safe.tours || [],
+                customers: safe.customers || [],
+                staff: safe.staff || [],
+                payments: safe.payments || [],
+                quotes: quotes,
+                invoices: invoices,
+                tasks: safe.tasks || [],
+                settings: { ...this.defaultData.settings, ...(safe.settings || {}) },
+                lastBackup: safe.lastBackup || null,
+                posters: safe.posters || [],
+                passwordVault: safe.passwordVault || [],
+                companyExpenses: safe.companyExpenses || [],
+                roles: rolesData
+            };

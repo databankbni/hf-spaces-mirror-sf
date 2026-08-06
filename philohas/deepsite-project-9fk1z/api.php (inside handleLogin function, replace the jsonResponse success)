@@ -1,0 +1,22 @@
+// Fetch permissions from roles table
+            $permissions = [];
+            if (!empty($staff['role_id'])) {
+                $roleStmt = $pdo->prepare("SELECT permissions FROM roles WHERE id = ?");
+                $roleStmt->execute([$staff['role_id']]);
+                $roleRow = $roleStmt->fetch();
+                if ($roleRow) {
+                    $permissions = json_decode($roleRow['permissions'], true);
+                }
+            }
+            jsonResponse([
+                'success' => true,
+                'user' => [
+                    'id' => $staff['id'],
+                    'firstName' => $staff['first_name'],
+                    'lastName' => $staff['last_name'],
+                    'email' => $staff['email'],
+                    'role' => $staff['role'],
+                    'roleId' => $staff['role_id'],
+                    'permissions' => $permissions
+                ]
+            ]);

@@ -1,0 +1,12 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+   "path": "stockfish-ubuntu-x86-64-avx2",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmIwODc2OTQ5MTYyMjhjOTA1YTVlMTRkYjc0Y2NhOGM3ZTU2NDM2MDIyMjZhZjFmYTVkNDIzNTNjNDU1YjlmOQpzaXplIDExMjkzMzI0OAo=",
+   "size": 112933248,
+   "url": "https://huggingface.co/spaces/73MB/workingfishstock/resolve/14b76f5e33c7fe750bbc8b4ff0713feb3a7dc1c4/stockfish-ubuntu-x86-64-avx2"
+  }
+ ],
+ "oversize_not_stored": []
+}

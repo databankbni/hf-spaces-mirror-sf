@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T17:08:50Z",
+ "hf_metadata": {
+  "sha": "2b3d5b3980cee9ce0128a228d47749c3b3b7a2cb"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "sumit1712/stockpulse-api",
+ "repo_type": "spaces",
+ "sha": "2b3d5b3980cee9ce0128a228d47749c3b3b7a2cb",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/sumit1712/stockpulse-api"
+}

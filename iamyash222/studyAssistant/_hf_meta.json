@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:23:51Z",
+ "hf_metadata": {
+  "sha": "9aae886b43ecddb443ea7621ca1cdd170c74fa38"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "iamyash222/studyAssistant",
+ "repo_type": "spaces",
+ "sha": "9aae886b43ecddb443ea7621ca1cdd170c74fa38",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/iamyash222/studyAssistant"
+}

@@ -1,0 +1,94 @@
+{
+ "captured_at": "2026-08-06T02:53:23Z",
+ "hf_metadata": {
+  "_id": "6a22cb4a168d14bafc0d0b2e",
+  "author": "CelinkaMusic",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "indigo",
+   "emoji": "🌖",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.16.0",
+   "title": "Blackgold Mg Studio"
+  },
+  "createdAt": "2026-06-05T13:12:42.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://celinkamusic-blackgold-mg-studio.hf.space",
+  "id": "CelinkaMusic/blackgold-mg-studio",
+  "lastModified": "2026-08-05T07:14:51.000Z",
+  "likes": 0,
+  "models": [
+   "facebook/musicgen-small"
+  ],
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "cyrille65-blackgold-mg-studio.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "celinkamusic-blackgold-mg-studio.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "7b4617f03ff1c8745ea9547cec673edb4b320c1f",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "7b4617f03ff1c8745ea9547cec673edb4b320c1f",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "celinkamusic-blackgold-mg-studio",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "CelinkaMusic/blackgold-mg-studio",
+ "repo_type": "spaces",
+ "sha": "7b4617f03ff1c8745ea9547cec673edb4b320c1f",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/CelinkaMusic/blackgold-mg-studio"
+}

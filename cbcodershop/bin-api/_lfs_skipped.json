@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "0583860988c7b15d2921025ee8afe89eaf4947fe31acde8ffccfc82691d13e35",
+   "path": "bin-list-data.csv",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDU4Mzg2MDk4OGM3YjE1ZDI5MjEwMjVlZThhZmU4OWVhZjQ5NDdmZTMxYWNkZThmZmNjZmM4MjY5MWQxM2UzNQpzaXplIDI3NjA3MjUzCg==",
+   "size": 27607253,
+   "url": "https://huggingface.co/spaces/cbcodershop/bin-api/resolve/f464ad0cf0120a10778572ea59a05759297ce92c/bin-list-data.csv"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

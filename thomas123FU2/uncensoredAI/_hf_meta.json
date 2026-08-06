@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:00Z",
+ "hf_metadata": {
+  "sha": "14033aa19f142099d1f465225eaff425347b5b37"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "thomas123FU2/uncensoredAI",
+ "repo_type": "spaces",
+ "sha": "14033aa19f142099d1f465225eaff425347b5b37",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/thomas123FU2/uncensoredAI"
+}

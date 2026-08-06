@@ -1,0 +1,12 @@
+{
+  "data_path": "cleaned_okpe_corpus.txt",
+  "vocab_size": 89,
+  "maxlen": 227,
+  "embed_dim": 128,
+  "hidden_units": 256,
+  "dropout_rate": 0.3,
+  "batch_size": 64,
+  "epochs": 30,
+  "use_crf": false,
+  "random_state": 42
+}

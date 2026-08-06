@@ -1,0 +1,108 @@
+{
+ "captured_at": "2026-08-04T13:23:53Z",
+ "hf_metadata": {
+  "_id": "6a1a556b4587a78f8e552932",
+  "author": "ChungClong",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "yellow",
+   "colorTo": "red",
+   "emoji": "⛏️",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Gold Playbook Scanner"
+  },
+  "createdAt": "2026-05-30T03:11:39.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://chungclong-gold-playbook-scanner.hf.space",
+  "id": "ChungClong/gold-playbook-scanner",
+  "lastModified": "2026-08-02T17:30:58.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "chungclong-gold-playbook-scanner.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "d1d55eb31a2a980c2189c7d9d789f2152834afcb",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "d1d55eb31a2a980c2189c7d9d789f2152834afcb",
+  "siblings": [
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "HANDOVER.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "backend/data_feed.py"
+   },
+   {
+    "rfilename": "backend/indicators.py"
+   },
+   {
+    "rfilename": "backend/micro_scalp.py"
+   },
+   {
+    "rfilename": "backend/playbooks.py"
+   },
+   {
+    "rfilename": "backend/server.py"
+   },
+   {
+    "rfilename": "backend/sizing.py"
+   },
+   {
+    "rfilename": "backend/zones.py"
+   },
+   {
+    "rfilename": "frontend/index.html"
+   },
+   {
+    "rfilename": "render.yaml"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "start.sh"
+   },
+   {
+    "rfilename": "wsgi.py"
+   }
+  ],
+  "subdomain": "chungclong-gold-playbook-scanner",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [],
+ "repo_id": "ChungClong/gold-playbook-scanner",
+ "repo_type": "spaces",
+ "sha": "d1d55eb31a2a980c2189c7d9d789f2152834afcb",
+ "web_url": "https://huggingface.co/spaces/ChungClong/gold-playbook-scanner"
+}

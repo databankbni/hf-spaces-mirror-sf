@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  try { document.documentElement.setAttribute('data-theme', localStorage.getItem('trustify_theme') || 'dark'); } catch (e) {}
+</script>
+<meta charset="UTF-8">
+<title>Trustify AI | Forensic Media Verification</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Trustify AI is an advanced forensic verification tool developed by Sohail Killedar to detect deepfakes, analyze news, and verify media authenticity.">
+<meta name="keywords" content="Sohail Killedar, Trustify AI, deepfake detection, AI fact checker, media forensics, forensic verification">
+<meta name="author" content="Sohail Killedar">
+<meta name="google-site-verification" content="DswvcQca7JiR1mNgyZUmbuJoDg9o9ANdIQxj0-H-SmQ" />
+<meta property="og:title" content="Trustify AI | Forensic Media Verification">
+<meta property="og:description" content="Advanced neural engine developed by Sohail Killedar for verifying the digital world.">
+<meta property="og:url" content="https://sohailkilledar-trustify-ai.hf.space/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z' fill='%2321D4C4'/%3E%3Cpath d='M13 20L18 25L28 14' stroke='%230A0C10' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<div class="sidebar-scrim" id="sidebarScrim" onclick="toggleSidebar()"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M13 20L18 25L28 14" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div><span class="brand-name">Trustify</span><span class="brand-tag">FORENSIC AI</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" class="nav-link active"><i class="fas fa-magnifying-glass"></i> New Scan</a>
+    <a href="history.html" class="nav-link"><i class="fas fa-folder-open"></i> Case Files</a>
+    <a href="about.html" class="nav-link"><i class="fas fa-user-shield"></i> About</a>
+  </nav>
+  <p class="rail-label">Recent Scans</p>
+  <div class="history-rail"><div class="history-list" id="historyList"></div></div>
+  <div class="user-profile-widget" id="userProfileWidget" style="display: none;">
+    <div class="user-profile-info">
+      <img id="userDp" src="" alt="Profile" class="user-dp" referrerpolicy="no-referrer">
+      <div class="user-meta">
+        <span id="userName" class="user-name"></span>
+        <span id="userEmail" class="user-email"></span>
+      </div>
+    </div>
+    <button type="button" class="logout-btn" onclick="logoutUser()" title="Sign Out">
+      <i class="fas fa-right-from-bracket"></i>
+    </button>
+  </div>
+  <div class="sidebar-footer">
+    
+
+
+    <button class="theme-toggle" onclick="toggleTheme()"><i id="themeIcon" class="fas fa-moon"></i><span id="themeLabel">Dark mode</span></button>
+    <p class="credit">Built by <strong>Sohail Killedar</strong></p>
+  </div>
+</aside>
+
+<header class="topbar">
+  <button class="icon-btn" onclick="toggleSidebar()"><i class="fas fa-bars"></i></button>
+  <div class="topbar-brand">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3L34 8V19C34 27 28 33 20 37C12 33 6 27 6 19V8L20 3Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M13 20L18 25L28 14" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Trustify
+  </div>
+  <button class="icon-btn" onclick="toggleTheme()"><i id="themeIconMini" class="fas fa-moon"></i></button>
+</header>
+
+<main class="main">
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <div class="flash-messages">
+        {% for message in messages %}
+          <p class="flash-message"><i class="fas fa-triangle-exclamation"></i> {{ message }}</p>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+  <div class="hero">
+    <h1>What would you like to verify?</h1>
+    <p>Submit a claim, image, or clip. Trustify runs it through neural classification, global news correlation, and AI reasoning to build a verdict.</p>
+    <br><br>
+  </div>
+
+  <div class="intake">
+    <div class="scan-tabs">
+      <button type="button" class="scan-tab active" data-type="text" onclick="selectType('text')"><i class="fas fa-newspaper"></i> Text</button>
+      <button type="button" class="scan-tab" data-type="image" onclick="selectType('image')"><i class="fas fa-image"></i> Image</button>
+      <button type="button" class="scan-tab" data-type="video" onclick="selectType('video')"><i class="fas fa-video"></i> Video</button>
+    </div>
+
+    <form id="verifyForm" method="post" enctype="multipart/form-data">
+      <div class="intake-card">
+        <input type="hidden" name="type" id="type" value="text">
+
+        <textarea name="text" id="text" placeholder="Paste the claim, news article, or social media post here..."></textarea>
+
+        <div class="dropzone" id="dropzone" style="display:none;">
+          <label class="dropzone-label" for="file">
+            <i class="fas fa-cloud-arrow-up"></i>
+            <span id="dropzoneText">Click to upload, or drag &amp; drop</span>
+            <small id="dropzoneHint">PNG or JPG, up to 10MB</small>
+          </label>
+          <input type="file" name="file" id="file" style="display:none;">
+          <div class="image-preview-container" id="imagePreviewContainer" style="display:none;">
+            <img id="imagePreview" class="image-preview" style="display:none;">
+          </div>
+        </div>
+
+        <div class="input-footer">
+          <span class="file-chip mono" id="fileChip"></span>
+          <button type="submit" class="submit-btn">Verify <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+      <p class="form-error" id="formError">Add some text or attach a file before running a scan.</p>
+    </form>
+  </div>
+
+  <p class="footnote"><i class="fas fa-triangle-exclamation"></i>Trustify AI can produce misleading results. Always cross-reference high-stakes claims with official sources.</p>
+</main>
+
+<div class="loading-overlay" id="loadingOverlay">
+  <div class="scan-ring"></div>
+  <p class="loading-text mono" id="loadingText">INITIALIZING_SCAN...</p>
+  <div class="loading-bar"><div class="loading-bar-fill" id="loadingBarFill"></div></div>
+</div>
+
+<script src="script.js">
+
+</script>
+</body>
+</html>

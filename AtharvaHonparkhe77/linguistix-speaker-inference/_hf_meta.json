@@ -1,0 +1,336 @@
+{
+ "captured_at": "2026-08-04T13:22:20Z",
+ "hf_metadata": {
+  "_id": "69dbb02dcf8e40febe4e234b",
+  "author": "AtharvaHonparkhe77",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "yellow",
+   "emoji": "🎤",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Linguistix Speaker Recognition"
+  },
+  "createdAt": "2026-04-12T14:46:05.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://atharvahonparkhe77-linguistix-speaker-inference.hf.space",
+  "id": "AtharvaHonparkhe77/linguistix-speaker-inference",
+  "lastModified": "2026-07-22T20:24:33.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "atharvahonparkhe77-linguistix-speaker-inference.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "a833962547bde94f9fd9ef33a74f8e7d8ce865be",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "a833962547bde94f9fd9ef33a74f8e7d8ce865be",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "ann_lda.ipynb"
+   },
+   {
+    "rfilename": "ann_lda.py"
+   },
+   {
+    "rfilename": "build.sh"
+   },
+   {
+    "rfilename": "extract_archive_features.py"
+   },
+   {
+    "rfilename": "frontend/index.html"
+   },
+   {
+    "rfilename": "frontend/package-lock.json"
+   },
+   {
+    "rfilename": "frontend/package.json"
+   },
+   {
+    "rfilename": "frontend/public/sample.json"
+   },
+   {
+    "rfilename": "frontend/public/sample.wav"
+   },
+   {
+    "rfilename": "frontend/src/App.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/CandidateBars.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/PipelineStrip.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/SonagramStrip.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/StatTiles.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/StatusRail.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/ThemeToggle.tsx"
+   },
+   {
+    "rfilename": "frontend/src/components/Voiceprint.tsx"
+   },
+   {
+    "rfilename": "frontend/src/design/app.css"
+   },
+   {
+    "rfilename": "frontend/src/design/tokens.css"
+   },
+   {
+    "rfilename": "frontend/src/hooks/useRecorder.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/api.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/audio.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/colormap.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/onnx.ts"
+   },
+   {
+    "rfilename": "frontend/src/lib/useIntro.ts"
+   },
+   {
+    "rfilename": "frontend/src/main.tsx"
+   },
+   {
+    "rfilename": "frontend/src/motion/AnimatedNumber.tsx"
+   },
+   {
+    "rfilename": "frontend/src/motion/transitions.ts"
+   },
+   {
+    "rfilename": "frontend/src/three/ConfidenceOrb.tsx"
+   },
+   {
+    "rfilename": "frontend/src/three/EmbeddingGalaxy.tsx"
+   },
+   {
+    "rfilename": "frontend/src/three/IntroSequence.tsx"
+   },
+   {
+    "rfilename": "frontend/src/three/LeaderboardBars.tsx"
+   },
+   {
+    "rfilename": "frontend/src/three/VoiceprintTerrain.tsx"
+   },
+   {
+    "rfilename": "frontend/src/three/shaders/ramp.ts"
+   },
+   {
+    "rfilename": "frontend/src/views/Arena.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/Bench.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/Enroll.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/HowItWorks.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/Lab.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/Landing.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/Live.tsx"
+   },
+   {
+    "rfilename": "frontend/src/views/SpeakerMapView.tsx"
+   },
+   {
+    "rfilename": "frontend/tsconfig.json"
+   },
+   {
+    "rfilename": "frontend/vite.config.ts"
+   },
+   {
+    "rfilename": "generate_test_model.py"
+   },
+   {
+    "rfilename": "ml_website/api/__init__.py"
+   },
+   {
+    "rfilename": "ml_website/api/routes.py"
+   },
+   {
+    "rfilename": "ml_website/app.py"
+   },
+   {
+    "rfilename": "ml_website/engine/__init__.py"
+   },
+   {
+    "rfilename": "ml_website/engine/encoder.py"
+   },
+   {
+    "rfilename": "ml_website/engine/explain.py"
+   },
+   {
+    "rfilename": "ml_website/engine/features.py"
+   },
+   {
+    "rfilename": "ml_website/engine/gallery.py"
+   },
+   {
+    "rfilename": "ml_website/engine/jury.py"
+   },
+   {
+    "rfilename": "ml_website/engine/service.py"
+   },
+   {
+    "rfilename": "ml_website/model.py"
+   },
+   {
+    "rfilename": "ml_website/models/README.txt"
+   },
+   {
+    "rfilename": "ml_website/models/ann_model.pth"
+   },
+   {
+    "rfilename": "ml_website/models/ann_model.py"
+   },
+   {
+    "rfilename": "ml_website/models/benchmarks.json"
+   },
+   {
+    "rfilename": "ml_website/models/classical_models.joblib"
+   },
+   {
+    "rfilename": "ml_website/models/encoder.json"
+   },
+   {
+    "rfilename": "ml_website/models/encoder.onnx"
+   },
+   {
+    "rfilename": "ml_website/models/encoder.pt"
+   },
+   {
+    "rfilename": "ml_website/models/encoder_history.json"
+   },
+   {
+    "rfilename": "ml_website/models/feature_mean.npy"
+   },
+   {
+    "rfilename": "ml_website/models/feature_std.npy"
+   },
+   {
+    "rfilename": "ml_website/models/gallery_reference.npz"
+   },
+   {
+    "rfilename": "ml_website/models/learning_curves.png"
+   },
+   {
+    "rfilename": "ml_website/models/manifest.json"
+   },
+   {
+    "rfilename": "ml_website/models/speaker_map.json"
+   },
+   {
+    "rfilename": "ml_website/models/speaker_names.npy"
+   },
+   {
+    "rfilename": "ml_website/models/training_history.json"
+   },
+   {
+    "rfilename": "ml_website/models/training_metadata.json"
+   },
+   {
+    "rfilename": "render.yaml"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "setup.py"
+   },
+   {
+    "rfilename": "train_mean.npy"
+   },
+   {
+    "rfilename": "train_std.npy"
+   },
+   {
+    "rfilename": "training/_bootstrap.py"
+   },
+   {
+    "rfilename": "training/build_gallery.py"
+   },
+   {
+    "rfilename": "training/export_onnx.py"
+   },
+   {
+    "rfilename": "training/prepare_data.py"
+   },
+   {
+    "rfilename": "training/train_classical.py"
+   },
+   {
+    "rfilename": "training/train_encoder.py"
+   }
+  ],
+  "subdomain": "atharvahonparkhe77-linguistix-speaker-inference",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 35437215
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "AtharvaHonparkhe77/linguistix-speaker-inference",
+ "repo_type": "spaces",
+ "sha": "a833962547bde94f9fd9ef33a74f8e7d8ce865be",
+ "web_url": "https://huggingface.co/spaces/AtharvaHonparkhe77/linguistix-speaker-inference"
+}

@@ -1,0 +1,48 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "a091a0dab59c4627e0ec3638bdaae8d4c421bf3f0648fe25fe96815252290480",
+   "path": "data/sdss-18-classification.csv",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTA5MWEwZGFiNTljNDYyN2UwZWMzNjM4YmRhYWU4ZDRjNDIxYmYzZjA2NDhmZTI1ZmU5NjgxNTI1MjI5MDQ4MApzaXplIDY2Njg5NzE5Cg==",
+   "size": 66689719,
+   "url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification/resolve/59e662fc910b0c34ef470d6189616d748824c5ee/data/sdss-18-classification.csv"
+  },
+  {
+   "oid": "7d865edc325a346562fa9a71bf37e1c74d67966ab34470d0fa822811dfc063fc",
+   "path": "images/favicon.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2Q4NjVlZGMzMjVhMzQ2NTYyZmE5YTcxYmYzN2UxYzc0ZDY3OTY2YWIzNDQ3MGQwZmE4MjI4MTFkZmMwNjNmYwpzaXplIDE2NDIyMTQK",
+   "size": 1642214,
+   "url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification/resolve/59e662fc910b0c34ef470d6189616d748824c5ee/images/favicon.png"
+  },
+  {
+   "oid": "145f89e582b8c39f8ddbf1c8c57a65ddb42fcac28d30a23ad9fe22d89d956549",
+   "path": "images/stellar-classfication-cover-image.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTQ1Zjg5ZTU4MmI4YzM5ZjhkZGJmMWM4YzU3YTY1ZGRiNDJmY2FjMjhkMzBhMjNhZDlmZTIyZDg5ZDk1NjU0OQpzaXplIDE5MzAwNDQK",
+   "size": 1930044,
+   "url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification/resolve/59e662fc910b0c34ef470d6189616d748824c5ee/images/stellar-classfication-cover-image.png"
+  },
+  {
+   "oid": "98f8474ab096ded065c71b9d15589f6771efbf2599bb90f5592ed8c235ede55a",
+   "path": "models/LGBMClassifier.onnx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OThmODQ3NGFiMDk2ZGVkMDY1YzcxYjlkMTU1ODlmNjc3MWVmYmYyNTk5YmI5MGY1NTkyZWQ4YzIzNWVkZTU1YQpzaXplIDEzMzc3NTgK",
+   "size": 1337758,
+   "url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification/resolve/59e662fc910b0c34ef470d6189616d748824c5ee/models/LGBMClassifier.onnx"
+  },
+  {
+   "oid": "540d406a2518e9acbe7fb20065a94b38e305cefaccd51dc4f3b3b37b0de06ae6",
+   "path": "stellar-classification.html",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NTQwZDQwNmEyNTE4ZTlhY2JlN2ZiMjAwNjVhOTRiMzhlMzA1Y2VmYWNjZDUxZGM0ZjNiM2IzN2IwZGUwNmFlNgpzaXplIDM1MDI2NjYK",
+   "size": 3502666,
+   "url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification/resolve/59e662fc910b0c34ef470d6189616d748824c5ee/stellar-classification.html"
+  },
+  {
+   "oid": "015dc5c469f943d88d0110f37146e859ed878dc2086681a907cea26f8c4c7e1c",
+   "path": "stellar-classification.ipynb",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDE1ZGM1YzQ2OWY5NDNkODhkMDExMGYzNzE0NmU4NTllZDg3OGRjMjA4NjY4MWE5MDdjZWEyNmY4YzRjN2UxYwpzaXplIDU2OTM0NTkK",
+   "size": 5693459,
+   "url": "https://huggingface.co/spaces/AhmadZaweet/stellar-classification/resolve/59e662fc910b0c34ef470d6189616d748824c5ee/stellar-classification.ipynb"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

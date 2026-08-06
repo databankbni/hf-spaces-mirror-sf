@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:55:41Z",
+ "hf_metadata": {
+  "sha": "0ed3d1155c5441bee07306f1260dd6a4aaf977f5"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "salmafarag22/Project_Feedback_Generator_with_Gemini",
+ "repo_type": "spaces",
+ "sha": "0ed3d1155c5441bee07306f1260dd6a4aaf977f5",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/salmafarag22/Project_Feedback_Generator_with_Gemini"
+}

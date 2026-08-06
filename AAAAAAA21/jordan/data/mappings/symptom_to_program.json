@@ -1,0 +1,431 @@
+{
+  "mappings": [
+    {
+      "symptoms": [
+        "lose weight",
+        "overweight",
+        "obesity",
+        "weight loss",
+        "glp-1",
+        "semaglutide",
+        "tirzepatide",
+        "cravings",
+        "metabolic",
+        "stubborn cravings",
+        "scale stuck",
+        "scale won't budge",
+        "metabolism"
+      ],
+      "primary_program_id": "weight-optimization",
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": "weight-longevity-bundle"
+    },
+    {
+      "symptoms": [
+        "energy",
+        "fatigue",
+        "tired",
+        "low energy",
+        "exhausted",
+        "energy boost"
+      ],
+      "primary_program_id": "longevity-protocol",
+      "secondary_program_ids": [
+        "weight-optimization"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "focus",
+        "mental clarity",
+        "concentration",
+        "brain fog",
+        "sharper focus",
+        "cognitive"
+      ],
+      "primary_program_id": "longevity-protocol",
+      "secondary_program_ids": [
+        "peptides"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "longevity",
+        "anti-aging",
+        "aging",
+        "nad+",
+        "biomarkers",
+        "live longer"
+      ],
+      "primary_program_id": "longevity-protocol",
+      "secondary_program_ids": [
+        "peptides"
+      ],
+      "bundle_id": "vitality-longevity-bundle"
+    },
+    {
+      "symptoms": [
+        "heart health",
+        "heart",
+        "cardiovascular",
+        "cardiac",
+        "cholesterol",
+        "blood pressure"
+      ],
+      "primary_program_id": "longevity-protocol",
+      "secondary_program_ids": [
+        "comprehensive-panels"
+      ],
+      "bundle_id": "vitality-longevity-bundle"
+    },
+    {
+      "symptoms": [
+        "sleep",
+        "insomnia",
+        "better sleep"
+      ],
+      "primary_program_id": "longevity-protocol",
+      "secondary_program_ids": [
+        "peptides"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "faster recovery",
+        "recover faster",
+        "sore",
+        "soreness",
+        "joint pain",
+        "muscle fatigue",
+        "muscle recovery",
+        "tissue repair"
+      ],
+      "primary_program_id": "performance-recovery-program",
+      "secondary_program_ids": [
+        "peptides",
+        "strength"
+      ],
+      "bundle_id": "performance-strength-bundle"
+    },
+    {
+      "symptoms": [
+        "performance",
+        "athlete",
+        "athletic recovery",
+        "training",
+        "workout",
+        "sports",
+        "injury"
+      ],
+      "primary_program_id": "performance-recovery-program",
+      "secondary_program_ids": [
+        "peptides",
+        "strength"
+      ],
+      "bundle_id": "performance-strength-bundle"
+    },
+    {
+      "symptoms": [
+        "hormone",
+        "hormones",
+        "testosterone",
+        "trt",
+        "hrt",
+        "endocrine",
+        "optimize hormones"
+      ],
+      "primary_program_id": "sexual-wellness",
+      "secondary_program_ids": [
+        "longevity-protocol",
+        "strength"
+      ],
+      "bundle_id": "vitality-longevity-bundle"
+    },
+    {
+      "symptoms": [
+        "libido",
+        "sexual",
+        "ed",
+        "erectile",
+        "intimacy",
+        "vitality",
+        "confidence",
+        "stress",
+        "embarrassed"
+      ],
+      "primary_program_id": "sexual-wellness",
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": "vitality-longevity-bundle"
+    },
+    {
+      "symptoms": [
+        "muscle",
+        "strength",
+        "build muscle",
+        "lean mass",
+        "bodybuilding",
+        "six pack",
+        "six packs",
+        "abs",
+        "abdominal",
+        "core definition",
+        "shredded",
+        "muscle definition",
+        "develop muscle",
+        "tone up"
+      ],
+      "primary_program_id": "strength",
+      "secondary_program_ids": [
+        "performance-recovery-program",
+        "peptides",
+        "weight-optimization"
+      ],
+      "bundle_id": "performance-strength-bundle"
+    },
+    {
+      "symptoms": [
+        "body composition",
+        "fat loss",
+        "recomposition"
+      ],
+      "primary_program_id": "weight-optimization",
+      "secondary_program_ids": [
+        "strength",
+        "performance-recovery-program"
+      ],
+      "bundle_id": "weight-longevity-bundle"
+    },
+    {
+      "symptoms": [
+        "fertility",
+        "conceive",
+        "pregnancy",
+        "pcos",
+        "reproductive",
+        "ivf",
+        "trying to conceive",
+        "sperm",
+        "ovulation"
+      ],
+      "primary_program_id": "fertility",
+      "secondary_program_ids": [],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "hair loss",
+        "balding",
+        "thinning hair",
+        "hair thinning",
+        "finasteride",
+        "minoxidil",
+        "dht",
+        "receding hairline"
+      ],
+      "primary_program_id": "hair-loss",
+      "secondary_program_ids": [
+        "peptides"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "skin care",
+        "skincare",
+        "skin peptide",
+        "skin peptides",
+        "anti-aging skin",
+        "skin collagen",
+        "wrinkles",
+        "skin rejuvenation",
+        "peptide for skin"
+      ],
+      "primary_program_id": "peptides",
+      "secondary_program_ids": [
+        "hair-loss",
+        "acne"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "acne",
+        "breakouts",
+        "cystic acne",
+        "cystic",
+        "hormonal acne",
+        "tretinoin",
+        "dermatology"
+      ],
+      "primary_program_id": "acne",
+      "secondary_program_ids": [
+        "peptides"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "peptides",
+        "peptide stack",
+        "bpc-157",
+        "tb-500",
+        "sermorelin",
+        "ipamorelin",
+        "cjc-1295",
+        "pt-141",
+        "ghk-cu",
+        "selank",
+        "epithalon",
+        "kpv",
+        "tesamorelin",
+        "compare bpc-157",
+        "compare tb-500"
+      ],
+      "primary_program_id": "peptides",
+      "secondary_program_ids": [
+        "performance-recovery-program",
+        "hair-loss"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "labs",
+        "blood test",
+        "blood lab",
+        "test kit",
+        "lab kit",
+        "diagnostics",
+        "bloodlabs"
+      ],
+      "primary_program_id": "comprehensive-panels",
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "iv therapy",
+        "iv drip",
+        "hydration iv",
+        "myers cocktail"
+      ],
+      "primary_program_id": "iv-therapy",
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": "services-program-bundle"
+    },
+    {
+      "symptoms": [
+        "booster shot",
+        "im injection",
+        "b12 shot"
+      ],
+      "primary_program_id": "booster-shots",
+      "secondary_program_ids": [],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "md consult",
+        "md consultation",
+        "physician consult"
+      ],
+      "primary_program_id": "md-consultations",
+      "secondary_program_ids": [],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "cryotherapy",
+        "cryo treatment",
+        "cryo treatments"
+      ],
+      "primary_program_id": "cryo-treatments",
+      "secondary_program_ids": [],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "led therapy",
+        "led light therapy",
+        "light therapy"
+      ],
+      "primary_program_id": "led-light-therapy",
+      "secondary_program_ids": [
+        "acne",
+        "peptides"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "nad treatment",
+        "nad+ treatment",
+        "nad treatments"
+      ],
+      "primary_program_id": "nad-treatments",
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": null
+    },
+    {
+      "symptoms": [
+        "lipo burn complex"
+      ],
+      "primary_program_id": null,
+      "secondary_program_ids": [],
+      "bundle_id": null,
+      "not_offered": "LIPO Burn Complex"
+    },
+    {
+      "symptoms": [
+        "nad+ spray",
+        "nad spray"
+      ],
+      "primary_program_id": null,
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": null,
+      "not_offered": "NAD+ Spray"
+    },
+    {
+      "symptoms": [
+        "collagen",
+        "collagen support"
+      ],
+      "primary_program_id": null,
+      "secondary_program_ids": [
+        "peptides",
+        "hair-loss",
+        "performance-recovery-program"
+      ],
+      "bundle_id": null,
+      "not_offered": "Collagen Support"
+    },
+    {
+      "symptoms": [
+        "methylene blue",
+        "nootropic",
+        "vitality booster"
+      ],
+      "primary_program_id": null,
+      "secondary_program_ids": [
+        "longevity-protocol"
+      ],
+      "bundle_id": null,
+      "not_offered": "Retail supplement product"
+    }
+  ]
+}

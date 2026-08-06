@@ -1,0 +1,22 @@
+{
+ "captured_at": "2026-08-04T17:09:05Z",
+ "hf_metadata": {
+  "sha": "621b1e17f5a0db0760ef3cbd102488a472999176"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": ".gitmodules",
+   "stored_as": "_gitmodules"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "tonigi/moliety2",
+ "repo_type": "spaces",
+ "sha": "621b1e17f5a0db0760ef3cbd102488a472999176",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/tonigi/moliety2"
+}

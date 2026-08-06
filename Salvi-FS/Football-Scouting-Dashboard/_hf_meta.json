@@ -1,0 +1,239 @@
+{
+ "captured_at": "2026-08-06T03:07:51Z",
+ "hf_metadata": {
+  "_id": "6a2af96af8a1daf38368fd24",
+  "author": "Salvi-FS",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "⚽",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Football Scouting Dashboard"
+  },
+  "createdAt": "2026-06-11T18:07:38.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://salvi-fs-football-scouting-dashboard.hf.space",
+  "id": "Salvi-FS/Football-Scouting-Dashboard",
+  "lastModified": "2026-08-06T01:18:27.000Z",
+  "likes": 1,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "salvi-fs-football-scouting-dashboard.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "07b2560a902e7bb9dd76543ee677ee9cb4806825",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "07b2560a902e7bb9dd76543ee677ee9cb4806825",
+  "siblings": [
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "debug_js.txt"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "src/tests/backend/__pycache__/test_analytics.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/backend/__pycache__/test_auth.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/backend/__pycache__/test_proxy_api.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/backend/test_analytics.py"
+   },
+   {
+    "rfilename": "src/tests/backend/test_auth.py"
+   },
+   {
+    "rfilename": "src/tests/backend/test_proxy_api.py"
+   },
+   {
+    "rfilename": "src/tests/frontend/__pycache__/test_easy_scout.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/frontend/__pycache__/test_h2h_comparison.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/frontend/__pycache__/test_login_flow.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/frontend/__pycache__/test_navigation.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/frontend/__pycache__/test_som_engine.cpython-313-pytest-9.0.3.pyc"
+   },
+   {
+    "rfilename": "src/tests/frontend/test_easy_scout.py"
+   },
+   {
+    "rfilename": "src/tests/frontend/test_h2h_comparison.py"
+   },
+   {
+    "rfilename": "src/tests/frontend/test_login_flow.py"
+   },
+   {
+    "rfilename": "src/tests/frontend/test_navigation.py"
+   },
+   {
+    "rfilename": "src/tests/frontend/test_som_engine.py"
+   },
+   {
+    "rfilename": "src/web/__pycache__/analytics.cpython-313.pyc"
+   },
+   {
+    "rfilename": "src/web/__pycache__/main.cpython-313.pyc"
+   },
+   {
+    "rfilename": "src/web/analytics.py"
+   },
+   {
+    "rfilename": "src/web/main.py"
+   },
+   {
+    "rfilename": "src/web/static/admin.html"
+   },
+   {
+    "rfilename": "src/web/static/company_logo.png"
+   },
+   {
+    "rfilename": "src/web/static/css/ds_style.css"
+   },
+   {
+    "rfilename": "src/web/static/css/global.css"
+   },
+   {
+    "rfilename": "src/web/static/css/login.css"
+   },
+   {
+    "rfilename": "src/web/static/css/player_hub.css"
+   },
+   {
+    "rfilename": "src/web/static/css/som_style.css"
+   },
+   {
+    "rfilename": "src/web/static/css/style.css"
+   },
+   {
+    "rfilename": "src/web/static/data_scouting.html"
+   },
+   {
+    "rfilename": "src/web/static/ds_player.html"
+   },
+   {
+    "rfilename": "src/web/static/favicon.svg"
+   },
+   {
+    "rfilename": "src/web/static/h2h.html"
+   },
+   {
+    "rfilename": "src/web/static/index.html"
+   },
+   {
+    "rfilename": "src/web/static/js/competition_filter.js"
+   },
+   {
+    "rfilename": "src/web/static/js/ds_app.js"
+   },
+   {
+    "rfilename": "src/web/static/js/ds_player.js"
+   },
+   {
+    "rfilename": "src/web/static/js/h2h.js"
+   },
+   {
+    "rfilename": "src/web/static/js/moneyball.js"
+   },
+   {
+    "rfilename": "src/web/static/js/player_hub.js"
+   },
+   {
+    "rfilename": "src/web/static/js/report.js"
+   },
+   {
+    "rfilename": "src/web/static/js/scoring.js"
+   },
+   {
+    "rfilename": "src/web/static/js/shortlist.js"
+   },
+   {
+    "rfilename": "src/web/static/js/som_app.js"
+   },
+   {
+    "rfilename": "src/web/static/login.html"
+   },
+   {
+    "rfilename": "src/web/static/logo.png"
+   },
+   {
+    "rfilename": "src/web/static/logo_textonly.png"
+   },
+   {
+    "rfilename": "src/web/static/moneyball.html"
+   },
+   {
+    "rfilename": "src/web/static/player_hub.html"
+   },
+   {
+    "rfilename": "src/web/static/report.html"
+   },
+   {
+    "rfilename": "src/web/static/scoring.html"
+   },
+   {
+    "rfilename": "src/web/static/shortlist.html"
+   },
+   {
+    "rfilename": "src/web/static/som_engine.html"
+   }
+  ],
+  "subdomain": "salvi-fs-football-scouting-dashboard",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "Salvi-FS/Football-Scouting-Dashboard",
+ "repo_type": "spaces",
+ "sha": "07b2560a902e7bb9dd76543ee677ee9cb4806825",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Salvi-FS/Football-Scouting-Dashboard"
+}

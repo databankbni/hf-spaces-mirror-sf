@@ -1,0 +1,151 @@
+{
+ "captured_at": "2026-08-05T02:52:26Z",
+ "hf_metadata": {
+  "_id": "6a71bf0a044d4876077702fd",
+  "author": "Aisnsio",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "gray",
+   "colorTo": "gray",
+   "emoji": "🪨",
+   "pinned": false,
+   "sdk": "docker",
+   "short_description": "Stone restoration, architecture & landscape — Fukuoka, Japan",
+   "title": "Ishi Labo 石LABO"
+  },
+  "createdAt": "2026-08-04T10:29:30.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://aisnsio-ishilab.hf.space",
+  "id": "Aisnsio/IshiLab",
+  "lastModified": "2026-08-04T21:36:29.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "aisnsio-ishilab.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "fa4730c3af0bcd8bd73ddf8718aa82fd1738b950",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "fa4730c3af0bcd8bd73ddf8718aa82fd1738b950",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "public/brand-assets/ishilabo-logo-alt.png"
+   },
+   {
+    "rfilename": "public/brand-assets/ishilabo-logo-brush.png"
+   },
+   {
+    "rfilename": "public/brand-assets/ishilabo-mark-cropped.png"
+   },
+   {
+    "rfilename": "public/img/about-cleaning.jpg"
+   },
+   {
+    "rfilename": "public/img/ba-after.jpg"
+   },
+   {
+    "rfilename": "public/img/ba-before.jpg"
+   },
+   {
+    "rfilename": "public/img/hero-courtyard.jpg"
+   },
+   {
+    "rfilename": "public/img/tex-moss-path.jpg"
+   },
+   {
+    "rfilename": "public/img/tex-paving-gold.jpg"
+   },
+   {
+    "rfilename": "public/img/work-autumn-path.jpg"
+   },
+   {
+    "rfilename": "public/img/work-facade.jpg"
+   },
+   {
+    "rfilename": "public/img/work-flagstone.jpg"
+   },
+   {
+    "rfilename": "public/img/work-marble-lobby.jpg"
+   },
+   {
+    "rfilename": "public/img/work-office-floor.jpg"
+   },
+   {
+    "rfilename": "public/img/work-zen-garden.jpg"
+   },
+   {
+    "rfilename": "public/index.html"
+   },
+   {
+    "rfilename": "public/robots.txt"
+   },
+   {
+    "rfilename": "public/sitemap.xml"
+   },
+   {
+    "rfilename": "server.js"
+   },
+   {
+    "rfilename": "tools/build_sections.py"
+   },
+   {
+    "rfilename": "tools/troubles.a.json"
+   },
+   {
+    "rfilename": "tools/troubles.b.json"
+   }
+  ],
+  "subdomain": "aisnsio-ishilab",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 2597729
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Aisnsio/IshiLab",
+ "repo_type": "spaces",
+ "sha": "fa4730c3af0bcd8bd73ddf8718aa82fd1738b950",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Aisnsio/IshiLab"
+}

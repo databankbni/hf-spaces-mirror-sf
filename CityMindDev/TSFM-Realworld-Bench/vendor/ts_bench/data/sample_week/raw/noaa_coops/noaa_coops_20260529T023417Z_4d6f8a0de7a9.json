@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_level&application=TSBench&begin_date=20260522&end_date=20260529&datum=MLLW&station=9414290&time_zone=gmt&units=metric&format=json (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

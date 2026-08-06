@@ -1,0 +1,34 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "7b2e514daadb06c2ca4ece19b3903ea5bb252c1c8d004a94f4649875edab663f",
+   "path": "data/proc/comparison_lookup.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2IyZTUxNGRhYWRiMDZjMmNhNGVjZTE5YjM5MDNlYTViYjI1MmMxYzhkMDA0YTk0ZjQ2NDk4NzVlZGFiNjYzZgpzaXplIDE0MDM5Nzc0Cg==",
+   "size": 14039774,
+   "url": "https://huggingface.co/spaces/GrimSqueaker/OTRec/resolve/223e48bd3899f176cf0738c2e6c2478cf5f3df02/data/proc/comparison_lookup.parquet"
+  },
+  {
+   "oid": "20f1834245178fbf27f385aaef6a757921ced1c6a37fce1fe29d86b1d11a4854",
+   "path": "data/proc/df_learn_sub.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjBmMTgzNDI0NTE3OGZiZjI3ZjM4NWFhZWY2YTc1NzkyMWNlZDFjNmEzN2ZjZTFmZTI5ZDg2YjFkMTFhNDg1NApzaXplIDI1MTYyMTY0Cg==",
+   "size": 25162164,
+   "url": "https://huggingface.co/spaces/GrimSqueaker/OTRec/resolve/223e48bd3899f176cf0738c2e6c2478cf5f3df02/data/proc/df_learn_sub.parquet"
+  },
+  {
+   "oid": "def4b7f42efca118bdbc84745249ff37fa8c9dc1ac8740feff17ffb99ac3c316",
+   "path": "data/proc/disease_df.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGVmNGI3ZjQyZWZjYTExOGJkYmM4NDc0NTI0OWZmMzdmYThjOWRjMWFjODc0MGZlZmYxN2ZmYjk5YWMzYzMxNgpzaXplIDEzMjU1NDgwCg==",
+   "size": 13255480,
+   "url": "https://huggingface.co/spaces/GrimSqueaker/OTRec/resolve/223e48bd3899f176cf0738c2e6c2478cf5f3df02/data/proc/disease_df.parquet"
+  },
+  {
+   "oid": "3182b52698a4513eeb88cf678189d62897815263ff170fd23d4978e3a869f823",
+   "path": "data/proc/target_df.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzE4MmI1MjY5OGE0NTEzZWViODhjZjY3ODE4OWQ2Mjg5NzgxNTI2M2ZmMTcwZmQyM2Q0OTc4ZTNhODY5ZjgyMwpzaXplIDI3MjkwMzY1Cg==",
+   "size": 27290365,
+   "url": "https://huggingface.co/spaces/GrimSqueaker/OTRec/resolve/223e48bd3899f176cf0738c2e6c2478cf5f3df02/data/proc/target_df.parquet"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

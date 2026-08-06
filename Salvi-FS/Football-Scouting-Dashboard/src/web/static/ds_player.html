@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Scouting | Player Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/ds_style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+    <style>
+        .player-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .player-avatar {
+            width: 150px;
+            height: 150px;
+            background-color: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            border: 2px solid rgba(255,255,255,0.1);
+        }
+        .player-info h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+        .player-info h3 {
+            margin: 0;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+            width: 100%;
+        }
+        .stat-box {
+            background: rgba(0,0,0,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .stat-box .label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.25rem;
+        }
+        .stat-box .value {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+        .radar-container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(0,0,0,0.2);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .layout-grid {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        
+        .attribute-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .attr-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem;
+            background: rgba(255,255,255,0.02);
+            border-radius: 4px;
+        }
+        .attr-val {
+            font-weight: bold;
+        }
+        .val-high { color: #34d399; }
+        .val-med { color: #6ee7b7; }
+        .val-low { color: #f87171; }
+        .val-vlow { color: #fca5a5; }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+    <div style="padding: 2rem; width: 98%; max-width: 2400px; margin: 0 auto; position: relative; z-index: 1;">
+        <a href="/" class="primary-btn" style="margin-bottom: 1rem; display: inline-block; font-size: 1.1rem; padding: 10px 20px;">&larr; Back to Search</a>
+        
+        <div id="loading" style="text-align:center; padding:5rem;">Loading Player Data...</div>
+        
+        <div id="player-content" style="display:none;">
+            <div class="layout-grid">
+                <!-- Left Column (Bio & Radar) -->
+                <div>
+                    <div class="player-header glass-panel">
+                        <div class="player-avatar" id="p-avatar">👤</div>
+                        <div class="player-info" style="width:100%; margin-top:1rem;">
+                            <h1 id="p-name" style="font-size:1.8rem;">Player Name</h1>
+                            <h3 id="p-team" style="font-size:0.9rem;">Team | Competition | Position</h3>
+                            <div class="stats-grid">
+                                <div class="stat-box">
+                                    <div class="label">Age</div>
+                                    <div class="value" id="p-age">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Nationality</div>
+                                    <div class="value" id="p-nat" style="font-size:1rem;">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Foot</div>
+                                    <div class="value" id="p-foot">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Height</div>
+                                    <div class="value" id="p-height">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Contract</div>
+                                    <div class="value" id="p-contract" style="font-size:0.9rem;">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Value</div>
+                                    <div class="value" id="p-value" style="font-size:0.9rem;">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Mins</div>
+                                    <div class="value" id="p-mins">-</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="label">Season</div>
+                                    <div class="value" id="p-season" style="font-size:0.9rem;">-</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel" style="padding: 1.5rem;">
+                        <div style="margin-bottom:15px; display:flex; justify-content:space-between; align-items:center;">
+                            <h2 style="margin:0; font-size:1.2rem;">Scouting Radar</h2>
+                        </div>
+                        <div id="radar-baseline-info" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 10px; text-align: left; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                            <!-- Populated via JS -->
+                        </div>
+                        
+                        <!-- Templates -->
+                        <div style="margin-bottom:15px;">
+                            <h4 style="font-size:0.85rem; color:var(--text-muted); margin-bottom:8px;">Position Templates</h4>
+                            <div style="display:flex; flex-wrap:wrap; gap:5px;" id="radar-templates">
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="GK">GK</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="CB">CB</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="FB">FB/WB</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="DMF">DMF</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="CMF">CMF</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="AMF">AMF</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="W">W</button>
+                                <button class="primary-btn" style="padding:4px 8px; font-size:0.75rem;" data-template="ST">ST</button>
+                            </div>
+                        </div>
+
+                        <!-- Baseline Selectors -->
+                        <div style="background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 10px; margin-bottom: 15px;">
+                            <h4 style="font-size:0.85rem; color:var(--text-muted); margin-bottom:8px;">Baseline Filter</h4>
+                            <div style="display:flex; flex-direction:column; gap:8px;">
+                                <select id="baseline-comp" style="width:100%; background:var(--bg-dark); color:var(--text-primary); border:1px solid rgba(255,255,255,0.1); padding:4px; border-radius:4px; font-size:0.8rem;">
+                                    <option value="Global">Global (All Leagues)</option>
+                                </select>
+                                <select id="baseline-pos" style="width:100%; background:var(--bg-dark); color:var(--text-primary); border:1px solid rgba(255,255,255,0.1); padding:4px; border-radius:4px; font-size:0.8rem;">
+                                    <option value="All Positions">All Positions</option>
+                                </select>
+                                <div style="display:flex; justify-content:space-between; align-items:center;">
+                                    <span style="font-size:0.8rem; color:var(--text-muted);">Min Mins:</span>
+                                    <input type="number" id="baseline-mins" value="400" step="100" min="0" style="width: 70px; background:var(--bg-dark); color:var(--text-primary); border:1px solid rgba(255,255,255,0.1); padding:4px; border-radius:4px; font-size:0.8rem;">
+                                </div>
+                                <button id="baseline-recalc" class="primary-btn" style="width:100%; padding:6px; font-size:0.8rem; margin-top:5px;">Recalculate</button>
+                            </div>
+                        </div>
+
+                        <div class="radar-container" style="padding:0; margin-bottom:15px; cursor: pointer; transition: transform 0.2s;" id="radar-container-click" title="Click to enlarge">
+                            <canvas id="radar-chart" style="pointer-events: none;"></canvas>
+                        </div>
+                        <div>
+                            <h4 style="font-size:0.85rem; color:var(--text-muted); margin-bottom:8px;">Toggle Radar Metrics</h4>
+                            <div id="radar-metrics-select" style="max-height: 150px; overflow-y:auto; background:rgba(0,0,0,0.2); border:1px solid var(--border-color); border-radius:8px; padding:10px; display:flex; flex-direction:column; gap:5px; font-size:0.8rem;">
+                                <!-- Checkboxes via JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Attributes) -->
+                <div>
+                    <div class="glass-panel" style="padding: 2rem;">
+                        <div style="position:relative; display:flex; justify-content:flex-end; align-items:center; margin-bottom:1.5rem; overflow: visible; min-height: 80px;">
+                            <img src="company_logo.png" alt="Company Logo" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(3.5); height: 100px; width: auto; object-fit: contain; flex-shrink: 0; pointer-events: none;">
+                            <label style="display:flex; align-items:center; gap:8px; cursor:pointer; position: relative; z-index: 2;">
+                                <input type="checkbox" id="key-metrics-toggle" style="width:16px; height:16px;">
+                                <span style="font-size:0.9rem; color:var(--text-primary);">Highlight Key Metrics</span>
+                            </label>
+                        </div>
+                        <div id="attr-list-container">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Radar Modal -->
+    <div id="radar-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center; backdrop-filter: blur(5px);">
+        <div style="background:var(--bg-dark); padding:1rem 2rem; border-radius:16px; border:1px solid var(--border-highlight); position:relative; overflow:hidden; width:98%; max-width:1500px; max-height:98vh; display:flex; flex-direction:column; align-items:center;">
+            
+            <img src="company_logo.png" alt="Company Logo" style="position: absolute; left: -360px; top: 50%; transform: translateY(-50%) rotate(-90deg); width: 800px; height: 160px; object-fit: contain; opacity: 0.9; z-index: 0; pointer-events: none;">
+            
+            <button id="close-modal" style="position:absolute; top:15px; right:20px; background:none; border:none; color:white; font-size:2rem; cursor:pointer; z-index: 10;">&times;</button>
+            <h2 id="modal-radar-title" style="margin-bottom:0.2rem; text-align:center; font-size: 2rem; font-weight:700; position:relative; z-index: 1;">Player Name</h2>
+            <h4 id="modal-radar-subtitle" style="margin-bottom:0.2rem; text-align:center; color: var(--text-muted); font-weight:500; font-size: 1.1rem; position:relative; z-index: 1;">Subtitle</h4>
+            <div id="modal-radar-value" style="margin-bottom:0.5rem; text-align:center; color: #10b981; font-weight:600; font-size: 1.1rem; position:relative; z-index: 1;"></div>
+            
+            <div id="modal-baseline-info" style="margin-bottom:1rem; text-align:center; font-size: 0.9rem; color: rgba(255,255,255,0.6); position:relative; z-index: 1; background: rgba(0,0,0,0.3); padding: 4px 12px; border-radius: 20px;">
+                <!-- Populated via JS -->
+            </div>
+            
+            <div style="position: relative; width:100%; height: 80vh; display: flex; justify-content: center; align-items: center; z-index: 1;">
+                <img id="radar-center-logo" src="" alt="Team Logo" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 80px; height: 80px; padding: 25px; box-sizing: content-box; object-fit: contain; z-index: 10; border-radius: 50%; background: var(--bg-dark); border: 2px solid rgba(255,255,255,0.1); display: none;">
+                <canvas id="radar-chart-modal"></canvas>
+            </div>
+            
+            <div style="display: flex; gap: 15px; margin-top: 15px; font-size: 0.85rem;">
+                <div style="display:flex; align-items:center; gap:5px;"><span style="display:inline-block; width:12px; height:12px; background:#1e3a8a;"></span> Elite (Top 10%)</div>
+                <div style="display:flex; align-items:center; gap:5px;"><span style="display:inline-block; width:12px; height:12px; background:#10b981;"></span> Above Average (11-35%)</div>
+                <div style="display:flex; align-items:center; gap:5px;"><span style="display:inline-block; width:12px; height:12px; background:#f59e0b;"></span> Average (36-66%)</div>
+                <div style="display:flex; align-items:center; gap:5px;"><span style="display:inline-block; width:12px; height:12px; background:#ef4444;"></span> Below Average (Bottom 35%)</div>
+            </div>
+
+            <button id="download-radar" class="generate-btn" style="width: auto; padding: 10px 30px; margin-top: 15px;">Download Image</button>
+        </div>
+    </div>
+    
+    <script src="js/ds_player.js"></script>
+
+
+    <script>
+        // Hide sidebar if requested by Player Hub
+        const urlParamsPH = new URLSearchParams(window.location.search);
+        if (urlParamsPH.get('hide_sidebar') === 'true') {
+            const sidebar = document.querySelector('.sidebar');
+            if (sidebar) sidebar.style.display = 'none';
+            const mainContent = document.querySelector('.main-content');
+            if (mainContent) mainContent.style.marginLeft = '0';
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+
+

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:59:44Z",
+ "hf_metadata": {
+  "sha": "bb21c28939ba377eacb27545898059988d620f89"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "sohailkilledar/Trustify-AI",
+ "repo_type": "spaces",
+ "sha": "bb21c28939ba377eacb27545898059988d620f89",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/sohailkilledar/Trustify-AI"
+}

@@ -1,0 +1,14 @@
+{
+    "model": "TabPFN-TS",
+    "model_type": "local",
+    "model_dtype": "float32",
+    "model_link": "https://github.com/PriorLabs/tabpfn-time-series",
+    "code_link": "https://github.com/zhouziyu02/TS-Live/blob/main/space/user_models/tabpfn_ts.py",
+    "org": "Prior Labs",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "priorlabs/tabpfn-ts",
+    "admitted_at": "2026-06-01T00:00:00Z",
+    "evaluation_protocol": "issue-now-score-later",
+    "metric_version": "livehouse-canonical-v1"
+}

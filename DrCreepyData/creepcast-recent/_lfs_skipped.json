@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "ae0b341a59fd98c94efd7bfdab37c604ddaa7bf65b292774370bb6d0ac79c1ee",
+   "path": "cache/faiss_index.idx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YWUwYjM0MWE1OWZkOThjOTRlZmQ3YmZkYWIzN2M2MDRkZGFhN2JmNjViMjkyNzc0MzcwYmI2ZDBhYzc5YzFlZQpzaXplIDEzMzYxNzA5Cg==",
+   "size": 13361709,
+   "url": "https://huggingface.co/spaces/DrCreepyData/creepcast-recent/resolve/fc6c20adf492800ad8a66ed13d60a49a95762326/cache/faiss_index.idx"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

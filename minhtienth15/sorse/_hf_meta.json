@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:41:05Z",
+ "hf_metadata": {
+  "sha": "3c7c7444f7dea5b3773288a8f5b8eaafe9414b93"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "minhtienth15/sorse",
+ "repo_type": "spaces",
+ "sha": "3c7c7444f7dea5b3773288a8f5b8eaafe9414b93",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/minhtienth15/sorse"
+}

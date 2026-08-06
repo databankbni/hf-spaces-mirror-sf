@@ -1,0 +1,93 @@
+{
+ "captured_at": "2026-08-04T14:31:30Z",
+ "hf_metadata": {
+  "_id": "6a50dd0bed1d5015cd5f3a0a",
+  "author": "Mawarputri01",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "yellow",
+   "colorTo": "blue",
+   "emoji": "🏨",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.11",
+   "sdk": "gradio",
+   "sdk_version": "5.44.0",
+   "short_description": "Prototipe sistem rekomendasi venue MICE RAG C4 tesis S2",
+   "title": "Vento AI"
+  },
+  "createdAt": "2026-07-10T11:52:43.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mawarputri01-vento-ai.hf.space",
+  "id": "Mawarputri01/vento-ai",
+  "lastModified": "2026-07-10T15:52:42.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mawarputri01-vento-ai.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.50.4",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "db2eb2894a07bc399d44d36732d5c2758001164e",
+   "stage": "RUNNING",
+   "volumes": [
+    {
+     "configuredByUserId": "6a50d38d1bc9359dce2cf857",
+     "mountPath": "/data",
+     "readOnly": false,
+     "source": "Mawarputri01/vento-ai",
+     "type": "bucket"
+    }
+   ]
+  },
+  "sdk": "gradio",
+  "sha": "db2eb2894a07bc399d44d36732d5c2758001164e",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "dataset_bundle.pkl"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "mawarputri01-vento-ai",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 3725586
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Mawarputri01/vento-ai",
+ "repo_type": "spaces",
+ "sha": "db2eb2894a07bc399d44d36732d5c2758001164e",
+ "web_url": "https://huggingface.co/spaces/Mawarputri01/vento-ai"
+}

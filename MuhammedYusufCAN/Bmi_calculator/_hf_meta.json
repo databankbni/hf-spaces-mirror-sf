@@ -1,0 +1,73 @@
+{
+ "captured_at": "2026-08-04T14:31:40Z",
+ "hf_metadata": {
+  "_id": "6a4df4925d083f6eefbd4da1",
+  "author": "MuhammedYusufCAN",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "purple",
+   "colorTo": "green",
+   "emoji": "🌖",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Bmi Calculator"
+  },
+  "createdAt": "2026-07-08T06:56:18.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://muhammedyusufcan-bmi-calculator.hf.space",
+  "id": "MuhammedYusufCAN/Bmi_calculator",
+  "lastModified": "2026-07-08T07:33:44.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "muhammedyusufcan-bmi-calculator.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "e692bb76125662da50b7e964ee50edb957a06850",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   }
+  ],
+  "subdomain": "muhammedyusufcan-bmi-calculator",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "MuhammedYusufCAN/Bmi_calculator",
+ "repo_type": "spaces",
+ "sha": "e692bb76125662da50b7e964ee50edb957a06850",
+ "web_url": "https://huggingface.co/spaces/MuhammedYusufCAN/Bmi_calculator"
+}

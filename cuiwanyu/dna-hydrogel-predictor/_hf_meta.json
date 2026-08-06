@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:02:12Z",
+ "hf_metadata": {
+  "sha": "c511ee88335cffe9e4f8554bf6fab8a207e44440"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "cuiwanyu/dna-hydrogel-predictor",
+ "repo_type": "spaces",
+ "sha": "c511ee88335cffe9e4f8554bf6fab8a207e44440",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/cuiwanyu/dna-hydrogel-predictor"
+}

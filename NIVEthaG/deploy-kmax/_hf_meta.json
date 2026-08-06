@@ -1,0 +1,101 @@
+{
+ "captured_at": "2026-08-04T14:32:12Z",
+ "hf_metadata": {
+  "_id": "6a4a3611fd738217d76e2820",
+  "author": "NIVEthaG",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "yellow",
+   "colorTo": "yellow",
+   "emoji": "🐢",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "My first deployment in Hg",
+   "title": "Deploy Kmax"
+  },
+  "createdAt": "2026-07-05T10:46:41.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://nivethag-deploy-kmax.hf.space",
+  "id": "NIVEthaG/deploy-kmax",
+  "lastModified": "2026-07-07T16:56:47.000Z",
+  "likes": 0,
+  "models": [
+   "unitary/toxic-bert"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "nivethag-deploy-kmax.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "400a87f3fc6168148f71c7a0a50e1aacea146c1c",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "model.safetensors"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer.pkl"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "toxic_classifier_lstm.h5"
+   },
+   {
+    "rfilename": "training_args.bin"
+   }
+  ],
+  "subdomain": "nivethag-deploy-kmax",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 355638102
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "NIVEthaG/deploy-kmax",
+ "repo_type": "spaces",
+ "sha": "400a87f3fc6168148f71c7a0a50e1aacea146c1c",
+ "web_url": "https://huggingface.co/spaces/NIVEthaG/deploy-kmax"
+}

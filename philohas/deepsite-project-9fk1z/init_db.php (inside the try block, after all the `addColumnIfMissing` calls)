@@ -1,0 +1,84 @@
+// Add AI Assistant columns
+    addColumnIfMissing($pdo, 'settings', 'ai_api_key', "VARCHAR(255) DEFAULT ''");
+    addColumnIfMissing($pdo, 'settings', 'ai_model', "VARCHAR(100) DEFAULT 'gpt-3.5-turbo'");
+
+    // Add role_id to staff
+    addColumnIfMissing($pdo, 'staff', 'role_id', "VARCHAR(50) DEFAULT NULL");
+
+    // Insert default roles if table is empty
+    $check = $pdo->query("SELECT COUNT(*) as cnt FROM roles");
+    if ($check->fetch()['cnt'] == 0) {
+        $defaultRoles = [
+            [
+                'id' => 'ROLE-ADMIN',
+                'name' => 'Admin',
+                'permissions' => json_encode([
+                    'manage_users','create_user','edit_user','delete_user','change_password',
+                    'manage_roles','create_role','edit_role','delete_role',
+                    'manage_bookings','create_booking','edit_booking','delete_booking',
+                    'manage_payments','create_payment','edit_payment','delete_payment',
+                    'create_invoice','manage_invoices','edit_invoice',
+                    'create_quote','manage_quotes','edit_quote',
+                    'view_reports','view_finances','export_data',
+                    'manage_staff','create_staff','edit_staff','delete_staff',
+                    'manage_media','download_media','delete_media',
+                    'manage_passwords','add_password','edit_password','delete_password',
+                    'manage_tasks','create_task','edit_task','delete_task',
+                    'create_posters','delete_posters',
+                    'access_admin',
+                    'manage_attendance','manage_leave','manage_payroll'
+                ])
+            ],
+            [
+                'id' => 'ROLE-MANAGER',
+                'name' => 'Manager',
+                'permissions' => json_encode([
+                    'manage_users','create_user','edit_user','change_password',
+                    'manage_bookings','create_booking','edit_booking','delete_booking',
+                    'manage_payments','create_payment','edit_payment','delete_payment',
+                    'create_invoice','manage_invoices','edit_invoice',
+                    'create_quote','manage_quotes','edit_quote',
+                    'view_reports','view_finances','export_data',
+                    'manage_staff','create_staff','edit_staff','delete_staff',
+                    'manage_media','download_media',
+                    'manage_passwords','add_password','edit_password','delete_password',
+                    'manage_tasks','create_task','edit_task','delete_task',
+                    'create_posters',
+                    'access_admin',
+                    'manage_attendance','manage_leave','manage_payroll'
+                ])
+            ],
+            [
+                'id' => 'ROLE-STAFF',
+                'name' => 'Staff',
+                'permissions' => json_encode([
+                    'manage_bookings','create_booking','edit_booking',
+                    'manage_payments','create_payment',
+                    'create_invoice',
+                    'create_quote','manage_quotes',
+                    'view_reports',
+                    'manage_tasks','create_task','edit_task'
+                ])
+            ],
+            [
+                'id' => 'ROLE-SOCIAL',
+                'name' => 'Social Media',
+                'permissions' => json_encode([
+                    'create_quote','manage_quotes','edit_quote',
+                    'create_posters','manage_media','download_media'
+                ])
+            ],
+            [
+                'id' => 'ROLE-GUIDE',
+                'name' => 'Guide',
+                'permissions' => json_encode([
+                    'manage_bookings',  // view only, but we'll treat as read-only
+                    'manage_tasks'
+                ])
+            ]
+        ];
+        $insertRole = $pdo->prepare("INSERT INTO roles (id, name, permissions) VALUES (?,?,?)");
+        foreach ($defaultRoles as $role) {
+            $insertRole->execute([$role['id'], $role['name'], $role['permissions']]);
+        }
+    }

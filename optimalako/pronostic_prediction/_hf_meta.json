@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:44:56Z",
+ "hf_metadata": {
+  "sha": "315ce9b590a3d9060bcce45d57682f1eecb84e47"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "optimalako/pronostic_prediction",
+ "repo_type": "spaces",
+ "sha": "315ce9b590a3d9060bcce45d57682f1eecb84e47",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/optimalako/pronostic_prediction"
+}

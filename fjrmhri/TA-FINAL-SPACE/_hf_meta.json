@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:51Z",
+ "hf_metadata": {
+  "sha": "34666800a0a8187f960d71e35c866e2315ae065a"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "fjrmhri/TA-FINAL-SPACE",
+ "repo_type": "spaces",
+ "sha": "34666800a0a8187f960d71e35c866e2315ae065a",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/fjrmhri/TA-FINAL-SPACE"
+}

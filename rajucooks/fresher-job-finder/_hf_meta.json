@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:45:18Z",
+ "hf_metadata": {
+  "sha": "581de4f4cd6a0782814f22db0a0345b89b68c0c0"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "rajucooks/fresher-job-finder",
+ "repo_type": "spaces",
+ "sha": "581de4f4cd6a0782814f22db0a0345b89b68c0c0",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/rajucooks/fresher-job-finder"
+}

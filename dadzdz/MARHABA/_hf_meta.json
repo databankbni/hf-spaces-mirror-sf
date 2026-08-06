@@ -1,0 +1,175 @@
+{
+ "captured_at": "2026-08-06T03:10:24Z",
+ "hf_metadata": {
+  "_id": "6a72202331a1524f92580687",
+  "author": "dadzdz",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🚗",
+   "sdk": "docker",
+   "title": "Marhaba AI Engine"
+  },
+  "createdAt": "2026-08-04T17:23:47.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://dadzdz-marhaba.hf.space",
+  "id": "dadzdz/MARHABA",
+  "lastModified": "2026-08-05T19:58:54.000Z",
+  "likes": 0,
+  "models": [
+   "amazon/chronos-2"
+  ],
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "dadzdz-marhaba.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "34490ce999dd6a7eaa06276044fae0587455bfc6",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "34490ce999dd6a7eaa06276044fae0587455bfc6",
+  "siblings": [
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": ".gitkeep"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "__init__.py"
+   },
+   {
+    "rfilename": "app/__init__.py"
+   },
+   {
+    "rfilename": "app/__pycache__/__init__.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/config.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/counting.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/engine.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/main.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/state.cpython-312.pyc"
+   },
+   {
+    "rfilename": "app/config.py"
+   },
+   {
+    "rfilename": "app/counting.py"
+   },
+   {
+    "rfilename": "app/engine.py"
+   },
+   {
+    "rfilename": "app/forecast.py"
+   },
+   {
+    "rfilename": "app/main.py"
+   },
+   {
+    "rfilename": "app/state.py"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "config.yaml"
+   },
+   {
+    "rfilename": "counting.py"
+   },
+   {
+    "rfilename": "data/.gitkeep"
+   },
+   {
+    "rfilename": "data/demo.mp4"
+   },
+   {
+    "rfilename": "demo.mp4"
+   },
+   {
+    "rfilename": "docker-compose.yml"
+   },
+   {
+    "rfilename": "engine.py"
+   },
+   {
+    "rfilename": "forecast.py"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "state.py"
+   }
+  ],
+  "subdomain": "dadzdz-marhaba",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 111597780
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "dadzdz/MARHABA",
+ "repo_type": "spaces",
+ "sha": "34490ce999dd6a7eaa06276044fae0587455bfc6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/dadzdz/MARHABA"
+}

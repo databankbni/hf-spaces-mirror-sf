@@ -1,0 +1,46 @@
+# Local production-image smoke test:
+#
+#   docker compose up --build         # then open http://localhost:3000
+#
+# This builds and runs the same image that ships to production, so you can catch
+# container-only issues (browser launch, the OG font path, $PORT binding) before
+# deploying. Runtime secrets are read from .env.local (gitignored, optional).
+#
+# NOTE: build args interpolate from your shell / a root `.env` file, NOT from
+# .env.local. For a Supabase-backed local build, export the NEXT_PUBLIC_* values
+# first; otherwise the image builds anonymous-only (testing still works).
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
+    ports:
+      - '3000:3000'
+    env_file:
+      # Runtime env (incl. the server-only SUPABASE_SERVICE_ROLE_KEY). Optional —
+      # the app runs fully anonymously without it.
+      - path: .env.local
+        required: false
+    environment:
+      NODE_ENV: production
+    # Chromium needs far more shared memory than Docker's 64 MB default. The
+    # runner also passes --disable-dev-shm-usage, but a larger /dev/shm is safer.
+    shm_size: '1gb'
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

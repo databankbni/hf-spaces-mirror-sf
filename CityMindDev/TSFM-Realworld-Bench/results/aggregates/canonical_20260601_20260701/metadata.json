@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-07-15T10:49:00.285422+00:00",
+  "metric_version": "livehouse-canonical-v1",
+  "protocol": "historical-snapshot-recompute",
+  "causal_protocol_warning": "Metric values were recomputed from stored forecasts and targets. Historical snapshots do not prove that forecasts were frozen before targets became available.",
+  "interval": {
+    "field": "target_window_end",
+    "start_inclusive_utc": "2026-06-01T00:00:00+00:00",
+    "end_inclusive_date_utc": "2026-07-01",
+    "end_exclusive_utc": "2026-07-02T00:00:00+00:00"
+  },
+  "dataset_scope": "paper",
+  "num_rows": 2129,
+  "num_releases": 315,
+  "num_models": 12,
+  "num_datasets": 9,
+  "model_dataset_cells": 85,
+  "all_model_shared_releases": 3,
+  "normalization": "context-only z-normalization for MSE, RMSE, and quantile CRPS; original-scale MAPE",
+  "scan": {
+    "files": 33834,
+    "outside_interval": 26306,
+    "outside_cohort": 3722,
+    "invalid": 0
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "weight-longevity-bundle",
+    "type": "bundle",
+    "name": "Weight + Longevity Bundle",
+    "status": "active",
+    "price_from": "From $599/mo",
+    "url": "https://aryvv-staging.web.app/packages",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility",
+    "categories": "Weight Optimization / Longevity",
+    "savings_note": "Save vs. individual program pricing",
+    "description": "GLP-1 therapy and metabolic reset paired with NAD+ restoration and longevity biomarker tracking.",
+    "program_ids": [
+      "weight-optimization",
+      "longevity-protocol"
+    ],
+    "keywords": [
+      "Weight Optimization",
+      "Longevity"
+    ]
+  },
+  {
+    "id": "performance-strength-bundle",
+    "type": "bundle",
+    "name": "Performance + Strength Bundle",
+    "status": "active",
+    "price_from": "From $449/mo",
+    "url": "https://aryvv-staging.web.app/packages",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility",
+    "categories": "Performance & Recovery / Strength",
+    "savings_note": "Save vs. individual program pricing",
+    "description": "Tissue repair peptides and GH secretagogues paired with testosterone optimization.",
+    "program_ids": [
+      "performance-recovery-program",
+      "strength"
+    ],
+    "keywords": [
+      "Performance & Recovery",
+      "Strength"
+    ]
+  },
+  {
+    "id": "vitality-longevity-bundle",
+    "type": "bundle",
+    "name": "Vitality + Longevity Bundle",
+    "status": "active",
+    "price_from": "From $499/mo",
+    "url": "https://aryvv-staging.web.app/packages",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility",
+    "categories": "Sexual Wellness / Longevity",
+    "savings_note": "Save vs. individual program pricing",
+    "description": "Hormonal optimization for sexual health and vitality combined with the full longevity biomarker protocol.",
+    "program_ids": [
+      "sexual-wellness",
+      "longevity-protocol"
+    ],
+    "keywords": [
+      "Sexual Wellness",
+      "Longevity"
+    ]
+  },
+  {
+    "id": "services-program-bundle",
+    "type": "bundle",
+    "name": "Services + Program Bundle",
+    "status": "active",
+    "price_from": "Ask us",
+    "url": "https://aryvv-staging.web.app/packages",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility",
+    "categories": "IV Therapy / IM Therapy / Any Program",
+    "savings_note": "Pricing varies by program + service tier",
+    "description": "Add IV or IM therapy sessions to any active program at a discounted rate.",
+    "program_ids": [],
+    "keywords": [
+      "IV Therapy",
+      "IM Therapy",
+      "Any Program"
+    ]
+  }
+]

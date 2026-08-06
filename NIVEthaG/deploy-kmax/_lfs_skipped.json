@@ -1,0 +1,27 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "1c7658412684d2f0d8b9730e73ea4e921893e9b91e89b778735071a0f573f766",
+   "path": "model.safetensors",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MWM3NjU4NDEyNjg0ZDJmMGQ4Yjk3MzBlNzNlYTRlOTIxODkzZTliOTFlODliNzc4NzM1MDcxYTBmNTczZjc2NgpzaXplIDMyODQ5MjI4MAo=",
+   "size": 328492280,
+   "url": "https://huggingface.co/spaces/NIVEthaG/deploy-kmax/resolve/400a87f3fc6168148f71c7a0a50e1aacea146c1c/model.safetensors"
+  },
+  {
+   "oid": "d615ab9e0db4bfc02721a274b8cb4985d9ea7f78404526445a5970243e6c7a01",
+   "path": "tokenizer.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDYxNWFiOWUwZGI0YmZjMDI3MjFhMjc0YjhjYjQ5ODVkOWVhN2Y3ODQwNDUyNjQ0NWE1OTcwMjQzZTZjN2EwMQpzaXplIDEzNDg1OTk3Cg==",
+   "size": 13485997,
+   "url": "https://huggingface.co/spaces/NIVEthaG/deploy-kmax/resolve/400a87f3fc6168148f71c7a0a50e1aacea146c1c/tokenizer.pkl"
+  },
+  {
+   "oid": "c0ec07f53fb108da339eb2ef52be4a280c57b935c87ec90855b2262acc4f2bd2",
+   "path": "toxic_classifier_lstm.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YzBlYzA3ZjUzZmIxMDhkYTMzOWViMmVmNTJiZTRhMjgwYzU3YjkzNWM4N2VjOTA4NTViMjI2MmFjYzRmMmJkMgpzaXplIDEzNjU0NjI0Cg==",
+   "size": 13654624,
+   "url": "https://huggingface.co/spaces/NIVEthaG/deploy-kmax/resolve/400a87f3fc6168148f71c7a0a50e1aacea146c1c/toxic_classifier_lstm.h5"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,97 @@
+{
+ "captured_at": "2026-08-04T14:32:24Z",
+ "hf_metadata": {
+  "_id": "6a4a09ec8a91d410b5779e87",
+  "author": "Piffcoe",
+  "cardData": {
+   "colorFrom": "indigo",
+   "colorTo": "gray",
+   "emoji": "🔥",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "BandTest"
+  },
+  "createdAt": "2026-07-05T07:38:20.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://piffcoe-bandtest.hf.space",
+  "id": "Piffcoe/BandTest",
+  "lastModified": "2026-07-06T07:16:59.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "piffcoe-bandtest.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "32f1a8a6ef73ee731ec7eb8dfa5e56a93bb99c41",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "static/audio/激昂音乐.mp3"
+   },
+   {
+    "rfilename": "static/audio/舒缓音乐.mp3"
+   },
+   {
+    "rfilename": "static/style.css"
+   },
+   {
+    "rfilename": "static/video/混剪视频.mp4"
+   },
+   {
+    "rfilename": "templates/index.html"
+   },
+   {
+    "rfilename": "templates/quiz.html"
+   },
+   {
+    "rfilename": "templates/result.html"
+   }
+  ],
+  "subdomain": "piffcoe-bandtest",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 31556458
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Piffcoe/BandTest",
+ "repo_type": "spaces",
+ "sha": "32f1a8a6ef73ee731ec7eb8dfa5e56a93bb99c41",
+ "web_url": "https://huggingface.co/spaces/Piffcoe/BandTest"
+}

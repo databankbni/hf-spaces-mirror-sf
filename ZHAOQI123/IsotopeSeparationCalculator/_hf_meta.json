@@ -1,0 +1,82 @@
+{
+ "captured_at": "2026-08-04T15:34:34Z",
+ "hf_metadata": {
+  "_id": "6a1029ef8cb0674691780351",
+  "author": "ZHAOQI123",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🧪",
+   "python_version": "3.11",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Fractional Extraction Cascade Platform"
+  },
+  "createdAt": "2026-05-22T10:03:27.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://zhaoqi123-isotopeseparationcalculator.hf.space",
+  "id": "ZHAOQI123/IsotopeSeparationCalculator",
+  "lastModified": "2026-08-03T03:42:49.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "zhaoqi123-isotopeseparationcalculator.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "7476ce5dde3dfa25ce4474516e9cb72257d62cf1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "zhaoqi123-isotopeseparationcalculator",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ZHAOQI123/IsotopeSeparationCalculator",
+ "repo_type": "spaces",
+ "sha": "7476ce5dde3dfa25ce4474516e9cb72257d62cf1",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/ZHAOQI123/IsotopeSeparationCalculator"
+}

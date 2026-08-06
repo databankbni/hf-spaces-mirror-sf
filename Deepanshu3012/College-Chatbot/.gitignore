@@ -1,0 +1,11 @@
+venv/
+.env
+__pycache__/
+*.pyc
+feedback.json
+chat_log.json
+db/
+data/
+db/
+
+data/

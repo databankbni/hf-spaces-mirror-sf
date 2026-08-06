@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:02Z",
+ "hf_metadata": {
+  "sha": "4ab55c52dc5528e22c3b5f00bc42f8db9336eea6"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "tmd1409/aksharam-backend",
+ "repo_type": "spaces",
+ "sha": "4ab55c52dc5528e22c3b5f00bc42f8db9336eea6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/tmd1409/aksharam-backend"
+}

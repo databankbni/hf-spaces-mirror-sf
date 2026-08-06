@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:41Z",
+ "hf_metadata": {
+  "sha": "cb162f417ddae65ea0993fb55457158e7f04daa5"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "enderdrag132/saffron_backend",
+ "repo_type": "spaces",
+ "sha": "cb162f417ddae65ea0993fb55457158e7f04daa5",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/enderdrag132/saffron_backend"
+}

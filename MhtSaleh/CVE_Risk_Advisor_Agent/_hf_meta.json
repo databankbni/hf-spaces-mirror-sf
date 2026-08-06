@@ -1,0 +1,159 @@
+{
+ "captured_at": "2026-08-04T14:31:32Z",
+ "hf_metadata": {
+  "_id": "6a49af471e790e71d8b9cd42",
+  "author": "MhtSaleh",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🛡️",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "CVE Risk Advisor Agent"
+  },
+  "createdAt": "2026-07-05T01:11:35.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mhtsaleh-cve-risk-advisor-agent.hf.space",
+  "id": "MhtSaleh/CVE_Risk_Advisor_Agent",
+  "lastModified": "2026-07-05T02:26:32.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mhtsaleh-cve-risk-advisor-agent.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Scheduling failure: unable to schedule",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR"
+  },
+  "sdk": "docker",
+  "sha": "8e43944b47640504e4d8bbb38efd3ca2057f664c",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app/__init__.py"
+   },
+   {
+    "rfilename": "app/agent.py"
+   },
+   {
+    "rfilename": "app/guardrails.py"
+   },
+   {
+    "rfilename": "app/main.py"
+   },
+   {
+    "rfilename": "app/monitoring.py"
+   },
+   {
+    "rfilename": "app/schemas.py"
+   },
+   {
+    "rfilename": "app/static/app.js"
+   },
+   {
+    "rfilename": "app/static/styles.css"
+   },
+   {
+    "rfilename": "app/templates/index.html"
+   },
+   {
+    "rfilename": "app/tools/__init__.py"
+   },
+   {
+    "rfilename": "app/tools/cache.py"
+   },
+   {
+    "rfilename": "app/tools/github_advisory_tool.py"
+   },
+   {
+    "rfilename": "app/tools/mistral_llm.py"
+   },
+   {
+    "rfilename": "app/tools/nvd_tool.py"
+   },
+   {
+    "rfilename": "app/tools/osv_tool.py"
+   },
+   {
+    "rfilename": "app/tools/risk_scoring.py"
+   },
+   {
+    "rfilename": "eval/eval.py"
+   },
+   {
+    "rfilename": "eval/test_cases.json"
+   },
+   {
+    "rfilename": "pytest.ini"
+   },
+   {
+    "rfilename": "reports/mini_report.md"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "tests/conftest.py"
+   },
+   {
+    "rfilename": "tests/test_agent_and_ui.py"
+   },
+   {
+    "rfilename": "tests/test_guardrails.py"
+   },
+   {
+    "rfilename": "tests/test_integration_tools.py"
+   },
+   {
+    "rfilename": "tests/test_risk_scoring.py"
+   },
+   {
+    "rfilename": "tests/test_schemas.py"
+   },
+   {
+    "rfilename": "tests/test_tools.py"
+   }
+  ],
+  "subdomain": "mhtsaleh-cve-risk-advisor-agent",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "MhtSaleh/CVE_Risk_Advisor_Agent",
+ "repo_type": "spaces",
+ "sha": "8e43944b47640504e4d8bbb38efd3ca2057f664c",
+ "web_url": "https://huggingface.co/spaces/MhtSaleh/CVE_Risk_Advisor_Agent"
+}

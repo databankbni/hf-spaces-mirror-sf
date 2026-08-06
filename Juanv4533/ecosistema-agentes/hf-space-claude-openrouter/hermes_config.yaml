@@ -1,0 +1,39 @@
+# ============================================================
+# Hermes Agent Config: Directo a OpenRouter
+# ============================================================
+# Hermes se conecta directamente a OpenRouter API
+# (no necesita LiteLLM como bridge)
+
+# Modelo primario
+model:
+  default: nvidia/nemotron-3-ultra-550b-a55b:free
+
+# Provider OpenRouter
+# api_key se reemplaza en runtime por entrypoint.sh con sed
+providers:
+  openrouter:
+    api_key: ${OPENROUTER_API_KEY}
+    base_url: https://openrouter.ai/api/v1
+    models:
+      nvidia/nemotron-3-ultra-550b-a55b:free:
+        timeout_seconds: 600
+      tencent/hy3:free:
+        timeout_seconds: 300
+                                          
+# Terminal backend
+terminal:
+  backend: local
+  timeout: 180
+
+# Memory
+memory:
+  enabled: true
+
+# Skills
+skills:
+  enabled: true
+
+# Platforms — solo CLI (Telegram deshabilitado: HF Space no puede conectar a api.telegram.org)
+# El relay Telegram para Hermes se maneja via OpenClaw + bridge
+platform_toolsets:
+  cli: [hermes-cli]

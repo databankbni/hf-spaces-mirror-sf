@@ -1,0 +1,24 @@
+case 'approve_company_expense':
+                $data['status'] = 'approved';
+                updateRecord($pdo, 'company_expenses', $data, $data['id']);
+                break;
+
+            case 'add_role':
+                if (isset($data['permissions']) && is_array($data['permissions'])) {
+                    $data['permissions'] = json_encode($data['permissions']);
+                }
+                insertRecord($pdo, 'roles', $data);
+                break;
+            case 'update_role':
+                if (isset($data['permissions']) && is_array($data['permissions'])) {
+                    $data['permissions'] = json_encode($data['permissions']);
+                }
+                updateRecord($pdo, 'roles', $data, $data['id']);
+                break;
+            case 'delete_role':
+                deleteRecord($pdo, 'roles', $data['id']);
+                break;
+
+            case 'chat_ai':
+                handleChatAI($pdo, $data);
+                break;

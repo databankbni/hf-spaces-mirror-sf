@@ -1,0 +1,16 @@
+$data = [
+            'bookings' => fetchTable($pdo, 'bookings'),
+            'tours' => fetchTable($pdo, 'tours'),
+            'customers' => fetchTable($pdo, 'customers'),
+            'staff' => fetchTable($pdo, 'staff'),
+            'payments' => fetchTable($pdo, 'payments'),
+            'quotes' => fetchTable($pdo, 'quotes'),
+            'invoices' => fetchTable($pdo, 'invoices'),
+            'posters' => fetchTable($pdo, 'posters'),
+            'passwordVault' => fetchTable($pdo, 'password_vault'),
+            'companyExpenses' => fetchTable($pdo, 'company_expenses'),
+            'tasks' => fetchTable($pdo, 'tasks'),
+            'settings' => fetchSettings($pdo),
+            'roles' => fetchTable($pdo, 'roles'),
+            'lastBackup' => null
+        ];

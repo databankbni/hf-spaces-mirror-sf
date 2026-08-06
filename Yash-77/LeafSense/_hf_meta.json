@@ -1,0 +1,196 @@
+{
+ "captured_at": "2026-08-04T15:34:30Z",
+ "hf_metadata": {
+  "_id": "69afa971e58f63b685b9db75",
+  "author": "Yash-77",
+  "cardData": {
+   "colorFrom": "green",
+   "colorTo": "blue",
+   "emoji": "🌿",
+   "license": "mit",
+   "sdk": "docker",
+   "short_description": "AI-Powered Plant Disease Detection",
+   "title": "LeafSense"
+  },
+  "createdAt": "2026-03-10T05:17:37.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://yash-77-leafsense.hf.space",
+  "id": "Yash-77/LeafSense",
+  "lastModified": "2026-07-24T12:20:52.000Z",
+  "likes": 2,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "yash-77-leafsense.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "aefa1bbd3620fe958b5af35a0f1be5683285230e",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".github/workflows/sync.yml"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "MLDL Project Guidelines - DL .pdf"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "assets/images/architecture_diagram.png"
+   },
+   {
+    "rfilename": "assets/images/banner.gif"
+   },
+   {
+    "rfilename": "assets/images/banner.png"
+   },
+   {
+    "rfilename": "assets/images/custom_cnn_diagram.png"
+   },
+   {
+    "rfilename": "assets/images/logo.png"
+   },
+   {
+    "rfilename": "assets/images/system_flow.png"
+   },
+   {
+    "rfilename": "classes.py"
+   },
+   {
+    "rfilename": "model.py"
+   },
+   {
+    "rfilename": "models/custom_cnn.pth"
+   },
+   {
+    "rfilename": "models/resnet50_plant.pth"
+   },
+   {
+    "rfilename": "notebooks/01_data_exploration.ipynb"
+   },
+   {
+    "rfilename": "notebooks/02_custom_cnn_training.ipynb"
+   },
+   {
+    "rfilename": "notebooks/03_resnet50_transfer.ipynb"
+   },
+   {
+    "rfilename": "notebooks/04_evaluation.ipynb"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "static/assets/images/banner.png"
+   },
+   {
+    "rfilename": "static/assets/images/logo.png"
+   },
+   {
+    "rfilename": "static/assets/images/yashXlogo.gif"
+   },
+   {
+    "rfilename": "static/css/style.css"
+   },
+   {
+    "rfilename": "static/js/main.js"
+   },
+   {
+    "rfilename": "static/samples/Apple_Apple_scab.JPG"
+   },
+   {
+    "rfilename": "static/samples/Cherry_Powdery_mildew.JPG"
+   },
+   {
+    "rfilename": "static/samples/Corn_Common_rust.JPG"
+   },
+   {
+    "rfilename": "static/samples/Grape_Black_rot.JPG"
+   },
+   {
+    "rfilename": "static/samples/Pepper_bell_healthy.JPG"
+   },
+   {
+    "rfilename": "static/samples/Potato_Late_blight.JPG"
+   },
+   {
+    "rfilename": "static/samples/Tomato_Early_blight.JPG"
+   },
+   {
+    "rfilename": "templates/about.html"
+   },
+   {
+    "rfilename": "templates/base.html"
+   },
+   {
+    "rfilename": "templates/diagnose.html"
+   },
+   {
+    "rfilename": "templates/index.html"
+   },
+   {
+    "rfilename": "templates/insights.html"
+   },
+   {
+    "rfilename": "templates/result.html"
+   }
+  ],
+  "subdomain": "yash-77-leafsense",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 130571265
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Yash-77/LeafSense",
+ "repo_type": "spaces",
+ "sha": "aefa1bbd3620fe958b5af35a0f1be5683285230e",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Yash-77/LeafSense"
+}

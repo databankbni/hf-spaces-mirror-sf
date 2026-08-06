@@ -1,0 +1,93 @@
+{
+  "model": "COMBO_037_LinearSVM",
+  "seed": 2026,
+  "n_splits": 5,
+  "reference_splits": "D:\\Desktop\\BitterUmami_Code\\Bitter-Stack\\results\\top5_three_source_linear_svm_stacking\\cv_splits.json",
+  "base_models_available": true,
+  "base_source": "retrained_exact_protocol",
+  "candidate_order": [
+    "PLM_R2_C107",
+    "AA_R3_C24",
+    "FP_R2_C10"
+  ],
+  "configs": {
+    "PLM": {
+      "candidate_id": "PLM_R2_C107",
+      "config_id": 107,
+      "learning_rate": 0.0005,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 32
+    },
+    "AA": {
+      "candidate_id": "AA_R3_C24",
+      "config_id": 24,
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "num_leaves": 31,
+      "min_child_samples": 30,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 1.0
+    },
+    "FP": {
+      "candidate_id": "FP_R2_C10",
+      "config_id": 10,
+      "iterations": 500,
+      "learning_rate": 0.1,
+      "depth": 4,
+      "l2_leaf_reg": 3.0
+    }
+  },
+  "meta": {
+    "kernel": "linear",
+    "final_C": 0.01,
+    "C_grid": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "probability": true,
+    "final_seed": 52026
+  },
+  "feature_dimensions": {
+    "PLM": 1280,
+    "AA": 1015,
+    "FP": 1024
+  },
+  "reference_validation": {
+    "story_file_found": true,
+    "config_file_found": true,
+    "story_candidates": [
+      "PLM_R2_C107",
+      "AA_R3_C24",
+      "FP_R2_C10"
+    ],
+    "story_rank": 19
+  },
+  "expected_search_metrics": {
+    "ACC": 0.8286637931034483,
+    "PRE": 0.8381374722838137,
+    "SN": 0.8146551724137931,
+    "SP": 0.8426724137931034,
+    "F1": 0.8262295081967214,
+    "AUC": 0.8883188726218788,
+    "MCC": 0.6575857280332756
+  },
+  "actual_metrics": {
+    "ACC": 0.8286637931034483,
+    "PRE": 0.8381374722838137,
+    "SN": 0.8146551724137931,
+    "SP": 0.8426724137931034,
+    "F1": 0.8262295081967214,
+    "AUC": 0.8883188726218788,
+    "MCC": 0.6575857280332756
+  },
+  "important_note": "The search-stage OOF is nested at the meta level. Do not replace it with fixed-C meta-CV if exact reproduction is required."
+}

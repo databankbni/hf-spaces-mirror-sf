@@ -1,0 +1,48 @@
+name: Deploy Modal Services
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'vllm_inference.py'
+      - 'voxcpm_generator.py'
+      - 'transcribe_generator.py'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'vllm_inference.py'
+      - 'voxcpm_generator.py'
+      - 'transcribe_generator.py'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Modal CLI
+        run: pip install modal
+
+      - name: Deploy vLLM Inference
+        run: modal deploy vllm_inference.py
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+
+      - name: Deploy VoxCPM Generator
+        run: modal deploy voxcpm_generator.py
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+
+      - name: Deploy Transcribe Generator
+        run: modal deploy transcribe_generator.py
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}

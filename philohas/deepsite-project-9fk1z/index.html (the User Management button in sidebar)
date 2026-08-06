@@ -1,0 +1,4 @@
+<button onclick="app.verifyAccessAndNavigate('users','manage_users')" data-perm="manage_users" class="nav-item perm-item w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-safari-800 transition-colors text-left">
+                    <i data-lucide="users" class="w-5 h-5"></i>
+                    <span>User Management</span>
+                </button>

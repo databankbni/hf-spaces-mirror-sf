@@ -1,0 +1,163 @@
+templates:
+  - id: auto_subtitles
+    name: Automatic Subtitles
+    category: subtitles
+    description: Transcribe speech to SRT with faster-whisper and burn the generated subtitles into the original video.
+    author: Enterprise Media API
+    version: 1
+    tags: [subtitles, whisper, captions, automation]
+    estimated_runtime: slow
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [mp4]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: transcribe, model: "{{ model }}", output_format: srt, save_as: captions}
+      - operation: burn_subtitles
+        inputs: [original:0, artifact:captions]
+        style: "FontName=Arial,FontSize=18,Outline=2,Alignment=2,MarginV=55"
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/interview.mp4"}
+        parameters: {model: small, crf: 23}
+
+  - id: translate_video
+    name: Translate Video to English
+    category: subtitles
+    description: Translate speech to English subtitles with faster-whisper and burn them into the source video.
+    author: Enterprise Media API
+    version: 1
+    tags: [translation, subtitles, whisper, english]
+    estimated_runtime: slow
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [mp4]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+    pipeline:
+      - {operation: translate, model: "{{ model }}", output_format: srt, save_as: translated_captions}
+      - operation: burn_subtitles
+        inputs: [original:0, artifact:translated_captions]
+        style: "FontName=Arial,FontSize=18,Outline=2,Alignment=2,MarginV=55"
+      - {operation: compress, crf: 23, preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/non-english.mp4"}
+        parameters: {model: small}
+
+  - id: transcribe
+    name: Plain Text Transcription
+    category: subtitles
+    description: Transcribe speech from media and return a UTF-8 text document.
+    author: Enterprise Media API
+    version: 1
+    tags: [transcription, text, whisper, speech]
+    estimated_runtime: slow
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [txt]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+    pipeline:
+      - {operation: transcribe, model: "{{ model }}", output_format: txt}
+    output: {format: txt}
+    examples:
+      - input: {url: "https://example.com/meeting.mp3"}
+        parameters: {model: small}
+
+  - id: transcribe_srt
+    name: SRT Transcription
+    category: subtitles
+    description: Transcribe media into a timestamped SubRip subtitle file.
+    author: Enterprise Media API
+    version: 1
+    tags: [transcription, srt, whisper, subtitles]
+    estimated_runtime: slow
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [srt]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+    pipeline:
+      - {operation: transcribe, model: "{{ model }}", output_format: srt}
+    output: {format: srt}
+    examples:
+      - input: {url: "https://example.com/lecture.mp4"}
+        parameters: {model: small}
+
+  - id: transcribe_vtt
+    name: WebVTT Transcription
+    category: subtitles
+    description: Transcribe media into a browser-compatible WebVTT subtitle file.
+    author: Enterprise Media API
+    version: 1
+    tags: [transcription, vtt, whisper, web]
+    estimated_runtime: slow
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [vtt]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+    pipeline:
+      - {operation: transcribe, model: "{{ model }}", output_format: vtt}
+    output: {format: vtt}
+    examples:
+      - input: {url: "https://example.com/webinar.mp4"}
+        parameters: {model: small}
+
+  - id: transcribe_json
+    name: JSON Transcription
+    category: subtitles
+    description: Transcribe media into structured JSON with timestamped segments and detected language.
+    author: Enterprise Media API
+    version: 1
+    tags: [transcription, json, whisper, automation]
+    estimated_runtime: slow
+    supported_inputs: [video, audio, url, ytdlp]
+    supported_outputs: [json]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+    pipeline:
+      - {operation: transcribe, model: "{{ model }}", output_format: json}
+    output: {format: json}
+    examples:
+      - input: {url: "https://example.com/call.mp3"}
+        parameters: {model: small}
+
+  - id: youtube_to_transcript
+    name: YouTube to Transcript
+    category: subtitles
+    description: Download a supported YouTube URL through the shared resolver and return a plain-text transcript.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, transcription, whisper, ytdlp]
+    estimated_runtime: slow
+    supported_inputs: [ytdlp, url]
+    supported_outputs: [txt]
+    parameters:
+      model:
+        type: string
+        default: small
+        enum: [tiny, base, small, medium, large-v3]
+    pipeline:
+      - {operation: transcribe, model: "{{ model }}", output_format: txt}
+    output: {format: txt}
+    examples:
+      - input: {url: "https://www.youtube.com/watch?v=VIDEO_ID"}
+        parameters: {model: small}

@@ -1,0 +1,38 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <rect width="1200" height="300" fill="#0C1110"/>
+  <rect width="1200" height="4" fill="#2DD4BF"/>
+
+  <!-- caliper brand mark -->
+  <g transform="translate(72,108) scale(3.4)">
+    <rect x="3" y="10.5" width="18" height="3" rx="1" fill="#2DD4BF"/>
+    <rect x="3" y="4" width="3" height="9" rx="1" fill="#2DD4BF"/>
+    <rect x="14" y="4" width="3" height="9" rx="1" fill="#2DD4BF"/>
+    <rect x="9.25" y="14.5" width="1.5" height="5.5" rx="0.75" fill="#2DD4BF"/>
+  </g>
+
+  <text x="172" y="150" font-size="68" font-weight="700" fill="#E6EDEB" letter-spacing="-1">Litmus</text>
+  <text x="174" y="196" font-size="25" fill="#8B9A96">Test your website like a <tspan fill="#2DD4BF" font-weight="600">pro</tspan>.</text>
+  <text x="174" y="232" font-size="18" fill="#5E6B66">Real performance, accessibility &amp; SEO checks — with a video of exactly what happened.</text>
+
+  <!-- score gauges -->
+  <g transform="translate(820,150)">
+    <g transform="translate(0,0)">
+      <circle r="34" fill="none" stroke="#283330" stroke-width="7"/>
+      <circle r="34" fill="none" stroke="#2F9E5F" stroke-width="7" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="4.3" transform="rotate(-90)"/>
+      <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#2F9E5F">98</text>
+      <text y="62" text-anchor="middle" font-size="13" fill="#8B9A96">Perf</text>
+    </g>
+    <g transform="translate(110,0)">
+      <circle r="34" fill="none" stroke="#283330" stroke-width="7"/>
+      <circle r="34" fill="none" stroke="#2F9E5F" stroke-width="7" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="12.8" transform="rotate(-90)"/>
+      <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#2F9E5F">94</text>
+      <text y="62" text-anchor="middle" font-size="13" fill="#8B9A96">A11y</text>
+    </g>
+    <g transform="translate(220,0)">
+      <circle r="34" fill="none" stroke="#283330" stroke-width="7"/>
+      <circle r="34" fill="none" stroke="#D9930B" stroke-width="7" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="29.9" transform="rotate(-90)"/>
+      <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#D9930B">86</text>
+      <text y="62" text-anchor="middle" font-size="13" fill="#8B9A96">SEO</text>
+    </g>
+  </g>
+</svg>

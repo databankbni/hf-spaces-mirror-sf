@@ -1,0 +1,4 @@
+gradio
+langchain-core
+langchain-groq
+pandas

@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "cf6abb187745d327146359b90656af73454274201e3767b02c9d8f74ca23f6a9",
+   "path": "thumbnail.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Y2Y2YWJiMTg3NzQ1ZDMyNzE0NjM1OWI5MDY1NmFmNzM0NTQyNzQyMDFlMzc2N2IwMmM5ZDhmNzRjYTIzZjZhOQpzaXplIDE5NjU2NDg4Cg==",
+   "size": 19656488,
+   "url": "https://huggingface.co/spaces/salmafarag22/Project_Feedback_Generator_with_Gemini/resolve/0ed3d1155c5441bee07306f1260dd6a4aaf977f5/thumbnail.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

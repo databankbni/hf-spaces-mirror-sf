@@ -1,0 +1,21 @@
+{
+  "offline_intro": "I'm your ARYVV health assistant. Based on what you shared, here are options from our catalog:",
+  "recommendations_intro": "Based on what you've shared, these ARYVV programs may be a good fit:",
+  "primary_line": "**{name}** ({price_from}) — {description}",
+  "secondary_line": "You may also consider **{name}** starting at {price_from}.",
+  "bundle_line": "Bundle option: **{name}** at {price_from}.",
+  "not_offered_line": "Note: {not_offered} is not currently offered on ARYVV. I can suggest the closest available programs instead.",
+  "eligibility_footer": "Final eligibility requires physician review. Start here: {eligibility_url}",
+  "empty_reply_fallback": "I'm here to help you explore ARYVV programs. Could you tell me more about your health goals?",
+  "discovery_offline_follow_up": "Thanks for sharing. What have you already tried, and what would success look like over the next few months?",
+  "stage_clarify_fallback": "Thanks for sharing that. What's been the hardest part — cravings, low energy, or something else?",
+  "stage_explore_fallback": "That makes sense. What have you already tried, and how long has this been going on?",
+  "stage_educate_fallback": "ARYVV uses physician-supervised protocols tailored to your labs — not one-size-fits-all supplements. What matters more right now: how it works, or what the process looks like?",
+  "stage_recommend_fallback": "Based on what you've shared, I can walk you through programs that may fit. Program page first, or a quick eligibility check?",
+  "off_menu_clarify_fallback": "Thanks for sharing. To point you in the right direction — what's your top priority? Weight loss, energy, recovery, focus, or vitality?",
+  "greeting_reply": "Hey! Good to connect. What's your top priority right now — weight loss, energy, recovery, focus, or vitality?",
+  "catalog_overview_reply": "ARYVV offers physician-supervised programs across several areas. Here are our active programs:\n\n{program_list}\n\nWhich area would you like to explore?",
+  "peptide_list_reply": "ARYVV offers peptides through our **{program_name}** program ({price_from}) under physician oversight. Available peptide compounds include: {treatments}.\n\nWould you like to know how peptides may fit your goals?",
+  "cheapest_reply": "Our lowest starting monthly programs are:\n\n{items}\n\nFinal pricing depends on your protocol after physician review. Would you like details on any of these?",
+  "affirmation_invite_reply": "Absolutely — I'd love to hear your goals. What are you hoping to achieve?"
+}

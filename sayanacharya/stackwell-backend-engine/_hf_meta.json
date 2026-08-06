@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T16:55:49Z",
+ "hf_metadata": {
+  "sha": "9bea474cb3e3eefb32d5e09f79fb06f90acaa4a7"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "sayanacharya/stackwell-backend-engine",
+ "repo_type": "spaces",
+ "sha": "9bea474cb3e3eefb32d5e09f79fb06f90acaa4a7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/sayanacharya/stackwell-backend-engine"
+}

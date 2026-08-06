@@ -1,0 +1,105 @@
+{
+ "captured_at": "2026-08-04T13:40:09Z",
+ "hf_metadata": {
+  "_id": "698f5d13b5d31271267c2ce9",
+  "author": "Hebtollah",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "pink",
+   "emoji": "🌍",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.5.1",
+   "title": "Content Videos Generator"
+  },
+  "createdAt": "2026-02-13T17:19:15.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://hebtollah-content-videos-generator.hf.space",
+  "id": "Hebtollah/Content_Videos_generator",
+  "lastModified": "2026-08-04T03:08:07.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "hebtollah-content-videos-generator.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "20d0890b7ec317e31dedd4399736875f5033d98c",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "20d0890b7ec317e31dedd4399736875f5033d98c",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "ar_Tex_mobject.py"
+   },
+   {
+    "rfilename": "fonts/Amiri-Bold.ttf"
+   },
+   {
+    "rfilename": "fonts/Amiri-BoldItalic.ttf"
+   },
+   {
+    "rfilename": "fonts/Amiri-Italic.ttf"
+   },
+   {
+    "rfilename": "fonts/Amiri-Regular.ttf"
+   },
+   {
+    "rfilename": "fonts/OFL.txt"
+   },
+   {
+    "rfilename": "math/Arabic.py"
+   },
+   {
+    "rfilename": "math/NAxes.py"
+   },
+   {
+    "rfilename": "packages.txt"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "hebtollah-content-videos-generator",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 1643896
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Hebtollah/Content_Videos_generator",
+ "repo_type": "spaces",
+ "sha": "20d0890b7ec317e31dedd4399736875f5033d98c",
+ "web_url": "https://huggingface.co/spaces/Hebtollah/Content_Videos_generator"
+}

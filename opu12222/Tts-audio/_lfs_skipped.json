@@ -1,0 +1,20 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "c41a00d08ac8224bb50a9ffe2955f78185d77a482708c26d69b413dd827effe8",
+   "path": "indian.index",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YzQxYTAwZDA4YWM4MjI0YmI1MGE5ZmZlMjk1NWY3ODE4NWQ3N2E0ODI3MDhjMjZkNjliNDEzZGQ4MjdlZmZlOApzaXplIDU2NzUyMjE5Cg==",
+   "size": 56752219,
+   "url": "https://huggingface.co/spaces/opu12222/Tts-audio/resolve/08efd7b6e833f0af37b33cdfafbe88615b887958/indian.index"
+  },
+  {
+   "oid": "ed8a6db2f4b81437e81477a296b76c6e0a10e7bbe472539c355c0a43f36ff858",
+   "path": "indian_220e_2420s.pth",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWQ4YTZkYjJmNGI4MTQzN2U4MTQ3N2EyOTZiNzZjNmUwYTEwZTdiYmU0NzI1MzljMzU1YzBhNDNmMzZmZjg1OApzaXplIDU2MjY5MDkwCg==",
+   "size": 56269090,
+   "url": "https://huggingface.co/spaces/opu12222/Tts-audio/resolve/08efd7b6e833f0af37b33cdfafbe88615b887958/indian_220e_2420s.pth"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

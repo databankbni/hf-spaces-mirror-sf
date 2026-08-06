@@ -1,0 +1,7 @@
+git+https://github.com/TEAMuP-dev/pyharp.git@v0.3.0
+torch
+torchlibrosa==0.1.0
+librosa
+soundfile
+numpy
+pandas

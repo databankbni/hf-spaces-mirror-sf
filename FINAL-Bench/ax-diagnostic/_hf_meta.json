@@ -1,0 +1,84 @@
+{
+ "captured_at": "2026-08-04T13:34:24Z",
+ "hf_metadata": {
+  "_id": "6a4da735b57af468763f2787",
+  "author": "FINAL-Bench",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "purple",
+   "emoji": "🩺",
+   "license": "apache-2.0",
+   "pinned": true,
+   "sdk": "docker",
+   "short_description": "LLM AX diagnostic leaderboard across 7 axes",
+   "title": "AX Diagnostic Leaderboard"
+  },
+  "createdAt": "2026-07-08T01:26:13.000Z",
+  "datasets": [
+   "ginigen-ai/Metacognition-Leaderboard"
+  ],
+  "disabled": false,
+  "gated": false,
+  "host": "https://final-bench-ax-diagnostic.hf.space",
+  "id": "FINAL-Bench/ax-diagnostic",
+  "lastModified": "2026-07-08T01:35:15.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "final-bench-ax-diagnostic.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "c6b7785def859bb874de95faa94667c0ea04cad8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "final-bench-ax-diagnostic",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "FINAL-Bench/ax-diagnostic",
+ "repo_type": "spaces",
+ "sha": "c6b7785def859bb874de95faa94667c0ea04cad8",
+ "web_url": "https://huggingface.co/spaces/FINAL-Bench/ax-diagnostic"
+}

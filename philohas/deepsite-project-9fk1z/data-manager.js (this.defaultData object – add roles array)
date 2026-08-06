@@ -1,0 +1,16 @@
+this.defaultData = {
+            bookings: [],
+            tours: [],
+            customers: [],
+            staff: [],
+            payments: [],
+            quotes: [],
+            invoices: [],
+            tasks: [],
+            settings: { ... },
+            lastBackup: null,
+            posters: [],
+            passwordVault: [],
+            companyExpenses: [],
+            roles: []
+        };

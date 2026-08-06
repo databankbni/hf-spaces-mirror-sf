@@ -1,0 +1,401 @@
+{
+ "captured_at": "2026-08-05T02:52:26Z",
+ "hf_metadata": {
+  "_id": "6a4a4647f2f9b57ae1a5e76b",
+  "author": "AAAAAAA21",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "green",
+   "colorTo": "blue",
+   "emoji": "💬",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "ARYVV Health Bot"
+  },
+  "createdAt": "2026-07-05T11:55:51.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://aaaaaaa21-jordan.hf.space",
+  "id": "AAAAAAA21/jordan",
+  "lastModified": "2026-08-04T17:56:45.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "aaaaaaa21-jordan.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "a77524c68072c766a9195275f8fcf290baad6265",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "a77524c68072c766a9195275f8fcf290baad6265",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app/__init__.py"
+   },
+   {
+    "rfilename": "app/__pycache__/__init__.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/config.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/__pycache__/logging_config.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/config.py"
+   },
+   {
+    "rfilename": "app/logging_config.py"
+   },
+   {
+    "rfilename": "app/prompts/system_prompt.txt"
+   },
+   {
+    "rfilename": "app/routes/__init__.py"
+   },
+   {
+    "rfilename": "app/routes/__pycache__/__init__.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/routes/__pycache__/chat.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/routes/__pycache__/upload.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/routes/chat.py"
+   },
+   {
+    "rfilename": "app/routes/upload.py"
+   },
+   {
+    "rfilename": "app/services/__init__.py"
+   },
+   {
+    "rfilename": "app/services/__pycache__/__init__.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/catalog.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/chat_service.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/conversation_service.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/firebase_connection.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/groq_client.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/lab_report_service.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/llm_client.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/onboarding.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/openai_client.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/order_lookup_flow.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/order_service.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/phi_service.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/phi_whitelist.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/rag.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/symptom_router.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/__pycache__/tools.cpython-310.pyc"
+   },
+   {
+    "rfilename": "app/services/catalog.py"
+   },
+   {
+    "rfilename": "app/services/chat_service.py"
+   },
+   {
+    "rfilename": "app/services/conversation_log.py"
+   },
+   {
+    "rfilename": "app/services/conversation_service.py"
+   },
+   {
+    "rfilename": "app/services/firebase_connection.py"
+   },
+   {
+    "rfilename": "app/services/groq_client.py"
+   },
+   {
+    "rfilename": "app/services/human_handoff.py"
+   },
+   {
+    "rfilename": "app/services/lab_report_service.py"
+   },
+   {
+    "rfilename": "app/services/llm_client.py"
+   },
+   {
+    "rfilename": "app/services/onboarding.py"
+   },
+   {
+    "rfilename": "app/services/openai_client.py"
+   },
+   {
+    "rfilename": "app/services/order_lookup_flow.py"
+   },
+   {
+    "rfilename": "app/services/order_service.py"
+   },
+   {
+    "rfilename": "app/services/phi_service.py"
+   },
+   {
+    "rfilename": "app/services/phi_whitelist.py"
+   },
+   {
+    "rfilename": "app/services/rag.py"
+   },
+   {
+    "rfilename": "app/services/symptom_router.py"
+   },
+   {
+    "rfilename": "app/services/tools.py"
+   },
+   {
+    "rfilename": "data/catalog/bookings.json"
+   },
+   {
+    "rfilename": "data/catalog/bundles.json"
+   },
+   {
+    "rfilename": "data/catalog/im_therapy.json"
+   },
+   {
+    "rfilename": "data/catalog/iv_therapy.json"
+   },
+   {
+    "rfilename": "data/catalog/not_offered.json"
+   },
+   {
+    "rfilename": "data/catalog/programs.json"
+   },
+   {
+    "rfilename": "data/catalog/test_kits.json"
+   },
+   {
+    "rfilename": "data/chat_templates.json"
+   },
+   {
+    "rfilename": "data/chroma/7a2d68d6-ebb2-4780-b1c4-48c0a2223980/data_level0.bin"
+   },
+   {
+    "rfilename": "data/chroma/7a2d68d6-ebb2-4780-b1c4-48c0a2223980/header.bin"
+   },
+   {
+    "rfilename": "data/chroma/7a2d68d6-ebb2-4780-b1c4-48c0a2223980/length.bin"
+   },
+   {
+    "rfilename": "data/chroma/7a2d68d6-ebb2-4780-b1c4-48c0a2223980/link_lists.bin"
+   },
+   {
+    "rfilename": "data/chroma/9339ca36-a129-4c44-a355-c6c94970a813/data_level0.bin"
+   },
+   {
+    "rfilename": "data/chroma/9339ca36-a129-4c44-a355-c6c94970a813/header.bin"
+   },
+   {
+    "rfilename": "data/chroma/9339ca36-a129-4c44-a355-c6c94970a813/length.bin"
+   },
+   {
+    "rfilename": "data/chroma/9339ca36-a129-4c44-a355-c6c94970a813/link_lists.bin"
+   },
+   {
+    "rfilename": "data/chroma/chroma.sqlite3"
+   },
+   {
+    "rfilename": "data/chroma/d6204b07-fad2-4566-af1f-70ffc3ab259b/data_level0.bin"
+   },
+   {
+    "rfilename": "data/chroma/d6204b07-fad2-4566-af1f-70ffc3ab259b/header.bin"
+   },
+   {
+    "rfilename": "data/chroma/d6204b07-fad2-4566-af1f-70ffc3ab259b/length.bin"
+   },
+   {
+    "rfilename": "data/chroma/d6204b07-fad2-4566-af1f-70ffc3ab259b/link_lists.bin"
+   },
+   {
+    "rfilename": "data/conversation_playbook.json"
+   },
+   {
+    "rfilename": "data/disclaimers.json"
+   },
+   {
+    "rfilename": "data/knowledge/faqs/comparisons.md"
+   },
+   {
+    "rfilename": "data/knowledge/faqs/general.md"
+   },
+   {
+    "rfilename": "data/knowledge/faqs/not_offered.md"
+   },
+   {
+    "rfilename": "data/knowledge/faqs/peptides-and-skin.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/body-composition-track.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/energy-track.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/focus-track.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/objections.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/persona-tone.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/recovery-track.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/vitality-track.md"
+   },
+   {
+    "rfilename": "data/knowledge/playbooks/weight-loss-track.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/acne.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/fertility.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/hair-loss.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/longevity-protocol.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/other-programs.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/peptides.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/performance-recovery.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/sexual-wellness.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/strength.md"
+   },
+   {
+    "rfilename": "data/knowledge/programs/weight-optimization.md"
+   },
+   {
+    "rfilename": "data/mappings/query_normalization.json"
+   },
+   {
+    "rfilename": "data/mappings/symptom_to_program.json"
+   },
+   {
+    "rfilename": "data/onboarding.json"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "scripts/build_vector_index.py"
+   },
+   {
+    "rfilename": "scripts/check_openai_model.py"
+   },
+   {
+    "rfilename": "scripts/sync_catalog.py"
+   },
+   {
+    "rfilename": "scripts/verify_direct_answer.py"
+   }
+  ],
+  "subdomain": "aaaaaaa21-jordan",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 1175844
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "AAAAAAA21/jordan",
+ "repo_type": "spaces",
+ "sha": "a77524c68072c766a9195275f8fcf290baad6265",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/AAAAAAA21/jordan"
+}

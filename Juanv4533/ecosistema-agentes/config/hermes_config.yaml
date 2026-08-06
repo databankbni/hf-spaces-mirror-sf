@@ -1,0 +1,41 @@
+# Hermes Agent Configuration
+# Usa OpenRouter directamente con nemotron-3-ultra como modelo principal
+# Fallbacks: mejores modelos gratis de OpenRouter
+
+model: openrouter/nvidia/nemotron-3-ultra-550b-a55b:free
+api_base: https://openrouter.ai/api/v1
+api_key: ${OPENROUTER_API_KEY}
+
+# Modelos fallback (los mejores gratis de OpenRouter)
+fallback_models:
+  - openrouter/google/lyria-3-pro-preview
+  - openrouter/qwen/qwen3-coder:free
+  - openrouter/nvidia/nemotron-3-ultra-550b-a55b:free
+  - openrouter/nvidia/nemotron-3-super-120b-a12b:free
+  - openrouter/google/gemma-4-26b-a4b-it:free
+  - openrouter/google/gemma-4-31b-it:free
+
+# Memory y skills
+memory:
+  enabled: true
+  path: /home/agent/.hermes/memory
+
+skills:
+  auto_create: true
+  path: /home/agent/.hermes/skills
+
+# Terminal
+terminal:
+  backend: local
+
+# Logging
+logging:
+  level: INFO
+  file: /var/log/hermes/hermes.log
+
+# Disabled toolsets para modo container
+agent:
+  disabled_toolsets:
+    - browser
+    - voice
+    - image_generation

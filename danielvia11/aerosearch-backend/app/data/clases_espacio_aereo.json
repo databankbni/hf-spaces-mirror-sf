@@ -1,0 +1,145 @@
+{
+  "fuente_pdf": "ENR 1.4.pdf",
+  "nota": "Diccionario curado de la tabla OACI/RAC de clasificacion de espacio aereo (clases A-G): separacion, servicio ATS, minimos VMC, limite de velocidad, requisito de radiocomunicacion y si esta sometido a autorizacion ATC. Se curo a mano porque find_tables() confirmo que la tabla original tiene DOS filas partidas por salto de pagina del PDF: la fila VFR de la Clase B queda huerfana al inicio de la pagina 2 (sin la letra de clase en su celda, por ser una celda visualmente combinada con la fila IFR de arriba), y lo mismo le pasa a la fila VFR de la Clase E al inicio de la pagina 3. Esta tabla es de alcance nacional (no especifica de Yopal) -- define el significado de cada clase de espacio aereo usada en cualquier CTA/CTR/TMA/FIR de Colombia, por lo que un error de atribucion aqui afectaria a cualquier consulta sobre clases de espacio aereo, no solo a Yopal.",
+  "nota_general": {
+    "pagina": 3,
+    "texto": "Las clases de espacio aéreo C, E y F no se utilizan en las FIR Barranquilla ni FIR Bogotá (Colombia). Cuando la altitud de transición es inferior a 3050 M (10.000 FT) AMSL, debe usarse el FL 100 en vez de 10.000 FT como referencia en los mínimos de esta tabla."
+  },
+  "clases": [
+    {
+      "clase": "A",
+      "pagina": 1,
+      "ifr": {
+        "separacion": "de todas las aeronaves",
+        "servicio": "servicio de control de tránsito aéreo",
+        "vmc": null,
+        "velocidad": null,
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      },
+      "vfr": null
+    },
+    {
+      "clase": "B",
+      "pagina": 1,
+      "vfr_pagina": 2,
+      "ifr": {
+        "separacion": "de todas las aeronaves",
+        "servicio": "servicio de control de tránsito aéreo",
+        "vmc": null,
+        "velocidad": null,
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      },
+      "vfr": {
+        "separacion": "de todas las aeronaves",
+        "servicio": "servicio de control de tránsito aéreo",
+        "vmc": "8 Km por encima de 3050 M (10.000 FT) AMSL; 5 Km por debajo de 3050 M (10.000 FT) AMSL, sin nubes",
+        "velocidad": null,
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      }
+    },
+    {
+      "clase": "C",
+      "pagina": 2,
+      "ifr": {
+        "separacion": "IFR de IFR e IFR de VFR",
+        "servicio": "servicio de control de tránsito aéreo",
+        "vmc": null,
+        "velocidad": null,
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      },
+      "vfr": {
+        "separacion": "VFR de IFR",
+        "servicio": "servicio de control de tránsito aéreo para la separación de IFR; información de tránsito VFR/VFR (y aviso para evitar en tránsito, a petición)",
+        "vmc": "8 Km por encima de 3050 M (10.000 FT) AMSL; 5 Km por debajo de 3050 M (10.000 FT) AMSL; distancia de las nubes 1500 M horizontal, 300 M vertical",
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      }
+    },
+    {
+      "clase": "D",
+      "pagina": 2,
+      "ifr": {
+        "separacion": "IFR de IFR",
+        "servicio": "servicio de control de tránsito aéreo, incluso información de tránsito acerca de los vuelos VFR (y aviso para evitar en tránsito a petición)",
+        "vmc": null,
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      },
+      "vfr": {
+        "separacion": "ninguna",
+        "servicio": "información de tránsito entre vuelos VFR e IFR (y aviso para evitar el tránsito a petición)",
+        "vmc": "8 Km por encima de 3050 M (10.000 FT) AMSL; 5 Km por debajo de 3050 M (10.000 FT) AMSL; distancia de las nubes 1500 M horizontal, 300 M vertical",
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      }
+    },
+    {
+      "clase": "E",
+      "pagina": 2,
+      "vfr_pagina": 3,
+      "ifr": {
+        "separacion": "IFR de IFR",
+        "servicio": "servicio de control de tránsito aéreo, e información de tránsito acerca de los vuelos VFR en la medida de lo posible",
+        "vmc": null,
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "sí"
+      },
+      "vfr": {
+        "separacion": "ninguna",
+        "servicio": "información de tránsito en la medida de lo posible",
+        "vmc": "8 Km por encima de 3050 M (10.000 FT) AMSL; 5 Km por debajo de 3050 M (10.000 FT) AMSL; distancia de las nubes 1500 M horizontal, 300 M vertical",
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "no requerida",
+        "autorizacion_atc": "no"
+      }
+    },
+    {
+      "clase": "F",
+      "pagina": 3,
+      "ifr": {
+        "separacion": "IFR de VFR en la medida de lo posible",
+        "servicio": "servicio de asesoramiento de tránsito aéreo; servicio de información de vuelo",
+        "vmc": null,
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "no"
+      },
+      "vfr": {
+        "separacion": "ninguna",
+        "servicio": "servicio de información de vuelo",
+        "vmc": "8 Km por encima de 3050 M (10.000 FT) AMSL; 5 Km por debajo de 3050 M (10.000 FT) AMSL, hasta 900 M AMSL o 300 M sobre el terreno (lo que sea más elevado): 5 Km sin nubes y a la vista de tierra o agua",
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "no requerida",
+        "autorizacion_atc": "no"
+      }
+    },
+    {
+      "clase": "G",
+      "pagina": 3,
+      "ifr": {
+        "separacion": "ninguna",
+        "servicio": "servicio de información de vuelo",
+        "vmc": null,
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "bidireccional continua",
+        "autorizacion_atc": "no"
+      },
+      "vfr": {
+        "separacion": "ninguna",
+        "servicio": "servicio de información de vuelo",
+        "vmc": "8 Km por encima de 3050 M (10.000 FT) AMSL; 5 Km por debajo de 3050 M (10.000 FT) AMSL, hasta 900 M AMSL o 300 M sobre el terreno (lo que sea más elevado): 5 Km sin nubes y a la vista de tierra o agua",
+        "velocidad": "250 KT IAS por debajo de 3050 M (10.000 FT) AMSL",
+        "radio": "no requerida",
+        "autorizacion_atc": "no"
+      }
+    }
+  ]
+}

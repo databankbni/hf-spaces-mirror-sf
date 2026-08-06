@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scorpion AI</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #09090b; --surface: #18181b; --surface-hover: #27272a;
+    --border: #27272a; --text: #fafafa; --text-muted: #a1a1aa;
+    --accent: #f59e0b; --accent-dim: rgba(245, 158, 11, 0.1); --success: #10b981;
+  }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); height: 100vh; display: flex; overflow: hidden; }
+  
+  .sidebar { width: 260px; background: var(--surface); border-right: 1px solid var(--border); display: flex; flex-direction: column; padding: 20px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; margin-bottom: 30px; }
+  .brand-icon { width: 32px; height: 32px; background: var(--accent); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #000; font-weight: 800; }
+  .brand span { color: var(--accent); }
+  .new-chat-btn { width: 100%; padding: 12px; background: var(--accent-dim); border: 1px solid rgba(245, 158, 11, 0.2); border-radius: 8px; color: var(--accent); font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.2s; margin-bottom: 20px; }
+  .new-chat-btn:hover { background: rgba(245, 158, 11, 0.15); }
+  .chat-list { flex: 1; overflow-y: auto; }
+  .chat-item { padding: 10px 12px; border-radius: 6px; cursor: pointer; font-size: 14px; color: var(--text-muted); margin-bottom: 4px; }
+  .chat-item:hover, .chat-item.active { background: var(--surface-hover); color: var(--text); }
+
+  .main { flex: 1; display: flex; flex-direction: column; position: relative; }
+  .chat-container { flex: 1; overflow-y: auto; padding: 40px 20px 150px; display: flex; flex-direction: column; align-items: center; }
+  .chat-container::-webkit-scrollbar { width: 6px; }
+  .chat-container::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+  .message-wrapper { width: 100%; max-width: 800px; margin-bottom: 30px; animation: fadeIn 0.3s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+  .message-user { display: flex; justify-content: flex-end; }
+  .message-user .bubble { background: var(--surface); padding: 14px 18px; border-radius: 18px 18px 4px 18px; max-width: 70%; font-size: 15px; line-height: 1.5; border: 1px solid var(--border); white-space: pre-wrap; }
+
+  .message-ai { display: flex; gap: 12px; }
+  .ai-avatar { width: 32px; height: 32px; min-width: 32px; background: var(--accent); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #000; font-size: 14px; }
+  .ai-content { flex: 1; }
+  .ai-header { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+  .ai-body { font-size: 15px; line-height: 1.7; color: var(--text); white-space: pre-wrap; }
+
+  /* Download Button Styling */
+  .download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-dim);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    color: var(--accent);
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 8px 0;
+    transition: all 0.2s;
+  }
+  .download-btn:hover { background: rgba(245, 158, 11, 0.2); transform: translateY(-1px); }
+
+  .tool-steps { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .tool-step { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); background: var(--surface); padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); }
+  .tool-step .icon { color: var(--accent); }
+  .tool-step.completed .icon { color: var(--success); }
+
+  .welcome { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center; }
+  .welcome-logo { width: 64px; height: 64px; background: var(--accent); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 800; color: #000; margin-bottom: 20px; box-shadow: 0 0 40px rgba(245, 158, 11, 0.2); }
+  .welcome h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+  .welcome p { color: var(--text-muted); font-size: 16px; margin-bottom: 40px; }
+  .suggestions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 600px; width: 100%; }
+  .suggestion { background: var(--surface); border: 1px solid var(--border); padding: 16px; border-radius: 12px; cursor: pointer; text-align: left; transition: all 0.2s; }
+  .suggestion:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .suggestion-title { font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+  .suggestion-desc { font-size: 12px; color: var(--text-muted); }
+
+  .input-area { position: absolute; bottom: 0; left: 0; right: 0; padding: 20px; background: linear-gradient(to top, var(--bg) 80%, transparent); display: flex; justify-content: center; }
+  .input-wrapper { width: 100%; max-width: 800px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px 16px; display: flex; align-items: flex-end; gap: 12px; transition: border-color 0.2s; }
+  .input-wrapper:focus-within { border-color: var(--accent); }
+  .input-wrapper textarea { flex: 1; background: none; border: none; color: var(--text); font-size: 15px; font-family: inherit; resize: none; outline: none; max-height: 200px; line-height: 1.5; padding: 4px 0; }
+  .input-wrapper textarea::placeholder { color: var(--text-muted); }
+  .send-btn { width: 36px; height: 36px; border-radius: 8px; background: var(--accent); border: none; color: #000; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+  .send-btn:hover { background: #fbbf24; }
+  .send-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+  .input-hint { text-align: center; font-size: 11px; color: var(--text-muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">S</div><div>Scor<span>pi</span>on</div></div>
+  <button class="new-chat-btn" onclick="location.reload()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+    New Chat
+  </button>
+  <div class="chat-list"><div class="chat-item active">Current Session</div></div>
+</aside>
+
+<main class="main">
+  <div class="chat-container" id="chatContainer">
+    <div class="welcome" id="welcomeScreen">
+      <div class="welcome-logo">S</div>
+      <h1 id="greeting">Good afternoon</h1>
+      <p>How can I help you today?</p>
+      <div class="suggestions">
+        <div class="suggestion" onclick="sendSuggestion('Search the web for the latest news on AI agents and save a summary to a PDF')">
+          <div class="suggestion-title">🔍 Search & PDF</div><div class="suggestion-desc">Find info and generate a document</div>
+        </div>
+        <div class="suggestion" onclick="sendSuggestion('Download the Python logo from https://www.python.org/static/community_logos/python-logo-master-v3-TM.png and save it as python_logo.png')">
+          <div class="suggestion-title">️ Download File</div><div class="suggestion-desc">Fetch files from the web</div>
+        </div>
+        <div class="suggestion" onclick="sendSuggestion('Write a Python script to calculate prime numbers up to 100 and save it to primes.py')">
+          <div class="suggestion-title">💻 Write Code</div><div class="suggestion-desc">Generate and save scripts</div>
+        </div>
+        <div class="suggestion" onclick="sendSuggestion('Navigate to example.com, click the link, and extract the text')">
+          <div class="suggestion-title">🌐 Stealth Browser</div><div class="suggestion-desc">Automate complex web tasks</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-area">
+    <div style="width: 100%; max-width: 800px;">
+      <div class="input-wrapper">
+        <textarea id="messageInput" placeholder="Message Scorpion..." rows="1" onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+        <button class="send-btn" id="sendBtn" onclick="sendMessage()" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+        </button>
+      </div>
+      <div class="input-hint">Scorpion can make mistakes. Verify important information.</div>
+    </div>
+  </div>
+</main>
+
+<script>
+  const chatContainer = document.getElementById('chatContainer');
+  const messageInput = document.getElementById('messageInput');
+  const sendBtn = document.getElementById('sendBtn');
+  const welcomeScreen = document.getElementById('welcomeScreen');
+  let isProcessing = false;
+
+  const hour = new Date().getHours();
+  document.getElementById('greeting').textContent = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+
+  function autoResize(el) {
+    el.style.height = 'auto';
+    el.style.height = Math.min(el.scrollHeight, 200) + 'px';
+    sendBtn.disabled = !el.value.trim() || isProcessing;
+  }
+
+  function handleKey(e) {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+  }
+
+  function sendSuggestion(text) {
+    messageInput.value = text;
+    autoResize(messageInput);
+    sendMessage();
+  }
+
+  // Parses markdown-like download links into actual HTML buttons
+  function parseDownloadLinks(text) {
+    // Matches [Download: filename.ext](/download/filename.ext)
+    const regex = /\[Download:\s*(.*?)\]\((\/download\/.*?)\)/g;
+    return text.replace(regex, '<a href="$2" class="download-btn" download>📥 Download $1</a>');
+  }
+
+  async function sendMessage() {
+    const text = messageInput.value.trim();
+    if (!text || isProcessing) return;
+
+    isProcessing = true;
+    sendBtn.disabled = true;
+    messageInput.value = '';
+    messageInput.style.height = 'auto';
+
+    if (welcomeScreen) welcomeScreen.style.display = 'none';
+
+    appendMessage('user', text);
+
+    const aiWrapper = document.createElement('div');
+    aiWrapper.className = 'message-wrapper message-ai';
+    aiWrapper.innerHTML = `
+      <div class="ai-avatar">S</div>
+      <div class="ai-content">
+        <div class="ai-header">Scorpion AI</div>
+        <div class="tool-steps" id="toolSteps"></div>
+        <div class="ai-body" id="aiBody"></div>
+      </div>
+    `;
+    chatContainer.appendChild(aiWrapper);
+    chatContainer.scrollTop = chatContainer.scrollHeight;
+
+    const toolSteps = aiWrapper.querySelector('#toolSteps');
+    const aiBody = aiWrapper.querySelector('#aiBody');
+
+    try {
+      const response = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: text, session_id: 'default' })
+      });
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = '';
+      let currentEvent = '';
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split('\n');
+        buffer = lines.pop();
+
+        for (const line of lines) {
+          if (line.startsWith('event: ')) currentEvent = line.slice(7).trim();
+          else if (line.startsWith('data: ')) {
+            const data = line.slice(6).replace(/\\n/g, '\n').replace(/\\r/g, '\r');
+            
+            if (currentEvent === 'thinking') addToolStep(toolSteps, 'thinking', data);
+            else if (currentEvent === 'tool_use') updateLastToolStep(toolSteps, 'using', data);
+            else if (currentEvent === 'tool_result') updateLastToolStep(toolSteps, 'completed', data);
+            else if (currentEvent === 'message') {
+              // Parse and render download buttons in real-time
+              aiBody.innerHTML = parseDownloadLinks(data);
+            }
+            else if (currentEvent === 'done') { isProcessing = false; sendBtn.disabled = !messageInput.value.trim(); }
+            else if (currentEvent === 'error') { aiBody.textContent = `Error: ${data}`; isProcessing = false; }
+            
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+          }
+        }
+      }
+    } catch (e) {
+      aiBody.textContent = `Connection error: ${e.message}`;
+      isProcessing = false;
+    }
+  }
+
+  function appendMessage(role, text) {
+    const wrapper = document.createElement('div');
+    wrapper.className = `message-wrapper message-${role}`;
+    if (role === 'user') wrapper.innerHTML = `<div class="bubble">${escapeHtml(text)}</div>`;
+    chatContainer.appendChild(wrapper);
+    chatContainer.scrollTop = chatContainer.scrollHeight;
+  }
+
+  function addToolStep(container, status, text) {
+    const step = document.createElement('div');
+    step.className = `tool-step ${status}`;
+    step.innerHTML = `<span class="icon">⚡</span> <span>${escapeHtml(text)}</span>`;
+    container.appendChild(step);
+  }
+
+  function updateLastToolStep(container, status, text) {
+    const steps = container.querySelectorAll('.tool-step');
+    if (steps.length > 0) {
+      const last = steps[steps.length - 1];
+      last.className = `tool-step ${status}`;
+      last.querySelector('.icon').textContent = status === 'completed' ? '✅' : '';
+      last.querySelector('span:last-child').textContent = text;
+    } else { addToolStep(container, status, text); }
+  }
+
+  function escapeHtml(text) {
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+    "model": "Moirai-1.1-Large",
+    "api_model_id": "Salesforce/moirai-1.1-R-large",
+    "evaluated_at": "2026-07-03T07:47:04.824261+00:00",
+    "datasets": [
+        {
+            "dataset": "task_binance_btcusdt_1h_crypto_btcusdt_close_20260702t070000z",
+            "data_fetched_at": "2026-07-03T07:44:18.998336Z",
+            "context_length": 96,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_data_gov_sg_singapore_rainfall_5min_data_gov_sg_rainfall_station_s213_rainfall_5min_total_20260703t043500z",
+            "data_fetched_at": "2026-07-03T07:44:18.998336Z",
+            "context_length": 288,
+            "prediction_length": 36
+        },
+        {
+            "dataset": "task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260703t043000z",
+            "data_fetched_at": "2026-07-03T07:44:18.998336Z",
+            "context_length": 96,
+            "prediction_length": 24
+        }
+    ],
+    "failed_datasets": []
+}

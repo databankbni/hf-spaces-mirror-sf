@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elemento Hub | Sports Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+        }
+
+        .top-nav {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px 40px;
+            box-sizing: border-box;
+        }
+
+        .logout-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .logout-btn:hover {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgba(239, 68, 68, 0.5);
+            color: #ef4444;
+        }
+
+        .hub-container {
+            text-align: center;
+            max-width: 1200px;
+            padding: 20px 40px;
+        }
+
+        .hub-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #ffffff, var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hub-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-top: 0;
+            margin-bottom: 35px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .hub-card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 35px 25px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hub-card:hover {
+            transform: translateY(-5px);
+            background: var(--bg-panel-hover);
+            border-color: var(--accent-secondary);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .card-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--accent-secondary);
+        }
+
+        .card-desc {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .status-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--success);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+
+        .status-badge.wip {
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--warning);
+            border-color: rgba(245, 158, 11, 0.3);
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+        <div class="top-nav" style="display: flex; gap: 10px;">
+        <a id="admin-btn" href="/admin.html" class="logout-btn" style="display: none; background: rgba(56, 189, 248, 0.2); border-color: rgba(56, 189, 248, 0.5); color: #38bdf8; text-decoration: none; padding-top: 8px;">Admin Panel</a>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="hub-container">
+        <img src="logo_textonly.png" alt="Elemento Sports Management" style="max-width: 300px; margin: 0 auto 25px auto; display: block;">
+        <p class="hub-subtitle" style="font-weight: bold;">Intelligence Hub</p>
+
+        <div class="cards-grid">
+            
+
+            <a href="scoring.html" class="hub-card">
+                
+                <div class="card-icon">🎯</div>
+                <div class="card-title">Scoring System</div>
+                <div class="card-desc">Build custom weighted algorithms to rank players based on tailored metrics.</div>
+            </a>
+
+
+
+            <a href="report.html" class="hub-card">
+                
+                <div class="card-icon">📋</div>
+                <div class="card-title">Easy Scout Report</div>
+                <div class="card-desc">Instantly translate 100+ metrics into a readable scout summary with Strengths & Weaknesses.</div>
+            </a>
+
+            <a href="data_scouting.html" class="hub-card">
+                
+                <div class="card-icon">🔎</div>
+                <div class="card-title">Data Scouting</div>
+                <div class="card-desc">Advanced filtering and player percentiles based on position templates.</div>
+            </a>
+
+            <a href="som_engine.html" class="hub-card">
+                
+                <div class="card-icon">🧠</div>
+                <div class="card-title">SOM Engine</div>
+                <div class="card-desc">Self-Organizing Maps for player clustering and similarity detection.</div>
+            </a>
+
+            <a href="moneyball.html" class="hub-card">
+                
+                <div class="card-icon">⚾</div>
+                <div class="card-title">Moneyball</div>
+                <div class="card-desc">Find statistical anomalies, hyper-specialists, and hidden gems globally.</div>
+            </a>
+
+            <a href="h2h.html" class="hub-card">
+                
+                <div class="card-icon">⚖️</div>
+                <div class="card-title">Head-to-Head</div>
+                <div class="card-desc">Direct player comparisons with League Coefficient Smart Adjust.</div>
+            </a>
+
+            <a href="shortlist.html" class="hub-card" id="shortlist-card" style="display: none;">
+                <div class="card-icon">🔭</div>
+                <div class="card-title">Shortlists</div>
+                <div class="card-desc">Access and manage your saved player profiles across all seasons.</div>
+            </a>
+
+        </div>
+    </div>
+
+
+
+    <script>
+        // Hide sidebar if requested by Player Hub
+        const urlParamsPH = new URLSearchParams(window.location.search);
+        if (urlParamsPH.get('hide_sidebar') === 'true') {
+            const sidebar = document.querySelector('.sidebar');
+            if (sidebar) sidebar.style.display = 'none';
+            const mainContent = document.querySelector('.main-content');
+            if (mainContent) mainContent.style.marginLeft = '0';
+        }
+        
+        window.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const res = await fetch('/api/auth/me');
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data.is_admin) {
+                        document.getElementById('admin-btn').style.display = 'inline-block';
+                    }
+                    if (data.username && data.username !== 'Guest' && data.username !== 'ElementoGuest') {
+                        const slCard = document.getElementById('shortlist-card');
+                        if (slCard) slCard.style.display = 'flex';
+                    }
+                }
+            } catch (e) {
+                console.error('Error fetching user info', e);
+            }
+        });
+
+        async function logout() {
+            try {
+                await fetch('/api/auth/logout', { method: 'POST' });
+                window.location.href = '/login.html';
+            } catch (err) {
+                console.error('Logout failed', err);
+                window.location.href = '/login.html';
+            }
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+
+

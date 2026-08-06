@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "7eb1948b9797d3285a0cf38622c40151d724dc5601a60688fa958d2ebbb3844f",
+   "path": "rf_untuned_model.joblib",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2ViMTk0OGI5Nzk3ZDMyODVhMGNmMzg2MjJjNDAxNTFkNzI0ZGM1NjAxYTYwNjg4ZmE5NThkMmViYmIzODQ0ZgpzaXplIDU1ODE1MzQ3Cg==",
+   "size": 55815347,
+   "url": "https://huggingface.co/spaces/ouex2232/superkart-backend/resolve/fde4b60cf2344ad4b6056da40908ebfdb41c9849/rf_untuned_model.joblib"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

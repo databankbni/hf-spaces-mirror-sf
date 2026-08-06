@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:45:00Z",
+ "hf_metadata": {
+  "sha": "5c2870f16c1639823f91dd3f946d410142c5b2d7"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "pergherdeisynara/resenha-dona-regina",
+ "repo_type": "spaces",
+ "sha": "5c2870f16c1639823f91dd3f946d410142c5b2d7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/pergherdeisynara/resenha-dona-regina"
+}

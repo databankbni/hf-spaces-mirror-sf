@@ -1,0 +1,463 @@
+/* ============================================================
+   Design tokens Nómada.AI — UN solo sistema, claro y oscuro PARES.
+   Los componentes solo usan tokens; nunca hex sueltos.
+   Rutas: azul → ámbar → coral (rojo puro reservado al mapa de calor).
+   ============================================================ */
+:root {
+  /* superficie */
+  --bg: #0f141a;            /* fondo app / inputs hundidos */
+  --panel: #161d26;         /* superficies elevadas (paneles, topbar, menú) */
+  --panel-2: #1d2632;       /* superficie sobre panel (grupos, tarjetas) */
+  /* contenido */
+  --text: #e8edf3;
+  --muted: #94a1ae;
+  --border: #2a333f;
+  /* marca y paleta de rutas */
+  --accent: #2f81f7;        /* azul: despejado / acción principal */
+  --amber: #f5a524;         /* ámbar: precaución */
+  --coral: #ff6b5e;         /* coral: atención (nunca rojo puro en UI) */
+  --ok: #22c55e;
+  /* tintes derivados (mismo cálculo en ambos temas) */
+  --accent-tint: color-mix(in srgb, var(--accent) 14%, transparent);
+  --amber-tint: color-mix(in srgb, var(--amber) 14%, transparent);
+  --coral-tint: color-mix(in srgb, var(--coral) 14%, transparent);
+  --ok-tint: color-mix(in srgb, var(--ok) 12%, transparent);
+  /* geometría y elevación */
+  /* Escala de radios: suave y proporcional al tamaño del elemento (lenguaje de
+     los sistemas modernos). Un solo sitio para redondear TODA la app. */
+  --r-sm: 12px;   /* controles pequeños: botones de barra, chips */
+  --r-md: 18px;   /* tarjetas, grupos, campos */
+  --r-lg: 26px;   /* modales y superficies grandes */
+  /* REGLA: los tokens son para RECTÁNGULOS. Lo que es cápsula (interruptores,
+     chips, píldoras, barras) o punto usa 999px: su radio depende de la ALTURA,
+     no del tamaño del bloque. Mezclarlos es lo que rompió la coherencia. */
+  --shadow-1: 0 4px 16px rgba(2, 8, 18, 0.35);
+  --shadow-2: 0 12px 40px rgba(2, 8, 18, 0.45);
+}
+
+body.light {
+  --bg: #eef2f7;
+  --panel: #ffffff;
+  --panel-2: #f3f6fa;
+  --text: #17212c;
+  --muted: #5b6773;
+  --border: #dbe2ea;
+  --shadow-1: 0 2px 10px rgba(15, 23, 42, 0.10);
+  --shadow-2: 0 10px 32px rgba(15, 23, 42, 0.14);
+}
+
+* { box-sizing: border-box; }
+
+/* Scroll discreto y temado (el nativo se veía como una barra gruesa pegada al panel) */
+* { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: var(--border); border-radius: var(--r-lg); border: 2px solid transparent; background-clip: padding-box; }
+*::-webkit-scrollbar-thumb:hover { background: var(--muted); background-clip: padding-box; }
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#map { position: absolute; inset: 0; }
+
+.panel {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 10;
+  width: 320px;
+  max-height: calc(100% - 32px);
+  overflow-y: auto;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-2);
+}
+
+.panel h1 { font-size: 16px; margin: 0 0 4px; }
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand-logo { width: 22px; height: 22px; border-radius: 7px; flex: none; }
+.panel .subtitle { font-size: 12px; color: var(--muted); margin: 0 0 16px; }
+.panel h2 { font-size: 13px; margin: 16px 0 8px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--r-sm);
+  padding: 8px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  width: 100%;
+}
+button:disabled { opacity: 0.5; cursor: default; }
+button.secondary { background: transparent; border: 1px solid var(--border); color: var(--text); }
+
+.hint { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.row { display: flex; gap: 8px; margin-top: 8px; }
+.badge { font-size: 11px; color: var(--muted); }
+.status { font-size: 11px; padding: 6px 8px; border-radius: var(--r-md); background: var(--accent-tint); margin-top: 8px; }
+
+.select {
+  width: 100%;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 9px 12px;
+  font-size: 12px;
+}
+
+.result {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.03);
+}
+.result-row { font-size: 12px; color: var(--text); margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.dot.blue { background: var(--accent); }
+.dot.orange { background: var(--amber); }
+.dot.green { background: var(--ok); }
+.dot.red { background: #ef4444; } /* rojo puro: solo leyenda del mapa de calor */
+.metric {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text);
+  background: rgba(34, 197, 94, 0.12);
+  border-radius: var(--r-md);
+  padding: 8px;
+}
+
+.lbl { display: block; font-size: 11px; color: var(--muted); margin: 12px 0 4px; }
+.veh-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.veh-btn {
+  display: flex; align-items: center; gap: 6px; justify-content: flex-start;
+  width: 100%; background: var(--bg); border: 1px solid var(--border); color: var(--text);
+  border-radius: var(--r-sm); padding: 7px 8px; font-size: 12px;
+}
+.veh-btn.on { border-color: var(--accent); background: var(--accent-tint); }
+.veh-btn span { font-size: 16px; }
+
+.progress { height: 6px; background: var(--border); border-radius: var(--r-sm); margin-top: 12px; overflow: hidden; }
+.progress .bar { height: 100%; background: var(--accent); transition: width 0.2s; }
+.legend { font-size: 11px; color: var(--muted); margin-top: 10px; display: flex; gap: 12px; flex-wrap: wrap; }
+.leg { display: flex; align-items: center; gap: 5px; }
+
+/* Marcador del vehículo en el mapa */
+.veh-marker { font-size: 24px; line-height: 1; filter: drop-shadow(0 2px 3px rgba(0,0,0,0.5)); cursor: default; }
+
+/* Simulador de móvil */
+.phone {
+  position: absolute; bottom: 20px; right: 20px; z-index: 12;
+  width: 230px; height: 420px; background: #0b0e12; border: 6px solid #20262e;
+  border-radius: var(--r-lg); box-shadow: 0 16px 48px rgba(0,0,0,0.55); overflow: hidden;
+}
+.phone-notch { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 70px; height: 16px; background: #20262e; border-radius: 0 0 12px 12px; z-index: 2; }
+.phone-screen { position: absolute; inset: 8px; border-radius: 20px; background: linear-gradient(160deg, #1b2230, #0e1320); padding: 28px 14px 14px; display: flex; flex-direction: column; align-items: center; }
+.phone-status { font-size: 11px; color: var(--muted); }
+.phone-veh { font-size: 54px; margin-top: 30px; }
+.phone-sub { font-size: 12px; color: var(--muted); margin-top: 8px; }
+.push {
+  margin-top: auto; width: 100%; background: rgba(239,68,68,0.16); border: 1px solid #ef4444;
+  border-radius: var(--r-md); padding: 10px; animation: slidein 0.35s ease;
+}
+.counts { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 10px; }
+.counts > div { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: var(--r-md); padding: 6px 4px; text-align: center; }
+.counts b { display: block; font-size: 15px; color: var(--text); }
+.counts span { font-size: 9px; color: var(--muted); }
+.tabs { display: flex; gap: 6px; margin: 14px 0 6px; }
+.tabs button { flex: 1; background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: var(--r-sm); padding: 8px; font-size: 12px; }
+.tabs button.on { border-color: var(--accent); background: var(--accent-tint); color: var(--text); }
+.range { width: 100%; margin: 6px 0 4px; accent-color: var(--accent); }
+.clock { margin-top: 10px; font-size: 18px; font-variant-numeric: tabular-nums; letter-spacing: 1px; color: #fde047; text-align: center; background: rgba(0,0,0,0.25); border-radius: var(--r-sm); padding: 6px; }
+.tag-unseen { background: rgba(34,197,94,0.18); color: #bbf7d0; border: 1px solid #22c55e; border-radius: var(--r-sm); padding: 1px 6px; font-size: 10px; }
+.risk-pill { margin-top: 14px; font-size: 11px; padding: 6px 10px; border-radius: 999px; background: rgba(45,212,191,0.18); color: #bdf5ec; border: 1px solid #2dd4bf; }
+.risk-pill.hi { background: rgba(239,68,68,0.18); color: #fecaca; border-color: #ef4444; }
+.push-title { font-size: 12px; font-weight: 700; color: #fecaca; }
+.push-body { font-size: 11px; color: #fde2e2; margin-top: 4px; line-height: 1.4; }
+@keyframes slidein { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+/* Barra superior (tema / mapa) */
+.topbar { position: absolute; top: 16px; right: 16px; z-index: 12; display: flex; gap: 8px; }
+.topbar button { width: auto; background: var(--panel); border: 1px solid var(--border); color: var(--text); border-radius: var(--r-sm); padding: 9px 14px; font-size: 12px; box-shadow: var(--shadow-1); }
+
+/* Efectividad */
+.eval-btn { margin-top: 12px; background: #16a34a; }
+.evalcard { margin-top: 10px; padding: 12px; border: 1px solid var(--border); border-radius: var(--r-sm); background: rgba(22,163,74,0.08); }
+.evalbig { font-size: 26px; font-weight: 800; color: var(--text); }
+.evalbig span { font-size: 12px; font-weight: 500; color: var(--muted); }
+.evalrow { font-size: 12px; color: var(--text); margin-top: 4px; }
+
+/* Consola de actividad */
+.console { margin-top: 12px; border: 1px solid var(--border); border-radius: var(--r-sm); background: rgba(0,0,0,0.25); padding: 8px; }
+.console-h { font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 4px; }
+.console-l { font-size: 11px; font-family: ui-monospace, monospace; color: #93c5fd; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Notificaciones apiladas (scrollable dentro del teléfono) */
+.notif-stack { margin-top: 12px; width: 100%; flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; }
+.notif-stack .push { margin-top: 0; }
+
+/* Tema claro: el teléfono es un DISPOSITIVO → siempre oscuro (no cambia). */
+body.light .clock { background: #e2e8f0; color: #92400e; }
+
+/* Marcador "puck" con dirección */
+.veh-puck { position: relative; width: 38px; height: 38px; }
+.veh-puck::before { content: ""; position: absolute; inset: 5px; background: rgba(255,255,255,0.94); border-radius: 50%; box-shadow: 0 2px 7px rgba(0,0,0,0.45); }
+.veh-arrow { position: absolute; inset: 0; transition: transform 0.12s linear; }
+.veh-arrow::before { content: ""; position: absolute; left: 50%; top: -3px; transform: translateX(-50%); border-left: 8px solid transparent; border-right: 8px solid transparent; border-bottom: 14px solid #2f81f7; filter: drop-shadow(0 1px 2px rgba(0,0,0,0.4)); }
+.veh-emoji { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 19px; }
+
+/* Topbar toggles activos */
+.topbar button.on { border-color: var(--accent); color: var(--accent); }
+
+/* Telemetría flotante (sin fondo, estilo overlay de juego) */
+.telemetry { position: absolute; left: 360px; bottom: 12px; z-index: 11; width: 380px; max-width: calc(100vw - 660px);
+  background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--border); border-radius: var(--r-md); padding: 8px 10px; box-shadow: var(--shadow-1); }
+.telemetry.collapsed { width: auto; }
+.telemetry-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; font: 600 11px ui-monospace, monospace; color: var(--accent); letter-spacing: 0.03em; }
+.telemetry-toggle { width: auto; background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 999px; padding: 2px 8px; font-size: 10px; box-shadow: none; }
+.telemetry-body { overflow-y: auto; max-height: 30vh; margin-top: 6px; }
+.telemetry-l { font: 11px ui-monospace, monospace; color: var(--text); line-height: 1.5; white-space: normal; word-break: break-word; margin-bottom: 2px; opacity: 0.85; }
+
+/* Tema claro: SOLO la pantalla del teléfono adapta (el marco/notch quedan oscuros). */
+body.light .phone-screen { background: linear-gradient(160deg, #f6f9fc, #e7edf3); }
+body.light .phone-status, body.light .phone-sub { color: #475569; }
+
+/* Popup de zona: texto oscuro legible sobre fondo claro (corrige bajo contraste) */
+.maplibregl-popup-content { color: #1a2129; font-size: 12px; line-height: 1.5; border-radius: var(--r-sm); }
+.maplibregl-popup-content b { color: #0b1220; }
+
+/* Sprite cenital del vehículo (Uber/Rappi) */
+.veh-sprite { line-height: 0; cursor: default; }
+
+/* Tema claro: texto de notificaciones y pill legibles dentro de la pantalla clara */
+body.light .push-title { color: #b91c1c; }
+body.light .push-body { color: #991b1b; }
+body.light .risk-pill { color: #0f766e; }
+body.light .risk-pill.hi { color: #b91c1c; }
+
+/* Hora en la notificación (estilo móvil) */
+.push-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.push-time { font-size: 10px; color: #fca5a5; flex: none; }
+body.light .push-time { color: #b91c1c; }
+
+/* Efectividad en vivo */
+.livecard { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--r-md); background: rgba(47,129,247,0.08); }
+.livecard-h { font-size: 11px; text-transform: none; letter-spacing: 0; color: var(--muted); margin-bottom: 4px; }
+.livecard-row { font-size: 12px; color: var(--text); margin-top: 2px; }
+
+/* Reporte de efectividad ampliado */
+.evalsub { font-size: 11px; text-transform: none; letter-spacing: 0; color: var(--muted); font-weight: 600; margin: 12px 0 4px; }
+.evalsub:first-child { margin-top: 0; }
+.scn { width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 4px; }
+.scn th, .scn td { text-align: center; padding: 3px 4px; border-bottom: 1px solid var(--border); }
+.scn th { color: var(--muted); font-weight: 600; }
+.scn td { color: var(--text); font-variant-numeric: tabular-nums; }
+.dot.gray { background: #94a3b8; }
+
+/* Cerrar/minimizar la tarjeta de efectividad */
+.evalcard { position: relative; }
+.eval-close { position: absolute; top: 6px; right: 6px; width: auto; background: transparent; border: none; color: var(--muted); font-size: 14px; padding: 2px 6px; box-shadow: none; }
+.reset-link { color: var(--accent); cursor: pointer; text-decoration: underline; }
+
+/* Botón y panel de ayuda */
+.help-btn { width: 34px; height: 34px; padding: 0; border-radius: 50%; font-weight: 700; font-size: 15px; display: inline-flex; align-items: center; justify-content: center; }
+
+/* Banner informativo flotante al centro-superior del mapa */
+.banner { position: absolute; top: 66px; left: calc(50% + 160px); transform: translateX(-50%); z-index: 12; display: flex; flex-direction: column; gap: 6px; align-items: center; width: max-content; max-width: min(520px, 52vw); pointer-events: none; }
+.banner-line { background: color-mix(in srgb, var(--panel) 94%, transparent); color: var(--text); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 9px 18px; font-size: 13px; font-weight: 500; text-align: center; box-shadow: var(--shadow-1); }
+.banner-line.loading { border-color: var(--accent); }
+.banner-line.ok { background: rgba(22,163,74,0.16); border-color: #16a34a; color: #bbf7d0; }
+body.light .banner-line.ok { color: #14532d; }
+.help-overlay { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.55); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.help-modal { position: relative; width: min(560px, 92vw); max-height: 86vh; overflow-y: auto; background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 22px 24px; box-shadow: var(--shadow-2); }
+.help-modal h2 { font-size: 18px; margin: 0 0 8px; text-transform: none; letter-spacing: 0; color: var(--text); }
+.help-modal h3 { font-size: 13px; margin: 16px 0 6px; color: var(--accent); text-transform: uppercase; letter-spacing: 0.03em; }
+.help-modal p, .help-modal li { font-size: 13px; line-height: 1.55; color: var(--text); }
+.help-modal ul { margin: 4px 0; padding-left: 18px; }
+.help-modal li { margin-bottom: 5px; }
+.help-lead { color: var(--muted); }
+.help-x { position: absolute; top: 12px; right: 12px; width: auto; background: transparent; border: none; color: var(--muted); font-size: 16px; box-shadow: none; }
+
+/* U5b: el «celular» = teléfono real con la marca flotando arriba (fuera del modal),
+   fondo oscurecido y una HOJA modal deslizada desde abajo (como la app móvil). */
+.phone-screen { justify-content: flex-start; overflow: hidden; }
+.phone-brand-float { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 8px; z-index: 2; }
+.wm { display: inline-flex; align-items: center; gap: 7px; font-weight: 800; }
+.wm-txt { color: var(--text); letter-spacing: 0.2px; }
+.phone-brand-float .wm-txt { text-shadow: 0 1px 4px rgba(0,0,0,0.45); }
+body.light .phone-brand-float .wm-txt { text-shadow: 0 1px 4px rgba(255,255,255,0.85); }
+.brand-ai { color: #2f81f7; }
+.phone-sheet-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.phone-clear { background: transparent; border: none; box-shadow: none; width: auto; color: #ff6b5e; font-size: 10px; font-weight: 600; cursor: pointer; padding: 0; flex-shrink: 0; }
+.phone-filters { display: flex; gap: 4px; margin: 8px 0; }
+.phone-chip { background: transparent; border: 1px solid var(--border); border-radius: 999px; padding: 3px 7px; font-size: 9.5px; font-weight: 600; color: var(--muted); cursor: pointer; width: auto; box-shadow: none; white-space: nowrap; flex-shrink: 0; }
+.phone-chip.on { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.phone-alist { flex: 1; overflow-y: auto; min-height: 0; }
+.alert-row { display: flex; gap: 8px; align-items: flex-start; border-bottom: 1px solid var(--border); padding: 8px 0; }
+.alert-dot { width: 8px; height: 8px; border-radius: var(--r-sm); margin-top: 5px; flex-shrink: 0; }
+.alert-dot.cau { background: #f5a524; }
+.alert-dot.att { background: #ff6b5e; }
+.alert-title { font-size: 12px; font-weight: 600; color: var(--text); }
+.alert-body { font-size: 11px; color: var(--muted); line-height: 1.4; margin-top: 2px; }
+.phone-livebar { display: flex; align-items: center; justify-content: center; gap: 7px; margin-top: 6px; z-index: 2; }
+.phone-veh-sm { font-size: 18px; }
+.risk-pill.sm { margin-top: 0; padding: 3px 8px; font-size: 10px; }
+/* Backdrop de modal encima del mapa del teléfono */
+.phone-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.45); z-index: 3; }
+/* Hoja modal PEGADA a los bordes del teléfono (izq/der/abajo); solo redondea arriba.
+   El overflow del .phone-screen recorta las esquinas inferiores a la curva del móvil. */
+.phone-sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; background: var(--panel); border-top: 1px solid var(--border); border-radius: 20px 20px 0 0; padding: 8px 14px 14px; display: flex; flex-direction: column; height: auto; max-height: 72%; box-shadow: 0 -6px 20px rgba(0,0,0,0.35); }
+.phone-sheet-handle { align-self: center; width: 38px; height: 4px; border-radius: 2px; background: var(--border); margin: 2px 0 8px; }
+.phone-sheet-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; font-size: 9.5px; font-weight: 700; letter-spacing: 0.2px; text-transform: uppercase; color: var(--muted); }
+.phone-empty { font-size: 11px; color: var(--muted); line-height: 1.5; padding: 6px 2px; }
+.phone-cta { display: block; margin-top: 10px; text-align: center; background: var(--accent); color: #fff; font-weight: 700; font-size: 13px; padding: 11px; border-radius: 999px; text-decoration: none; flex-shrink: 0; }
+/* Líneas de alerta dentro del banner unificado (borde por nivel + ✕ para cerrar). */
+.banner-line.alert-cau, .banner-line.alert-att { display: flex; align-items: center; gap: 10px; border: 1px solid #f5a524; border-radius: var(--r-md); padding: 7px 12px; background: var(--panel); }
+.banner-line.alert-att { border-color: #ff6b5e; }
+.banner-x { background: transparent; border: none; box-shadow: none; width: auto; color: var(--muted); cursor: pointer; font-size: 13px; padding: 0; flex-shrink: 0; }
+/* Aviso de demo: esto es simulación; el uso real es la app móvil. */
+.demo-note { font-size: 11px; color: var(--muted); line-height: 1.5; margin: 10px 0 0; padding: 8px 10px; border: 1px dashed var(--border); border-radius: var(--r-md); }
+/* Modal de descarga (tiendas) */
+.dl-modal { position: relative; width: min(400px, 92vw); background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 26px 24px 22px; box-shadow: var(--shadow-2); text-align: center; }
+.dl-brand { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 18px; margin-bottom: 6px; }
+.dl-lead { font-size: 13px; color: var(--text); line-height: 1.5; margin: 6px 0 16px; }
+.dl-badges { display: flex; flex-direction: column; gap: 10px; }
+/* Badges con la marca real de cada tienda (Apple / Google Play), en negro como
+   exigen sus guías. Deshabilitados hasta la publicación. */
+.dl-badge { display: flex; align-items: center; gap: 11px; justify-content: center; width: 100%; background: #000; color: #fff; border: 1px solid #3a3a41; border-radius: var(--r-md); padding: 9px 16px; cursor: not-allowed; opacity: 0.55; }
+.dl-badge-ic { width: 26px; height: 26px; flex-shrink: 0; }
+.dl-badge span span, .dl-badge > span:last-child { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.1; }
+.dl-badge small { font-size: 9px; opacity: 0.85; }
+.dl-badge b { font-size: 15px; }
+.dl-web { margin-top: 14px; width: 100%; background: transparent; border: none; box-shadow: none; color: var(--muted); font-size: 12.5px; text-decoration: underline; cursor: not-allowed; opacity: 0.6; }
+.dl-note { font-size: 10.5px; color: var(--muted); line-height: 1.5; margin: 12px 0 0; }
+/* Barra de protección del escritorio (igual que la app: Mínima/Equilibrada/Máxima) */
+.prot-slider { margin: 6px 0 2px; }
+.prot-labels { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.prot-labels span { font-size: 11px; color: var(--muted); font-weight: 600; }
+.prot-labels b { font-size: 12px; color: var(--text); letter-spacing: 0.3px; }
+.prot-track { position: relative; height: 30px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-elev, var(--panel)); cursor: pointer; touch-action: none; user-select: none; }
+.prot-track.off { cursor: default; opacity: 0.55; }
+.prot-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; opacity: 0.28; pointer-events: none; }
+/* Rail interno con margen = radio del pulgar: topes y pulgar SIEMPRE dentro del redondeado. */
+.prot-rail { position: absolute; left: 14px; right: 14px; top: 0; bottom: 0; pointer-events: none; }
+.prot-stop { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 6px; height: 6px; border-radius: 999px; }
+.prot-thumb { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 26px; height: 26px; border-radius: 50%; border: 2px solid; background: var(--panel); display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(0,0,0,0.25); transition: left 160ms ease; }
+.prot-thumb span { width: 10px; height: 10px; border-radius: 50%; }
+
+/* Panel admin (U6) */
+.admin-modal { width: min(640px, 94vw); }
+.admin-tabs { display: flex; gap: 6px; margin: 10px 0 14px; }
+.admin-tabs button { width: auto; padding: 6px 14px; border-radius: var(--r-lg); font-size: 12.5px; background: transparent; border: 1px solid var(--border); color: var(--muted); box-shadow: none; }
+.admin-tabs button.on { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.admin-msg { font-size: 12.5px; color: var(--accent); margin: 4px 0 8px; }
+.admin-sec { display: flex; flex-direction: column; gap: 8px; }
+.admin-check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text); }
+.admin-check input { width: auto; }
+.admin-table { display: flex; flex-direction: column; gap: 8px; max-height: 46vh; overflow-y: auto; }
+.admin-row { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--border); border-radius: var(--r-md); padding: 10px 12px; }
+.admin-row-main { flex: 1; font-size: 12.5px; color: var(--text); }
+.admin-desc { color: var(--muted); margin-top: 3px; }
+.admin-meta { color: var(--muted); font-size: 11px; margin-top: 3px; }
+.admin-del { width: auto; padding: 6px 12px; font-size: 12px; flex-shrink: 0; }
+.admin-pre { font-size: 11px; background: var(--bg-elev, rgba(0,0,0,0.15)); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 10px; overflow-x: auto; max-height: 34vh; }
+
+/* Panel reorganizado: propósito + secciones numeradas */
+.panel-lead { font-size: 12px; line-height: 1.5; color: var(--text); margin: 0 0 12px; }
+.counts-cap { font-size: 11px; color: var(--muted); margin: 6px 0 2px; }
+h2.step { font-size: 13px; margin: 18px 0 8px; color: var(--text); text-transform: none; letter-spacing: 0; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+.scn-details { margin-top: 8px; }
+.scn-details summary { font-size: 12px; color: var(--accent); cursor: pointer; }
+
+/* Tarjeta de beneficio del usuario (Tu protección) */
+.benefit { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 10px; }
+.benefit > div { background: rgba(34,197,94,0.10); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 8px 4px; text-align: center; }
+.benefit b { display: block; font-size: 17px; color: var(--text); }
+.benefit span { font-size: 9px; color: var(--muted); }
+
+/* Menú agrupado de capas/vista — secciones como GRUPOS (estilo ajustes iOS/Material):
+   cabecera + contenedor panel-2 con filas separadas por hairline, y aire entre grupos. */
+.menu-wrap { position: relative; }
+/* El menú scrollea dentro de sí mismo: nunca empuja ni arrastra la página. */
+.menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; width: 270px; max-height: calc(100vh - 88px); overflow-y: auto; overscroll-behavior: contain; background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-md); padding: 12px; box-shadow: var(--shadow-2); scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.menu::-webkit-scrollbar { width: 8px; }
+.menu::-webkit-scrollbar-thumb { background: var(--border); border-radius: var(--r-lg); border: 2px solid transparent; background-clip: content-box; }
+.menu::-webkit-scrollbar-track { background: transparent; }
+.menu-sec { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--muted); margin: 14px 4px 6px; }
+.menu-sec:first-child { margin-top: 0; }
+.menu-group { background: var(--panel-2); border: 1px solid var(--border); border-radius: var(--r-md); overflow: hidden; }
+.menu-group > * + * { border-top: 1px solid var(--border); }
+.menu-seg { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+/* selectores anidados para GANARLE en especificidad a `.topbar button` */
+.menu .menu-seg button { display: inline-flex; align-items: center; justify-content: center; width: 100%; height: 34px; background: var(--panel-2); border: 1px solid var(--border); color: var(--text); border-radius: var(--r-sm); padding: 0; font-size: 12px; box-shadow: none; text-align: center; }
+.btn-ic { display: inline-flex !important; align-items: center; gap: 6px; }
+.menu-lbl svg, .btn-ic svg { color: var(--muted); flex: none; }
+.menu-row.on .menu-lbl svg { color: var(--accent); }
+.menu .menu-seg button.on { border-color: var(--accent); background: var(--accent-tint); color: var(--accent); font-weight: 600; }
+.menu .menu-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; height: 42px; background: transparent; border: none; color: var(--text); border-radius: 0; padding: 0 12px; font-size: 13px; box-shadow: none; text-align: left; }
+.menu .menu-row:hover { background: var(--accent-tint); }
+.menu-lbl { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; }
+.sw { flex: none; width: 42px; text-align: center; font-size: 10px; font-weight: 800; letter-spacing: 0.04em; color: var(--muted); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 3px 0; }
+.sw.on { color: #fff; background: var(--accent); border-color: var(--accent); }
+.menu-div { height: 1px; background: var(--border); margin: 12px 2px; }
+/* Botones de la barra superior consistentes entre sí (Menú / Iniciar sesión) */
+.topbar button { height: 38px; display: inline-flex; align-items: center; }
+
+/* Selector de ciudad en el subtítulo */
+.city-sel { background: transparent; border: none; border-bottom: 1px dashed var(--accent); color: var(--accent); font-weight: 700; font-size: 12px; padding: 0 2px; cursor: pointer; font-family: inherit; }
+.city-sel:disabled { opacity: 0.6; cursor: default; }
+
+/* --- Ajustes finos --- */
+/* Los botones de Clerk NO deben heredar mi `button{width:100%}` (arregla la "X" y el modal) */
+button[class^="cl-"], button[class*=" cl-"], [class^="cl-"] button, [class*=" cl-"] button { width: auto; }
+/* Menú por encima del simulador de móvil, incluso en pantallas angostas */
+.topbar { z-index: 30; }
+.menu { z-index: 40; }
+/* Las sombras claras/oscuras ya son pares vía --shadow-1/--shadow-2 (tokens). */
+/* Notch del móvil en negro real */
+.phone-notch { background: #000; }
+
+/* Minimizar/mostrar panel + nota del menú */
+.panel-collapse { position: absolute; top: 12px; right: 12px; width: auto; background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: var(--r-sm); padding: 2px 9px; font-size: 15px; line-height: 1; box-shadow: none; }
+/* Mismo estilo que los botones de la topbar (Menú): altura, radio, sombra y tipografía pares */
+.panel-open { position: absolute; top: 16px; left: 16px; z-index: 11; width: auto; height: 38px; align-items: center; background: var(--panel); border: 1px solid var(--border); color: var(--text); border-radius: var(--r-sm); padding: 9px 14px; font-size: 12px; box-shadow: var(--shadow-1); }
+.menu-note { font-size: 10.5px; line-height: 1.5; color: var(--muted); margin: 8px 6px 2px; }
+.menu-note a { color: var(--accent); cursor: pointer; text-decoration: none; }
+.menu-note a:hover { text-decoration: underline; }
+
+/* Ajustes (paridad móvil): vehículo, sliders y paletas dentro del menú */
+.menu-veh { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 10px; }
+.menu .menu-veh-btn { display: flex; align-items: center; gap: 7px; width: 100%; background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: var(--r-sm); padding: 9px 12px; font-size: 12px; box-shadow: none; }
+.menu .menu-veh-btn.on { border-color: var(--accent); background: var(--accent-tint); color: var(--accent); }
+.menu-veh-btn span { font-size: 15px; }
+.menu-cap { font-size: 11px; color: var(--muted); margin: 4px 10px 6px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; line-height: 1.45; }
+.menu-cap b { color: var(--text); font-variant-numeric: tabular-nums; }
+.menu-slider { padding: 0 10px 4px; }
+.menu-slider .range { margin: 2px 0 6px; }
+.menu-riskcfg { transition: opacity 160ms ease; padding-top: 10px; border-top: 1px solid var(--border); }
+.menu-riskcfg.off { opacity: 0.45; pointer-events: none; }
+.menu-pal { display: flex; align-items: stretch; gap: 5px; padding: 0 10px 10px; }
+.menu .menu-pal-btn { flex: 1; min-width: 0; height: auto; display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 7px; background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: var(--r-sm); padding: 8px; font-size: 11px; box-shadow: none; transition: border-color 140ms ease, color 140ms ease, background 140ms ease; }
+.menu .menu-pal-btn:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.menu .menu-pal-btn.on { border-color: var(--accent); background: var(--accent-tint); color: var(--accent); }
+/* Rampa continua = misma escala que pinta el mapa; el borde interior la separa
+   del fondo tanto en claro como en oscuro. */
+/* width:100% + align-self evitan que el span vacío colapse a ancho 0 dentro del
+   botón (los botones vienen centrados por defecto del navegador). */
+/* flex-shrink:0 + min-height: sin esto el flex del botón la aplasta a 0 px y solo
+   queda el texto (pasó justo al blindar la etiqueta: el encogimiento se movió
+   de un hijo al otro). */
+.menu-ramp { display: block; width: 100%; align-self: stretch; height: 8px; min-height: 8px; flex-shrink: 0; border-radius: 999px; background-size: 100% 100%; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16); }
+body.light .menu-ramp { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12); }
+/* line-height + flex-shrink:0 → el flex del botón no puede achicar la caja del
+   texto y recortar tildes/descendentes («Semáforo», «Frío»). */
+.menu-pal-lbl { font-weight: 600; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.45; min-height: 1.45em; flex-shrink: 0; }

@@ -1,0 +1,76 @@
+{
+ "captured_at": "2026-08-04T14:32:22Z",
+ "hf_metadata": {
+  "_id": "6a67effe53b1aab09195eb1a",
+  "author": "PeetPedro",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "red",
+   "colorTo": "yellow",
+   "emoji": "👹",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "QUANTDIBLO"
+  },
+  "createdAt": "2026-07-27T23:55:42.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://peetpedro-quantdiblo.hf.space",
+  "id": "PeetPedro/quantdiblo",
+  "lastModified": "2026-07-27T23:55:44.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "peetpedro-quantdiblo.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "5de9c0f921c5638e3302a76dd0484a9d5761f158",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "peetpedro-quantdiblo",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "PeetPedro/quantdiblo",
+ "repo_type": "spaces",
+ "sha": "5de9c0f921c5638e3302a76dd0484a9d5761f158",
+ "web_url": "https://huggingface.co/spaces/PeetPedro/quantdiblo"
+}

@@ -1,0 +1,19 @@
+class Api_keys: pass
+
+def triage_query(): pass
+def process_feedback(): pass
+def create_api_key(): pass
+def regenerate_api_key(): pass
+def delete_api_key(): pass
+def get_api_key_status(): pass
+def validate_api_key(): pass
+def add_ip_to_whitelist(): pass
+def remove_ip_from_whitelist(): pass
+def log_api_usage(): pass
+def get_api_usage_logs(): pass
+def create_recurring_subscription(): pass
+def verify_razorpay_signature(): pass
+def generate_tally_voucher_xml(): pass
+def provision_customer(): pass
+def cancel_subscription(): pass
+def reactivate_subscription(): pass

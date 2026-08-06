@@ -1,0 +1,12 @@
+{
+    "status": "ok",
+    "started_at": "2026-05-29T07:06:24.211183+00:00",
+    "finished_at": "2026-05-29T07:15:18.894998+00:00",
+    "failed_models": [],
+    "task_count": 5,
+    "model_count": 6,
+    "message": "Evaluation complete",
+    "updated_at": "2026-05-29T07:15:18.894998+00:00",
+    "next_eval_at": "2026-05-29T08:15:18.894998+00:00",
+    "next_eval_at_unix": 1780042518
+}

@@ -1,0 +1,419 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "5b7041f0ee3bbb2efd3ab05813ac14e3c66db3139f9cdd207aebcc0749ca1210",
+   "path": "sdss_dr16q_quasars.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NWI3MDQxZjBlZTNiYmIyZWZkM2FiMDU4MTNhYzE0ZTNjNjZkYjMxMzlmOWNkZDIwN2FlYmNjMDc0OWNhMTIxMApzaXplIDQ2Mjc2NzQ2Cg==",
+   "size": 46276746,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/sdss_dr16q_quasars.h5"
+  },
+  {
+   "oid": "34d18e88c287649ab5648d40ff5b0ba4369ff398d22f33230dd92494a0e6f42c",
+   "path": "snr_0/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzRkMThlODhjMjg3NjQ5YWI1NjQ4ZDQwZmY1YjBiYTQzNjlmZjM5OGQyMmYzMzIzMGRkOTI0OTRhMGU2ZjQyYwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_0/detection.h5"
+  },
+  {
+   "oid": "8638e4d9e37d0ab082d6f2a21c00d2a7b14baf73461e8617c48a07de8df6f034",
+   "path": "snr_1/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODYzOGU0ZDllMzdkMGFiMDgyZDZmMmEyMWMwMGQyYTdiMTRiYWY3MzQ2MWU4NjE3YzQ4YTA3ZGU4ZGY2ZjAzNApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_1/detection.h5"
+  },
+  {
+   "oid": "78593e938c4bc5dd8f3ecd153e9a166e761c914ef8dac2adaee646ab00cef25e",
+   "path": "snr_10/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Nzg1OTNlOTM4YzRiYzVkZDhmM2VjZDE1M2U5YTE2NmU3NjFjOTE0ZWY4ZGFjMmFkYWVlNjQ2YWIwMGNlZjI1ZQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_10/detection.h5"
+  },
+  {
+   "oid": "63432c282b8c922bea48b6f8ae4813f1c8593516d98d8df67c949aec66c87c84",
+   "path": "snr_11/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjM0MzJjMjgyYjhjOTIyYmVhNDhiNmY4YWU0ODEzZjFjODU5MzUxNmQ5OGQ4ZGY2N2M5NDlhZWM2NmM4N2M4NApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_11/detection.h5"
+  },
+  {
+   "oid": "cbfe0ba39507d5d3de6529eb6a825faeb598667b2a9c91985bd2ada848ed337a",
+   "path": "snr_12/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Y2JmZTBiYTM5NTA3ZDVkM2RlNjUyOWViNmE4MjVmYWViNTk4NjY3YjJhOWM5MTk4NWJkMmFkYTg0OGVkMzM3YQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_12/detection.h5"
+  },
+  {
+   "oid": "e08433c4560c2651326f5d9eea3d184f422e75462dba0999501a8d1a75e1bd58",
+   "path": "snr_13/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTA4NDMzYzQ1NjBjMjY1MTMyNmY1ZDllZWEzZDE4NGY0MjJlNzU0NjJkYmEwOTk5NTAxYThkMWE3NWUxYmQ1OApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_13/detection.h5"
+  },
+  {
+   "oid": "6a20537ebfd64a9bc4e0ba8294601248acee2c9439e9e10dd00a5920b122e40f",
+   "path": "snr_14/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmEyMDUzN2ViZmQ2NGE5YmM0ZTBiYTgyOTQ2MDEyNDhhY2VlMmM5NDM5ZTllMTBkZDAwYTU5MjBiMTIyZTQwZgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_14/detection.h5"
+  },
+  {
+   "oid": "a8db46385d6986408a6a1fc4b3bc33ea3b99ad24daaf97a5ada123ba647876e9",
+   "path": "snr_15/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YThkYjQ2Mzg1ZDY5ODY0MDhhNmExZmM0YjNiYzMzZWEzYjk5YWQyNGRhYWY5N2E1YWRhMTIzYmE2NDc4NzZlOQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_15/detection.h5"
+  },
+  {
+   "oid": "61c0982f5c2c4b05528a79f43fe10df6ccfb0dd1791a637a853e0021f7e911c3",
+   "path": "snr_16/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjFjMDk4MmY1YzJjNGIwNTUyOGE3OWY0M2ZlMTBkZjZjY2ZiMGRkMTc5MWE2MzdhODUzZTAwMjFmN2U5MTFjMwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_16/detection.h5"
+  },
+  {
+   "oid": "88e837b9dbd6db54ad4149559ca15cb75e7b1787735c2e9307f258fdc951275e",
+   "path": "snr_17/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODhlODM3YjlkYmQ2ZGI1NGFkNDE0OTU1OWNhMTVjYjc1ZTdiMTc4NzczNWMyZTkzMDdmMjU4ZmRjOTUxMjc1ZQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_17/detection.h5"
+  },
+  {
+   "oid": "9e665514b3e657cd92ea4f7ecd800a8e08cf8ea6b1179b6ba0ab24fb064947ef",
+   "path": "snr_18/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWU2NjU1MTRiM2U2NTdjZDkyZWE0ZjdlY2Q4MDBhOGUwOGNmOGVhNmIxMTc5YjZiYTBhYjI0ZmIwNjQ5NDdlZgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_18/detection.h5"
+  },
+  {
+   "oid": "a78428a0d847d03742a3d29e9a47e19f0d61f1b4f576dbb93c499d78c57a54ec",
+   "path": "snr_19/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTc4NDI4YTBkODQ3ZDAzNzQyYTNkMjllOWE0N2UxOWYwZDYxZjFiNGY1NzZkYmI5M2M0OTlkNzhjNTdhNTRlYwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_19/detection.h5"
+  },
+  {
+   "oid": "dafc85bf251f787348eb06a36a6c914907fe085c23c86a01bc84e59cd197962c",
+   "path": "snr_2/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGFmYzg1YmYyNTFmNzg3MzQ4ZWIwNmEzNmE2YzkxNDkwN2ZlMDg1YzIzYzg2YTAxYmM4NGU1OWNkMTk3OTYyYwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_2/detection.h5"
+  },
+  {
+   "oid": "8859f1cd6c39566655bc1dd2d6c39368b1bbde23fcd1e559e3c97780a72c032a",
+   "path": "snr_20/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ODg1OWYxY2Q2YzM5NTY2NjU1YmMxZGQyZDZjMzkzNjhiMWJiZGUyM2ZjZDFlNTU5ZTNjOTc3ODBhNzJjMDMyYQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_20/detection.h5"
+  },
+  {
+   "oid": "094cedfc716c6111ea1a5162ef7296e29f8b402715157982b8eb75296c9103de",
+   "path": "snr_21/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDk0Y2VkZmM3MTZjNjExMWVhMWE1MTYyZWY3Mjk2ZTI5ZjhiNDAyNzE1MTU3OTgyYjhlYjc1Mjk2YzkxMDNkZQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_21/detection.h5"
+  },
+  {
+   "oid": "6c36e0af8398b4cf414444ad502c077bddbe42fcc4d8adf548dcb4f31c61c07b",
+   "path": "snr_22/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmMzNmUwYWY4Mzk4YjRjZjQxNDQ0NGFkNTAyYzA3N2JkZGJlNDJmY2M0ZDhhZGY1NDhkY2I0ZjMxYzYxYzA3YgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_22/detection.h5"
+  },
+  {
+   "oid": "23a45416453e5badbab63790409c87422d92a76d4a9e118f079c7e7725cd2f9b",
+   "path": "snr_23/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjNhNDU0MTY0NTNlNWJhZGJhYjYzNzkwNDA5Yzg3NDIyZDkyYTc2ZDRhOWUxMThmMDc5YzdlNzcyNWNkMmY5YgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_23/detection.h5"
+  },
+  {
+   "oid": "1eb5a177709283c895cc7cda6744b3d29cece3e40cf21426e36aa81543e14bab",
+   "path": "snr_24/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MWViNWExNzc3MDkyODNjODk1Y2M3Y2RhNjc0NGIzZDI5Y2VjZTNlNDBjZjIxNDI2ZTM2YWE4MTU0M2UxNGJhYgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_24/detection.h5"
+  },
+  {
+   "oid": "d38f939be68a53654b8c21d718f55ff66f599ce9c3ffd04e2f2eac5be453684b",
+   "path": "snr_25/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDM4ZjkzOWJlNjhhNTM2NTRiOGMyMWQ3MThmNTVmZjY2ZjU5OWNlOWMzZmZkMDRlMmYyZWFjNWJlNDUzNjg0YgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_25/detection.h5"
+  },
+  {
+   "oid": "13df3aa82426a5b554dd09ac41b084aeed3686a1f1f73d782d5ace07d47d694b",
+   "path": "snr_26/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTNkZjNhYTgyNDI2YTViNTU0ZGQwOWFjNDFiMDg0YWVlZDM2ODZhMWYxZjczZDc4MmQ1YWNlMDdkNDdkNjk0YgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_26/detection.h5"
+  },
+  {
+   "oid": "6bdfb8838ed8484d9f12babde7f300e5bd9adafec920f517c3440895d850c6ea",
+   "path": "snr_27/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmJkZmI4ODM4ZWQ4NDg0ZDlmMTJiYWJkZTdmMzAwZTViZDlhZGFmZWM5MjBmNTE3YzM0NDA4OTVkODUwYzZlYQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_27/detection.h5"
+  },
+  {
+   "oid": "1257fa1931ee85e2137daffff99343a79ae0208e105afcf5f6e0410750ac2386",
+   "path": "snr_28/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTI1N2ZhMTkzMWVlODVlMjEzN2RhZmZmZjk5MzQzYTc5YWUwMjA4ZTEwNWFmY2Y1ZjZlMDQxMDc1MGFjMjM4NgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_28/detection.h5"
+  },
+  {
+   "oid": "65c15e533cd8f6a92c9a20d7c3365e6996a71b27aa39f9a884c97ed9b67f4eb3",
+   "path": "snr_29/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjVjMTVlNTMzY2Q4ZjZhOTJjOWEyMGQ3YzMzNjVlNjk5NmE3MWIyN2FhMzlmOWE4ODRjOTdlZDliNjdmNGViMwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_29/detection.h5"
+  },
+  {
+   "oid": "c988b816689f7cbf814c1eec191fa3667191a93f9227123425fcd01fe70fd5e8",
+   "path": "snr_3/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Yzk4OGI4MTY2ODlmN2NiZjgxNGMxZWVjMTkxZmEzNjY3MTkxYTkzZjkyMjcxMjM0MjVmY2QwMWZlNzBmZDVlOApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_3/detection.h5"
+  },
+  {
+   "oid": "16d8217c0c32e2890f43fe862dd1f994c96bf47bc3f7bfa1ee3ef48aca158b88",
+   "path": "snr_30/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTZkODIxN2MwYzMyZTI4OTBmNDNmZTg2MmRkMWY5OTRjOTZiZjQ3YmMzZjdiZmExZWUzZWY0OGFjYTE1OGI4OApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_30/detection.h5"
+  },
+  {
+   "oid": "9c3d2815aa790bcf4838bc0d608f99cfa7fc7df50b746c54e6c5502aabfbe6aa",
+   "path": "snr_31/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWMzZDI4MTVhYTc5MGJjZjQ4MzhiYzBkNjA4Zjk5Y2ZhN2ZjN2RmNTBiNzQ2YzU0ZTZjNTUwMmFhYmZiZTZhYQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_31/detection.h5"
+  },
+  {
+   "oid": "daa2dff248b7ed20f9958018056324588b96625e8822f64efddeb92ecb9cb7ba",
+   "path": "snr_32/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGFhMmRmZjI0OGI3ZWQyMGY5OTU4MDE4MDU2MzI0NTg4Yjk2NjI1ZTg4MjJmNjRlZmRkZWI5MmVjYjljYjdiYQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_32/detection.h5"
+  },
+  {
+   "oid": "9d706038c865437e8d7aa1203f6a7c8f146cb8853c976ef3234940d6ede2165f",
+   "path": "snr_33/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWQ3MDYwMzhjODY1NDM3ZThkN2FhMTIwM2Y2YTdjOGYxNDZjYjg4NTNjOTc2ZWYzMjM0OTQwZDZlZGUyMTY1ZgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_33/detection.h5"
+  },
+  {
+   "oid": "5f3ebf84bab74ae759d36b0ce89815dc3a3c0918e2eb76b158da7d2c48920a3a",
+   "path": "snr_34/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NWYzZWJmODRiYWI3NGFlNzU5ZDM2YjBjZTg5ODE1ZGMzYTNjMDkxOGUyZWI3NmIxNThkYTdkMmM0ODkyMGEzYQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_34/detection.h5"
+  },
+  {
+   "oid": "3a6ab071a9860d0ced1f028d4ab099b262193f7cd6cc33c7afcff203f72e8cd2",
+   "path": "snr_35/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6M2E2YWIwNzFhOTg2MGQwY2VkMWYwMjhkNGFiMDk5YjI2MjE5M2Y3Y2Q2Y2MzM2M3YWZjZmYyMDNmNzJlOGNkMgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_35/detection.h5"
+  },
+  {
+   "oid": "e982fc1cef9778007786fcfe476ecaa4d9fdc8eceb3e038a6751c418e46c99e0",
+   "path": "snr_36/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTk4MmZjMWNlZjk3NzgwMDc3ODZmY2ZlNDc2ZWNhYTRkOWZkYzhlY2ViM2UwMzhhNjc1MWM0MThlNDZjOTllMApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_36/detection.h5"
+  },
+  {
+   "oid": "086417b2a45ef1d82f728bd2d5612b4340d03e2eccf0344d0cd9c0e2bdd88e83",
+   "path": "snr_37/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDg2NDE3YjJhNDVlZjFkODJmNzI4YmQyZDU2MTJiNDM0MGQwM2UyZWNjZjAzNDRkMGNkOWMwZTJiZGQ4OGU4MwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_37/detection.h5"
+  },
+  {
+   "oid": "47585606e4a7ed0869155bd73c2b796b220de5f69b43653e8bce10a7376c2834",
+   "path": "snr_38/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDc1ODU2MDZlNGE3ZWQwODY5MTU1YmQ3M2MyYjc5NmIyMjBkZTVmNjliNDM2NTNlOGJjZTEwYTczNzZjMjgzNApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_38/detection.h5"
+  },
+  {
+   "oid": "64116fe204e588c7775f0b293ca17c9b902195c5585c82dd92fa2d1785935018",
+   "path": "snr_39/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjQxMTZmZTIwNGU1ODhjNzc3NWYwYjI5M2NhMTdjOWI5MDIxOTVjNTU4NWM4MmRkOTJmYTJkMTc4NTkzNTAxOApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_39/detection.h5"
+  },
+  {
+   "oid": "d4ddb7df1e593ac3008f214f8e2c4871ad345f7cda854bdb0cbbb66ab7468c20",
+   "path": "snr_4/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDRkZGI3ZGYxZTU5M2FjMzAwOGYyMTRmOGUyYzQ4NzFhZDM0NWY3Y2RhODU0YmRiMGNiYmI2NmFiNzQ2OGMyMApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_4/detection.h5"
+  },
+  {
+   "oid": "ff2183666092bc10e23d52fb444991cd77899e0ebbe8f1866be20eb7b0bd98e2",
+   "path": "snr_40/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmYyMTgzNjY2MDkyYmMxMGUyM2Q1MmZiNDQ0OTkxY2Q3Nzg5OWUwZWJiZThmMTg2NmJlMjBlYjdiMGJkOThlMgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_40/detection.h5"
+  },
+  {
+   "oid": "cbe0ad2d274e4ef0184778c0b3c248624ccbdb279ab23a9571e850a35cc381f2",
+   "path": "snr_41/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Y2JlMGFkMmQyNzRlNGVmMDE4NDc3OGMwYjNjMjQ4NjI0Y2NiZGIyNzlhYjIzYTk1NzFlODUwYTM1Y2MzODFmMgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_41/detection.h5"
+  },
+  {
+   "oid": "7a82be3de6b624db890dea80bd7659a822ed063db7fcebbb4eefc126df41b4a1",
+   "path": "snr_42/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2E4MmJlM2RlNmI2MjRkYjg5MGRlYTgwYmQ3NjU5YTgyMmVkMDYzZGI3ZmNlYmJiNGVlZmMxMjZkZjQxYjRhMQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_42/detection.h5"
+  },
+  {
+   "oid": "d33865a5988afe248fb0f3c5d8d79c2ec821e75695416e12e3a02fbf41b323b5",
+   "path": "snr_43/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZDMzODY1YTU5ODhhZmUyNDhmYjBmM2M1ZDhkNzljMmVjODIxZTc1Njk1NDE2ZTEyZTNhMDJmYmY0MWIzMjNiNQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_43/detection.h5"
+  },
+  {
+   "oid": "e476b51bf33d461a338f5deb2e389dbe266c6129c81765c3a5069beab06ab775",
+   "path": "snr_44/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTQ3NmI1MWJmMzNkNDYxYTMzOGY1ZGViMmUzODlkYmUyNjZjNjEyOWM4MTc2NWMzYTUwNjliZWFiMDZhYjc3NQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_44/detection.h5"
+  },
+  {
+   "oid": "8dc4f1452a869e8f7a4e30a2d114b88f944b87fcf918c63a2945d71eb7a1c784",
+   "path": "snr_45/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGRjNGYxNDUyYTg2OWU4ZjdhNGUzMGEyZDExNGI4OGY5NDRiODdmY2Y5MThjNjNhMjk0NWQ3MWViN2ExYzc4NApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_45/detection.h5"
+  },
+  {
+   "oid": "f4a24143fef95bf2dbe88766ae149ec9cc07c87a36e7f83f6aba28328df510db",
+   "path": "snr_46/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjRhMjQxNDNmZWY5NWJmMmRiZTg4NzY2YWUxNDllYzljYzA3Yzg3YTM2ZTdmODNmNmFiYTI4MzI4ZGY1MTBkYgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_46/detection.h5"
+  },
+  {
+   "oid": "bd23cc21173e6aa65acbb45c08e8b6ad3f47b42cdf6d6571a613c945695bd311",
+   "path": "snr_47/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmQyM2NjMjExNzNlNmFhNjVhY2JiNDVjMDhlOGI2YWQzZjQ3YjQyY2RmNmQ2NTcxYTYxM2M5NDU2OTViZDMxMQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_47/detection.h5"
+  },
+  {
+   "oid": "21ae2812ba14550db8e867a9f79ed6ea75d819a4f2c4601f207c40543e65dd2e",
+   "path": "snr_48/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MjFhZTI4MTJiYTE0NTUwZGI4ZTg2N2E5Zjc5ZWQ2ZWE3NWQ4MTlhNGYyYzQ2MDFmMjA3YzQwNTQzZTY1ZGQyZQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_48/detection.h5"
+  },
+  {
+   "oid": "e28969de0c0d4722d7efc49712827ca5ceb04aab6439c079653754f85c931302",
+   "path": "snr_49/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTI4OTY5ZGUwYzBkNDcyMmQ3ZWZjNDk3MTI4MjdjYTVjZWIwNGFhYjY0MzljMDc5NjUzNzU0Zjg1YzkzMTMwMgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_49/detection.h5"
+  },
+  {
+   "oid": "01cc75d61d63dbf76ea5e7b220ac88e9a0f940b2379c73489ab58d5d0ae09d2d",
+   "path": "snr_5/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDFjYzc1ZDYxZDYzZGJmNzZlYTVlN2IyMjBhYzg4ZTlhMGY5NDBiMjM3OWM3MzQ4OWFiNThkNWQwYWUwOWQyZApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_5/detection.h5"
+  },
+  {
+   "oid": "9d4cb2befeeab6771f832b94352afa838f674b3f13c44aa4a13e391fb701ddf2",
+   "path": "snr_50/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWQ0Y2IyYmVmZWVhYjY3NzFmODMyYjk0MzUyYWZhODM4ZjY3NGIzZjEzYzQ0YWE0YTEzZTM5MWZiNzAxZGRmMgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_50/detection.h5"
+  },
+  {
+   "oid": "4f70e34e599649546e1d18de5f28c10872b2d8bdc2ebe9514099e1675dd9c648",
+   "path": "snr_51/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NGY3MGUzNGU1OTk2NDk1NDZlMWQxOGRlNWYyOGMxMDg3MmIyZDhiZGMyZWJlOTUxNDA5OWUxNjc1ZGQ5YzY0OApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_51/detection.h5"
+  },
+  {
+   "oid": "e1c0f2d692eb8f96e7cb204ac6938555c9e61da7a97c315fc3867ef54f7e5cfb",
+   "path": "snr_52/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZTFjMGYyZDY5MmViOGY5NmU3Y2IyMDRhYzY5Mzg1NTVjOWU2MWRhN2E5N2MzMTVmYzM4NjdlZjU0ZjdlNWNmYgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_52/detection.h5"
+  },
+  {
+   "oid": "a579df9edc3023a5bb81837f990d5ba06af0f83f6f6278950ee74507f12cef3c",
+   "path": "snr_53/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTU3OWRmOWVkYzMwMjNhNWJiODE4MzdmOTkwZDViYTA2YWYwZjgzZjZmNjI3ODk1MGVlNzQ1MDdmMTJjZWYzYwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_53/detection.h5"
+  },
+  {
+   "oid": "149e855e6209da896e03ba71cc37505b117c03bf94f36eff8fa2be0641b14304",
+   "path": "snr_54/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTQ5ZTg1NWU2MjA5ZGE4OTZlMDNiYTcxY2MzNzUwNWIxMTdjMDNiZjk0ZjM2ZWZmOGZhMmJlMDY0MWIxNDMwNApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_54/detection.h5"
+  },
+  {
+   "oid": "dbb48c2ec47caa3f9b3809f6831b92f81e905a6cdd4008a06a062b55593ea3cb",
+   "path": "snr_55/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGJiNDhjMmVjNDdjYWEzZjliMzgwOWY2ODMxYjkyZjgxZTkwNWE2Y2RkNDAwOGEwNmEwNjJiNTU1OTNlYTNjYgpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_55/detection.h5"
+  },
+  {
+   "oid": "00dc626db58ab6b870b420764fdfebf5242b70699a1cc46ff87dbda0522ac23c",
+   "path": "snr_56/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDBkYzYyNmRiNThhYjZiODcwYjQyMDc2NGZkZmViZjUyNDJiNzA2OTlhMWNjNDZmZjg3ZGJkYTA1MjJhYzIzYwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_56/detection.h5"
+  },
+  {
+   "oid": "5f3d1704ca66cb660b3506c1ea388e200bec4fa12ba85118ea82258ad181ca59",
+   "path": "snr_57/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NWYzZDE3MDRjYTY2Y2I2NjBiMzUwNmMxZWEzODhlMjAwYmVjNGZhMTJiYTg1MTE4ZWE4MjI1OGFkMTgxY2E1OQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_57/detection.h5"
+  },
+  {
+   "oid": "2a0b7e2e2c1d20d3a6d5d750d67d7b67c5a5ee51fbe022a7d0b7449cae2d9c0e",
+   "path": "snr_6/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmEwYjdlMmUyYzFkMjBkM2E2ZDVkNzUwZDY3ZDdiNjdjNWE1ZWU1MWZiZTAyMmE3ZDBiNzQ0OWNhZTJkOWMwZQpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_6/detection.h5"
+  },
+  {
+   "oid": "088e8d68e78a429ccce235d0e9622722b1d38bc8b6a55d0f22822c03773f9a88",
+   "path": "snr_7/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDg4ZThkNjhlNzhhNDI5Y2NjZTIzNWQwZTk2MjI3MjJiMWQzOGJjOGI2YTU1ZDBmMjI4MjJjMDM3NzNmOWE4OApzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_7/detection.h5"
+  },
+  {
+   "oid": "db8caad35bafcad5f738aa5ecfd36a62c537a14ff24019a0d44eef240734d7ac",
+   "path": "snr_8/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGI4Y2FhZDM1YmFmY2FkNWY3MzhhYTVlY2ZkMzZhNjJjNTM3YTE0ZmYyNDAxOWEwZDQ0ZWVmMjQwNzM0ZDdhYwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_8/detection.h5"
+  },
+  {
+   "oid": "8e93e1da69a46be1fcdd0342f07588db5a6019e3518be86ab912cd2642234803",
+   "path": "snr_9/detection.h5",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OGU5M2UxZGE2OWE0NmJlMWZjZGQwMzQyZjA3NTg4ZGI1YTYwMTllMzUxOGJlODZhYjkxMmNkMjY0MjIzNDgwMwpzaXplIDI2NTIyNjQK",
+   "size": 2652264,
+   "url": "https://huggingface.co/spaces/lorenzsp/emri-imri-fom/resolve/1ced73b8ffcdf40b1022d5318666f8604708869d/snr_9/detection.h5"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

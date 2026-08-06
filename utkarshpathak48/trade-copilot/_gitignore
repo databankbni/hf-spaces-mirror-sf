@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Internal memory/tracking docs - contain live secrets, never expose in the public HF repo
+MEMORY*.md
+audit-reports/
+mockup-v2-reference.html

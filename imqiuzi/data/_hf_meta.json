@@ -1,0 +1,80 @@
+{
+ "captured_at": "2026-08-06T03:14:19Z",
+ "hf_metadata": {
+  "_id": "6a59a37b5610db4685b0b786",
+  "author": "imqiuzi",
+  "cardData": {
+   "app_file": "index.html",
+   "colorFrom": "blue",
+   "colorTo": "red",
+   "emoji": "📈",
+   "pinned": false,
+   "sdk": "static",
+   "sdk_version": "static",
+   "title": "A股沪深两市每日成交金额"
+  },
+  "createdAt": "2026-07-17T03:37:31.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://imqiuzi-data.static.hf.space",
+  "id": "imqiuzi/data",
+  "lastModified": "2026-08-05T10:04:44.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "f31d9b8427e54fdae8ac99ebfb6d9138a22ceec2",
+  "siblings": [
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "data.js"
+   },
+   {
+    "rfilename": "data.json"
+   },
+   {
+    "rfilename": "echarts.min.js"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "update.py"
+   }
+  ],
+  "subdomain": "imqiuzi-data",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "imqiuzi/data",
+ "repo_type": "spaces",
+ "sha": "f31d9b8427e54fdae8ac99ebfb6d9138a22ceec2",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/imqiuzi/data"
+}

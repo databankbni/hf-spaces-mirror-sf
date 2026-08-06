@@ -1,0 +1,69 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "03c25b46c9098c9a809742df2979a0bd07492108746678a329c986dae8424200",
+   "path": "HSO/2 WEEKS COURSE PREVIEW BRIEF2.docx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDNjMjViNDZjOTA5OGM5YTgwOTc0MmRmMjk3OWEwYmQwNzQ5MjEwODc0NjY3OGEzMjljOTg2ZGFlODQyNDIwMApzaXplIDU4MTUyNDIK",
+   "size": 5815242,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/HSO/2%20WEEKS%20COURSE%20PREVIEW%20BRIEF2.docx"
+  },
+  {
+   "oid": "a19562ad1bfe7966575a5e70eeb767bb2401d5eb9dc85aa5a6499d5fa223d6fc",
+   "path": "HSO/WEEK 1.docx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTE5NTYyYWQxYmZlNzk2NjU3NWE1ZTcwZWViNzY3YmIyNDAxZDVlYjlkYzg1YWE1YTY0OTlkNWZhMjIzZDZmYwpzaXplIDU1NjEwNDAK",
+   "size": 5561040,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/HSO/WEEK%201.docx"
+  },
+  {
+   "oid": "bde983adedafea4b0581d348988e940ad720010201aeb64257c762bda39bd03c",
+   "path": "ZZZ/1784577959231_FM 1_merged.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YmRlOTgzYWRlZGFmZWE0YjA1ODFkMzQ4OTg4ZTk0MGFkNzIwMDEwMjAxYWViNjQyNTdjNzYyYmRhMzliZDAzYwpzaXplIDQ3NTM4NzkK",
+   "size": 4753879,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/ZZZ/1784577959231_FM%201_merged.pdf"
+  },
+  {
+   "oid": "2ef2376b6724d6235d24304c098a630cf106111223fc73a18edd425c8d2fa811",
+   "path": "ZZZ/AFSOD_Field_Manual_A4.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmVmMjM3NmI2NzI0ZDYyMzVkMjQzMDRjMDk4YTYzMGNmMTA2MTExMjIzZmM3M2ExOGVkZDQyNWM4ZDJmYTgxMQpzaXplIDQ0NTczMzYK",
+   "size": 4457336,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/ZZZ/AFSOD_Field_Manual_A4.pdf"
+  },
+  {
+   "oid": "3fd37523d38bfe55045244e7ba25f2f994faf04f94ac3b1033943cc204188bf8",
+   "path": "ZZZ/FIELD MANUAL 1.03.docx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6M2ZkMzc1MjNkMzhiZmU1NTA0NTI0NGU3YmEyNWYyZjk5NGZhZjA0Zjk0YWMzYjEwMzM5NDNjYzIwNDE4OGJmOApzaXplIDEzNDczOTAK",
+   "size": 1347390,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/ZZZ/FIELD%20MANUAL%201.03.docx"
+  },
+  {
+   "oid": "ecc23d191c025c62e31d11e752078ea46da0eb18f83db817819b1bc3f8ee1710",
+   "path": "ZZZ/FIELD MANUAL 1.04.docx",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWNjMjNkMTkxYzAyNWM2MmUzMWQxMWU3NTIwNzhlYTQ2ZGEwZWIxOGY4M2RiODE3ODE5YjFiYzNmOGVlMTcxMApzaXplIDExMTE4OTQK",
+   "size": 1111894,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/ZZZ/FIELD%20MANUAL%201.04.docx"
+  },
+  {
+   "oid": "f6ca5a312bd230e564f75823b919247d393021b05311422744371089179c168e",
+   "path": "ZZZ/FM 1.pdf",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZjZjYTVhMzEyYmQyMzBlNTY0Zjc1ODIzYjkxOTI0N2QzOTMwMjFiMDUzMTE0MjI3NDQzNzEwODkxNzljMTY4ZQpzaXplIDQ5MjYyMTYK",
+   "size": 4926216,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/ZZZ/FM%201.pdf"
+  },
+  {
+   "oid": "cbcb4ef5ffc89d8151e542f803e9bab97a3bbcc3d475437a1b6193b915c272ab",
+   "path": "logo.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Y2JjYjRlZjVmZmM4OWQ4MTUxZTU0MmY4MDNlOWJhYjk3YTNiYmNjM2Q0NzU0MzdhMWI2MTkzYjkxNWMyNzJhYgpzaXplIDI4MDI4MTQK",
+   "size": 2802814,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/logo.png"
+  },
+  {
+   "oid": "33ab7cbd79e1d2e577de9df3779f87b496a4975e9296d2569f663e497d3e34e5",
+   "path": "logo1.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MzNhYjdjYmQ3OWUxZDJlNTc3ZGU5ZGYzNzc5Zjg3YjQ5NmE0OTc1ZTkyOTZkMjU2OWY2NjNlNDk3ZDNlMzRlNQpzaXplIDE1OTcwMjEK",
+   "size": 1597021,
+   "url": "https://huggingface.co/spaces/Militaryint/hso/resolve/500fc59ba41623ab226955a3c05217361530f849/logo1.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

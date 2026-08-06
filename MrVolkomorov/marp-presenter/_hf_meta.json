@@ -1,0 +1,86 @@
+{
+ "captured_at": "2026-08-04T14:31:39Z",
+ "hf_metadata": {
+  "_id": "6a6ccddf693abf4d6323c501",
+  "author": "MrVolkomorov",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "indigo",
+   "colorTo": "purple",
+   "emoji": "🎨",
+   "license": "mit",
+   "sdk": "docker",
+   "title": "Marp Presenter"
+  },
+  "createdAt": "2026-07-31T16:31:27.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mrvolkomorov-marp-presenter.hf.space",
+  "id": "MrVolkomorov/marp-presenter",
+  "lastModified": "2026-08-01T16:41:47.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mrvolkomorov-marp-presenter.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "37521a90c8c7506c7e7199f1ffb65a69cb709b0c",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "public/app.js"
+   },
+   {
+    "rfilename": "public/index.html"
+   },
+   {
+    "rfilename": "public/style.css"
+   },
+   {
+    "rfilename": "server.js"
+   }
+  ],
+  "subdomain": "mrvolkomorov-marp-presenter",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "MrVolkomorov/marp-presenter",
+ "repo_type": "spaces",
+ "sha": "37521a90c8c7506c7e7199f1ffb65a69cb709b0c",
+ "web_url": "https://huggingface.co/spaces/MrVolkomorov/marp-presenter"
+}

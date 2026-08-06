@@ -1,0 +1,20 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "650b5b08918475831f4e64a0723a2d6d0c253f6b6212aa46b028e7108c30b3fa",
+   "path": "services/api/artifacts/data/trajectories_xy.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NjUwYjViMDg5MTg0NzU4MzFmNGU2NGEwNzIzYTJkNmQwYzI1M2Y2YjYyMTJhYTQ2YjAyOGU3MTA4YzMwYjNmYQpzaXplIDk1MDM5NTMK",
+   "size": 9503953,
+   "url": "https://huggingface.co/spaces/englergz/nomadaai/resolve/70e3feaf82d9bb0bbf1bd4101172ac309a7aa321/services/api/artifacts/data/trajectories_xy.parquet"
+  },
+  {
+   "oid": "1135e7fd682fca9e04d22951b5b4caa98c060870cb3393350312c29d125376e1",
+   "path": "services/api/artifacts/traclus_segments_wgs84.geojson.gz",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTEzNWU3ZmQ2ODJmY2E5ZTA0ZDIyOTUxYjViNGNhYTk4YzA2MDg3MGNiMzM5MzM1MDMxMmMyOWQxMjUzNzZlMQpzaXplIDIyNDg3NjkK",
+   "size": 2248769,
+   "url": "https://huggingface.co/spaces/englergz/nomadaai/resolve/70e3feaf82d9bb0bbf1bd4101172ac309a7aa321/services/api/artifacts/traclus_segments_wgs84.geojson.gz"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T16:41:10Z",
+ "hf_metadata": {
+  "sha": "f25c85e725ca4894e0944cd8a7122e57fd5cf1e8"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "morinousagi/nlp-intelligence-analyzer",
+ "repo_type": "spaces",
+ "sha": "f25c85e725ca4894e0944cd8a7122e57fd5cf1e8",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/morinousagi/nlp-intelligence-analyzer"
+}

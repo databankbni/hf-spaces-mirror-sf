@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "5da0104a1d2bad5e82742852d2f5eb4a6851aa92303273e225bfabf901ac8202",
+   "path": "athena_banner.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NWRhMDEwNGExZDJiYWQ1ZTgyNzQyODUyZDJmNWViNGE2ODUxYWE5MjMwMzI3M2UyMjViZmFiZjkwMWFjODIwMgpzaXplIDE0MzQzODYK",
+   "size": 1434386,
+   "url": "https://huggingface.co/spaces/kode-with-klossy/2.4-groupD5-capstone/resolve/8bea867150b5eded1fb08d84b8d0e679a9c77d88/athena_banner.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,78 @@
+{
+ "captured_at": "2026-08-06T02:53:40Z",
+ "hf_metadata": {
+  "_id": "6a73018462fa23a79fbcc63f",
+  "author": "LEVI25ACKERMAN",
+  "cardData": {
+   "colorFrom": "yellow",
+   "colorTo": "red",
+   "emoji": "✨",
+   "pinned": false,
+   "sdk": "static",
+   "tags": [
+    "huggingchat"
+   ],
+   "title": "Fix bot instantiation"
+  },
+  "createdAt": "2026-08-05T09:25:24.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://levi25ackerman-fix-bot-instantiation.static.hf.space",
+  "id": "LEVI25ACKERMAN/fix-bot-instantiation",
+  "lastModified": "2026-08-05T09:25:25.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "f882b48b5679b2c8da8b339654bd0153b79b6a66",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "levi25ackerman-fix-bot-instantiation",
+  "tags": [
+   "static",
+   "huggingchat",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "LEVI25ACKERMAN/fix-bot-instantiation",
+ "repo_type": "spaces",
+ "sha": "f882b48b5679b2c8da8b339654bd0153b79b6a66",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/LEVI25ACKERMAN/fix-bot-instantiation"
+}

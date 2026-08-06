@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:24:23Z",
+ "hf_metadata": {
+  "sha": "2094ef3d57301c7604623aeba8f12e4942fed07c"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "kode-with-klossy/3.3-groupA3-capstone",
+ "repo_type": "spaces",
+ "sha": "2094ef3d57301c7604623aeba8f12e4942fed07c",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/kode-with-klossy/3.3-groupA3-capstone"
+}

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:07:20Z",
+ "hf_metadata": {
+  "sha": "83d833327bb59bf876a4812683441d54333eae51"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "dayanna311/shopper-assistant-retail-info",
+ "repo_type": "spaces",
+ "sha": "83d833327bb59bf876a4812683441d54333eae51",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/dayanna311/shopper-assistant-retail-info"
+}

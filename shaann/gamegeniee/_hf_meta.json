@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T16:59:35Z",
+ "hf_metadata": {
+  "sha": "43f22f0181f715af5c9fa172b11ef62aaf78140d"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "shaann/gamegeniee",
+ "repo_type": "spaces",
+ "sha": "43f22f0181f715af5c9fa172b11ef62aaf78140d",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/shaann/gamegeniee"
+}

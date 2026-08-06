@@ -1,0 +1,84 @@
+{
+ "captured_at": "2026-08-04T13:17:05Z",
+ "hf_metadata": {
+  "_id": "6a481a313b10e0a619f6c4ec",
+  "author": "73MB",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "gray",
+   "emoji": "💻",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Name"
+  },
+  "createdAt": "2026-07-03T20:23:13.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://73mb-workingfishstock.hf.space",
+  "id": "73MB/workingfishstock",
+  "lastModified": "2026-07-04T23:41:29.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "73mb-name.hf.space",
+     "stage": "READY"
+    },
+    {
+     "domain": "73mb-workingfishstock.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "14b76f5e33c7fe750bbc8b4ff0713feb3a7dc1c4",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "stockfish-ubuntu-x86-64-avx2"
+   }
+  ],
+  "subdomain": "73mb-workingfishstock",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 112933248
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "73MB/workingfishstock",
+ "repo_type": "spaces",
+ "sha": "14b76f5e33c7fe750bbc8b4ff0713feb3a7dc1c4",
+ "web_url": "https://huggingface.co/spaces/73MB/workingfishstock"
+}

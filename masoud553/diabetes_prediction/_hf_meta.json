@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:30:44Z",
+ "hf_metadata": {
+  "sha": "9a39ae6d1cc4d46a2fe632b7f8d3273ac26575c4"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "masoud553/diabetes_prediction",
+ "repo_type": "spaces",
+ "sha": "9a39ae6d1cc4d46a2fe632b7f8d3273ac26575c4",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/masoud553/diabetes_prediction"
+}

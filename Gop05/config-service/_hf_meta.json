@@ -1,0 +1,80 @@
+{
+ "captured_at": "2026-08-04T13:34:35Z",
+ "hf_metadata": {
+  "_id": "6a4d2e3efa1dab2de7bfcef9",
+  "author": "Gop05",
+  "cardData": {
+   "colorFrom": "pink",
+   "colorTo": "pink",
+   "emoji": "👀",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Config Service"
+  },
+  "createdAt": "2026-07-07T16:50:06.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://gop05-config-service.hf.space",
+  "id": "Gop05/config-service",
+  "lastModified": "2026-07-07T17:33:33.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "gop05-config-service.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "fcb1da14ce655f5c09db44a13a1eead992db6064",
+  "siblings": [
+   {
+    "rfilename": ".env"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "config.development.yaml"
+   },
+   {
+    "rfilename": "main.py"
+   }
+  ],
+  "subdomain": "gop05-config-service",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Gop05/config-service",
+ "repo_type": "spaces",
+ "sha": "fcb1da14ce655f5c09db44a13a1eead992db6064",
+ "web_url": "https://huggingface.co/spaces/Gop05/config-service"
+}

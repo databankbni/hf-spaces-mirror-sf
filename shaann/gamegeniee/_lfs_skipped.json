@@ -1,0 +1,41 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "0670929bb784addced0127472581285788c03054b89ffc4b502571622374c684",
+   "path": "data/bm25.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MDY3MDkyOWJiNzg0YWRkY2VkMDEyNzQ3MjU4MTI4NTc4OGMwMzA1NGI4OWZmYzRiNTAyNTcxNjIyMzc0YzY4NApzaXplIDg1NTQ0NTcyCg==",
+   "size": 85544572,
+   "url": "https://huggingface.co/spaces/shaann/gamegeniee/resolve/43f22f0181f715af5c9fa172b11ef62aaf78140d/data/bm25.pkl"
+  },
+  {
+   "oid": "1bdbb73b0007a321de680c2a210e4e82910adce265bc36867d8c86fe1274eb2e",
+   "path": "data/embeddings.npy",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MWJkYmI3M2IwMDA3YTMyMWRlNjgwYzJhMjEwZTRlODI5MTBhZGNlMjY1YmMzNjg2N2Q4Yzg2ZmUxMjc0ZWIyZQpzaXplIDg2NzMzNDQwCg==",
+   "size": 86733440,
+   "url": "https://huggingface.co/spaces/shaann/gamegeniee/resolve/43f22f0181f715af5c9fa172b11ef62aaf78140d/data/embeddings.npy"
+  },
+  {
+   "oid": "7f3301cf4261668ea777a6e54bb042c8fb7762d8f310155247f048645d0c966d",
+   "path": "data/faiss.index",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6N2YzMzAxY2Y0MjYxNjY4ZWE3NzdhNmU1NGJiMDQyYzhmYjc3NjJkOGYzMTAxNTUyNDdmMDQ4NjQ1ZDBjOTY2ZApzaXplIDg2NzMzMzU3Cg==",
+   "size": 86733357,
+   "url": "https://huggingface.co/spaces/shaann/gamegeniee/resolve/43f22f0181f715af5c9fa172b11ef62aaf78140d/data/faiss.index"
+  },
+  {
+   "oid": "9a7a3fd7e0aeae947099a7d6c788f6ca2b522b551e9935a17355633f26fef359",
+   "path": "data/games.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6OWE3YTNmZDdlMGFlYWU5NDcwOTlhN2Q2Yzc4OGY2Y2EyYjUyMmI1NTFlOTkzNWExNzM1NTYzM2YyNmZlZjM1OQpzaXplIDExNzUxNDY1OQo=",
+   "size": 117514659,
+   "url": "https://huggingface.co/spaces/shaann/gamegeniee/resolve/43f22f0181f715af5c9fa172b11ef62aaf78140d/data/games.parquet"
+  },
+  {
+   "oid": "144a248a40f1b920f20f667e4477e4ebf2127dc5025ed80fb0d5cb9ba2e27843",
+   "path": "data/id_map.parquet",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTQ0YTI0OGE0MGYxYjkyMGYyMGY2NjdlNDQ3N2U0ZWJmMjEyN2RjNTAyNWVkODBmYjBkNWNiOWJhMmUyNzg0MwpzaXplIDI3OTQ2NjAK",
+   "size": 2794660,
+   "url": "https://huggingface.co/spaces/shaann/gamegeniee/resolve/43f22f0181f715af5c9fa172b11ef62aaf78140d/data/id_map.parquet"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T17:08:55Z",
+ "hf_metadata": {
+  "sha": "959a2700fc71d1bda44ddd11a21282b0c6b2b841"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "teamup-tech/HTS-AT",
+ "repo_type": "spaces",
+ "sha": "959a2700fc71d1bda44ddd11a21282b0c6b2b841",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/teamup-tech/HTS-AT"
+}

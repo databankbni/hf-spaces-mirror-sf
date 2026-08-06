@@ -1,0 +1,113 @@
+# =========================
+# 🔹 IDE & Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# 🔹 Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================
+# 🔹 Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# 🔹 Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# 🔹 Jupyter Notebook
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# 🔹 Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# 🔹 ML / DL Models
+# =========================
+# *.pth
+# *.pt
+# *.ckpt
+# *.onnx
+# *.h5
+# *.pb
+# models/
+# checkpoints/
+# runs/
+# wandb/
+
+# =========================
+# 🔹 Datasets
+# =========================
+data/
+dataset/
+datasets/
+plant-village-dataset/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# =========================
+# 🔹 TensorBoard
+# =========================
+tensorboard_logs/
+
+# =========================
+# 🔹 OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🔹 Build & Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# 🔹 Testing & Coverage
+# =========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# =========================
+# 🔹 Type Checking
+# =========================
+.mypy_cache/
+.pyre/
+.pytype/
+
+# =========================
+# 🔹 C Extensions
+# =========================
+*.so
+
+# =========================
+# 🔹 PyInstaller
+# =========================
+*.manifest
+*.spec

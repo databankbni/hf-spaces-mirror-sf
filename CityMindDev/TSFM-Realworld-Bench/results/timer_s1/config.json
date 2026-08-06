@@ -1,0 +1,11 @@
+{
+    "model": "Timer-S1",
+    "model_type": "zero-shot",
+    "model_dtype": "float32",
+    "model_link": "https://tsfm.ai/models/bytedance-research/Timer-S1",
+    "code_link": "https://github.com/zhouziyu02/TS-Live/blob/main/scripts/run_online_eval.py",
+    "org": "THUML / TSFM.ai",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "bytedance-research/Timer-S1"
+}

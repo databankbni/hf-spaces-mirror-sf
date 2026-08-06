@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}{{ m.material_code }} — TestSupplier{% endblock %}
+{% block content %}
+<h1>{{ m.material_code }} — {{ m.name }}</h1>
+<p>
+  <span class="pill">{{ m.family }}</span>
+  {% if ds_url %} · <a href="{{ ds_url }}">Datasheet PDF</a>{% endif %}
+  {% if qual_url %} · <a href="{{ qual_url }}">Quality parameter sheet (XLSX)</a>{% endif %}
+  · <a href="/api/v1/materials/{{ m.material_code }}">JSON</a>
+</p>
+
+<h2>Master data</h2>
+<table id="master">
+  <tr><th style="width:220px">material_code</th><td>{{ m.material_code }}</td></tr>
+  <tr><th>name</th><td>{{ m.name }}</td></tr>
+  <tr><th>family</th><td>{{ m.family }}</td></tr>
+  <tr><th>cas_number</th><td>{{ m.cas_number or '—' }}</td></tr>
+  <tr><th>un_number</th><td>{{ m.un_number or '—' }}</td></tr>
+  <tr><th>base_unit</th><td>{{ m.base_unit }}</td></tr>
+  <tr><th>hazard_class</th><td>{{ m.hazard_class or '—' }}</td></tr>
+</table>
+
+<h2>Specification ranges</h2>
+<table id="specs">
+  <thead><tr><th>Parameter</th><th>Unit</th><th>Min</th><th>Max</th><th>Allowed</th></tr></thead>
+  <tbody>
+  {% for p, s in m.spec_ranges.items() %}
+  <tr>
+    <td>{{ p }}</td>
+    <td>{{ s.unit or '' }}</td>
+    <td>{{ s.min if s.min is not none else '' }}</td>
+    <td>{{ s.max if s.max is not none else '' }}</td>
+    <td>{{ s.allowed | join(', ') if s.allowed else '' }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<h2>Lots</h2>
+<table id="lots">
+  <thead><tr><th>Lot No.</th><th>Manufacture</th><th>Expiry</th><th>QC Status</th><th>CoA</th></tr></thead>
+  <tbody>
+  {% for l in lots %}
+  <tr>
+    <td>{{ l.lot_no }}</td>
+    <td>{{ l.manufacture_date }}</td>
+    <td>{{ l.expiry_date }}</td>
+    <td><span class="pill">{{ l.qc_status }}</span></td>
+    <td><a href="/api/v1/coa/{{ l.lot_no }}">JSON</a></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+<p><a href="/materials">&laquo; back to catalog</a></p>
+{% endblock %}

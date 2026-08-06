@@ -1,0 +1,88 @@
+{
+ "captured_at": "2026-08-04T16:01:00Z",
+ "hf_metadata": {
+  "_id": "6a3575f67d1c93c320dc148e",
+  "author": "beatgrind",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "gray",
+   "colorTo": "indigo",
+   "emoji": "🦀",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "Prediction Based Model ",
+   "title": "NewSpace"
+  },
+  "createdAt": "2026-06-19T17:01:42.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://beatgrind-newspace.hf.space",
+  "id": "beatgrind/NewSpace",
+  "lastModified": "2026-07-16T13:00:13.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "beatgrind-newspace.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "7f0acf788c13073c77e8092c07570a47efa47d26",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "New Excel.xlsx"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "beatgrind-newspace",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "beatgrind/NewSpace",
+ "repo_type": "spaces",
+ "sha": "7f0acf788c13073c77e8092c07570a47efa47d26",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/beatgrind/NewSpace"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ishilabo-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ishi Labo 石LABO — stone restoration, architecture & landscape (Fukuoka, Japan)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

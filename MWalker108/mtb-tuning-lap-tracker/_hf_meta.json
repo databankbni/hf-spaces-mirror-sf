@@ -1,0 +1,78 @@
+{
+ "captured_at": "2026-08-06T02:53:44Z",
+ "hf_metadata": {
+  "_id": "6a72d5de9e66d8cbe10e6ee9",
+  "author": "MWalker108",
+  "cardData": {
+   "colorFrom": "gray",
+   "colorTo": "red",
+   "emoji": "🎯",
+   "pinned": false,
+   "sdk": "static",
+   "tags": [
+    "huggingchat"
+   ],
+   "title": "MTB Tuning & Lap Tracker"
+  },
+  "createdAt": "2026-08-05T06:19:10.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mwalker108-mtb-tuning-lap-tracker.static.hf.space",
+  "id": "MWalker108/mtb-tuning-lap-tracker",
+  "lastModified": "2026-08-05T06:24:08.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "671a3a06b0b173f66ef5dce8c42c7f169d11b445",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "style.css"
+   }
+  ],
+  "subdomain": "mwalker108-mtb-tuning-lap-tracker",
+  "tags": [
+   "static",
+   "huggingchat",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "MWalker108/mtb-tuning-lap-tracker",
+ "repo_type": "spaces",
+ "sha": "671a3a06b0b173f66ef5dce8c42c7f169d11b445",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/MWalker108/mtb-tuning-lap-tracker"
+}

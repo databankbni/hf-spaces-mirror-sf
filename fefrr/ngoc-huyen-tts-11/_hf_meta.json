@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:49Z",
+ "hf_metadata": {
+  "sha": "809bb33891b1e28d2f31e392538c0e64be0b13f3"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "fefrr/ngoc-huyen-tts-11",
+ "repo_type": "spaces",
+ "sha": "809bb33891b1e28d2f31e392538c0e64be0b13f3",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/fefrr/ngoc-huyen-tts-11"
+}

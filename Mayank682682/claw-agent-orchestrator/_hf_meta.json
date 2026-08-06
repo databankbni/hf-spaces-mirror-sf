@@ -1,0 +1,82 @@
+{
+ "captured_at": "2026-08-04T14:31:30Z",
+ "hf_metadata": {
+  "_id": "6a44afab037ffeb888e43863",
+  "author": "Mayank682682",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "red",
+   "colorTo": "gray",
+   "emoji": "🦂",
+   "license": "mit",
+   "pinned": true,
+   "sdk": "docker",
+   "title": "Scorpion AI"
+  },
+  "createdAt": "2026-07-01T06:11:55.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mayank682682-claw-agent-orchestrator.hf.space",
+  "id": "Mayank682682/claw-agent-orchestrator",
+  "lastModified": "2026-07-12T08:03:40.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mayank682682-claw-agent-orchestrator.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "fe480303e3f436dd979d8a384a7398e5af9713a3",
+  "siblings": [
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "utils/agent.py"
+   },
+   {
+    "rfilename": "utils/llm_client.py"
+   },
+   {
+    "rfilename": "utils/tools.py"
+   }
+  ],
+  "subdomain": "mayank682682-claw-agent-orchestrator",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [],
+ "repo_id": "Mayank682682/claw-agent-orchestrator",
+ "repo_type": "spaces",
+ "sha": "fe480303e3f436dd979d8a384a7398e5af9713a3",
+ "web_url": "https://huggingface.co/spaces/Mayank682682/claw-agent-orchestrator"
+}

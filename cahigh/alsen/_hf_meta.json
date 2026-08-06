@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:01:57Z",
+ "hf_metadata": {
+  "sha": "2c9b25f87940609e8a9d7496261cbcdcc2f9b506"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "cahigh/alsen",
+ "repo_type": "spaces",
+ "sha": "2c9b25f87940609e8a9d7496261cbcdcc2f9b506",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/cahigh/alsen"
+}

@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Cool slate-black base (was purple-black) -- modern, neutral operations-
+     dashboard feel rather than a purple-tinted one. */
+  --nexus-bg: 8 11 15;
+  --nexus-panel: 14 18 24;
+  --nexus-panel2: 21 26 34;
+  --nexus-border: 35 42 53;
+  --nexus-text: 235 239 244;
+  --nexus-muted: 142 153 168;
+  /* Primary: teal. Secondary: amber. Purple is no longer the brand color --
+     see --nexus-violet below for where a deliberate purple hint is used. */
+  --nexus-accent: 45 212 191;
+  --nexus-accent2: 245 158 11;
+  /* Sparing hint only -- agent/AI-specific UI (Agents tab, workflow steps). */
+  --nexus-violet: 167 139 250;
+
+  --nexus-glow-1: 45 212 191;
+  --nexus-glow-2: 245 158 11;
+  --nexus-glow-opacity: 0.18;
+}
+
+.light {
+  --nexus-bg: 250 251 252;
+  --nexus-panel: 255 255 255;
+  --nexus-panel2: 242 244 247;
+  --nexus-border: 224 228 234;
+  --nexus-text: 22 27 32;
+  --nexus-muted: 99 110 123;
+  --nexus-accent: 13 148 136;
+  --nexus-accent2: 217 119 6;
+  --nexus-violet: 124 58 237;
+
+  --nexus-glow-1: 45 212 191;
+  --nexus-glow-2: 245 158 11;
+  --nexus-glow-opacity: 0.12;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: rgb(var(--nexus-text));
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  background-color: rgb(var(--nexus-bg));
+}
+
+/* Slowly drifting ambient glow blobs for visual depth. Fixed behind everything;
+   opaque panels (header/sidebar/etc.) sit on top and translucent ones (backdrop-blur)
+   pick up a soft frosted-glass tint from the motion underneath. */
+.aurora {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.aurora::before,
+.aurora::after {
+  content: "";
+  position: absolute;
+  width: 55vmax;
+  height: 55vmax;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: var(--nexus-glow-opacity);
+  will-change: transform;
+}
+
+.aurora::before {
+  top: -20vmax;
+  left: -18vmax;
+  background: rgb(var(--nexus-glow-1));
+  animation: auroraDrift1 36s ease-in-out infinite alternate;
+}
+
+.aurora::after {
+  /* Pushed far enough off-screen that even at the most inward point of the
+     animation the blob center stays outside the right viewport edge.
+     Was: right -18vmax (center reached +9vmax inside). Now: right -32vmax
+     (center starts -4.5vmax outside); auroraDrift2 drifts it further out. */
+  bottom: -30vmax;
+  right: -32vmax;
+  background: rgb(var(--nexus-glow-2));
+  opacity: calc(var(--nexus-glow-opacity) * 0.75);
+  animation: auroraDrift2 42s ease-in-out infinite alternate;
+}
+
+@keyframes auroraDrift1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(10vmax, 8vmax) scale(1.2); }
+}
+
+@keyframes auroraDrift2 {
+  /* Drift AWAY from the viewport (bottom-right), not toward center.
+     Previous -8vmax (leftward) brought the blob center into the visible
+     area; +6vmax (rightward) keeps it outside throughout the cycle. */
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(6vmax, 8vmax) scale(1.1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora::before,
+  .aurora::after {
+    animation: none;
+  }
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+/* Subtle dot-grid texture for the main chat surface */
+.bg-grid {
+  background-image: radial-gradient(circle, rgb(var(--nexus-border)) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Gradient text helper for wordmarks / headings */
+.text-gradient {
+  background-image: linear-gradient(135deg, rgb(var(--nexus-accent)), rgb(var(--nexus-accent2)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thin scrollbars for the chat panel / sidebar */
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background-color: rgb(var(--nexus-border));
+  border-radius: 9999px;
+}
+
+.scroll-thin::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Shimmering "thinking" text */
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    rgb(var(--nexus-muted)) 25%,
+    rgb(var(--nexus-text)) 50%,
+    rgb(var(--nexus-muted)) 75%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

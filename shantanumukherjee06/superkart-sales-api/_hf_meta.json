@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:59:36Z",
+ "hf_metadata": {
+  "sha": "5a083fbe765d0011057b602ff8d45084a78f5fa6"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "shantanumukherjee06/superkart-sales-api",
+ "repo_type": "spaces",
+ "sha": "5a083fbe765d0011057b602ff8d45084a78f5fa6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/shantanumukherjee06/superkart-sales-api"
+}

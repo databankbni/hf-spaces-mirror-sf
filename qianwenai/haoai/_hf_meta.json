@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T16:45:11Z",
+ "hf_metadata": {
+  "sha": "32fb71f9874436686c3c5ed7657a85b88b1817df"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "qianwenai/haoai",
+ "repo_type": "spaces",
+ "sha": "32fb71f9874436686c3c5ed7657a85b88b1817df",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/qianwenai/haoai"
+}

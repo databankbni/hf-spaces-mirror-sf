@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:10:46Z",
+ "hf_metadata": {
+  "sha": "5e9c7810c345044539adce98f7bc6db2e7f9da18"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "fahadai07/ai-of-me-systems-expert",
+ "repo_type": "spaces",
+ "sha": "5e9c7810c345044539adce98f7bc6db2e7f9da18",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/fahadai07/ai-of-me-systems-expert"
+}

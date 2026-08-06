@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='www.ndbc.noaa.gov', port=443): Max retries exceeded with url: /data/realtime2/46013.txt (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

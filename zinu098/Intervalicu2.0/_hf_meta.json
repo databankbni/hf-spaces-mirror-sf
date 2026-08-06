@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:15:22Z",
+ "hf_metadata": {
+  "sha": "6b4bf0588399fd39418a99657f4f11171144ab5a"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "zinu098/Intervalicu2.0",
+ "repo_type": "spaces",
+ "sha": "6b4bf0588399fd39418a99657f4f11171144ab5a",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/zinu098/Intervalicu2.0"
+}

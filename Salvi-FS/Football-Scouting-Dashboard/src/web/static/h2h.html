@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Head-to-Head | Elemento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .h2h-container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            min-height: 100vh;
+            padding: 20px 40px;
+        }
+
+        .h2h-header {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 20px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .search-column {
+            flex: 1;
+            position: relative;
+        }
+
+        .search-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(30, 41, 59, 0.98);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            max-height: 300px;
+            overflow-y: auto;
+            z-index: 9999;
+            margin-top: 5px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.8);
+        }
+        
+        .search-dropdown.hidden {
+            display: none !important;
+        }
+        
+        .search-item {
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .search-item:hover {
+            background: rgba(56, 189, 248, 0.25);
+        }
+
+        .vs-badge {
+            background: linear-gradient(135deg, #ef4444, #f59e0b);
+            color: white;
+            font-weight: 800;
+            font-size: 1.5rem;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            flex-shrink: 0;
+            z-index: 10;
+        }
+
+        .player-card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            opacity: 0.5;
+            transition: all 0.3s;
+        }
+
+        .player-card.active {
+            opacity: 1;
+            border-color: rgba(56, 189, 248, 0.5);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
+        }
+        
+        .player-card.active-b {
+            opacity: 1;
+            border-color: rgba(245, 158, 11, 0.5);
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.1);
+        }
+
+        .player-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--border-color);
+            background: var(--bg-dark);
+        }
+        
+        .player-info h2 {
+            margin: 0 0 5px 0;
+            font-size: 1.6rem;
+            color: #fff;
+            font-weight: 700;
+        }
+        
+        .player-info p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .player-info select {
+            background: rgba(0,0,0,0.4);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.85rem;
+            margin-top: 5px;
+            outline: none;
+            cursor: pointer;
+        }
+
+        .arena-controls {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .arena-btn {
+            background: var(--bg-panel);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 10px 25px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .arena-btn.active {
+            background: rgba(56, 189, 248, 0.15);
+            border-color: #38bdf8;
+            color: #fff;
+        }
+
+        .radar-container {
+            width: 100%;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .tug-of-war-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            width: 100%;
+            padding: 20px 40px;
+            background: var(--bg-panel);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .tow-row {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.02);
+        }
+
+        #tow-content {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            width: 100%;
+            align-items: start;
+        }
+
+        .tow-category {
+            background: rgba(30, 41, 59, 0.4);
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .tow-label {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #fff;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .tow-bar-container {
+            display: flex;
+            width: 100%;
+            align-items: center;
+            position: relative;
+        }
+
+        .tow-half {
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .tow-half.left {
+            justify-content: flex-end;
+            padding-right: 15px;
+        }
+
+        .tow-half.right {
+            justify-content: flex-start;
+            padding-left: 15px;
+        }
+
+        .tow-center-line {
+            width: 2px;
+            height: 20px;
+            background: rgba(255,255,255,0.2);
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+        }
+
+        .tow-bar {
+            height: 12px;
+            transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .tow-bar.left {
+            background: #38bdf8;
+            border-radius: 6px 0 0 6px;
+        }
+
+        .tow-bar.right {
+            background: #f59e0b;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .tow-value {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+        
+        .tow-value.left-val { margin-right: 15px; }
+        .tow-value.right-val { margin-left: 15px; }
+        
+        .winner-val { color: #fff; }
+
+        .template-btn {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-muted);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .template-btn:hover { background: rgba(255,255,255,0.1); }
+        .template-btn.active {
+            background: rgba(56, 189, 248, 0.2);
+            border-color: #38bdf8;
+            color: #fff;
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body class="dark-mode">
+
+<div class="h2h-container">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-weight: 600;">← Back to Hub</a>
+            <h1 style="margin: 0; font-size: 1.5rem;"><span style="font-weight:600;">Head-to-Head</span></h1>
+        </div>
+        
+        <div style="display: flex; align-items: center; gap: 20px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                  <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="fas fa-clock"></i> Minimum Minutes</span>
+                  <input type="number" id="min-minutes" value="900" step="100" min="0" style="width: 70px; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.85rem; outline: none;">
+              </div>
+              
+              <div style="display: flex; align-items: center; gap: 8px;">
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">Smart Adjust (Coefficients)</span>
+                  <label class="switch" style="position: relative; display: inline-block; width: 34px; height: 20px;">
+                      <input type="checkbox" id="smart-adjust" style="opacity: 0; width: 0; height: 0;">
+                      <span class="slider round" style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 34px;"></span>
+                  </label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="h2h-header">
+        <div class="search-column">
+            <div class="form-group" style="margin-bottom:0; position:relative;">
+                <input type="text" id="search-a" class="search-box" autocomplete="off" placeholder="Search Player A" style="width:100%;">
+                <div id="dropdown-a" class="search-dropdown hidden"></div>
+            </div>
+            <div id="card-a" class="player-card" style="margin-top: 15px;">
+                <img id="img-a" class="player-img" src="" alt="">
+                <div class="player-info" style="flex: 1;">
+                    <h2 id="name-a">Player A</h2>
+                    <p id="info-a">-</p>
+                    <div style="margin-top: 8px; display: none;" id="eval-container-a">
+                        <span style="font-size:0.8rem; color:var(--text-muted);">Evaluate As: </span>
+                        <select id="eval-select-a"></select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 5px; z-index: 10; flex-shrink: 0;">
+            <img src="company_logo.png" alt="Elemento" style="width: 90px; height: 90px; object-fit: contain; margin-top: -30px; margin-bottom: -5px;">
+            <div class="vs-badge" style="z-index: 10; margin: 0; width: 50px; height: 50px; font-size: 1.2rem; padding: 10px;">VS</div>
+        </div>
+
+        <div class="search-column">
+            <div class="form-group" style="margin-bottom:0; position:relative;">
+                <input type="text" id="search-b" class="search-box" autocomplete="off" placeholder="Search Player B" style="width:100%;">
+                <div id="dropdown-b" class="search-dropdown hidden"></div>
+            </div>
+            <div id="card-b" class="player-card" style="margin-top: 15px;">
+                <img id="img-b" class="player-img" src="" alt="">
+                <div class="player-info" style="flex: 1;">
+                    <h2 id="name-b">Player B</h2>
+                    <p id="info-b">-</p>
+                    <div style="margin-top: 8px; display: none;" id="eval-container-b">
+                        <span style="font-size:0.8rem; color:var(--text-muted);">Evaluate As: </span>
+                        <select id="eval-select-b"></select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="discrepancy-warning" class="warning-banner" style="display:none; justify-content:center; align-items:center; gap:10px; background: rgba(245, 158, 11, 0.15); border: 1px solid #f59e0b; color: #f59e0b; padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;"></div>
+
+    <!-- View Toggles -->
+    <div class="arena-controls" id="arena-controls" style="display:none;">
+        <button id="btn-view-radar" class="arena-btn active">Overlap Radar</button>
+        <button id="btn-view-tow" class="arena-btn">Tug of War</button>
+    </div>
+
+    <!-- Radar Templates -->
+    <div id="radar-templates-container" style="display:none; flex-direction:column; align-items:center; margin-bottom: 20px;">
+        <span style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 8px; font-weight:600;">Radar Template:</span>
+        <div id="radar-templates" style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center;">
+            <!-- Buttons injected by JS -->
+        </div>
+    </div>
+
+    <!-- Data Views -->
+    <div id="view-radar" class="radar-container" style="display:none;">
+        <canvas id="dualRadar"></canvas>
+        <div id="radar-legend" style="display:none; align-items:center; justify-content:center; gap: 15px; margin-top: 15px; font-weight: 600; font-size: 0.9rem;">
+            <span id="legend-player-a">Player A</span>
+            <div style="width: 20px; height: 20px; background-color: rgba(56, 189, 248, 0.4); border: 2px solid #38bdf8; border-radius: 4px;"></div>
+            <img src="logo.png" alt="Elemento" style="height: 30px; object-fit: contain;">
+            <div style="width: 20px; height: 20px; background-color: rgba(245, 158, 11, 0.4); border: 2px solid #f59e0b; border-radius: 4px;"></div>
+            <span id="legend-player-b">Player B</span>
+        </div>
+
+    </div>
+
+    <div id="view-tow" class="tug-of-war-container" style="display:none;">
+        <div id="tow-placeholder" style="text-align: center; color: var(--text-muted); padding: 50px 0;">
+            Search for two players to begin the duel...
+        </div>
+        <div id="tow-content"></div>
+    </div>
+
+</div>
+
+<!-- Inline script for Slider styling fix -->
+<style>
+.switch input:checked + .slider { background-color: #38bdf8; }
+.switch input:focus + .slider { box-shadow: 0 0 1px #38bdf8; }
+.switch input:checked + .slider:before { transform: translateX(20px); }
+.slider:before {
+    position: absolute; content: ""; height: 14px; width: 14px;
+    left: 3px; bottom: 3px; background-color: white;
+    transition: .4s; border-radius: 50%;
+}
+</style>
+
+<script src="js/h2h.js?v=17"></script>
+
+    <script>
+        // Hide sidebar if requested by Player Hub
+        const urlParamsPH = new URLSearchParams(window.location.search);
+        if (urlParamsPH.get('hide_sidebar') === 'true') {
+            const sidebar = document.querySelector('.sidebar');
+            if (sidebar) sidebar.style.display = 'none';
+            const mainContent = document.querySelector('.main-content');
+            if (mainContent) mainContent.style.marginLeft = '0';
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+

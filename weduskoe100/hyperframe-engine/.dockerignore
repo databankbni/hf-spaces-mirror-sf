@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log*
+.env
+.env.*
+renders/
+frames/
+*.mp4
+*.jpg
+*.jpeg
+*.log
+.DS_Store
+Thumbs.db
+prompt.md

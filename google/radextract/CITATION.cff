@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use RadExtract, please cite it as below."
+authors:
+  - family-names: "Goel"
+    given-names: "Akshay"
+    email: "goelak@google.com"
+title: "RadExtract: Radiology Report Structuring Demo using LangExtract"
+version: 0.1.0
+date-released: 2025-07-30
+url: "https://huggingface.co/spaces/google/radextract"
+repository-code: "https://github.com/google/langextract"
+license: Apache-2.0
+keywords:
+  - radiology
+  - medical-imaging
+  - report-structuring
+  - natural-language-processing
+  - langextract
+  - healthcare
+  - text-extraction
+abstract: "RadExtract is a demonstration tool for structuring radiology reports using LangExtract, enabling automated extraction and organization of clinical findings from unstructured radiology text."

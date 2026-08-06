@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>乐队印象测试</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: "等线", "Microsoft YaHei", sans-serif;
+            min-height: 100vh;
+            overflow: hidden;  /* 背景视频不动 */
+        }
+
+        /* ===== 背景视频 ===== */
+        .bg-video {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;   /* 铺满不留黑边 */
+            z-index: -1;         /* 沉到最底层 */
+        }
+
+        /* ===== 音量控制 - 右上角 ===== */
+        .volume-control {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+            background: rgba(0,0,0,0.5);
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .volume-control:hover {
+            background: rgba(0,0,0,0.7);
+        }
+        .volume-control svg {
+            width: 22px;
+            height: 22px;
+            fill: #fff;
+        }
+
+        /* ===== 前景内容 ===== */
+        .content {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        /* 半透明卡片包裹内容，让文字更清晰 */
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);     /* 毛玻璃效果 */
+            border-radius: 24px;
+            padding: 50px 60px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #333;
+            margin-bottom: 16px;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .btn-start {
+            display: inline-block;
+            padding: 16px 56px;
+            font-size: 20px;
+            color: #fff;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border: none;
+            border-radius: 50px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-start:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102,126,234,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 背景视频 -->
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="/static/video/混剪视频.mp4" type="video/mp4">
+    </video>
+
+    <!-- 右上角音量按钮 -->
+    <div class="volume-control" id="volumeBtn" onclick="toggleMute()">
+        <!-- 静音图标 -->
+        <svg id="muteIcon" viewBox="0 0 24 24">
+            <path d="M3.63 3.63a.996.996 0 000 1.41L7.29 9H4c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1h3.29l3.58 3.59c.39.39 1.02.39 1.41 0 .08-.08.15-.19.19-.3V3.34c-.04-.11-.11-.22-.19-.3a.996.996 0 00-1.41 0zM16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM19 12c0 2.04-1.08 3.82-2.73 4.87l1.42 1.42C19.88 16.89 21 14.61 21 12s-1.12-4.89-2.31-6.29l-1.42 1.42A5.822 5.822 0 0119 12z"/>
+        </svg>
+        <!-- 非静音图标（默认隐藏） -->
+        <svg id="volumeIcon" viewBox="0 0 24 24" style="display:none;">
+            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+        </svg>
+    </div>
+
+    <!-- 前景内容 -->
+    <div class="content">
+        <div class="card">
+            <h1>乐队印象测试</h1>
+            <p>发现你的音乐灵魂</p>
+            <a href="/quiz" class="btn-start">开始测试</a>
+        </div>
+    </div>
+
+    <script>
+        const video = document.querySelector('.bg-video');
+        const muteIcon = document.getElementById('muteIcon');
+        const volumeIcon = document.getElementById('volumeIcon');
+
+        function toggleMute() {
+            video.muted = !video.muted;
+            muteIcon.style.display = video.muted ? 'block' : 'none';
+            volumeIcon.style.display = video.muted ? 'none' : 'block';
+        }
+    </script>
+
+</body>
+</html>

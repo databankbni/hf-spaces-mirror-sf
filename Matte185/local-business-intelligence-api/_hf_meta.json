@@ -1,0 +1,117 @@
+{
+ "captured_at": "2026-08-04T15:20:10Z",
+ "hf_metadata": {
+  "_id": "6a4a7c1efe68e5aefc9ee6a0",
+  "author": "Matte185",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🧭",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "short_description": "Business website lead intelligence API.",
+   "title": "Local Business Intelligence API"
+  },
+  "createdAt": "2026-07-05T15:45:34.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://matte185-local-business-intelligence-api.hf.space",
+  "id": "Matte185/local-business-intelligence-api",
+  "lastModified": "2026-07-05T15:46:09.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "matte185-local-business-intelligence-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "Launch timed out, workload was not healthy after 30 min",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR"
+  },
+  "sdk": "docker",
+  "sha": "340cbe6364fa5900712702f6530cc7c9a3b7acd1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "hf_deploy_commands.md"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "src/localbiz_intel/__init__.py"
+   },
+   {
+    "rfilename": "src/localbiz_intel/__pycache__/__init__.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/localbiz_intel/__pycache__/api.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/localbiz_intel/__pycache__/cli.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/localbiz_intel/__pycache__/insights.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/localbiz_intel/__pycache__/scanner_core.cpython-311.pyc"
+   },
+   {
+    "rfilename": "src/localbiz_intel/api.py"
+   },
+   {
+    "rfilename": "src/localbiz_intel/cli.py"
+   },
+   {
+    "rfilename": "src/localbiz_intel/insights.py"
+   },
+   {
+    "rfilename": "src/localbiz_intel/scanner_core.py"
+   }
+  ],
+  "subdomain": "matte185-local-business-intelligence-api",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Matte185/local-business-intelligence-api",
+ "repo_type": "spaces",
+ "sha": "340cbe6364fa5900712702f6530cc7c9a3b7acd1",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Matte185/local-business-intelligence-api"
+}

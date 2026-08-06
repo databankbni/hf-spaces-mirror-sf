@@ -1,0 +1,11 @@
+{
+    "model": "Sundial (Base 128M)",
+    "model_type": "zero-shot",
+    "model_dtype": "float32",
+    "model_link": "https://huggingface.co/thuml/sundial-base-128m",
+    "code_link": "https://github.com/zhouziyu02/TS-Live/blob/main/scripts/run_online_eval.py",
+    "org": "THUML / TSFM.ai",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "thuml/sundial-base-128m"
+}

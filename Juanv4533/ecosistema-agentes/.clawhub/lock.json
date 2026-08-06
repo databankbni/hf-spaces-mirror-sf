@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "tavily": {
+      "version": "1.0.0",
+      "installedAt": 1782601017297,
+      "ownerHandle": "bert-builder"
+    }
+  }
+}

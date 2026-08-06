@@ -1,0 +1,226 @@
+#!/usr/bin/env bash
+# openrouter-fallback-verifier v3 - Find the BEST working FREE models on OpenRouter
+#
+# Runs MULTIPLE test prompts per model to confirm it is active & reliable,
+# ranks by CAPABILITY (context length + parsed parameter size, like the
+# top-tier free models), and outputs the best fallback list.
+#
+# Usage:
+#   openrouter-fallback-verifier [--output-dir DIR] [--jobs N] [--top N] [--tests K] [--quiet]
+#
+# Requirements: curl, jq, xargs (GNU), OPENROUTER_API_KEY
+#
+# Output files (in --output-dir, default "."):
+#   free_models_verified.txt   - responsive models (model<TAB>created<TAB>context)
+#   free_models_failed.txt     - failed models (model<TAB>reason)
+#   top_free_models.txt        - TOP_N best models (by capability + reliability)
+#   fallback_models.json       - enriched JSON of all responsive models
+#   top_fallback_models.json   - enriched JSON of TOP_N best models
+
+set -euo pipefail
+
+# ---------- Defaults / arg parsing ----------
+OUTPUT_DIR="."
+PARALLEL_JOBS="${PARALLEL_JOBS:-2}"
+TOP_N="${TOP_N:-6}"
+TESTS="${TESTS:-3}"
+QUIET=0
+
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        --output-dir) OUTPUT_DIR="$2"; shift 2 ;;
+        --jobs)       PARALLEL_JOBS="$2"; shift 2 ;;
+        --top)        TOP_N="$2"; shift 2 ;;
+        --tests)      TESTS="$2"; shift 2 ;;
+        --quiet)      QUIET=1; shift ;;
+        -h|--help)    grep '^#' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        *) echo "Unknown arg: $1" >&2; exit 2 ;;
+    esac
+done
+
+mkdir -p "$OUTPUT_DIR"
+VERIFIED_FILE="$OUTPUT_DIR/free_models_verified.txt"
+FAILED_FILE="$OUTPUT_DIR/free_models_failed.txt"
+TOP_FILE="$OUTPUT_DIR/top_free_models.txt"
+ALL_JSON="$OUTPUT_DIR/fallback_models.json"
+TOP_JSON="$OUTPUT_DIR/top_fallback_models.json"
+
+TMP_LIST=$(mktemp)
+TMP_RESULTS=$(mktemp)
+TMP_FAILED=$(mktemp)
+export TMP_RESULTS TMP_FAILED
+trap 'rm -f "$TMP_LIST" "$TMP_RESULTS" "$TMP_FAILED"' EXIT
+
+log() { [[ "$QUIET" -eq 1 ]] || echo "[$(date +'%Y-%m-%d %H:%M:%S')] $*" >&2; }
+
+# ---------- Dependency & key checks ----------
+for cmd in curl jq xargs; do
+    command -v "$cmd" &>/dev/null || { log "Error: required command '$cmd' not found."; exit 1; }
+done
+[[ -n "${OPENROUTER_API_KEY:-}" ]] || { log "Error: OPENROUTER_API_KEY not set."; exit 1; }
+
+log "Starting OpenRouter BEST free model verification (jobs=$PARALLEL_JOBS, top=$TOP_N, tests/model=$TESTS)..."
+
+# ---------- Step 1: fetch free models ----------
+log "Fetching list of free models..."
+curl -s --max-time 30 https://openrouter.ai/api/v1/models \
+    -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+    | jq -r '.data[] | select(.pricing.prompt=="0" and .pricing.completion=="0") | [.id, (.created // ""), (.context_length // 0)] | @tsv' \
+    > "$TMP_LIST"
+
+[[ -s "$TMP_LIST" ]] || { log "Error: no models retrieved."; exit 1; }
+MODEL_COUNT=$(wc -l < "$TMP_LIST")
+log "Found $MODEL_COUNT free models to test."
+
+# ---------- Step 2: test each model with MULTIPLE prompts (parallel) ----------
+log "Testing each model with $TESTS prompts in parallel..."
+
+test_model_internal() {
+    local line="$1"
+    local model date ctx
+    model=$(cut -f1 <<< "$line")
+    date=$(cut -f2 <<< "$line")
+    ctx=$(cut -f3 <<< "$line")
+
+    # Prompts defined INSIDE the function so they exist in xargs child shells
+    local -a PROMPTS=(
+        "What is 2+2? Reply with only the number."
+        "Escribe un haiku de 3 lineas sobre el oceano."
+        "Resume en una frase: El gato subio al tejado porque tenia frio."
+        "Name the capital of France in one word."
+        "Translate to English: Buenos dias, como estas?"
+    )
+    PROMPTS=("${PROMPTS[@]:0:$TESTS}")
+
+    # Parse parameter size (billions) from model id: pick the largest Nb token
+    local params
+    params=$(echo "$model" | grep -oE '[0-9]+(\.[0-9]+)?b' | grep -oE '[0-9.]+' | sort -t. -k1,1n | tail -1)
+    params=${params:-0}
+
+    local content_pass=0 reasoning_pass=0 total=${#PROMPTS[@]} latency_sum=0 attempts_total=0 got_rate_limit=0
+
+    # Tiny jitter to avoid all models hitting the API at the exact same instant
+    sleep $(( RANDOM % 2 ))
+
+    for prompt in "${PROMPTS[@]}"; do
+        local attempt=1 max_attempts=2 http body ok_content=0 ok_reason=0
+        while (( attempt <= max_attempts )); do
+            local start end resp
+            start=$(date +%s%N)
+            resp=$(curl -s -w $'\n%{http_code}' --max-time 15 --connect-timeout 5 \
+                https://openrouter.ai/api/v1/chat/completions \
+                -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+                -H "Content-Type: application/json" \
+                -d "{\"model\":\"$model\",\"messages\":[{\"role\":\"user\",\"content\":\"$prompt\"}],\"max_tokens\":24}" ) || {
+                    echo -e "${model}\tcurl_error" >> "$TMP_FAILED"; return 0; }
+            end=$(date +%s%N)
+            http=$(tail -n1 <<< "$resp")
+            body=$(sed '$d' <<< "$resp")
+
+            if [[ "$http" == "429" ]]; then
+                got_rate_limit=1
+                local w=$(( attempt * 3 + RANDOM % 3 ))
+                sleep "$w"; ((attempt++)); continue
+            fi
+            if [[ "$http" == "200" ]]; then
+                if jq -e '.choices[0].message.content != null and (.choices[0].message.content|length)>0' <<< "$body" >/dev/null 2>&1; then
+                    ok_content=1
+                elif jq -e '.choices[0].message.reasoning != null and (.choices[0].message.reasoning|length)>0' <<< "$body" >/dev/null 2>&1; then
+                    ok_reason=1
+                fi
+                latency_sum=$(( latency_sum + (end - start) ))
+                ((attempts_total++))
+                break
+            fi
+            # non-429 failure: record reason once
+            local reason
+            reason=$(jq -r '.error.message // .error.code // "http_'"$http"'"' <<< "$body" 2>/dev/null | head -c 80)
+            echo -e "${model}\thttp_${http}: ${reason:-unknown}" >> "$TMP_FAILED"
+            return 0
+        done
+
+        (( ok_content )) && ((content_pass++))
+        (( ok_reason )) && ((reasoning_pass++))
+    done
+
+    local responsive=$(( content_pass + reasoning_pass ))
+    local reliability
+    if (( total > 0 )); then
+        reliability=$(awk "BEGIN{printf \"%.2f\", $responsive/$total}")
+    else
+        reliability=0
+    fi
+    local avg_lat
+    if (( attempts_total > 0 )); then
+        avg_lat=$(( latency_sum / attempts_total / 1000000 ))
+    else
+        avg_lat=0
+    fi
+    if (( responsive > 0 )); then
+        echo -e "${model}\t${date}\t${ctx}\t${params}\t${content_pass}\t${reasoning_pass}\t${total}\t${reliability}\t${avg_lat}" >> "$TMP_RESULTS"
+    else
+        if (( got_rate_limit )); then
+            echo -e "${model}\trate_limited_giveup" >> "$TMP_FAILED"
+        else
+            echo -e "${model}\tno_content_returned" >> "$TMP_FAILED"
+        fi
+    fi
+    return 0
+}
+export -f test_model_internal
+export OPENROUTER_API_KEY
+export TESTS
+
+# Feed lines to xargs for real parallelism
+xargs -d '\n' -P "$PARALLEL_JOBS" -I {} bash -c 'test_model_internal "$@"' _ {} < "$TMP_LIST"
+
+[[ -s "$TMP_RESULTS" ]] || { log "Warning: no responsive models."; cp "$TMP_FAILED" "$FAILED_FILE" 2>/dev/null || : > "$FAILED_FILE"; exit 1; }
+
+VERIFIED_COUNT=$(wc -l < "$TMP_RESULTS")
+FAILED_COUNT=$(wc -l < "$TMP_FAILED" 2>/dev/null || echo 0)
+log "$VERIFIED_COUNT responsive models, $FAILED_COUNT failed."
+
+# ---------- Step 3: save verified (compat + failed) ----------
+# free_models_verified.txt: model<TAB>created<TAB>context (responsive ones)
+cut -f1-3 "$TMP_RESULTS" > "$VERIFIED_FILE"
+cp "$TMP_FAILED" "$FAILED_FILE" 2>/dev/null || : > "$FAILED_FILE"
+log "Saved verified -> $VERIFIED_FILE ; failed -> $FAILED_FILE"
+
+# ---------- Step 4: rank TOP_N by CAPABILITY + RELIABILITY ----------
+# Sort keys: reliability desc(8), context desc(3), params desc(4), latency asc(9)
+# Usable = content_pass>0 first; reasoning-only fill the rest.
+USABLE=$(awk -F'\t' '$5>0' "$TMP_RESULTS")
+REASONING_ONLY=$(awk -F'\t' '$5==0 && $6>0' "$TMP_RESULTS")
+
+RANKED=$( (echo "$USABLE"; echo "$REASONING_ONLY") | sort -t$'\t' -k8,8nr -k3,3nr -k4,4nr -k9,9n )
+echo "$RANKED" | cut -f1 | head -n "$TOP_N" > "$TOP_FILE"
+TOP6_COUNT=$(wc -l < "$TOP_FILE")
+log "Selected top $TOP6_COUNT best models -> $TOP_FILE"
+
+# ---------- Step 5: enriched JSON outputs ----------
+# All responsive models
+jq -R -s 'split("\n") | map(select(length>0)) | map(split("\t") | {
+    id: .[0],
+    created: (.[1]|tonumber? // null),
+    context_length: (.[2]|tonumber? // 0),
+    params_b: (.[3]|tonumber? // 0),
+    content_pass: (.[4]|tonumber? // 0),
+    reasoning_pass: (.[5]|tonumber? // 0),
+    total_tests: (.[6]|tonumber? // 0),
+    reliability: (.[7]|tonumber? // 0),
+    avg_latency_ms: (.[8]|tonumber? // 0)
+})' "$TMP_RESULTS" | jq '{count: length, fallback_models: .}' > "$ALL_JSON"
+log "Wrote enriched JSON -> $ALL_JSON"
+
+# Top N enriched (preserve ranking order)
+TOP_IDS=$(cut -f1 "$TOP_FILE")
+jq -n --argjson ids "$(jq -R -s 'split("\n")|map(select(length>0))' <<< "$TOP_IDS")" \
+    --slurpfile all "$ALL_JSON" '
+    ($all[0].fallback_models) as $m
+    | [$ids[] | . as $i | $m[] | select(.id==$i)] as $top
+    | {top_ids: $ids, top_models: $top}
+' > "$TOP_JSON"
+log "Wrote top JSON -> $TOP_JSON"
+
+log "Verification completed successfully."
+exit 0

@@ -1,0 +1,19 @@
+{
+    "model": "Chronos-Bolt-Mini",
+    "api_model_id": "amazon/chronos-bolt-mini",
+    "evaluated_at": "2026-06-30T10:59:37.341805+00:00",
+    "datasets": [
+        {
+            "dataset": "task_binance_btcusdt_1h_crypto_btcusdt_close_20260628t230000z",
+            "data_fetched_at": "2026-06-30T10:58:37.207440Z",
+            "context_length": 48,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_coingecko_bitcoin_7d_coin_bitcoin_price_usd_20260629t100204z",
+            "data_fetched_at": "2026-06-30T10:58:37.207440Z",
+            "context_length": 96,
+            "prediction_length": 24
+        }
+    ]
+}

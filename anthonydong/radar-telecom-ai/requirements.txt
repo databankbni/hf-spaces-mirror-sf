@@ -1,0 +1,22 @@
+# ==============================================================================
+# requirements.txt - Hugging Face Spaces (FastAPI + Gradio)
+# ==============================================================================
+# NOTE: Ghim version cụ thể để tránh timeout khi build trên HF Spaces.
+# Dùng CPU-only torch để giảm kích thước từ ~2GB xuống ~200MB.
+# ==============================================================================
+
+# Framework
+gradio==5.33.0
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+python-multipart==0.0.20
+requests==2.32.3
+
+# Deep Learning - CPU only (HF Spaces Free Tier không có GPU)
+# Cài từ PyTorch CPU index để tránh kéo bản CUDA nặng ~2GB
+torch==2.7.0+cpu
+torchvision==0.22.0+cpu
+
+# Image processing
+Pillow==11.2.1
+numpy==2.2.3

@@ -1,0 +1,5 @@
+this.currentManager = manager;
+                this.isLoggedIn = true;
+                this.userPermissions = result.user?.permissions || [];
+                manager.permissions = this.userPermissions;
+                sessionStorage.setItem('tourluxia_manager_session', JSON.stringify(manager));

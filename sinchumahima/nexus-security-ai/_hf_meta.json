@@ -1,0 +1,164 @@
+{
+ "captured_at": "2026-08-06T03:15:42Z",
+ "hf_metadata": {
+  "_id": "6a72d82ad7168b0995d9634d",
+  "author": "sinchumahima",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🛡️",
+   "pinned": false,
+   "sdk": "static",
+   "title": "Nexus Security AI"
+  },
+  "createdAt": "2026-08-05T06:28:58.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://sinchumahima-nexus-security-ai.static.hf.space",
+  "id": "sinchumahima/nexus-security-ai",
+  "lastModified": "2026-08-05T06:35:06.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "58ac9b4df484105c495767ec08a3bcde95c0fb27",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "security/__init__.py"
+   },
+   {
+    "rfilename": "security/__pycache__/__init__.cpython-312.pyc"
+   },
+   {
+    "rfilename": "security/__pycache__/audit_logger.cpython-312.pyc"
+   },
+   {
+    "rfilename": "security/__pycache__/guardrails.cpython-312.pyc"
+   },
+   {
+    "rfilename": "security/__pycache__/output_verifier.cpython-312.pyc"
+   },
+   {
+    "rfilename": "security/audit_logger.py"
+   },
+   {
+    "rfilename": "security/guardrails.py"
+   },
+   {
+    "rfilename": "security/output_verifier.py"
+   },
+   {
+    "rfilename": "services/__init__.py"
+   },
+   {
+    "rfilename": "services/__pycache__/__init__.cpython-312.pyc"
+   },
+   {
+    "rfilename": "services/__pycache__/gemini_service.cpython-312.pyc"
+   },
+   {
+    "rfilename": "services/gemini_service.py"
+   },
+   {
+    "rfilename": "static/css/style.css"
+   },
+   {
+    "rfilename": "static/js/app.js"
+   },
+   {
+    "rfilename": "streamlit_app.py"
+   },
+   {
+    "rfilename": "style.css"
+   },
+   {
+    "rfilename": "system_prompt.txt"
+   },
+   {
+    "rfilename": "templates/index.html"
+   },
+   {
+    "rfilename": "test_prompts.txt"
+   },
+   {
+    "rfilename": "testing/__init__.py"
+   },
+   {
+    "rfilename": "testing/__pycache__/__init__.cpython-312.pyc"
+   },
+   {
+    "rfilename": "testing/__pycache__/benchmark.cpython-312.pyc"
+   },
+   {
+    "rfilename": "testing/benchmark.py"
+   },
+   {
+    "rfilename": "tests/__pycache__/test_security.cpython-312-pytest-9.1.1.pyc"
+   },
+   {
+    "rfilename": "tests/test_security.py"
+   }
+  ],
+  "subdomain": "sinchumahima-nexus-security-ai",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "sinchumahima/nexus-security-ai",
+ "repo_type": "spaces",
+ "sha": "58ac9b4df484105c495767ec08a3bcde95c0fb27",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/sinchumahima/nexus-security-ai"
+}

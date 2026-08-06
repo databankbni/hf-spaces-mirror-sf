@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:53Z",
+ "hf_metadata": {
+  "sha": "0831bfc98da532bcf9a8089e1c2e5128c8b6a733"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "whateverhug/testsupplier-erp",
+ "repo_type": "spaces",
+ "sha": "0831bfc98da532bcf9a8089e1c2e5128c8b6a733",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/whateverhug/testsupplier-erp"
+}

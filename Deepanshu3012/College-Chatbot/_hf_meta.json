@@ -1,0 +1,98 @@
+{
+ "captured_at": "2026-08-04T13:24:32Z",
+ "hf_metadata": {
+  "_id": "69ed0916010230ba27950b04",
+  "author": "Deepanshu3012",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "green",
+   "emoji": "🎓",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "College Chatbot"
+  },
+  "createdAt": "2026-04-25T18:33:58.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://deepanshu3012-college-chatbot.hf.space",
+  "id": "Deepanshu3012/College-Chatbot",
+  "lastModified": "2026-07-06T08:59:31.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "deepanshu3012-college-chatbot.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.50.4",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "ed7105c97075b0e59430fb72f9a9a54f2c5563f1",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "ed7105c97075b0e59430fb72f9a9a54f2c5563f1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": ".gradio/certificate.pem"
+   },
+   {
+    "rfilename": ".python-version"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "diagnose.py"
+   },
+   {
+    "rfilename": "ingest.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "start.sh"
+   }
+  ],
+  "subdomain": "deepanshu3012-college-chatbot",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Deepanshu3012/College-Chatbot",
+ "repo_type": "spaces",
+ "sha": "ed7105c97075b0e59430fb72f9a9a54f2c5563f1",
+ "web_url": "https://huggingface.co/spaces/Deepanshu3012/College-Chatbot"
+}

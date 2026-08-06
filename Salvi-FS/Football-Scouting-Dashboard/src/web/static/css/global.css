@@ -1,0 +1,46 @@
+
+:root {
+    --bg-color: #121212;
+    --panel-bg: #1e1e1e;
+    --primary: #4ade80;
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --border-color: #333333;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #111;
+}
+::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+
+/* Global Select Dropdown Styling */
+select {
+    background-color: var(--panel-bg);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+}
+
+select option {
+    background-color: var(--panel-bg);
+    color: var(--text-main);
+}

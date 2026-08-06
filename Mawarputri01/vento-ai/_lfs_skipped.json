@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "c78ff32041b6f7e3a46519de4ac9f6e1d042567999226509c63707421afa61d4",
+   "path": "dataset_bundle.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6Yzc4ZmYzMjA0MWI2ZjdlM2E0NjUxOWRlNGFjOWY2ZTFkMDQyNTY3OTk5MjI2NTA5YzYzNzA3NDIxYWZhNjFkNApzaXplIDM3MjU1ODYK",
+   "size": 3725586,
+   "url": "https://huggingface.co/spaces/Mawarputri01/vento-ai/resolve/db2eb2894a07bc399d44d36732d5c2758001164e/dataset_bundle.pkl"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

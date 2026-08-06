@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+
+# Testing
+.pytest_cache/
+
+# Logs
+*.log
+
+# Vector Store
+vector_store/
+
+# Cache
+cache/
+
+# Temporary Data
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+assets/test_docs/*
+evaluation/corpus/*

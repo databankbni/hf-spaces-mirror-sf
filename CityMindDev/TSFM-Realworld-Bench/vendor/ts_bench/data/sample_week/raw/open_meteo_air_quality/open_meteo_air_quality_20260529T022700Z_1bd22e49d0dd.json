@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='air-quality-api.open-meteo.com', port=443): Max retries exceeded with url: /v1/air-quality?latitude=31.2304&longitude=121.4737&hourly=pm10%2Cpm2_5%2Cnitrogen_dioxide%2Ccarbon_monoxide&past_days=7&forecast_days=1&timezone=UTC (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

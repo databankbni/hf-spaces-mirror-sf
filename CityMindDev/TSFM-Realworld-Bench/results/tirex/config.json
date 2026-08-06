@@ -1,0 +1,14 @@
+{
+    "model": "TiRex",
+    "model_type": "zero-shot",
+    "model_dtype": "float32",
+    "model_link": "https://tsfm.ai/models/NX-AI/TiRex-1.1-gifteval",
+    "code_link": "https://github.com/zhouziyu02/TS-Live/blob/main/scripts/run_online_eval.py",
+    "org": "NXAI / TSFM.ai",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "NX-AI/TiRex-1.1-gifteval",
+    "admitted_at": "2026-06-01T00:00:00Z",
+    "evaluation_protocol": "issue-now-score-later",
+    "metric_version": "livehouse-canonical-v1"
+}

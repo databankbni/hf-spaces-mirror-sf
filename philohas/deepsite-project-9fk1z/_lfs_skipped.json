@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "dd1bef05acd1429a02c355c7417ee2931ba9a3a6252aaf29b8bf59dd8b8b2e59",
+   "path": "images/ChatGPT Image May 8, 2026, 04_45_34 PM.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZGQxYmVmMDVhY2QxNDI5YTAyYzM1NWM3NDE3ZWUyOTMxYmE5YTNhNjI1MmFhZjI5YjhiZjU5ZGQ4YjhiMmU1OQpzaXplIDE0NzYxNDAK",
+   "size": 1476140,
+   "url": "https://huggingface.co/spaces/philohas/deepsite-project-9fk1z/resolve/f27c9796250a32856e9dc93c87379a60eb18ea0c/images/ChatGPT%20Image%20May%208%2C%202026%2C%2004_45_34%20PM.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

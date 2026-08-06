@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:07:29Z",
+ "hf_metadata": {
+  "sha": "6196554a7a7ea85539a139265dda0efa177a8b88"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ebanarp/superkart-backend-api",
+ "repo_type": "spaces",
+ "sha": "6196554a7a7ea85539a139265dda0efa177a8b88",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/ebanarp/superkart-backend-api"
+}

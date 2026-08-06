@@ -1,0 +1,9 @@
+transformers
+torch
+spacy
+gradio
+sentencepiece
+mlflow
+datasets 
+scikit-learn
+matplotlib

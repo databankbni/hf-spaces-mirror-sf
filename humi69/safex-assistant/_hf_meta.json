@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T16:23:50Z",
+ "hf_metadata": {
+  "sha": "dd21a6a6df40e17b26e5845b5f1fc61f50bbd743"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "humi69/safex-assistant",
+ "repo_type": "spaces",
+ "sha": "dd21a6a6df40e17b26e5845b5f1fc61f50bbd743",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/humi69/safex-assistant"
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ku">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KURDOVA | Wishlist</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ My Wishlist</h1>
+
+<p class="slogan">
+Your Favorite Kurdish Collection
+</p>
+
+<div id="wishlist-items" class="collection-grid"></div>
+
+<br>
+
+<a href="index.html" class="detail-btn">
+🏠 Back To Home
+</a>
+
+</div>
+
+<script>
+
+let wishlist =
+JSON.parse(localStorage.getItem("wishlist")) || [];
+
+const container =
+document.getElementById("wishlist-items");
+
+function renderWishlist(){
+
+container.innerHTML="";
+
+if(wishlist.length===0){
+
+container.innerHTML=`
+
+<div class="collection-card">
+
+<h2>❤️ Wishlist Is Empty</h2>
+
+<p>
+No Favorite Products Yet
+</p>
+
+</div>
+
+`;
+
+return;
+
+}
+
+wishlist.forEach((product,index)=>{
+
+container.innerHTML+=`
+
+<div class="collection-card">
+
+<img src="${product.image}" alt="${product.title}">
+
+<h3>${product.title}</h3>
+
+<button
+class="shop-btn remove-btn"
+data-index="${index}">
+
+🗑 Remove
+
+</button>
+
+</div>
+
+`;
+
+});
+
+document.querySelectorAll(".remove-btn").forEach(btn=>{
+
+btn.addEventListener("click",function(){
+
+const index=this.dataset.index;
+
+wishlist.splice(index,1);
+
+localStorage.setItem(
+"wishlist",
+JSON.stringify(wishlist)
+);
+
+renderWishlist();
+
+});
+
+});
+
+}
+
+renderWishlist();
+
+</script>
+
+</body>
+
+</html>

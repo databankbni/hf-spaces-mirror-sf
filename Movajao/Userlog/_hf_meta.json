@@ -1,0 +1,76 @@
+{
+ "captured_at": "2026-08-04T14:31:38Z",
+ "hf_metadata": {
+  "_id": "6a49c3b5e2ff4ace90dcf476",
+  "author": "Movajao",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "yellow",
+   "emoji": "⚡",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Userlog"
+  },
+  "createdAt": "2026-07-05T02:38:45.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://movajao-userlog.hf.space",
+  "id": "Movajao/Userlog",
+  "lastModified": "2026-07-05T03:11:58.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "movajao-userlog.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "ef43cdb752779f156882ef03f0fee7d5514dfd2a",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "movajao-userlog",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Movajao/Userlog",
+ "repo_type": "spaces",
+ "sha": "ef43cdb752779f156882ef03f0fee7d5514dfd2a",
+ "web_url": "https://huggingface.co/spaces/Movajao/Userlog"
+}

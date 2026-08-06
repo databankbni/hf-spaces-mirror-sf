@@ -1,0 +1,14 @@
+source_id,dataset_id,status,started_at,finished_at,observation_count,error
+open_meteo_weather,open_meteo_weather,failed,2026-05-29T02:49:53.070456Z,2026-05-29T02:49:53.473369Z,0,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=31.2304&longitude=121.4737&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cprecipitation&past_days=7&forecast_days=1&timezone=UTC (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+open_meteo_air_quality,open_meteo_shanghai_air_quality_hourly,ok,2026-05-29T02:49:53.473444Z,2026-05-29T02:49:54.558383Z,684,
+nasa_power,nasa_power_shanghai_hourly,ok,2026-05-29T02:49:54.558427Z,2026-05-29T02:49:56.116259Z,372,
+usgs_water,usgs_potomac_iv,ok,2026-05-29T02:49:56.116312Z,2026-05-29T02:49:57.924366Z,4010,
+noaa_coops,noaa_coops_sf_water_level,ok,2026-05-29T02:49:57.924388Z,2026-05-29T02:49:59.347107Z,1679,
+noaa_ndbc,noaa_ndbc,failed,2026-05-29T02:49:59.347156Z,2026-05-29T02:49:59.636329Z,0,"HTTPSConnectionPool(host='www.ndbc.noaa.gov', port=443): Max retries exceeded with url: /data/realtime2/46013.txt (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+gbfs_citibike,gbfs_citibike,failed,2026-05-29T02:49:59.636413Z,2026-05-29T02:49:59.965970Z,0,"HTTPSConnectionPool(host='gbfs.citibikenyc.com', port=443): Max retries exceeded with url: /gbfs/en/station_information.json (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+binance,binance_btcusdt_1h,ok,2026-05-29T02:49:59.966045Z,2026-05-29T02:50:00.568711Z,840,
+coingecko,coingecko_bitcoin_7d,ok,2026-05-29T02:50:00.568761Z,2026-05-29T02:50:01.404809Z,507,
+wikimedia_pageviews,wikimedia_pageviews,failed,2026-05-29T02:50:01.404845Z,2026-05-29T02:50:01.662641Z,0,"HTTPSConnectionPool(host='wikimedia.org', port=443): Max retries exceeded with url: /api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Time_series/daily/2026052200/2026052923 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+nws_observations,nws_ksfo_observations,ok,2026-05-29T02:50:01.662724Z,2026-05-29T02:50:03.438131Z,1536,
+usgs_earthquake,usgs_earthquake,failed,2026-05-29T02:50:03.438151Z,2026-05-29T02:50:03.751086Z,0,"HTTPSConnectionPool(host='earthquake.usgs.gov', port=443): Max retries exceeded with url: /earthquakes/feed/v1.0/summary/all_week.geojson (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+noaa_ncei,noaa_ncei_nyc_daily_summaries,ok,2026-05-29T02:50:03.751168Z,2026-05-29T02:50:04.998634Z,6,

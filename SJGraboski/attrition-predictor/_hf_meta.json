@@ -1,0 +1,87 @@
+{
+ "captured_at": "2026-08-04T14:33:17Z",
+ "hf_metadata": {
+  "_id": "6a67844725bd85c02aa44dfa",
+  "author": "SJGraboski",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "red",
+   "emoji": "📉",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Employee Attrition Predictor"
+  },
+  "createdAt": "2026-07-27T16:16:07.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://sjgraboski-attrition-predictor.hf.space",
+  "id": "SJGraboski/attrition-predictor",
+  "lastModified": "2026-07-27T20:06:54.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "sjgraboski-attrition-predictor.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "d2ca7bbb382f3b6ae5e328868be8abd844e50379",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "d2ca7bbb382f3b6ae5e328868be8abd844e50379",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "model.pkl"
+   },
+   {
+    "rfilename": "preprocessing.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "threshold_classifier.py"
+   }
+  ],
+  "subdomain": "sjgraboski-attrition-predictor",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 9656
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "SJGraboski/attrition-predictor",
+ "repo_type": "spaces",
+ "sha": "d2ca7bbb382f3b6ae5e328868be8abd844e50379",
+ "web_url": "https://huggingface.co/spaces/SJGraboski/attrition-predictor"
+}

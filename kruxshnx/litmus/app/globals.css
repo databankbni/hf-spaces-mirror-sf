@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Litmus design tokens — the exact TestForge palette, expressed as HSL triplets
+ * so theme switching is a pure CSS-variable swap. Concept: cool slate-ink dark
+ * mode (faint blue-green cast, never pure black); warm-paper light mode; a single
+ * deep-teal accent for "measured / precise."
+ *
+ * :root is light mode (warm paper); .dark is the dark-first default applied by
+ * next-themes. Severity colors are identical across themes by design.
+ */
+
+@layer base {
+  :root {
+    /* Light — warm paper */
+    --background: 45 33% 98%; /* #FBFAF7 */
+    --foreground: 162 16% 12%; /* #1A2421 */
+    --card: 45 27% 94%; /* #F4F2EC */
+    --card-foreground: 162 16% 12%;
+    --popover: 0 0% 100%; /* #FFFFFF elevated */
+    --popover-foreground: 162 16% 12%;
+    --primary: 175 84% 32%; /* #0D9488 teal */
+    --primary-foreground: 45 33% 98%;
+    --primary-hover: 175 77% 26%; /* #0F766E */
+    --secondary: 45 27% 94%;
+    --secondary-foreground: 162 16% 12%;
+    --muted: 45 27% 94%;
+    --muted-foreground: 157 6% 39%; /* #5E6B66 */
+    --accent: 0 0% 100%;
+    --accent-foreground: 162 16% 12%;
+    --destructive: 5 56% 51%; /* #C8453A */
+    --destructive-foreground: 0 0% 100%;
+    --border: 45 17% 86%; /* #E2DFD6 */
+    --input: 45 17% 86%;
+    --ring: 175 84% 32%;
+
+    /* Severity / status. Pass/warning are darkened for light mode specifically —
+       the dark-mode-tuned hues (#2F9E5F / #D9930B) read fine on the dark
+       background but fail WCAG AA (4.5:1) as small text against warm paper. */
+    --severity-pass: 146 60% 28%; /* #1D7242 — 5.7:1 on light bg */
+    --severity-info: 209 38% 48%; /* #4B7BA8 */
+    --severity-warning: 36 95% 30%; /* #955B04 — 5.3:1 on light bg */
+    --severity-error: 5 56% 51%; /* #C8453A */
+    --severity-foreground: 0 0% 100%;
+
+    --radius: 0.75rem; /* ~12px cards; buttons/inputs/badges step down via md/sm */
+  }
+
+  .dark {
+    /* Dark — cool slate-ink (faint blue-green cast, never pure black) */
+    --background: 168 17% 6%; /* #0C1110 */
+    --foreground: 163 16% 92%; /* #E6EDEB */
+    --card: 170 13% 9%; /* #141A19 */
+    --card-foreground: 163 16% 92%;
+    --popover: 165 13% 13%; /* #1C2422 elevated */
+    --popover-foreground: 163 16% 92%;
+    --primary: 172 66% 50%; /* #2DD4BF teal */
+    --primary-foreground: 168 17% 6%;
+    --primary-hover: 171 77% 64%; /* #5EEAD4 */
+    --secondary: 165 13% 13%;
+    --secondary-foreground: 163 16% 92%;
+    --muted: 170 13% 9%;
+    --muted-foreground: 164 7% 57%; /* #8B9A96 */
+    --accent: 165 13% 13%;
+    --accent-foreground: 163 16% 92%;
+    --destructive: 5 56% 51%;
+    --destructive-foreground: 163 16% 92%;
+    --border: 164 12% 18%; /* #283330 */
+    --input: 164 12% 18%;
+    --ring: 172 66% 50%;
+
+    --severity-pass: 146 54% 40%;
+    --severity-info: 209 38% 48%;
+    --severity-warning: 40 90% 45%;
+    --severity-error: 5 56% 51%;
+    --severity-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings:
+      'rlig' 1,
+      'calt' 1;
+  }
+  /* Honour reduced-motion globally — Litmus tests a11y, so it must model it. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Tabular figures for metric numbers, scores, and evidence. */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}

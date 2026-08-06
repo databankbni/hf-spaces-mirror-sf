@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:44:56Z",
+ "hf_metadata": {
+  "sha": "08efd7b6e833f0af37b33cdfafbe88615b887958"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "opu12222/Tts-audio",
+ "repo_type": "spaces",
+ "sha": "08efd7b6e833f0af37b33cdfafbe88615b887958",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/opu12222/Tts-audio"
+}

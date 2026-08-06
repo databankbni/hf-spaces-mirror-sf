@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+numpy
+accelerate
+pydantic
+scikit-learn
+huggingface_hub
+bertopic
+sentence-transformers
+umap-learn
+hdbscan
+requests
+beautifulsoup4

@@ -1,0 +1,111 @@
+{
+ "captured_at": "2026-08-04T13:17:20Z",
+ "hf_metadata": {
+  "_id": "697fb4debb472fdf2ae248e2",
+  "author": "AnesKAM",
+  "cardData": {
+   "colorFrom": "red",
+   "colorTo": "yellow",
+   "emoji": "🚀",
+   "sdk": "docker",
+   "title": "Genisi"
+  },
+  "createdAt": "2026-02-01T20:17:34.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://aneskam-genisi.hf.space",
+  "id": "AnesKAM/Genisi",
+  "lastModified": "2026-07-24T14:51:47.000Z",
+  "likes": 1,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "aneskam-genisi.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "574a69555a17028632ebb9891591ea6063079e4c",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "Genisi.png"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "backend/models.py"
+   },
+   {
+    "rfilename": "backend/services.py"
+   },
+   {
+    "rfilename": "frontend/css/style.css"
+   },
+   {
+    "rfilename": "frontend/index.html"
+   },
+   {
+    "rfilename": "frontend/js/main.js"
+   },
+   {
+    "rfilename": "frontend/main.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "stati/index.html"
+   },
+   {
+    "rfilename": "static/index.html"
+   },
+   {
+    "rfilename": "static/script.js"
+   },
+   {
+    "rfilename": "static/style.css"
+   },
+   {
+    "rfilename": "templates/index.html"
+   }
+  ],
+  "subdomain": "aneskam-genisi",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 1343262
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "AnesKAM/Genisi",
+ "repo_type": "spaces",
+ "sha": "574a69555a17028632ebb9891591ea6063079e4c",
+ "web_url": "https://huggingface.co/spaces/AnesKAM/Genisi"
+}

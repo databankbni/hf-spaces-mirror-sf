@@ -1,0 +1,26 @@
+models:
+  - model_id: amazon/chronos-bolt-tiny
+    display_name: Chronos-Bolt-Tiny
+    model_type: zero-shot
+    org: Amazon / TSFM.ai
+  - model_id: amazon/chronos-bolt-mini
+    display_name: Chronos-Bolt-Mini
+    model_type: zero-shot
+    org: Amazon / TSFM.ai
+  - model_id: amazon/chronos-bolt-base
+    display_name: Chronos-Bolt-Base
+    model_type: zero-shot
+    org: Amazon / TSFM.ai
+    baseline: true
+  - model_id: amazon/chronos-2
+    display_name: Chronos-2
+    model_type: zero-shot
+    org: Amazon / TSFM.ai
+  - model_id: google/timesfm-2.5-200m-pytorch
+    display_name: TimesFM-2.5
+    model_type: zero-shot
+    org: Google / TSFM.ai
+  - model_id: Salesforce/moirai-1.1-R-small
+    display_name: Moirai-1.1-Small
+    model_type: zero-shot
+    org: Salesforce / TSFM.ai

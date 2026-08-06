@@ -1,0 +1,14 @@
+poolside/laguna-xs-2.1:free	1783002429	262144
+cohere/north-mini-code:free	1781723748	256000
+tencent/hy3:free	1783344048	262144
+nvidia/nemotron-3.5-content-safety:free	1780581864	128000
+nvidia/nemotron-3-ultra-550b-a55b:free	1780551208	1000000
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free	1777393095	256000
+google/gemma-4-26b-a4b-it:free	1775227989	262144
+google/gemma-4-31b-it:free	1775148486	262144
+poolside/laguna-m.1:free	1777388504	262144
+nvidia/nemotron-3-super-120b-a12b:free	1773245239	1000000
+openrouter/free	1769917427	200000
+nvidia/nemotron-3-nano-30b-a3b:free	1765731275	256000
+nvidia/nemotron-nano-9b-v2:free	1757106807	128000
+openai/gpt-oss-20b:free	1754414229	131072

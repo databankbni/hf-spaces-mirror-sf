@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>黃金區域分析 · XAUUSD</title>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+  :root{
+    --bg:#0b0e14; --panel:#141925; --panel2:#1b2230; --line:#2a3346;
+    --txt:#e6edf6; --dim:#8b97ad; --gold:#f5c451; --green:#3fb950; --red:#f25f5c;
+    --blue:#58a6ff; --amber:#e3a008; --purple:#a371f7;
+    --resist:rgba(242,95,92,0.12); --support:rgba(63,185,80,0.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,"PingFang HK","Microsoft JhengHei",system-ui,sans-serif;padding:14px;max-width:1200px;margin:0 auto;line-height:1.5}
+  h1{font-size:20px;display:flex;align-items:center;gap:8px}
+  h1 .gold{color:var(--gold)}
+  .sub{color:var(--dim);font-size:12px;margin-top:4px}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--panel);padding:12px;border-radius:12px;margin:12px 0;border:1px solid var(--line)}
+  .controls label{font-size:12px;color:var(--dim);display:flex;flex-direction:column;gap:4px}
+  select,input{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px}
+  button{background:var(--gold);color:#000;border:0;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:14px}
+  button.secondary{background:var(--panel2);color:var(--txt);border:1px solid var(--line)}
+  button:disabled{opacity:.5;cursor:wait}
+  .metric{font-size:12px;color:var(--dim)}
+  .metric b{color:var(--txt);font-size:14px;display:block}
+
+  /* ═══ 今日計劃 banner ═══ */
+  .plan-banner{background:linear-gradient(135deg,#1a1f30,#0f1320);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0;position:relative;overflow:hidden}
+  .plan-banner::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--red),var(--green))}
+  .plan-title{font-size:14px;color:var(--gold);font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+  .plan-item{background:var(--panel2);border-radius:10px;padding:12px;border-left:3px solid var(--gold)}
+  .plan-item.warn{border-left-color:var(--amber)}
+  .plan-item.danger{border-left-color:var(--red)}
+  .plan-item.success{border-left-color:var(--green)}
+  .plan-label{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px}
+  .plan-val{font-size:15px;font-weight:700;color:var(--txt)}
+  .plan-note{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+
+  /* ═══ 三時框趨勢 Dashboard ═══ */
+  .trend-dash{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+  @media(max-width:700px){.trend-dash{grid-template-columns:1fr}}
+  .trend-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .trend-card .iv{font-size:12px;color:var(--dim);font-weight:700;margin-bottom:8px}
+  .trend-card .price{font-size:22px;font-weight:800;margin-bottom:6px}
+  .trend-pill{display:inline-block;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:8px}
+  .trend-pill.up{background:rgba(63,185,80,.15);color:var(--green)}
+  .trend-pill.down{background:rgba(242,95,92,.15);color:var(--red)}
+  .trend-pill.side{background:rgba(227,160,8,.15);color:var(--amber)}
+  .trend-metas{font-size:11px;color:var(--dim);display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .trend-metas b{color:var(--txt);font-weight:600}
+
+  /* ═══ Chart ═══ */
+  .chartwrap{position:relative;margin:14px 0}
+  #chart{width:100%;height:380px;background:var(--panel);border-radius:12px;border:1px solid var(--line);overflow:hidden}
+  .charthint{position:absolute;top:8px;left:12px;font-size:11px;color:var(--dim);pointer-events:none;z-index:3;background:rgba(11,14,20,.6);padding:2px 8px;border-radius:6px}
+  .activepill{position:absolute;top:8px;right:12px;font-size:11px;z-index:3;background:rgba(11,14,20,.7);padding:3px 10px;border-radius:6px;display:none}
+
+  /* ═══ RSI 副圖 ═══ */
+  .rsi-wrap{position:relative;margin-top:0}
+  #rsiChart{width:100%;height:90px;background:var(--panel);border-radius:0 0 12px 12px;border:1px solid var(--line);border-top:0;overflow:hidden}
+  .rsi-label{position:absolute;top:6px;left:12px;font-size:10px;color:var(--dim);pointer-events:none;z-index:3;background:rgba(11,14,20,.6);padding:1px 6px;border-radius:4px}
+  .rsi-status{position:absolute;top:6px;right:12px;font-size:10px;z-index:3;padding:1px 6px;border-radius:4px;pointer-events:none}
+  .rsi-status.ob{background:rgba(242,95,92,.15);color:var(--red)}
+  .rsi-status.os{background:rgba(63,185,80,.15);color:var(--green)}
+  .rsi-status.normal{background:rgba(138,151,173,.15);color:var(--dim)}
+
+  /* ═══ Zone 卡 ═══ */
+  .zone-section-title{font-size:15px;font-weight:700;margin:18px 0 10px;display:flex;align-items:center;gap:8px}
+  .zone-section-title .count{background:var(--panel2);color:var(--gold);padding:2px 10px;border-radius:20px;font-size:12px}
+  .zones-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
+  .zone-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .zone-card.resistance{border-top:3px solid var(--red)}
+  .zone-card.support{border-top:3px solid var(--green)}
+  .zone-header{padding:12px 14px;background:var(--panel2);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;cursor:pointer}
+  .zone-header:hover{background:#1f2738}
+  .zh-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .zh-type{font-size:11px;font-weight:700;padding:3px 10px;border-radius:6px;text-transform:uppercase;letter-spacing:0.5px}
+  .zone-card.resistance .zh-type{background:var(--resist);color:var(--red)}
+  .zone-card.support .zh-type{background:var(--support);color:var(--green)}
+  .zh-range{font-size:15px;font-weight:800}
+  .zh-right{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--dim)}
+  .stars{color:var(--gold);letter-spacing:1px}
+  .zone-body{padding:12px 14px;display:none}
+  .zone-card.open .zone-body{display:block}
+  .zone-comps{font-size:11px;color:var(--dim);margin-bottom:10px}
+  .zone-comps span{display:inline-block;background:var(--panel2);padding:2px 8px;border-radius:5px;margin:2px 4px 2px 0}
+
+  .action-tabs{display:flex;gap:4px;margin-bottom:10px}
+  .action-tab{flex:1;padding:8px;font-size:12px;font-weight:700;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:8px;cursor:pointer;color:var(--dim)}
+  .action-tab.active{background:var(--gold);color:#000;border-color:var(--gold)}
+  .action-tab.rej.active{background:var(--red);color:#fff;border-color:var(--red)}
+  .action-tab.brk.active{background:var(--green);color:#fff;border-color:var(--green)}
+
+  .action-content{display:none}
+  .action-content.active{display:block}
+  .action-dir{font-size:13px;margin-bottom:8px;font-weight:700}
+  .action-dir.short{color:var(--red)}
+  .action-dir.long{color:var(--green)}
+  .action-desc{font-size:12px;color:var(--dim);margin-bottom:10px;line-height:1.5}
+
+  .levels{background:var(--panel2);border-radius:8px;padding:10px;font-size:12px}
+  .levels .row{display:flex;justify-content:space-between;padding:3px 0;align-items:center}
+  .levels .rr{color:var(--gold);font-weight:700}
+  .levels .row.head{border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:4px;font-weight:700}
+  .trend-tag{font-size:10px;padding:2px 8px;border-radius:5px;font-weight:700}
+  .trend-tag.true{background:rgba(63,185,80,.2);color:var(--green)}
+  .trend-tag.false{background:rgba(242,95,92,.2);color:var(--red)}
+  .risk-tag{font-size:10px;padding:2px 8px;border-radius:5px;font-weight:700;background:var(--gold);color:#000}
+  .pb-tag{font-size:10px;padding:2px 6px;border-radius:5px;background:var(--panel);color:var(--dim);border:1px solid var(--line)}
+
+  details{margin-top:10px}
+  summary{cursor:pointer;font-size:12px;color:var(--blue)}
+  .sztable{width:100%;font-size:11px;margin-top:6px;border-collapse:collapse}
+  .sztable th,.sztable td{padding:5px;border-bottom:1px solid var(--line);text-align:right}
+  .sztable th:first-child,.sztable td:first-child{text-align:left}
+
+  /* 舊 Playbook 區 (收埋做參考) */
+  .old-pb-toggle{text-align:center;margin:20px 0 10px}
+  .old-pb-toggle button{font-size:12px;padding:6px 14px}
+
+  /* ═══ Footer & Auto-scan ═══ */
+  .autobar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--panel);padding:12px;border-radius:12px;border:1px solid var(--line);margin:14px 0}
+  .autobar label{font-size:12px;color:var(--dim)}
+  .autobar input[type=range]{width:120px}
+  .foot{color:var(--dim);font-size:11px;margin-top:16px;line-height:1.6;border-top:1px solid var(--line);padding-top:12px}
+  .loading{text-align:center;color:var(--dim);padding:30px}
+
+  /* Detail card (for zone click on chart) */
+  .detailcard{background:var(--panel);border:1px solid var(--gold);border-radius:12px;padding:14px;margin:12px 0}
+  .dc-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:15px}
+  .dc-close{margin-left:auto;cursor:pointer;color:var(--dim);font-size:12px;padding:2px 8px;border:1px solid var(--line);border-radius:6px}
+  .dc-close:hover{color:var(--txt);border-color:var(--gold)}
+
+  /* Inline error banner (取代 alert) */
+  .errbanner{background:rgba(242,95,92,.1);border:1px solid rgba(242,95,92,.3);color:var(--red);padding:10px 14px;border-radius:10px;margin:10px 0;font-size:13px;display:none}
+  .errbanner.show{display:block}
+  .errbanner .errclose{float:right;cursor:pointer;opacity:.7;font-weight:700}
+  .errbanner .errclose:hover{opacity:1}
+
+  /* Zone display toggle */
+  .zonetoggle{position:absolute;top:8px;right:12px;z-index:4;display:flex;gap:4px;background:rgba(11,14,20,.8);padding:3px;border-radius:8px}
+  .ztbtn{background:transparent;color:var(--dim);border:0;padding:5px 10px;font-size:11px;cursor:pointer;border-radius:6px;font-weight:600}
+  .ztbtn.active{background:var(--gold);color:#000}
+
+  /* 圖上面嘅實心關鍵區域 (TradingView 橙色區風格) */
+  .zone-overlay{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:2}
+  .zone-rect{position:absolute;left:0;right:0;pointer-events:auto;cursor:pointer;transition:opacity .2s,background .2s}
+  .zone-rect:hover{opacity:.35 !important}
+  .zone-rect.resistance{background:rgba(242,95,92,.15);border-top:1px solid rgba(242,95,92,.5);border-bottom:1px solid rgba(242,95,92,.5)}
+  .zone-rect.support{background:rgba(63,185,80,.15);border-top:1px solid rgba(63,185,80,.5);border-bottom:1px solid rgba(63,185,80,.5)}
+  .zone-rect.key-zone{background:rgba(245,196,81,.22);border-top:2px solid rgba(245,196,81,.8);border-bottom:2px solid rgba(245,196,81,.8)}
+  .zone-rect .zlabel{position:absolute;right:2px;top:2px;font-size:10px;background:rgba(11,14,20,.75);color:var(--gold);padding:1px 6px;border-radius:4px;font-weight:700;white-space:nowrap}
+  .zone-rect .ztype{color:var(--dim);font-size:10px;position:absolute;left:4px;top:2px;padding:1px 4px;font-weight:600;background:rgba(11,14,20,.6);border-radius:3px}
+
+  /* Zone toggle 大掣 */
+  .zone-toggle-bar{display:flex;gap:6px;align-items:center;background:var(--panel2);padding:4px;border-radius:8px;border:1px solid var(--line)}
+  .zt-btn{background:transparent;color:var(--dim);border:0;padding:6px 12px;font-size:12px;cursor:pointer;border-radius:6px;font-weight:600;white-space:nowrap}
+  .zt-btn.active{background:var(--gold);color:#000}
+  .zt-btn .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:currentColor}
+
+  /* 策略劇本 */
+  .scenarios{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0}
+  .scen-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+  .scen-title{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .scen-title .icon{font-size:18px}
+  .scen-desc{font-size:11px;color:var(--dim);margin-top:2px}
+  .scen-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .scen-tab{background:var(--panel2);border:1px solid var(--line);color:var(--dim);padding:7px 14px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer}
+  .scen-tab.active{background:var(--gold);color:#000;border-color:var(--gold)}
+  .scen-body{display:none;background:var(--panel2);border-radius:10px;padding:14px;border-top:3px solid var(--gold)}
+  .scen-body.active{display:block}
+  .scen-body.a{border-top-color:var(--green)}
+  .scen-body.b{border-top-color:var(--red)}
+  .scen-body.c{border-top-color:var(--amber)}
+  .scen-h{font-size:14px;font-weight:700;margin-bottom:8px}
+  .scen-h .status{font-size:10px;padding:2px 8px;border-radius:5px;margin-left:8px;font-weight:700}
+  .scen-h .status.up{background:rgba(63,185,80,.2);color:var(--green)}
+  .scen-h .status.down{background:rgba(242,95,92,.2);color:var(--red)}
+  .scen-h .status.side{background:rgba(227,160,8,.2);color:var(--amber)}
+  .scen-p{font-size:12px;color:var(--dim);margin-bottom:10px;line-height:1.6}
+  .scen-bullets{list-style:none;padding:0;font-size:12px}
+  .scen-bullets li{padding:3px 0;display:flex;gap:8px;align-items:flex-start}
+  .scen-bullets li .k{color:var(--gold);font-weight:700;min-width:60px}
+
+  /* ═══ 微交易 (3分鐘) 獨立模組 ═══ */
+  .micro-alert-banner{background:linear-gradient(135deg,#2b2410,#1a1608);border:1px solid var(--amber);border-radius:12px;padding:12px 14px;margin:12px 0;font-size:12px;color:var(--txt);cursor:pointer}
+  .micro-box{background:var(--panel);border:1px solid var(--purple);border-radius:14px;margin:14px 0;overflow:hidden}
+  .micro-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;cursor:pointer}
+  .micro-title{font-size:14px;font-weight:700;color:var(--purple);display:flex;align-items:center;gap:6px}
+  .micro-desc{font-size:11px;color:var(--dim);margin-top:4px;max-width:520px}
+  .micro-switch{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--txt);white-space:nowrap}
+  .micro-switch input{width:38px;height:20px}
+  .micro-panel{padding:0 16px 16px}
+  .micro-status-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px;font-size:12px;color:var(--dim)}
+  #micro3mChart{width:100%;height:260px;background:var(--panel2);border-radius:10px;border:1px solid var(--line);margin-bottom:12px}
+  .micro-strategies{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+  .micro-card{background:var(--panel2);border-radius:10px;padding:12px;border-left:3px solid var(--line)}
+  .micro-card.st-waiting{border-left-color:var(--dim)}
+  .micro-card.st-watch{border-left-color:var(--amber)}
+  .micro-card.st-triggered{border-left-color:var(--green);box-shadow:0 0 0 1px rgba(63,185,80,.25)}
+  .micro-card-title{font-size:12px;font-weight:700;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+  .micro-badge{font-size:10px;padding:2px 8px;border-radius:20px;font-weight:700}
+  .micro-badge.st-waiting{background:rgba(138,151,173,.15);color:var(--dim)}
+  .micro-badge.st-watch{background:rgba(227,160,8,.15);color:var(--amber)}
+  .micro-badge.st-triggered{background:rgba(63,185,80,.18);color:var(--green)}
+  .micro-note{font-size:11px;color:var(--dim);line-height:1.5;margin-bottom:6px}
+  .micro-levels{font-size:11px;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+  .micro-levels div b{color:var(--txt)}
+</style>
+</head>
+<body>
+  <h1><span class="gold">⛏️</span> 黃金區域分析 <span style="font-size:11px;color:var(--dim)">XAUUSD · 由上而下 1h / 4h / 1d</span></h1>
+  <div class="sub">先睇大方向 → 再搵關鍵區 → 最後決定入場策略。唔再逐個 Playbook 猜，淨係睇價錢到邊個區做邊樣。</div>
+
+  <div id="errBanner" class="errbanner">
+    <span class="errclose" onclick="document.getElementById('errBanner').classList.remove('show')">✕</span>
+    <span id="errText">錯誤</span>
+  </div>
+
+  <div class="controls">
+    <label>本金 (USD)
+      <input id="capital" type="number" value="10000" step="1000" style="width:120px">
+    </label>
+    <button id="scanBtn" onclick="scanAll()">🔍 掃描關鍵區域</button>
+    <span id="updated" class="metric"></span>
+    <span id="apiUsage" class="metric" style="margin-left:auto;padding:4px 10px;border-radius:6px;background:var(--panel2)">API: <b id="apiUsedVal" style="color:var(--gold)">—</b> / 800</span>
+  </div>
+
+  <div class="autobar" id="autobar">
+    <label style="flex-direction:row;align-items:center;gap:8px;color:var(--txt)">
+      <input type="checkbox" id="autoToggle" onchange="toggleAuto()" style="width:18px;height:18px">
+      🔔 自動掃描 (每 5 分鐘 · 1h / 4h / 1d)
+    </label>
+    <label>觸發警報：價錢到達幾星區域
+      <b id="thStarsVal" style="color:var(--gold)">3</b>
+      <input id="thStars" type="range" min="1" max="5" value="3" step="1" oninput="thStarsVal.textContent=this.value">
+    </label>
+    <button onclick="testBeep()" style="background:var(--panel2);color:var(--txt);padding:6px 12px">🔊 測試鬧鐘</button>
+    <span id="autoStatus" class="metric"></span>
+  </div>
+
+  <!-- 今日交易計劃 -->
+  <div id="planBanner" class="plan-banner" style="display:none"></div>
+
+  <!-- 策略劇本 -->
+  <div id="scenariosBox" class="scenarios" style="display:none">
+    <div class="scen-head">
+      <div>
+        <div class="scen-title">
+          <span class="icon">📜</span> 每日動態劇本
+          <span id="scenRange" style="font-size:12px;color:var(--dim);font-weight:400"></span>
+        </div>
+        <div class="scen-desc" id="scenDesc">根據當前價錢同最接近嘅關鍵區域，自動生成三個交易劇本。全部以 1H 收市確認為準。</div>
+      </div>
+      <div style="display:flex;gap:6px;align-items:center">
+        <span class="metric" style="font-size:11px;color:var(--dim)">現價：<b id="scenPrice" style="color:var(--gold)">—</b></span>
+        <button class="secondary" style="padding:4px 10px;font-size:12px" onclick="toggleScenarios()" id="scenToggleBtn">▼ 收埋</button>
+      </div>
+    </div>
+    <div id="scenContent">
+      <div class="scen-tabs" id="scenTabs">
+        <div class="scen-tab active" onclick="switchScenario('A')">劇本 A</div>
+        <div class="scen-tab" onclick="switchScenario('B')">劇本 B</div>
+        <div class="scen-tab" onclick="switchScenario('C')">劇本 C</div>
+      </div>
+      <div id="scenBody"></div>
+    </div>
+  </div>
+
+  <!-- 微交易 precursor 監察提示 -->
+  <div id="microAlertBanner" class="micro-alert-banner" style="display:none" onclick="document.getElementById('microBox')?.scrollIntoView({behavior:'smooth'})"></div>
+
+  <!-- 微交易模式 (3分鐘超短線, 獨立於區域分析) -->
+  <div class="micro-box" id="microBox">
+    <div class="micro-head" onclick="toggleMicroPanel()">
+      <div>
+        <div class="micro-title">🔬 微交易模式 · 3分鐘超短線 (獨立區域)</div>
+        <div class="micro-desc">來自「微交易 前設」文件嘅 3 個機械式策略：HTF S/R 二次回測、BOS+動能突破、順勢大燭+細燭確認。開啟後每 3 分鐘自動追蹤，建議只玩 1-1.5 小時。</div>
+      </div>
+      <label class="micro-switch" onclick="event.stopPropagation()">
+        <input type="checkbox" id="microToggle" onchange="toggleMicroTracking()">
+        開啟追蹤
+      </label>
+    </div>
+    <div id="microPanel" class="micro-panel" style="display:none">
+      <div class="micro-status-row">
+        <span id="microCountdown">⏱ 下次更新：—</span>
+        <span id="microLastUpdate"></span>
+        <button class="secondary" style="padding:5px 10px;font-size:12px" onclick="fetchMicroScan()">🔄 立即刷新</button>
+      </div>
+      <div id="micro3mChart"></div>
+      <div id="microStrategies" class="micro-strategies"></div>
+    </div>
+  </div>
+
+  <!-- 三時框趨勢 -->
+  <div id="trendDash" class="trend-dash" style="display:none"></div>
+
+  <div id="strategyTips" style="display:none;margin:0 0 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px">
+    <div style="font-size:13px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:6px">
+      📊 成交量 + RSI 策略提示
+    </div>
+    <div id="strategyTipsBody" style="font-size:12px;color:var(--dim);line-height:1.6"></div>
+  </div>
+
+  <div class="chartwrap">
+    <div class="charthint">滾輪 = 縮放 · 拖動 = 平移 · 雙擊 = 重置</div>
+    <div class="activepill" id="activepill"></div>
+    <div id="chart"></div>
+    <div class="zone-overlay" id="zoneOverlay"></div>
+    <div class="rsi-wrap">
+      <div class="rsi-label">RSI (14)</div>
+      <div class="rsi-status" id="rsiStatus"></div>
+      <div id="rsiChart"></div>
+    </div>
+  </div>
+
+  <!-- 時框切換 tab -->
+  <div style="display:flex;gap:8px;margin:16px 0 8px;flex-wrap:wrap">
+    <button class="secondary tab-btn active" data-tab="1h" onclick="switchFrame('1h')">1H 區域</button>
+    <button class="secondary tab-btn" data-tab="4h" onclick="switchFrame('4h')">4H 區域</button>
+    <button class="secondary tab-btn" data-tab="1d" onclick="switchFrame('1d')">日線區域</button>
+  </div>
+
+  <div id="zonesContainer"></div>
+
+  <div class="old-pb-toggle">
+    <button class="secondary" onclick="toggleOldPlaybooks()">📚 顯示舊版 Playbook 評分 (參考)</button>
+  </div>
+  <div id="oldPlaybooks" style="display:none">
+    <div class="zone-section-title">舊版 Playbook 評分 <span class="count" id="pbCount">0</span></div>
+    <div id="cards" class="zones-grid"></div>
+  </div>
+
+  <div class="foot" id="foot"></div>
+
+<script>
+/* ═══════════ GLOBAL STATE ═══════════ */
+let chart, candleSeries, priceLineCur;
+let volumeSeries = null;       // 成交量柱
+let rsiChart = null;           // RSI 副圖
+let rsiLineSeries = null;      // RSI 線
+let activeLines = [];          // zone bands + level lines
+let activeZones = [];            // zone band series objects
+let currentData = null;          // last scan_all payload
+let currentFrameIdx = 0;         // which timeframe is shown (0=1h, 1=4h, 2=1d)
+let autoTimer = null;
+const AUTO_MS = 5*60*1000;
+const alerted = new Set();
+let audioCtx = null;
+let lastActiveZone = null;
+
+/* ═══ 微交易 (3分鐘) 獨立狀態 ═══ */
+let microOn = false;
+let microTimer = null;          // 3 分鐘刷新 timer
+let microCountdownTimer = null; // 每秒倒數 UI
+let microNextTs = 0;
+let microChart = null, microCandleSeries = null;
+let microStartedAt = null;
+const MICRO_MS = 3 * 60 * 1000;
+const MICRO_MAX_MS = 90 * 60 * 1000; // 1.5 小時自動提醒/停止上限
+const microAlerted = new Set();
+
+const IVLABEL = {'1h':'1小時','4h':'4小時','1d':'日線'};
+const IVORDER = {'1h':0,'4h':1,'1d':2};
+
+/* ═══ Error banner (取代 alert) ═══ */
+function showError(msg){
+  const el = document.getElementById('errBanner');
+  document.getElementById('errText').textContent = msg;
+  el.classList.add('show');
+  // 自動 10 秒後收
+  setTimeout(()=>el.classList.remove('show'), 10000);
+}
+
+/* ═══ Zone display — 每個 zone 單獨控制 ═══
+   goldLinesOn: true/false — 金色雙線 (用 chart priceLine 畫，跟圖移動)
+   strategyOn:  true/false — 策略線 (入場/止損/TP)
+   兩個可以同時開啟，唔互斥
+*/
+let activeZoneZi = null;       // 當前活躍嘅 zone index
+let activeZoneAction = 'rejected';  // 策略 mode 時用邊個 action
+let goldLinesOn = false;       // 金色雙線顯示與否
+let strategyOn = false;        // 策略線顯示與否
+let goldSeries = null;         // 金色雙線用嘅 chart series
+
+/* ═══ 圖上 overlay — 淨係用嚟顯示提示同 click 層 ═══
+   金色雙線同策略線都用 chart priceLine 畫，跟圖實時移動
+*/
+function renderZoneOverlay(){
+  const overlay = document.getElementById('zoneOverlay');
+  if(!overlay || !currentData || activeZoneZi === null){
+    overlay.innerHTML = '';
+    return;
+  }
+  if(!goldLinesOn && !strategyOn){
+    overlay.innerHTML = '';
+    return;
+  }
+
+  const frame = currentData.frames[currentFrameIdx];
+  if(!frame || !frame.zones) return;
+  const z = frame.zones[activeZoneZi];
+  if(!z) return;
+
+  const typeLabel = z.type === 'resistance' ? '阻力區' : '支持區';
+  let modeLabel = '';
+  if(goldLinesOn && strategyOn) modeLabel = '金色雙線 + 策略線';
+  else if(goldLinesOn) modeLabel = '金色雙線';
+  else if(strategyOn) modeLabel = '策略線';
+
+  overlay.innerHTML = `
+    <div style="position:absolute;top:8px;left:50%;transform:translateX(-50%);display:flex;gap:6px;align-items:center;background:rgba(245,196,81,.92);color:#000;padding:4px 6px 4px 12px;border-radius:6px;font-size:11px;font-weight:700;z-index:5;pointer-events:none">
+      <span>${modeLabel} · ${typeLabel} ${z.bottom.toFixed(0)}-${z.top.toFixed(0)} ⭐${z.confluence}</span>
+      <button style="background:${goldLinesOn?'#000':'rgba(0,0,0,.2)'};color:${goldLinesOn?'var(--gold)':'#666'};border:0;padding:3px 8px;border-radius:4px;font-size:11px;font-weight:700;cursor:pointer;pointer-events:auto" onclick="event.stopPropagation();toggleGoldLines()" title="顯示/隱藏金色雙線">
+        🟡 ${goldLinesOn ? '金色線' : '金色線'}
+      </button>
+      <button style="background:${strategyOn?'#000':'rgba(0,0,0,.2)'};color:${strategyOn?'var(--gold)':'#666'};border:0;padding:3px 8px;border-radius:4px;font-size:11px;font-weight:700;cursor:pointer;pointer-events:auto" onclick="event.stopPropagation();toggleStrategyFromChart()" title="顯示/隱藏策略線">
+        📍 策略線
+      </button>
+    </div>
+    <div style="position:absolute;inset:0;cursor:pointer;z-index:4" onclick="toggleStrategyFromChart()" title="點擊切換策略線"></div>
+  `;
+}
+
+// 從圖上點擊切換策略線顯示
+function toggleStrategyFromChart(){
+  if(activeZoneZi === null) return;
+  if(strategyOn){
+    strategyOn = false;
+    clearLevels();
+  }else{
+    strategyOn = true;
+    highlightZone(activeZoneZi, activeZoneAction);
+  }
+  drawChartWithZones(currentFrameIdx);
+  renderZoneOverlay();
+}
+
+// 單獨切換金色雙線
+function toggleGoldLines(){
+  if(activeZoneZi === null) return;
+  goldLinesOn = !goldLinesOn;
+  drawChartWithZones(currentFrameIdx);
+  renderZoneOverlay();
+}
+
+// 顯示金色雙線 (獨立開關，可同策略線並存)
+function showZoneOnChart(zi){
+  if(!currentData) return;
+  activeZoneZi = zi;
+  goldLinesOn = true;
+  highlightZoneCard(zi);
+  drawChartWithZones(currentFrameIdx);
+  renderZoneOverlay();
+  document.querySelector('.chartwrap')?.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+// 顯示策略線 (獨立開關，可同金色雙線並存)
+function showStrategyOnChart(zi, action='rejected'){
+  if(!currentData) return;
+  activeZoneZi = zi;
+  activeZoneAction = action;
+  strategyOn = true;
+  highlightZone(zi, action);
+  highlightZoneCard(zi);
+  document.querySelector('.chartwrap')?.scrollIntoView({behavior:'smooth',block:'nearest'});
+  renderZoneOverlay();
+}
+
+// 隱藏所有
+function hideAllZones(){
+  activeZoneZi = null;
+  goldLinesOn = false;
+  strategyOn = false;
+  clearLevels();
+  if(chart) drawChartWithZones(currentFrameIdx);
+  const overlay = document.getElementById('zoneOverlay');
+  if(overlay) overlay.innerHTML = '';
+  document.querySelectorAll('.zone-card').forEach(c=>c.style.outline='');
+}
+
+function highlightZoneCard(zi){
+  document.querySelectorAll('.zone-card').forEach((c,i)=>{
+    if(i === zi){
+      c.style.outline = '2px solid var(--gold)';
+      c.style.outlineOffset = '-2px';
+    }else{
+      c.style.outline = '';
+    }
+  });
+}
+
+// 從 action content 按鈕搵返 zone index
+function chartStrategyFromContent(btn, action){
+  const card = btn.closest('.zone-card');
+  if(!card) return;
+  const zi = parseInt(card.dataset.zi);
+  if(isNaN(zi)) return;
+  showStrategyOnChart(zi, action);
+}
+
+/* ═══ 策略劇本切換 ═══ */
+let currentScenarios = null;
+let activeScenario = 'A';
+
+function switchScenario(id){
+  activeScenario = id;
+  const tabs = document.querySelectorAll('#scenTabs .scen-tab');
+  ['A','B','C'].forEach((k,i)=>{
+    tabs[i].classList.toggle('active', k===id);
+  });
+  renderScenarioBody(id);
+}
+
+function renderScenarioBody(id){
+  if(!currentScenarios) return;
+  const s = currentScenarios.scenarios?.[id];
+  if(!s) return;
+  const el = document.getElementById('scenBody');
+  let bodyClass = 'scen-body active';
+  if(s.tag_type === 'up') bodyClass += ' a';
+  else if(s.tag_type === 'down') bodyClass += ' b';
+  else bodyClass += ' c';
+
+  let levelsHtml = '';
+  if(s.entry){
+    levelsHtml = `
+      <div class="levels" style="margin-top:10px">
+        <div class="row head"><span>關鍵位</span><span>價錢</span></div>
+        <div class="row"><span>入場</span><span>${s.entry.toFixed(1)}</span></div>
+        <div class="row"><span>止損</span><span class="action-dir short" style="color:var(--red)">${s.stop.toFixed(1)}</span></div>
+        <div class="row"><span>目標 ①</span><span>${s.target1.toFixed(1)}</span></div>
+        <div class="row"><span>目標 ②</span><span>${s.target2.toFixed(1)}</span></div>
+        <div class="row"><span>R:R</span><span class="rr" style="color:var(--gold);font-weight:700">${s.rr}</span></div>
+      </div>
+    `;
+  }
+
+  let sizingHtml = '';
+  if(s.sizing && Object.keys(s.sizing).length){
+    const sz = s.sizing;
+    sizingHtml = `
+      <details style="margin-top:10px">
+        <summary>📐 注碼表 (按止損距離)</summary>
+        <table class="sztable">
+          <tr><th>風險</th><th>金額</th><th>大約手數</th><th>R:R ② 回報</th></tr>
+          ${sz.conservative ? `<tr><td>保守 2%</td><td>$${sz.conservative.risk_usd?.toFixed(0)||'—'}</td><td>${sz.conservative.units?.toFixed(2)||'—'}</td><td style="color:var(--green)">$${(sz.conservative.risk_usd*s.rr).toFixed(0)}</td></tr>` : ''}
+          ${sz.moderate ? `<tr><td>中性 5%</td><td>$${sz.moderate.risk_usd?.toFixed(0)||'—'}</td><td>${sz.moderate.units?.toFixed(2)||'—'}</td><td style="color:var(--green)">$${(sz.moderate.risk_usd*s.rr).toFixed(0)}</td></tr>` : ''}
+          ${sz.aggressive ? `<tr><td>進取 10%</td><td>$${sz.aggressive.risk_usd?.toFixed(0)||'—'}</td><td>${sz.aggressive.units?.toFixed(2)||'—'}</td><td style="color:var(--green)">$${(sz.aggressive.risk_usd*s.rr).toFixed(0)}</td></tr>` : ''}
+        </table>
+      </details>
+    `;
+  }
+
+  const actionHint = s.action_hint ? `<li><span class="k">操作建議</span><span>${s.action_hint}</span></li>` : '';
+  const rangeInfo = (s.range_bottom && s.range_top) ? `<li><span class="k">區間範圍</span><span>${s.range_bottom.toFixed(0)} - ${s.range_top.toFixed(0)}</span></li>` : '';
+
+  el.className = bodyClass;
+  el.innerHTML = `
+    <div class="scen-h">
+      劇本 ${id}：${s.title}
+      <span class="status ${s.tag_type}">${s.tag}</span>
+    </div>
+    <div class="scen-p">${s.reason}</div>
+    <ul class="scen-bullets">
+      <li><span class="k">觸發條件</span><span>${s.trigger}</span></li>
+      ${actionHint}
+      ${rangeInfo}
+      <li><span class="k">建議注碼</span><span>${s.recommended_risk}${s.with_trend ? ' (順大勢)' : ' (逆/區間)'}</span></li>
+      <li><span class="k">Playbook</span><span>${s.playbook}</span></li>
+    </ul>
+    ${levelsHtml}
+    ${sizingHtml}
+  `;
+}
+
+function renderScenarios(d){
+  const sc = d.daily_scenarios;
+  if(!sc || sc.error){
+    document.getElementById('scenariosBox').style.display = 'none';
+    return;
+  }
+  currentScenarios = sc;
+  const box = document.getElementById('scenariosBox');
+  box.style.display = 'block';
+  document.getElementById('scenPrice').textContent = sc.price?.toFixed(1) || '—';
+  const nr = sc.nearest_resistance;
+  const ns = sc.nearest_support;
+  if(nr && ns){
+    document.getElementById('scenRange').textContent = `· 支持 ${ns.bottom.toFixed(0)}-${ns.top.toFixed(0)}  ↔  阻力 ${nr.bottom.toFixed(0)}-${nr.top.toFixed(0)}`;
+  }
+  if(sc.priority_note){
+    document.getElementById('scenDesc').innerHTML = sc.priority_note + ' <span style="color:var(--dim)">· 全部以 1H 收市確認為準</span>';
+  }
+  // 更新 tab 標題
+  const tabs = document.querySelectorAll('#scenTabs .scen-tab');
+  ['A','B','C'].forEach((k,i)=>{
+    const s = sc.scenarios?.[k];
+    if(s && tabs[i]){
+      const icon = s.with_trend ? '★ ' : '';
+      tabs[i].textContent = `劇本 ${k} · ${s.tag}`;
+      if(s.with_trend) tabs[i].title = '順大勢，優先考慮';
+    }
+  });
+  renderScenarioBody(activeScenario);
+}
+
+function toggleScenarios(){
+  const content = document.getElementById('scenContent');
+  const btn = document.getElementById('scenToggleBtn');
+  if(content.style.display === 'none'){
+    content.style.display = 'block';
+    btn.textContent = '▼ 收埋';
+  }else{
+    content.style.display = 'none';
+    btn.textContent = '▶ 展開';
+  }
+}
+
+/* ═══════════ CHART SETUP ═══════════ */
+function initChart(){
+  const el = document.getElementById('chart');
+  chart = LightweightCharts.createChart(el, {
+    layout:{background:{color:'#141925'},textColor:'#8b97ad'},
+    grid:{vertLines:{color:'#1b2230'},horzLines:{color:'#1b2230'}},
+    rightPriceScale:{borderColor:'#2a3346'},
+    timeScale:{borderColor:'#2a3346',timeVisible:true,secondsVisible:false},
+    crosshair:{mode:LightweightCharts.CrosshairMode.Normal},
+    handleScroll:true, handleScale:true,
+    autoSize:true,
+  });
+  candleSeries = chart.addCandlestickSeries({
+    upColor:'#3fb950',downColor:'#f25f5c',
+    borderUpColor:'#3fb950',borderDownColor:'#f25f5c',
+    wickUpColor:'#3fb950',wickDownColor:'#f25f5c',
+    priceScaleId:'right',
+  });
+  // 成交量柱 (bottom 15% of chart, own scale)
+  volumeSeries = chart.addHistogramSeries({
+    priceScaleId:'volume',
+    priceFormat:{type:'volume'},
+  });
+  chart.priceScale('volume').applyOptions({
+    scaleMargins:{top:0.82,bottom:0},
+    borderColor:'#2a3346',
+  });
+  el.addEventListener('dblclick',()=>chart.timeScale().fitContent());
+
+  // RSI 副圖
+  const rsiEl = document.getElementById('rsiChart');
+  rsiChart = LightweightCharts.createChart(rsiEl, {
+    layout:{background:{color:'#141925'},textColor:'#8b97ad'},
+    grid:{vertLines:{color:'#1b2230'},horzLines:{color:'#1b2230'}},
+    rightPriceScale:{borderColor:'#2a3346',scaleMargins:{top:0.1,bottom:0.1}},
+    timeScale:{borderColor:'#2a3346',timeVisible:true,secondsVisible:false},
+    crosshair:{mode:LightweightCharts.CrosshairMode.Normal},
+    handleScroll:false, handleScale:false,
+    autoSize:true,
+  });
+  rsiLineSeries = rsiChart.addLineSeries({
+    color:'#a371f7',lineWidth:2,
+    priceLineVisible:false,lastValueVisible:true,
+  });
+  // RSI 超買/超賣線
+  rsiChart.addLineSeries({
+    color:'rgba(242,95,92,0.3)',lineWidth:1,priceLineVisible:false,
+    lastValueVisible:false,
+  }).setData([{time:0,value:70},{time:1,value:70}]);
+  rsiChart.addLineSeries({
+    color:'rgba(63,185,80,0.3)',lineWidth:1,priceLineVisible:false,
+    lastValueVisible:false,
+  }).setData([{time:0,value:30},{time:1,value:30}]);
+  rsiChart.addLineSeries({
+    color:'rgba(138,151,173,0.2)',lineWidth:1,priceLineVisible:false,
+    lastValueVisible:false,
+  }).setData([{time:0,value:50},{time:1,value:50}]);
+
+  // 同步時間軸
+  chart.timeScale().subscribeVisibleLogicalRangeChange(range=>{
+    if(range) rsiChart.timeScale().setVisibleLogicalRange(range);
+  });
+  rsiChart.timeScale().subscribeVisibleLogicalRangeChange(range=>{
+    if(range) chart.timeScale().setVisibleLogicalRange(range);
+  });
+}
+
+/* ═══════════ MAIN SCAN ═══════════ */
+async function scanAll(){
+  const btn = document.getElementById('scanBtn');
+  btn.disabled = true; btn.textContent = '掃描中…';
+  const cap = document.getElementById('capital').value;
+  try{
+    const r = await fetch(`/api/scan_all?symbol=XAUUSD&capital=${cap}`);
+    const d = await r.json();
+    if(d.error){ showError('錯誤: '+d.error); return; }
+    currentData = d;
+    renderAll(d);
+  }catch(e){ showError('連線失敗: '+e.message || e); }
+  finally{
+    btn.disabled = false; btn.textContent = '🔍 掃描關鍵區域';
+    refreshUsage();
+  }
+}
+
+/* ═══════════ RENDER ALL ═══════════ */
+function renderAll(d){
+  renderPlanBanner(d);
+  renderScenarios(d);
+  renderTrendDash(d);
+  renderMicroAlertBanner(d);
+  // default to 1h frame
+  currentFrameIdx = 0;
+  document.querySelectorAll('.tab-btn').forEach((b,i)=>b.classList.toggle('active', i===0));
+  renderZonesForFrame(0);
+  drawChartWithZones(0);
+  document.getElementById('updated').textContent = '更新於 '+new Date().toLocaleTimeString('zh-HK');
+}
+
+/* ═══ 今日計劃 ═══ */
+function renderPlanBanner(d){
+  const p = d.today_plan;
+  const el = document.getElementById('planBanner');
+  if(!p){ el.style.display='none'; return; }
+  el.style.display = 'block';
+  let primaryHtml = '';
+  let secondaryHtml = '';
+  let avoidHtml = '';
+  if(p.primary){
+    const z = p.primary.zone;
+    primaryHtml = `<div class="plan-item success">
+      <div class="plan-label">首選入場</div>
+      <div class="plan-val">${z.top.toFixed(0)} - ${z.bottom.toFixed(0)}</div>
+      <div class="plan-note">${p.primary.reason}<br><b style="color:var(--gold)">建議 ${p.primary.risk} 注碼</b></div>
+    </div>`;
+  }
+  if(p.secondary){
+    const z = p.secondary.zone;
+    secondaryHtml = `<div class="plan-item">
+      <div class="plan-label">次選入場</div>
+      <div class="plan-val">${z.top.toFixed(0)} - ${z.bottom.toFixed(0)}</div>
+      <div class="plan-note">${p.secondary.reason}<br><b style="color:var(--gold)">${p.secondary.risk} 注碼</b></div>
+    </div>`;
+  }
+  if(p.avoid){
+    avoidHtml = `<div class="plan-item warn">
+      <div class="plan-label">⚠️ 避開</div>
+      <div class="plan-val">${p.avoid.zone}</div>
+      <div class="plan-note">${p.avoid.reason}</div>
+    </div>`;
+  }
+  el.innerHTML = `
+    <div class="plan-title">📋 今日交易計劃 <span style="font-weight:400;color:var(--dim);font-size:12px">由上而下 日線 → 4H → 1H</span></div>
+    <div class="plan-grid">
+      <div class="plan-item ${p.big_direction==='down'?'danger':p.big_direction==='up'?'success':'warn'}">
+        <div class="plan-label">大方向 (日線)</div>
+        <div class="plan-val">${p.dir_emoji} ${p.dir_text}</div>
+        <div class="plan-note">1H: ${p.h1_trend==='up'?'📈升':p.h1_trend==='down'?'📉跌':'↔️橫'} ｜ 4H: ${p.h4_trend==='up'?'📈升':p.h4_trend==='down'?'📉跌':'↔️橫'} ｜ 日線: ${p.d1_trend==='up'?'📈升':p.d1_trend==='down'?'📉跌':'↔️橫'}</div>
+      </div>
+      ${primaryHtml}
+      ${secondaryHtml}
+      ${avoidHtml}
+    </div>`;
+}
+
+/* ═══ 三時框趨勢 Dashboard ═══ */
+function renderTrendDash(d){
+  const el = document.getElementById('trendDash');
+  el.style.display = 'grid';
+  let html = '';
+  d.frames.forEach(f => {
+    const lbl = IVLABEL[f.interval] || f.interval;
+    if(f.error){
+      html += `<div class="trend-card"><div class="iv">${lbl}</div><div class="metric">${f.error}</div></div>`;
+      return;
+    }
+    const t = f.trend;
+    const tcls = t.trend==='up'?'up':t.trend==='down'?'down':'side';
+    const tlabel = t.trend==='up'?'上升趨勢':t.trend==='down'?'下跌趨勢':'橫行整固';
+    const dt = t.detail || {};
+    html += `<div class="trend-card">
+      <div class="iv">${lbl}</div>
+      <div class="price">$${f.last_close?.toFixed(2) ?? '-'}</div>
+      <div class="trend-pill ${tcls}">${tlabel} ${t.strength ?? ''}</div>
+      <div class="trend-metas">
+        <span>21MA <b>${dt.ma21 ?? '-'}</b></span>
+        <span>50MA <b>${dt.ma50 ?? '-'}</b></span>
+        <span>200MA <b>${dt.ma200 ?? '-'}</b></span>
+        <span>ATR <b>${f.atr ?? '-'}</b></span>
+        <span>成交量 <b>${f.chart?.length ? (f.chart[f.chart.length-1].v || 0).toLocaleString() : '-'}</b></span>
+        <span>RSI(14) <b>${f.rsi != null ? f.rsi.toFixed(1) + (f.rsi>=70?' 🔴':f.rsi<=30?' 🟢':'') : '-'}</b></span>
+      </div>
+    </div>`;
+  });
+  el.innerHTML = html;
+}
+
+/* ═══ 切換時框 ═══ */
+function switchFrame(iv){
+  if(!currentData) return;
+  const idx = IVORDER[iv];
+  if(idx == null) return;
+  currentFrameIdx = idx;
+  document.querySelectorAll('.tab-btn').forEach(b=>{
+    b.classList.toggle('active', b.dataset.tab===iv);
+  });
+  renderZonesForFrame(idx);
+  drawChartWithZones(idx);
+  renderZoneOverlay();
+  // 切換時框後，如果有活躍 zone，重新 highlight 返
+  if(activeZoneZi !== null) highlightZoneCard(-1);
+}
+
+/* ═══ Zones 卡 ═══ */
+function renderZonesForFrame(idx){
+  const frame = currentData.frames[idx];
+  const container = document.getElementById('zonesContainer');
+  if(!frame || frame.error){
+    container.innerHTML = `<div class="loading">${frame?.error || '暫無數據'}</div>`;
+    return;
+  }
+  const zones = frame.zones || [];
+  const lbl = IVLABEL[frame.interval];
+  let html = `<div class="zone-section-title">${lbl} 關鍵區域 <span class="count">${zones.length} 個</span></div>`;
+  html += '<div class="zones-grid">';
+  zones.forEach((z, zi) => {
+    const type = z.type;
+    const typeLabel = type === 'resistance' ? '阻力區' : '支持區';
+    const stars = '★'.repeat(z.confluence) + '☆'.repeat(5 - z.confluence);
+    const comps = (z.components||[]).map(c=>`<span>${c}</span>`).join('');
+    const actR = z.actions?.rejected || {};
+    const actB = z.actions?.broken || {};
+    // default tab: rejected for resistance zones (most likely), broken for support? no — default rejected is primary (S/R hold play)
+    html += `<div class="zone-card ${type}" data-zi="${zi}">
+      <div class="zone-header" onclick="toggleZoneCard(${zi})">
+        <div class="zh-left">
+          <span class="zh-type">${typeLabel}</span>
+          <span class="zh-range">${z.top.toFixed(0)} - ${z.bottom.toFixed(0)}</span>
+        </div>
+        <div class="zh-right">
+          <span class="stars" title="confluence 重疊數">${stars}</span>
+          <span>${z.touches}次觸碰</span>
+        </div>
+      </div>
+      <div class="zone-body">
+        <div class="zone-comps">組成：${comps}</div>
+        <div class="zone-rsi-vol" style="display:flex;gap:10px;font-size:11px;color:var(--dim);margin:6px 0 10px;flex-wrap:wrap">
+          <span>RSI ${frame.rsi != null ? frame.rsi.toFixed(1) : '-'} ${frame.rsi_div?.note ? '| '+frame.rsi_div.note : ''}</span>
+          <span>成交量: ${frame.chart?.length ? (frame.chart[frame.chart.length-1].v || 0).toLocaleString() : '-'}</span>
+        </div>
+        <div style="display:flex;gap:6px;margin-bottom:10px">
+          <button class="secondary" style="flex:1;padding:7px;font-size:12px" onclick="event.stopPropagation(); showZoneOnChart(${zi})">
+            🟡 顯示喺圖上 (金色區域)
+          </button>
+          <button class="secondary" style="padding:7px;font-size:12px" onclick="event.stopPropagation(); hideAllZones()" title="隱藏所有">
+            ✕
+          </button>
+        </div>
+        <div class="action-tabs">
+          <div class="action-tab rej active" onclick="switchActionTab(${zi}, 'rejected', event)">
+            ❌ 被拒 (${actR.direction==='long'?'做多':'做淡'})
+          </div>
+          <div class="action-tab brk" onclick="switchActionTab(${zi}, 'broken', event)">
+            ✅ 突破 (${actB.direction==='long'?'做多':'做淡'})
+          </div>
+        </div>
+        <div class="action-content rejected active" data-action="rejected">
+          ${renderActionContent(actR, z, 'rejected')}
+        </div>
+        <div class="action-content broken" data-action="broken">
+          ${renderActionContent(actB, z, 'broken')}
+        </div>
+      </div>
+    </div>`;
+  });
+  html += '</div>';
+  container.innerHTML = html;
+  // 顯示策略提示
+  renderStrategyTips(frame);
+}
+
+// XAU/USD 現貨無真實成交量 (Twelve Data 唔提供 tick volume)，
+// 用波幅 (High-Low) 做代理指標：範圍越大 = 市場活躍/參與度越高
+function volProxySeries(chartArr){
+  return (chartArr||[]).map(c=>Math.max(0,(c.h ?? 0)-(c.l ?? 0)));
+}
+
+function renderStrategyTips(frame){
+  if(!frame) return;
+  const el = document.getElementById('strategyTips');
+  const body = document.getElementById('strategyTipsBody');
+  if(!el || !body) return;
+  const tips = [];
+  const rsi = frame.rsi;
+  const rsiDiv = frame.rsi_div;
+  const zones = frame.zones || [];
+  const chartArr = frame.chart || [];
+  const rawVols = chartArr.map(c=>c.v || 0);
+  const hasRealVol = rawVols.some(v=>v > 0);
+
+  // 1. RSI 策略提示
+  if(rsi != null){
+    if(rsi >= 70){
+      tips.push('🔴 RSI 超買區 (' + rsi.toFixed(1) + ')：阻力區被拒信號強度增加，順勢做淡值博率高');
+      if(zones.some(z=>z.type==='resistance')){
+        tips.push('💡 現價附近有阻力區，配合 RSI 超買 → 高信心做淡機會');
+      }
+    }else if(rsi <= 30){
+      tips.push('🟢 RSI 超賣區 (' + rsi.toFixed(1) + ')：支持區被拒信號強度增加，順勢做多值博率高');
+      if(zones.some(z=>z.type==='support')){
+        tips.push('💡 現價附近有支持區，配合 RSI 超賣 → 高信心做多機會');
+      }
+    }else if(rsi > 60){
+      tips.push('📈 RSI 偏強 (' + rsi.toFixed(1) + ')：偏多方向，突破策略優先考慮');
+    }else if(rsi < 40){
+      tips.push('📉 RSI 偏弱 (' + rsi.toFixed(1) + ')：偏空方向，被拒策略優先考慮');
+    }else{
+      tips.push('➖ RSI 中性 (' + rsi.toFixed(1) + ')：方向不明，等 RSI 出方向先確認');
+    }
+  }
+
+  // 2. RSI 背馳 — 永遠顯示狀態 (有背馳先高亮警示)
+  if(rsiDiv){
+    if(rsiDiv.type === 'bullish'){
+      tips.push('🟢⚠️ 睇漲背馳 (Bullish Divergence)：' + (rsiDiv.note||'') + ' — 潛在轉勢向上，順勢做淡策略權重降低');
+    }else if(rsiDiv.type === 'bearish'){
+      tips.push('🔴⚠️ 睇跌背馳 (Bearish Divergence)：' + (rsiDiv.note||'') + ' — 潛在轉勢向下，順勢做多策略權重降低');
+    }else{
+      tips.push('➖ 背馳狀態：無明顯背馳');
+    }
+  }
+
+  // 3. 成交量 / 波幅策略提示
+  //    有真實 tick volume 就用返，冇 (XAU/USD 現貨常見) 就用波幅代理
+  const series = hasRealVol ? rawVols : volProxySeries(chartArr);
+  const label = hasRealVol ? '成交量' : '波幅代理量';
+  const unit = hasRealVol ? 'K' : '';
+  const fmt = v => hasRealVol ? (v/1000).toFixed(0)+unit : v.toFixed(2);
+  const last = series.length ? series[series.length-1] : 0;
+  const prior = series.slice(0,-1).slice(-20);
+  const avg = prior.length ? prior.reduce((a,b)=>a+b,0)/prior.length : 0;
+
+  if(!hasRealVol){
+    tips.push('ℹ️ XAU/USD 現貨數據源無真實成交量，以波幅 (High-Low) 代理量比較活躍度');
+  }
+  if(avg > 0){
+    const pct = ((last/avg - 1)*100).toFixed(0);
+    if(last > avg * 1.5){
+      tips.push('📊 ' + label + '異常放大 (' + fmt(last) + ' vs 平均 ' + fmt(avg) + '，+' + pct + '%)：確認突破/被拒信號，大戶活動跡象');
+    }else if(last > avg * 1.2){
+      tips.push('📊 ' + label + '高於平均 (' + fmt(last) + '，+' + pct + '%)：區間突破需要配合放量，否則假突破機會高');
+    }else if(last < avg * 0.7){
+      tips.push('📊 ' + label + '偏低 (' + fmt(last) + '，' + pct + '%)：區內震盪，無突破跡象，等放量先入場');
+    }else{
+      tips.push('📊 ' + label + '正常 (' + fmt(last) + ' vs 平均 ' + fmt(avg) + ')：無明顯異動');
+    }
+  }
+
+  if(tips.length > 0){
+    body.innerHTML = tips.map(t=>'<div style="margin:3px 0">'+t+'</div>').join('');
+    el.style.display = 'block';
+  }else{
+    el.style.display = 'none';
+  }
+}
+
+function renderActionContent(act, zone, kind){
+  if(!act) return '<div class="metric">未有方案</div>';
+  const dirCls = act.direction==='long'?'long':'short';
+  const dirLabel = act.direction==='long'?'做多':'做空';
+  const sizing = act.sizing || {};
+  let szHtml = '';
+  if(sizing.plans){
+    const rows = Object.entries(sizing.plans).map(([k,v])=>
+      `<tr><td>${k}</td><td>${v.position_oz ?? '-'} oz</td><td>${v.position_lots ?? '-'}</td>
+       <td style="color:var(--green)">+$${v.target_profit_usd ?? '-'}</td>
+       <td style="color:var(--red)">-$${v.stop_loss_usd ?? '-'}</td></tr>`).join('');
+    szHtml = `<details open><summary>注碼表 (本金 $${sizing.capital})</summary>
+      <table class="sztable"><tr><th>規則</th><th>倉位</th><th>手數</th><th>達標利潤</th><th>止損損失</th></tr>${rows}</table></details>`;
+  }
+  const trendCls = act.with_trend ? 'true' : 'false';
+  const trendTxt = act.with_trend ? '順大勢' : '逆大勢';
+  return `
+    <div class="action-dir ${dirCls}">
+      ${act.direction==='long'?'📈':'📉'} ${dirLabel}
+      <span class="trend-tag ${trendCls}" style="margin-left:8px">${trendTxt}</span>
+      <span class="risk-tag" style="margin-left:8px">建議 ${act.recommended_risk}</span>
+    </div>
+    <div class="action-desc">${act.description || ''}</div>
+    <div class="levels">
+      <div class="row head">
+        <span><span class="pb-tag">${act.playbook || ''}</span></span>
+        <span class="rr">最佳 R:R ${act.rr_best ?? '-'}</span>
+      </div>
+      <div class="row"><span>入場</span><b style="color:var(--blue)">${act.entry}</b></div>
+      <div class="row"><span>止損</span><b style="color:var(--red)">${act.stop}</b></div>
+      ${act.target1?`<div class="row"><span>目標①</span><b style="color:var(--green)">${act.target1}</b><span class="rr">R:R ${act.rr1??'-'}</span></div>`:''}
+      ${act.target2?`<div class="row"><span>目標②</span><b style="color:var(--green)">${act.target2}</b><span class="rr">R:R ${act.rr2??'-'}</span></div>`:''}
+      ${act.target3?`<div class="row"><span>目標③</span><b style="color:var(--green)">${act.target3}</b></div>`:''}
+    </div>
+    <button class="secondary" style="width:100%;margin-top:8px;padding:7px;font-size:12px" onclick="event.stopPropagation(); chartStrategyFromContent(this, '${kind}')">
+      📍 顯示呢個策略喺圖上 (入場/止損/TP)
+    </button>
+    ${szHtml}`;
+}
+
+function toggleZoneCard(zi){
+  const card = document.querySelector(`.zone-card[data-zi="${zi}"]`);
+  if(!card) return;
+  card.classList.toggle('open');
+  // 同時喺圖上 highlight
+  if(card.classList.contains('open')){
+    highlightZone(zi);
+    document.querySelector('.chartwrap').scrollIntoView({behavior:'smooth',block:'nearest'});
+  } else {
+    clearActiveZone();
+  }
+}
+
+function switchActionTab(zi, action, ev){
+  ev.stopPropagation();
+  const card = document.querySelector(`.zone-card[data-zi="${zi}"]`);
+  if(!card) return;
+  card.querySelectorAll('.action-tab').forEach(t=>t.classList.remove('active'));
+  card.querySelector(`.action-tab.${action==='rejected'?'rej':'brk'}`).classList.add('active');
+  card.querySelectorAll('.action-content').forEach(c=>c.classList.remove('active'));
+  card.querySelector(`.action-content.${action}`).classList.add('active');
+  // redraw chart with this action's levels
+  highlightZone(zi, action);
+}
+
+/* ═══════════ CHART WITH ZONE BANDS ═══════════ */
+function drawChartWithZones(frameIdx){
+  const frame = currentData.frames[frameIdx];
+  if(!frame || !frame.chart) return;
+  const cs = frame.chart;
+  if(!chart) initChart();
+  const data = cs.map(c=>({time:c.t, open:c.o, high:c.h, low:c.l, close:c.c}));
+  candleSeries.setData(data);
+  // 成交量柱 — XAU/USD 現貨無真實 tick volume 時，改用波幅 (H-L) 代理，
+  // 咁個柱先會反映真實市場活躍度，唔會成排顯示做 0
+  if(volumeSeries){
+    const hasRealVol = cs.some(c=>(c.v ?? 0) > 0);
+    const volData = cs.map(c=>({
+      time:c.t,
+      value: hasRealVol ? (c.v ?? 0) : Math.max(0,(c.h ?? 0)-(c.l ?? 0)),
+      color: c.c >= c.o ? 'rgba(63,185,80,0.35)' : 'rgba(242,95,92,0.35)',
+    }));
+    volumeSeries.setData(volData);
+  }
+  // RSI 線
+  if(rsiLineSeries && frame.rsi_chart){
+    const rsiData = frame.rsi_chart.map((r,i)=>({time:cs[i].t, value:r}));
+    rsiLineSeries.setData(rsiData);
+    // 更新 RSI 狀態標籤
+    const lastRsi = frame.rsi;
+    const statusEl = document.getElementById('rsiStatus');
+    if(statusEl && lastRsi != null){
+      let cls = 'normal', label = `RSI ${lastRsi.toFixed(1)}`;
+      if(lastRsi >= 70){ cls='ob'; label = `🔴 超買 ${lastRsi.toFixed(1)}`; }
+      else if(lastRsi <= 30){ cls='os'; label = `🟢 超賣 ${lastRsi.toFixed(1)}`; }
+      statusEl.className = 'rsi-status ' + cls;
+      statusEl.textContent = label;
+    }
+  }
+  // current price line
+  if(priceLineCur){ candleSeries.removePriceLine(priceLineCur); priceLineCur=null; }
+  const px = currentData.meta?.price ?? cs[cs.length-1].c;
+  priceLineCur = candleSeries.createPriceLine({
+    price:px, color:'rgba(255,255,255,0.45)', lineWidth:1,
+    lineStyle:LightweightCharts.LineStyle.Dotted,
+    axisLabelVisible:true, title:'現價',
+  });
+  // Draw gold lines + strategy levels
+  clearZones();
+  const zones = frame.zones || [];
+
+  // 金色雙線 — 直接畫喺 candleSeries 上面嘅 priceLine，永遠跟圖移動
+  if(goldLinesOn && activeZoneZi !== null){
+    const z = zones[activeZoneZi];
+    if(z && candleSeries){
+      const topLine = candleSeries.createPriceLine({
+        price: z.top,
+        color: '#f5c451',
+        lineWidth: 2,
+        lineStyle: LightweightCharts.LineStyle.Solid,
+        axisLabelVisible: true,
+        title: z.type==='resistance'?'阻力頂':'支持頂',
+      });
+      const botLine = candleSeries.createPriceLine({
+        price: z.bottom,
+        color: '#f5c451',
+        lineWidth: 2,
+        lineStyle: LightweightCharts.LineStyle.Solid,
+        axisLabelVisible: true,
+        title: z.type==='resistance'?'阻力底':'支持底',
+      });
+      activeZones.push({ series: candleSeries, zone: z, topLine, botLine, zi: activeZoneZi, kind: 'gold' });
+    }
+  }
+
+  // 策略線 mode — zone 邊界虛線都畫喺 candleSeries 上面，永遠跟圖移動
+  if(strategyOn && activeZoneZi !== null){
+    const z = zones[activeZoneZi];
+    if(z && candleSeries){
+      const color = 'rgba(245,196,81,0.5)';
+      const topLine = candleSeries.createPriceLine({
+        price: z.top, color: color, lineWidth: 1,
+        lineStyle: LightweightCharts.LineStyle.Dashed,
+        axisLabelVisible: true,
+        title: z.type==='resistance'?'阻力頂':'支持頂',
+      });
+      const botLine = candleSeries.createPriceLine({
+        price: z.bottom, color: color, lineWidth: 1,
+        lineStyle: LightweightCharts.LineStyle.Dashed,
+        axisLabelVisible: true,
+        title: z.type==='resistance'?'阻力底':'支持底',
+      });
+      activeZones.push({ series: candleSeries, zone: z, topLine, botLine, zi: activeZoneZi, kind: 'strategy' });
+    }
+  }
+  chart.timeScale().fitContent();
+  // 縮放平移時更新頂部提示位置
+  try{
+    chart.timeScale().subscribeVisibleLogicalRangeChange(()=>{
+      // 線係 chart 自己管理，跟實時移動，唔需要手動更新
+    });
+  }catch(e){}
+}
+
+function clearZones(){
+  activeZones.forEach(z=>{
+    try{
+      // 全部都係 candleSeries 上面嘅 priceLine，逐條移除
+      if(z.topLine) z.series.removePriceLine(z.topLine);
+      if(z.botLine) z.series.removePriceLine(z.botLine);
+    }catch(e){}
+  });
+  activeZones = [];
+}
+
+function highlightZone(zi, action='rejected'){
+  const frame = currentData.frames[currentFrameIdx];
+  if(!frame) return;
+  const zone = (frame.zones || [])[zi];
+  if(!zone) return;
+  lastActiveZone = { zi, action };
+  clearLevels();
+  const act = zone.actions?.[action] || {};
+  if(!act.entry) return;
+  const mk = (price, color, title) => {
+    if(price == null) return;
+    activeLines.push(candleSeries.createPriceLine({
+      price:Number(price), color, lineWidth:2,
+      lineStyle:LightweightCharts.LineStyle.Solid,
+      axisLabelVisible:true, title,
+    }));
+  };
+  mk(act.entry, '#58a6ff', '入場');
+  mk(act.stop, '#f25f5c', '止損');
+  mk(act.target1, '#3fb950', '目標①');
+  mk(act.target2, '#3fb950', '目標②');
+  // activepill
+  const ap = document.getElementById('activepill');
+  ap.style.display = 'block';
+  const typeLabel = zone.type==='resistance'?'阻力':'支持';
+  ap.innerHTML = `${IVLABEL[frame.interval]} · ${typeLabel}區 ${zone.top.toFixed(0)}-${zone.bottom.toFixed(0)} · ${action==='rejected'?'被拒':'突破'} ${act.direction==='long'?'多':'空'} · <span style="color:#58a6ff">入${act.entry}</span> <span style="color:#f25f5c">損${act.stop}</span>`;
+  // detail card
+  renderDetailCard(zone, action, frame);
+}
+
+function clearLevels(){
+  activeLines.forEach(l=>candleSeries.removePriceLine(l));
+  activeLines = [];
+  document.getElementById('activepill').style.display = 'none';
+}
+
+function renderDetailCard(zone, action, frame){
+  const dc = document.getElementById('detailcard');
+  dc.style.display = 'block';
+  const act = zone.actions?.[action] || {};
+  const typeLabel = zone.type==='resistance'?'阻力':'支持';
+  const actionLabel = action==='rejected'?'被拒':'突破';
+  const dirCls = act.direction==='long'?'long':'short';
+  const sizing = act.sizing || {};
+  let szHtml = '';
+  if(sizing.plans){
+    const rows = Object.entries(sizing.plans).map(([k,v])=>
+      `<tr><td>${k}</td><td>${v.position_oz ?? '-'} oz</td><td>${v.position_lots ?? '-'}</td>
+       <td style="color:var(--green)">+$${v.target_profit_usd ?? '-'}</td>
+       <td style="color:var(--red)">-$${v.stop_loss_usd ?? '-'}</td></tr>`).join('');
+    szHtml = `<details open><summary>注碼表 (本金 $${sizing.capital})</summary>
+      <table class="sztable"><tr><th>規則</th><th>倉位</th><th>手數</th><th>達標利潤</th><th>止損損失</th></tr>${rows}</table></details>`;
+  }
+  dc.innerHTML = `<div class="dc-head">
+      <span class="dc-iv">${IVLABEL[frame.interval]}</span>
+      <span>📍 <b>${typeLabel}區 ${zone.top.toFixed(0)}-${zone.bottom.toFixed(0)}</b></span>
+      <span class="dir ${dirCls}">${actionLabel} ${act.direction==='long'?'做多':'做空'}</span>
+      <span class="dc-close" onclick="closeDetail()">✕ 收埋</span>
+    </div>
+    <div style="font-size:12px;color:var(--dim);margin:8px 0">${act.description||''}</div>
+    <div class="levels">
+      <div class="row head">
+        <span><span class="pb-tag">${act.playbook||''}</span>
+          <span class="trend-tag ${act.with_trend?'true':'false'}" style="margin-left:8px">${act.with_trend?'順大勢':'逆大勢'}</span>
+          <span class="risk-tag" style="margin-left:8px">建議 ${act.recommended_risk}</span>
+        </span>
+        <span class="rr">最佳 R:R ${act.rr_best ?? '-'}</span>
+      </div>
+      <div class="row"><span>入場</span><b style="color:var(--blue)">${act.entry}</b></div>
+      <div class="row"><span>止損</span><b style="color:var(--red)">${act.stop}</b></div>
+      ${act.target1?`<div class="row"><span>目標①</span><b style="color:var(--green)">${act.target1}</b><span class="rr">R:R ${act.rr1??'-'}</span></div>`:''}
+      ${act.target2?`<div class="row"><span>目標②</span><b style="color:var(--green)">${act.target2}</b><span class="rr">R:R ${act.rr2??'-'}</span></div>`:''}
+    </div>
+    ${szHtml}`;
+}
+
+function closeDetail(){
+  document.getElementById('detailcard').style.display = 'none';
+  clearLevels();
+  lastActiveZone = null;
+}
+
+/* ═══ 舊 Playbook (參考) ═══ */
+function toggleOldPlaybooks(){
+  const el = document.getElementById('oldPlaybooks');
+  const show = el.style.display === 'none';
+  el.style.display = show ? 'block' : 'none';
+  if(show && currentData){
+    const frame = currentData.frames[currentFrameIdx];
+    renderOldPlaybooks(frame);
+  }
+}
+
+function renderOldPlaybooks(frame){
+  const cards = document.getElementById('cards');
+  const ready = frame?.ready || [];
+  document.getElementById('pbCount').textContent = ready.length;
+  cards.innerHTML = '';
+  ready.forEach(r=>{
+    const lvl = r.score>=80?'hi':r.score>=60?'mid':'lo';
+    const clickable = !!(r.levels && r.levels.entry!=null && r.levels.stop!=null);
+    let levels = '';
+    if(r.levels){
+      const L=r.levels, g=L.grade||'gray';
+      const gtxt=g==='green'?'🟢 值搏':g==='yellow'?'🟡 勉強':'⚪ 不值搏';
+      levels=`<div class="levels"><div class="row"><span>${gtxt}</span><span class="rr">最佳 R:R ${L.rr_best??'-'}</span></div>
+        <div class="row"><span>入場</span><b>${L.entry}</b></div>
+        <div class="row"><span>止損</span><b style="color:var(--red)">${L.stop}</b></div>
+        ${L.target1?`<div class="row"><span>目標①</span><b style="color:var(--green)">${L.target1}</b></div>`:''}
+        ${L.target2?`<div class="row"><span>目標②</span><b style="color:var(--green)">${L.target2}</b></div>`:''}
+      </div>`;
+    }
+    const el = document.createElement('div');
+    el.className = 'card '+lvl+(clickable?' clickable':'');
+    el.style.background='var(--panel)';
+    el.style.border='1px solid var(--line)';
+    el.style.borderRadius='12px';
+    el.style.padding='14px';
+    el.innerHTML = `<h3 style="font-size:15px;display:flex;justify-content:space-between;align-items:center">
+        <span>${r.emoji} ${r.name} <span class="dir ${r.direction}" style="font-size:11px">${r.direction==='long'?'多':'空'}</span></span>
+        <span style="font-size:13px;font-weight:800;padding:2px 10px;border-radius:20px;background:var(--panel2)">${r.score}</span>
+      </h3>
+      <div style="font-size:12px;color:var(--dim);margin:8px 0">${r.verdict||''}</div>
+      ${levels}`;
+    cards.appendChild(el);
+  });
+}
+
+/* ═══════════ AUTO SCAN + ALERTS ═══════════ */
+function toggleAuto(){
+  const on = document.getElementById('autoToggle').checked;
+  if(on){
+    if(audioCtx===null){ try{audioCtx=new (window.AudioContext||window.webkitAudioContext)();}catch(e){} }
+    runAutoScan();
+    autoTimer = setInterval(runAutoScan, AUTO_MS);
+  }else{
+    clearInterval(autoTimer); autoTimer = null;
+    document.getElementById('autoStatus').textContent = '自動掃描已停';
+  }
+}
+
+async function runAutoScan(){
+  const st = document.getElementById('autoStatus');
+  st.textContent = '掃描中… '+new Date().toLocaleTimeString('zh-HK');
+  try{
+    const r = await fetch('/api/scan_all?symbol=XAUUSD&capital='+document.getElementById('capital').value);
+    const d = await r.json();
+    if(d.error){ st.textContent='錯誤'; showError('掃描錯誤: '+d.error); return; }
+    currentData = d;
+    renderAll(d);
+    checkZoneAlerts(d);
+    const nxt = new Date(Date.now()+AUTO_MS).toLocaleTimeString('zh-HK',{hour:'2-digit',minute:'2-digit'});
+    st.innerHTML = `✅ 上次 ${new Date().toLocaleTimeString('zh-HK',{hour:'2-digit',minute:'2-digit'})} · 下次 ${nxt}`;
+  }catch(e){ st.textContent='連線失敗'; }
+  finally{ refreshUsage(); }
+}
+
+function checkZoneAlerts(d){
+  const minStars = +document.getElementById('thStars').value;
+  const hits = [];
+  (d.frames||[]).forEach(f=>{
+    const price = f.last_close;
+    (f.zones||[]).forEach(z=>{
+      if(z.confluence < minStars) return;
+      // 價錢進入 zone 範圍
+      if(price >= z.bottom && price <= z.top){
+        const key = `${f.interval}|${z.id}|${z.type}`;
+        if(alerted.has(key)) return;
+        alerted.add(key);
+        const typeLabel = z.type==='resistance'?'阻力':'支持';
+        hits.push(`${IVLABEL[f.interval]} ${typeLabel}區 ${z.top.toFixed(0)}-${z.bottom.toFixed(0)} ${'★'.repeat(z.confluence)}`);
+      }
+    });
+  });
+  if(hits.length){
+    beep();
+    flashTitle(`${hits.length}個區域到達`);
+    showAlertBanner(hits);
+  }
+  if(alerted.size > 200) alerted.clear();
+}
+
+function beep(){
+  try{
+    audioCtx = audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+    [0,0.18,0.36].forEach(t=>{
+      const o=audioCtx.createOscillator(), g=audioCtx.createGain();
+      o.connect(g); g.connect(audioCtx.destination);
+      o.frequency.value=880; o.type='sine';
+      g.gain.setValueAtTime(0.001,audioCtx.currentTime+t);
+      g.gain.exponentialRampToValueAtTime(0.4,audioCtx.currentTime+t+0.02);
+      g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+t+0.15);
+      o.start(audioCtx.currentTime+t); o.stop(audioCtx.currentTime+t+0.16);
+    });
+  }catch(e){}
+}
+function testBeep(){ beep(); flashTitle('🔊 測試'); }
+
+let titleTimer = null;
+function flashTitle(msg){
+  const orig = '黃金區域分析 · XAUUSD';
+  let on = true; clearInterval(titleTimer);
+  titleTimer = setInterval(()=>{ document.title=(on?'🔔 '+msg:orig); on=!on; },800);
+  setTimeout(()=>{ clearInterval(titleTimer); document.title = orig; },20000);
+}
+
+function showAlertBanner(hits){
+  let b = document.getElementById('alertBanner');
+  if(!b){ b=document.createElement('div'); b.id='alertBanner';
+    b.style.cssText='position:fixed;top:0;left:0;right:0;z-index:99;background:linear-gradient(90deg,#1a5e2e,#2d8f4a);color:#fff;padding:12px 16px;font-weight:700;box-shadow:0 2px 12px rgba(0,0,0,.5);cursor:pointer';
+    b.onclick=()=>{ b.remove(); document.querySelector('.chartwrap')?.scrollIntoView({behavior:'smooth'}); };
+    document.body.appendChild(b);
+  }
+  b.innerHTML = `🔔 價錢到達關鍵區域 (${hits.length}) — ${hits.join(' ｜ ')} <span style="float:right;opacity:.8">撳此關閉 ↓</span>`;
+  setTimeout(()=>{ b&&b.remove(); },30000);
+}
+
+/* ═══ API usage ═══ */
+async function refreshUsage(){
+  try{
+    const r = await fetch('/api/usage'); const u = await r.json();
+    const el = document.getElementById('apiUsedVal');
+    if(!el) return;
+    el.textContent = u.used;
+    const pct = u.used/u.limit;
+    el.style.color = pct>=0.9 ? 'var(--red)' : pct>=0.7 ? 'var(--amber)' : 'var(--gold)';
+  }catch(e){}
+}
+
+/* ═══════════ 微交易 (3分鐘) 獨立模組 ═══════════ */
+
+function renderMicroAlertBanner(d){
+  const el = document.getElementById('microAlertBanner');
+  if(!el) return;
+  const ma = d.micro_alert;
+  if(!ma || !ma.ready || !ma.reasons || !ma.reasons.length){
+    el.style.display = 'none';
+    return;
+  }
+  el.innerHTML = ma.reasons.map(r=>'<div style="margin:2px 0">'+r+'</div>').join('') +
+    '<div style="margin-top:6px;font-size:11px;color:var(--dim)">👉 撳呢度捲去「微交易模式」開啟 3 分鐘追蹤</div>';
+  el.style.display = 'block';
+  // 每個 precursor reason 淨係響一次，避免不斷嘈
+  const key = ma.reasons.join('|');
+  if(!microAlerted.has(key)){
+    microAlerted.add(key);
+    beep();
+    flashTitle('微交易時機出現');
+  }
+}
+
+function toggleMicroPanel(){
+  const p = document.getElementById('microPanel');
+  if(p) p.style.display = p.style.display === 'none' ? 'block' : 'none';
+}
+
+function toggleMicroTracking(){
+  const on = document.getElementById('microToggle').checked;
+  if(on) startMicroTracking(); else stopMicroTracking();
+}
+
+function startMicroTracking(){
+  microOn = true;
+  microStartedAt = Date.now();
+  document.getElementById('microPanel').style.display = 'block';
+  if('Notification' in window && Notification.permission === 'default'){
+    Notification.requestPermission();
+  }
+  if(audioCtx===null){ try{audioCtx=new (window.AudioContext||window.webkitAudioContext)();}catch(e){} }
+  fetchMicroScan();
+  microTimer = setInterval(fetchMicroScan, MICRO_MS);
+  microNextTs = Date.now() + MICRO_MS;
+  if(microCountdownTimer) clearInterval(microCountdownTimer);
+  microCountdownTimer = setInterval(updateMicroCountdown, 1000);
+  updateMicroCountdown();
+}
+
+function stopMicroTracking(){
+  microOn = false;
+  clearInterval(microTimer); microTimer = null;
+  clearInterval(microCountdownTimer); microCountdownTimer = null;
+  document.getElementById('microCountdown').textContent = '⏱ 追蹤已停止';
+  const toggle = document.getElementById('microToggle');
+  if(toggle) toggle.checked = false;
+}
+
+function updateMicroCountdown(){
+  const el = document.getElementById('microCountdown');
+  if(!el) return;
+  const elapsed = Date.now() - microStartedAt;
+  if(elapsed >= MICRO_MAX_MS){
+    el.textContent = '⏱ 已追蹤 90 分鐘 — 建議停止，避免疲勞交易';
+    beep(); flashTitle('微交易 90 分鐘提醒');
+    stopMicroTracking();
+    return;
+  }
+  const remain = Math.max(0, microNextTs - Date.now());
+  const mm = Math.floor(remain/60000), ss = Math.floor((remain%60000)/1000);
+  el.textContent = `⏱ 下次更新：${mm}:${ss.toString().padStart(2,'0')} · 已追蹤 ${Math.floor(elapsed/60000)} 分鐘`;
+}
+
+async function fetchMicroScan(){
+  const capital = document.getElementById('capital').value;
+  const lastEl = document.getElementById('microLastUpdate');
+  try{
+    const r = await fetch('/api/micro_scan?symbol=XAUUSD&capital='+capital);
+    const d = await r.json();
+    if(d.error){
+      if(lastEl) lastEl.textContent = '⚠️ ' + d.error;
+      return;
+    }
+    drawMicro3mChart(d.chart);
+    renderMicroStrategies(d);
+    microNextTs = Date.now() + MICRO_MS;
+    if(lastEl) lastEl.textContent = '上次更新 ' + new Date().toLocaleTimeString('zh-HK');
+    refreshUsage();
+  }catch(e){
+    if(lastEl) lastEl.textContent = '連線失敗';
+  }
+}
+
+function initMicroChart(){
+  const el = document.getElementById('micro3mChart');
+  if(!el || microChart) return;
+  microChart = LightweightCharts.createChart(el, {
+    layout:{background:{color:'transparent'},textColor:'#8b97ad',fontSize:11},
+    grid:{vertLines:{color:'rgba(42,51,70,.4)'},horzLines:{color:'rgba(42,51,70,.4)'}},
+    timeScale:{timeVisible:true,secondsVisible:false,borderColor:'#2a3346'},
+    rightPriceScale:{borderColor:'#2a3346'},
+    crosshair:{mode:0},
+  });
+  microCandleSeries = microChart.addCandlestickSeries({
+    upColor:'#3fb950',downColor:'#f25f5c',borderVisible:false,
+    wickUpColor:'#3fb950',wickDownColor:'#f25f5c',
+  });
+}
+
+function drawMicro3mChart(chartArr){
+  if(!chartArr || !chartArr.length) return;
+  if(!microChart) initMicroChart();
+  const data = chartArr.map(c=>({time:c.t, open:c.o, high:c.h, low:c.l, close:c.c}));
+  microCandleSeries.setData(data);
+  microChart.timeScale().fitContent();
+}
+
+const MICRO_STATUS_LABEL = {waiting:'等待', watch:'留意', triggered:'✅ 觸發'};
+
+function renderMicroStrategies(d){
+  const el = document.getElementById('microStrategies');
+  if(!el) return;
+  const strategies = d.strategies || [];
+  let anyTriggered = false;
+  el.innerHTML = strategies.map(s=>{
+    const st = s.status || 'waiting';
+    if(st === 'triggered') anyTriggered = true;
+    let levelsHtml = '';
+    if(s.setup && s.setup.entry != null){
+      const dirLabel = s.setup.direction === 'long' ? '做多' : '做空';
+      levelsHtml = `<div class="micro-levels">
+        <div>方向: <b>${dirLabel}</b></div>
+        <div>R:R: <b>${s.setup.rr ?? '-'}</b></div>
+        <div>入場: <b>$${s.setup.entry}</b></div>
+        <div>止損: <b>$${s.setup.stop}</b></div>
+        <div>目標: <b>$${s.setup.target}</b></div>
+        <div>${s.setup.bulldozer || ''}</div>
+      </div>`;
+      if(s.setup.sizing && s.setup.sizing.plans){
+        const rows = Object.entries(s.setup.sizing.plans).map(([k,v])=>
+          `<tr><td>${k}</td><td>${v.position_oz ?? '-'} oz</td>
+           <td style="color:var(--green)">+$${v.target_profit_usd ?? '-'}</td>
+           <td style="color:var(--red)">-$${v.stop_loss_usd ?? '-'}</td></tr>`
+        ).join('');
+        levelsHtml += `<table style="width:100%;font-size:10px;margin-top:6px;border-collapse:collapse">
+          <tr style="color:var(--dim)"><td>風險級別</td><td>注碼</td><td>TP</td><td>SL</td></tr>${rows}</table>`;
+      }
+    }
+    return `<div class="micro-card st-${st}">
+      <div class="micro-card-title"><span>${s.name}</span><span class="micro-badge st-${st}">${MICRO_STATUS_LABEL[st]||st}</span></div>
+      <div class="micro-note">${s.note||''}</div>
+      ${levelsHtml}
+    </div>`;
+  }).join('');
+
+  if(anyTriggered){
+    beep();
+    flashTitle('微交易信號觸發！');
+    if('Notification' in window && Notification.permission === 'granted'){
+      const triggered = strategies.filter(s=>s.status==='triggered').map(s=>s.name).join('、');
+      new Notification('🔬 微交易信號觸發', {body: triggered + ' — 開返個網睇詳情', icon: undefined});
+    }
+  }
+}
+
+/* ═══ Init ═══ */
+initChart();
+scanAll();
+refreshUsage();
+
+window.addEventListener('resize',()=>{ if(chart) chart.timeScale().fitContent(); });
+</script>
+</body>
+</html>

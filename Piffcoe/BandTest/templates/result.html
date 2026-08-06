@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>你的乐队印象</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "等线", "Microsoft YaHei", sans-serif;
+            background: #f5f5f7;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: #fff;
+            border-radius: 28px;
+            padding: 60px 44px 50px;
+            text-align: center;
+            box-shadow: 0 10px 36px rgba(0,0,0,.07);
+            max-width: 500px;
+            width: 90%;
+        }
+        .label { font-size: 15px; color: #999; margin-bottom: 12px; letter-spacing: 2px; }
+        .band-name { font-size: 36px; font-weight: 700; color: #222; margin-bottom: 6px; }
+        .code { font-size: 14px; color: #bbb; margin-bottom: 20px; letter-spacing: 3px; }
+        .divider {
+            width: 40px; height: 3px; background: #e0e0e0; border-radius: 2px;
+            margin: 0 auto 20px;
+        }
+        .band-desc {
+            font-size: 17px; color: #555; margin-bottom: 36px;
+            line-height: 1.9; padding: 0 4px;
+            font-style: italic; letter-spacing: .5px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 44px;
+            border-radius: 40px;
+            background: #222;
+            color: #fff;
+            font-size: 16px;
+            text-decoration: none;
+            transition: .2s;
+            font-family: inherit;
+        }
+        .btn:hover { background: #444; }
+        .err { color: #c00; font-size: 16px; }
+    </style>
+</head>
+<body>
+<div class="card" id="resultCard">
+    <div class="label">你测出的乐队印象是</div>
+    <div class="band-name" id="bandName">—</div>
+    <div class="code" id="codeText"></div>
+    <div class="divider"></div>
+    <div class="band-desc" id="bandDesc"></div>
+    <a class="btn" href="/">重新测试</a>
+</div>
+
+<script>
+    const data = JSON.parse(sessionStorage.getItem("bandResult") || "{}");
+    if (data.band) {
+        document.getElementById("bandName").textContent = data.band;
+        document.getElementById("codeText").textContent = data.code || "";
+        document.getElementById("bandDesc").textContent = data.desc || "";
+    } else {
+        document.getElementById("bandName").innerHTML = '<span class="err">未找到测试结果，请重新测试</span>';
+        document.getElementById("codeText").textContent = "";
+    }
+</script>
+</body>
+</html>

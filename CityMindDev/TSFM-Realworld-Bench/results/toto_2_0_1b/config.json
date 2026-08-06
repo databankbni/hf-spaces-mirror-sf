@@ -1,0 +1,11 @@
+{
+    "model": "Toto-2.0-1B",
+    "model_type": "zero-shot",
+    "model_dtype": "float32",
+    "model_link": "https://tsfm.ai/models/Datadog/Toto-2.0-1B",
+    "code_link": "https://github.com/zhouziyu02/TS-Live/blob/main/scripts/run_online_eval.py",
+    "org": "Datadog / TSFM.ai",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "Datadog/Toto-2.0-1B"
+}

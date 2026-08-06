@@ -1,0 +1,4234 @@
+[
+  {
+    "codigo": "A",
+    "significado": "Ámbar"
+  },
+  {
+    "codigo": "A/A",
+    "significado": "Aire a aire"
+  },
+  {
+    "codigo": "A/G",
+    "significado": "Aire a tierra"
+  },
+  {
+    "codigo": "AAA",
+    "significado": "(o AAB, AAC, . . . etc., en orden) Mensaje meteorológico enmendado (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "AAD",
+    "significado": "Desviación respecto a la altitud asignada"
+  },
+  {
+    "codigo": "AAIM",
+    "significado": "Comprobación autónoma de la integridad de la aeronave"
+  },
+  {
+    "codigo": "AAL",
+    "significado": "Por encima del nivel del aeródromo"
+  },
+  {
+    "codigo": "AAR",
+    "significado": "Reabastecimiento de combustible en vuelo"
+  },
+  {
+    "codigo": "ABI",
+    "significado": "Información anticipada sobre límite"
+  },
+  {
+    "codigo": "ABM",
+    "significado": "Al través"
+  },
+  {
+    "codigo": "ABN",
+    "significado": "Faro de aeródromo"
+  },
+  {
+    "codigo": "ABT",
+    "significado": "Alrededor de"
+  },
+  {
+    "codigo": "ABV",
+    "significado": ". . . Por encima de . . ."
+  },
+  {
+    "codigo": "AC",
+    "significado": "Altocumulus"
+  },
+  {
+    "codigo": "ACARS",
+    "significado": "(debe pronunciarse “EI-CARS”) Sistema de direccionamiento e informe para comunicaciones de aeronaves"
+  },
+  {
+    "codigo": "ACAS",
+    "significado": "(debe pronunciarse “EI-CAS” Sistema anticolisión de a bordo"
+  },
+  {
+    "codigo": "ACC",
+    "significado": "Centro de control de área o control de área"
+  },
+  {
+    "codigo": "ACCID",
+    "significado": "Notificación de un accidente de aviación"
+  },
+  {
+    "codigo": "ACFT",
+    "significado": "Aeronave"
+  },
+  {
+    "codigo": "ACK",
+    "significado": "Acuse de recibo"
+  },
+  {
+    "codigo": "ACL",
+    "significado": "Emplazamiento para la verificación de altímetro"
+  },
+  {
+    "codigo": "ACN",
+    "significado": "Número de clasificación de aeronaves"
+  },
+  {
+    "codigo": "ACP",
+    "significado": "Aceptación (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "ACPT",
+    "significado": "Acepto o aceptado"
+  },
+  {
+    "codigo": "ACT",
+    "significado": "Activo o activado o actividad"
+  },
+  {
+    "codigo": "AD",
+    "significado": "Aeródromo"
+  },
+  {
+    "codigo": "ADA",
+    "significado": "Área con servicio de asesoramiento"
+  },
+  {
+    "codigo": "ADC",
+    "significado": "Plano de aeródromo"
+  },
+  {
+    "codigo": "ADDN",
+    "significado": "Adición o adicional"
+  },
+  {
+    "codigo": "ADF",
+    "significado": "Equipo radiogoniométrico automático"
+  },
+  {
+    "codigo": "ADIZ",
+    "significado": "(debe pronunciarse “EI-DIS”) Zona de identificación de defensa aérea"
+  },
+  {
+    "codigo": "ADJ",
+    "significado": "Adyacente 1-1"
+  },
+  {
+    "codigo": "ADO",
+    "significado": "Oficina de aeródromo (especifíquese dependencia)"
+  },
+  {
+    "codigo": "ADR",
+    "significado": "Ruta con servicio de asesoramiento"
+  },
+  {
+    "codigo": "ADS",
+    "significado": "Dirección [Cuando se usa esta abreviatura para pedir una repetición, el signo de interrogación (IMI) precede a la abrevia- tura; por ejemplo, IMI ADS] (para utilizar en AFS como señal de procedimiento) ADS-B‡ Vigilancia dependiente automática — radiodifusión ADS-C‡ Vigilancia dependiente automática — contrato"
+  },
+  {
+    "codigo": "ADSU",
+    "significado": "Dependencia de vigilancia automática"
+  },
+  {
+    "codigo": "ADVS",
+    "significado": "Servicio de asesoramiento"
+  },
+  {
+    "codigo": "ADZ",
+    "significado": "Avise"
+  },
+  {
+    "codigo": "AES",
+    "significado": "Estación terrena de aeronave"
+  },
+  {
+    "codigo": "AFIL",
+    "significado": "Plan de vuelo presentado desde el aire"
+  },
+  {
+    "codigo": "AFIS",
+    "significado": "Servicio de información de vuelo de aeródromo"
+  },
+  {
+    "codigo": "AFM",
+    "significado": "Sí o conforme o afirmativo o correcto"
+  },
+  {
+    "codigo": "AFS",
+    "significado": "como señal de procedimiento)"
+  },
+  {
+    "codigo": "AFT",
+    "significado": ". . . Después de . . . (seguida de la hora o el lugar)"
+  },
+  {
+    "codigo": "AFTN",
+    "significado": "Red de telecomunicaciones fijas aeronáuticas"
+  },
+  {
+    "codigo": "AGA",
+    "significado": "Aeródromos, rutas aéreas y ayudas terrestres"
+  },
+  {
+    "codigo": "AGL",
+    "significado": "Sobre el nivel del suelo"
+  },
+  {
+    "codigo": "AGN",
+    "significado": "Otra vez"
+  },
+  {
+    "codigo": "AIC",
+    "significado": "Circular de información aeronáutica"
+  },
+  {
+    "codigo": "AIDC",
+    "significado": "Comunicaciones de datos entre instalaciones de servicios de tránsito aéreo"
+  },
+  {
+    "codigo": "AIM",
+    "significado": "Gestión de la información aeronáutica"
+  },
+  {
+    "codigo": "AIP",
+    "significado": "Publicación de información aeronáutica"
+  },
+  {
+    "codigo": "AIRAC",
+    "significado": "Reglamentación y control de la información aeronáutica"
+  },
+  {
+    "codigo": "AIREP",
+    "significado": "Aeronotificación"
+  },
+  {
+    "codigo": "AIRMET",
+    "significado": "Información relativa a fenómenos meteorológicos en ruta que puedan afectar la seguridad de las operaciones de aeronaves a baja altura"
+  },
+  {
+    "codigo": "AIS",
+    "significado": "Servicio de información aeronáutica"
+  },
+  {
+    "codigo": "ALA",
+    "significado": "Área de amaraje"
+  },
+  {
+    "codigo": "ALERFA",
+    "significado": "Fase de alerta"
+  },
+  {
+    "codigo": "ALR",
+    "significado": "Alerta (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "ALRS",
+    "significado": "Servicio de alerta"
+  },
+  {
+    "codigo": "ALS",
+    "significado": "Sistema de iluminación de aproximación como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "ALT",
+    "significado": "Altitud"
+  },
+  {
+    "codigo": "ALTN",
+    "significado": "Alternativa o alternante (luz que cambia de color)"
+  },
+  {
+    "codigo": "AMA",
+    "significado": "Altitud mínima de área"
+  },
+  {
+    "codigo": "AMD",
+    "significado": "Enmiende o enmendado (utilizado para indicar mensaje meteorológico; designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "AMDT",
+    "significado": "Enmienda (Enmienda AIP)"
+  },
+  {
+    "codigo": "AMS",
+    "significado": "Servicio móvil aeronáutico"
+  },
+  {
+    "codigo": "AMSL",
+    "significado": "Sobre el nivel medio del mar"
+  },
+  {
+    "codigo": "AMSS",
+    "significado": "Servicio móvil aeronáutico por satélite"
+  },
+  {
+    "codigo": "ANC",
+    "significado": ". . . Carta aeronáutica — 1:500 000 (seguida del nombre/título)"
+  },
+  {
+    "codigo": "ANCS",
+    "significado": ". . . Carta de navegación aeronáutica — escala pequeña (seguida del nombre/título y escala)"
+  },
+  {
+    "codigo": "ANS",
+    "significado": "Contestación"
+  },
+  {
+    "codigo": "AO",
+    "significado": "Explotador de aeronaves"
+  },
+  {
+    "codigo": "AOC",
+    "significado": ". . . Plano de obstáculos de aeródromo (seguido del tipo y del nombre/título)"
+  },
+  {
+    "codigo": "AP",
+    "significado": "Aeropuerto"
+  },
+  {
+    "codigo": "APAPI",
+    "significado": "(debe pronunciarse “EI-PAPI”) Indicador simplificado de trayectoria de aproximación de precisión"
+  },
+  {
+    "codigo": "APCH",
+    "significado": "Aproximación"
+  },
+  {
+    "codigo": "APDC",
+    "significado": ". . . Plano de estacionamiento y atraque de aeronaves (seguido del nombre/título)"
+  },
+  {
+    "codigo": "APN",
+    "significado": "Plataforma"
+  },
+  {
+    "codigo": "APP",
+    "significado": "Oficina de control de aproximación o control de aproximación o servicio de control de aproximación"
+  },
+  {
+    "codigo": "APR",
+    "significado": "Abril"
+  },
+  {
+    "codigo": "APRX",
+    "significado": "Aproximado o aproximadamente"
+  },
+  {
+    "codigo": "APSG",
+    "significado": "Después de pasar"
+  },
+  {
+    "codigo": "APU",
+    "significado": "Grupo auxiliar de energía"
+  },
+  {
+    "codigo": "APV",
+    "significado": "Procedimiento de aproximación con guía vertical"
+  },
+  {
+    "codigo": "ARC",
+    "significado": "Plano de área"
+  },
+  {
+    "codigo": "ARNG",
+    "significado": "Arreglo"
+  },
+  {
+    "codigo": "ARO",
+    "significado": "Oficina de notificación de los servicios de tránsito aéreo"
+  },
+  {
+    "codigo": "ARP",
+    "significado": "Aeronotificación (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "ARQ",
+    "significado": "Corrección automática de errores"
+  },
+  {
+    "codigo": "ARR",
+    "significado": "Llegada (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "ARS",
+    "significado": "Aeronotificación especial (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "ARST",
+    "significado": "Detención [señala (parte del) equipo de detención de aeronave]"
+  },
+  {
+    "codigo": "AS",
+    "significado": "Altostratus"
+  },
+  {
+    "codigo": "ASAP",
+    "significado": "Tan pronto como sea posible"
+  },
+  {
+    "codigo": "ASC",
+    "significado": "Suba o subiendo a"
+  },
+  {
+    "codigo": "ASDA",
+    "significado": "Distancia disponible de aceleración-parada"
+  },
+  {
+    "codigo": "ASE",
+    "significado": "Error del sistema altimétrico"
+  },
+  {
+    "codigo": "ASHTAM",
+    "significado": "NOTAM de una serie especial que notifica, por medio de un formato específico, un cambio de importancia para las operaciones de las aeronaves debido a la actividad de un volcán, una erupción volcánica o una nube de cenizas volcánicas"
+  },
+  {
+    "codigo": "ASPH",
+    "significado": "Asfalto"
+  },
+  {
+    "codigo": "AT",
+    "significado": ". . . A las (seguida de la hora a la que se pronostica que tendrá lugar el cambio meteorológico)"
+  },
+  {
+    "codigo": "ATA",
+    "significado": "Hora real de llegada"
+  },
+  {
+    "codigo": "ATC",
+    "significado": "Control de tránsito aéreo (en general) ATCSMAC... Carta de altitud mínima de vigilancia de control de tránsito aéreo (seguida del nombre/título)"
+  },
+  {
+    "codigo": "ATD",
+    "significado": "Hora real de salida"
+  },
+  {
+    "codigo": "ATFM",
+    "significado": "Organización de la afluencia del tránsito aéreo"
+  },
+  {
+    "codigo": "ATIS",
+    "significado": "(debe prounciarse “EI-TIS”) Servicio automático de información terminal"
+  },
+  {
+    "codigo": "ATM",
+    "significado": "Gestión del tránsito aéreo"
+  },
+  {
+    "codigo": "ATN",
+    "significado": "Red de telecomunicaciones aeronáuticas"
+  },
+  {
+    "codigo": "ATP",
+    "significado": ". . . A las . . . (hora) [o en . . . (lugar)] (seguida de la hora o el lugar)"
+  },
+  {
+    "codigo": "ATS",
+    "significado": "Servicio de tránsito aéreo"
+  },
+  {
+    "codigo": "ATTN",
+    "significado": "Atención AT-VASIS† (debe pronunciarse “EI-TI-VASIS”) Sistema visual indicador de pendiente de aproximación simplificado en T"
+  },
+  {
+    "codigo": "ATZ",
+    "significado": "Zona de tránsito de aeródromo"
+  },
+  {
+    "codigo": "AUG",
+    "significado": "Agosto"
+  },
+  {
+    "codigo": "AUTH",
+    "significado": "Autorizado o autorización"
+  },
+  {
+    "codigo": "AUTO",
+    "significado": "Automático"
+  },
+  {
+    "codigo": "AUW",
+    "significado": "Peso total"
+  },
+  {
+    "codigo": "AUX",
+    "significado": "Auxiliar"
+  },
+  {
+    "codigo": "AVBL",
+    "significado": "Disponible o disponibilidad"
+  },
+  {
+    "codigo": "AVG",
+    "significado": "Promedio, media"
+  },
+  {
+    "codigo": "AVGAS",
+    "significado": "Gasolina de aviación"
+  },
+  {
+    "codigo": "AWOS",
+    "significado": "Sistema automatizado de observación meteorológica"
+  },
+  {
+    "codigo": "AWTA",
+    "significado": "Avise hora en que podrá"
+  },
+  {
+    "codigo": "AWY",
+    "significado": "Aerovía"
+  },
+  {
+    "codigo": "AZM",
+    "significado": "Azimut como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "B",
+    "significado": "Azul"
+  },
+  {
+    "codigo": "BA",
+    "significado": "Eficacia del frenado BARO- (debe pronunciarse “BA-RO-VI-NAV”)"
+  },
+  {
+    "codigo": "BASE",
+    "significado": "Base de las nubes"
+  },
+  {
+    "codigo": "BCFG",
+    "significado": "Niebla en bancos"
+  },
+  {
+    "codigo": "BCN",
+    "significado": "Faro (luz aeronáutica de superficie)"
+  },
+  {
+    "codigo": "BCST",
+    "significado": "Radiodifusión"
+  },
+  {
+    "codigo": "BDRY",
+    "significado": "Límite"
+  },
+  {
+    "codigo": "BECMG",
+    "significado": "Cambiando a"
+  },
+  {
+    "codigo": "BFR",
+    "significado": "Antes"
+  },
+  {
+    "codigo": "BKN",
+    "significado": "Cielo nuboso"
+  },
+  {
+    "codigo": "BL",
+    "significado": ". . . Ventisca alta (seguida de DU = polvo,"
+  },
+  {
+    "codigo": "BLDG",
+    "significado": "Edificio"
+  },
+  {
+    "codigo": "BLO",
+    "significado": "Por debajo de nubes"
+  },
+  {
+    "codigo": "BLSA",
+    "significado": "= ventisca alta de arena, BLSN = ventisca alta de nieve, por ejemplo DS = tempestad de polvo, SS = tempestad de arena, TS = tormenta o VA = cenizas volcánicas, VCFG = niebla de inmediaciones)"
+  },
+  {
+    "codigo": "BLW",
+    "significado": "Por debajo de"
+  },
+  {
+    "codigo": "BOMB",
+    "significado": "Bombardeo"
+  },
+  {
+    "codigo": "BR",
+    "significado": "Neblina"
+  },
+  {
+    "codigo": "BRF",
+    "significado": "Corta (utilizada para indicar el tipo de aproximación deseado o requerido)"
+  },
+  {
+    "codigo": "BRG",
+    "significado": "Marcación"
+  },
+  {
+    "codigo": "BRKG",
+    "significado": "Frenado"
+  },
+  {
+    "codigo": "BS",
+    "significado": "Estación de radiodifusión comercial"
+  },
+  {
+    "codigo": "BTL",
+    "significado": "Entre capas"
+  },
+  {
+    "codigo": "BTN",
+    "significado": "Entre (como preposición)"
+  },
+  {
+    "codigo": "BUFR",
+    "significado": "Forma binaria universal de representación de datos meteorológicos C . . .C Central (precedida por el número de designa- ción para identificar una pista paralela)"
+  },
+  {
+    "codigo": "C",
+    "significado": "Grados Celsius (Centígrados)"
+  },
+  {
+    "codigo": "CA",
+    "significado": "Rumbo hasta una altitud"
+  },
+  {
+    "codigo": "CAA",
+    "significado": "Autoridad de Aviación Civil o Administración de Aviación Civil"
+  },
+  {
+    "codigo": "CAT",
+    "significado": "Turbulencia en aire despejado"
+  },
+  {
+    "codigo": "CAVOK",
+    "significado": "(debe pronunciarse “CA-VO-KEI”) Visibilidad, nubes y condiciones meteoro- lógicas actuales mejores que los valores o condiciones prescritos"
+  },
+  {
+    "codigo": "CB",
+    "significado": "(debe pronunciarse “SI-BI”) Cumulonimbus"
+  },
+  {
+    "codigo": "CC",
+    "significado": "Cirrocumulus"
+  },
+  {
+    "codigo": "CCA",
+    "significado": "(o CCB, CCC, . . . etc., en orden) Mensaje meteorológico corregido (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "CCO",
+    "significado": "Operaciones de ascenso continuo"
+  },
+  {
+    "codigo": "CD",
+    "significado": "Candela"
+  },
+  {
+    "codigo": "CDFA",
+    "significado": "Aproximación final en descenso continuo"
+  },
+  {
+    "codigo": "CDN",
+    "significado": "Coordinación (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "CDO",
+    "significado": "Operaciones de descenso continuo"
+  },
+  {
+    "codigo": "CDR",
+    "significado": "Ruta condicional"
+  },
+  {
+    "codigo": "CF",
+    "significado": "Rumbo hasta punto de referencia"
+  },
+  {
+    "codigo": "CFM",
+    "significado": "Confirme o confirmo (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "CGL",
+    "significado": "Luz de guía en circuito"
+  },
+  {
+    "codigo": "CH",
+    "significado": "Transmisión de verificación de continuidad de canal para permitir la comparación de su registro de los números de orden en el canal correspondientes a los mensajes recibidos por este canal (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "CHEM",
+    "significado": "Sustancia química"
+  },
+  {
+    "codigo": "CHG",
+    "significado": "Modificación (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "CI",
+    "significado": "Cirrus"
+  },
+  {
+    "codigo": "CIDIN",
+    "significado": "Red OACI común de intercambio de datos"
+  },
+  {
+    "codigo": "CIV",
+    "significado": "Civil"
+  },
+  {
+    "codigo": "CK",
+    "significado": "Verifique"
+  },
+  {
+    "codigo": "CL",
+    "significado": "Eje"
+  },
+  {
+    "codigo": "CLA",
+    "significado": "Tipo cristalino de formación de hielo"
+  },
+  {
+    "codigo": "CLBR",
+    "significado": "Calibración"
+  },
+  {
+    "codigo": "CLD",
+    "significado": "Nubes"
+  },
+  {
+    "codigo": "CLG",
+    "significado": "Llamando CLIMB-OUT Área de ascenso inicial"
+  },
+  {
+    "codigo": "CLR",
+    "significado": "Libre de obstáculos o autorizado para . . . o autorización"
+  },
+  {
+    "codigo": "CLRD",
+    "significado": "Pista(s) libre(s) de obstáculos (utilizada en METAR/SPECI)"
+  },
+  {
+    "codigo": "CLSD",
+    "significado": "Cierre o cerrado o cerrando"
+  },
+  {
+    "codigo": "CM",
+    "significado": "Centímetros"
+  },
+  {
+    "codigo": "CMB",
+    "significado": "Ascienda a o ascendiendo a"
+  },
+  {
+    "codigo": "CMPL",
+    "significado": "Finalización o completado o completo"
+  },
+  {
+    "codigo": "CNL",
+    "significado": "Cancelación de plan de vuelo (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "CNS",
+    "significado": "Comunicaciones, navegación y vigilancia"
+  },
+  {
+    "codigo": "COM",
+    "significado": "Comunicaciones"
+  },
+  {
+    "codigo": "CONC",
+    "significado": "Hormigón"
+  },
+  {
+    "codigo": "COND",
+    "significado": "Condición"
+  },
+  {
+    "codigo": "CONS",
+    "significado": "Continuo"
+  },
+  {
+    "codigo": "CONST",
+    "significado": "Construcción o construido"
+  },
+  {
+    "codigo": "CONT",
+    "significado": "Continúe o continuación"
+  },
+  {
+    "codigo": "COOR",
+    "significado": "Coordine o coordinación"
+  },
+  {
+    "codigo": "COORD",
+    "significado": "Coordenadas"
+  },
+  {
+    "codigo": "COP",
+    "significado": "Punto de cambio como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "COR",
+    "significado": "Corrija o corrección o corregido (utilizado para indicar un mensaje meteorológico corregido,designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "COT",
+    "significado": "En la costa"
+  },
+  {
+    "codigo": "COV",
+    "significado": "Abarcar o abarcado o abarcando"
+  },
+  {
+    "codigo": "CPDLC",
+    "significado": "Comunicaciones por enlace de datos controlador-piloto"
+  },
+  {
+    "codigo": "CPL",
+    "significado": "Plan de vuelo actualizado (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "CRC",
+    "significado": "Verificación por redundancia cíclica"
+  },
+  {
+    "codigo": "CRM",
+    "significado": "Modelo de riesgo de colisión"
+  },
+  {
+    "codigo": "CRP",
+    "significado": "Punto de notificación obligatoria"
+  },
+  {
+    "codigo": "CRZ",
+    "significado": "Crucero"
+  },
+  {
+    "codigo": "CS",
+    "significado": "Distintivo de llamadas"
+  },
+  {
+    "codigo": "CTA",
+    "significado": "Área de control"
+  },
+  {
+    "codigo": "CTAM",
+    "significado": "Suba hasta y mantenga"
+  },
+  {
+    "codigo": "CTC",
+    "significado": "Contacto"
+  },
+  {
+    "codigo": "CTL",
+    "significado": "Control"
+  },
+  {
+    "codigo": "CTN",
+    "significado": "Precaución"
+  },
+  {
+    "codigo": "CTR",
+    "significado": "Zona de control"
+  },
+  {
+    "codigo": "CU",
+    "significado": "Cumulus"
+  },
+  {
+    "codigo": "CUF",
+    "significado": "Cumuliforme"
+  },
+  {
+    "codigo": "CUST",
+    "significado": "Aduana"
+  },
+  {
+    "codigo": "CVR",
+    "significado": "Registrador de la voz en el puesto de pilotaje"
+  },
+  {
+    "codigo": "CW",
+    "significado": "Onda continua"
+  },
+  {
+    "codigo": "CWY",
+    "significado": "Zona libre de obstáculos D"
+  },
+  {
+    "codigo": "D",
+    "significado": "En disminución (tendencia del RVR durante los 10 minutos previos)"
+  },
+  {
+    "codigo": "DA",
+    "significado": "Altitud de decisión D-ATIS† (debe pronunciarse “DI-ATIS”) Servicio automático de información terminal por enlace de datos"
+  },
+  {
+    "codigo": "DCD",
+    "significado": "Duplex de doble canal"
+  },
+  {
+    "codigo": "DCKG",
+    "significado": "Atraque"
+  },
+  {
+    "codigo": "DCP",
+    "significado": "Punto de cruce de referencia"
+  },
+  {
+    "codigo": "DCPC",
+    "significado": "Comunicaciones directas controlador-piloto"
+  },
+  {
+    "codigo": "DCS",
+    "significado": "Simplex de doble canal"
+  },
+  {
+    "codigo": "DCT",
+    "significado": "Directo (con relación a los permisos del plan de vuelo y tipo de aproximación)"
+  },
+  {
+    "codigo": "DE",
+    "significado": "De (se utiliza para que preceda a la señal distintiva de la estación que llama) (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "DEC",
+    "significado": "Diciembre"
+  },
+  {
+    "codigo": "DEG",
+    "significado": "Grados"
+  },
+  {
+    "codigo": "DEP",
+    "significado": "Salida (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "DEPO",
+    "significado": "Deposición"
+  },
+  {
+    "codigo": "DER",
+    "significado": "Extremo de salida de la pista"
+  },
+  {
+    "codigo": "DES",
+    "significado": "Descienda a o descendiendo a"
+  },
+  {
+    "codigo": "DEST",
+    "significado": "Destino DETRESFA† Fase de socorro"
+  },
+  {
+    "codigo": "DEV",
+    "significado": "Desviación o desviándose"
+  },
+  {
+    "codigo": "DF",
+    "significado": "Instalación radiogoniométrica"
+  },
+  {
+    "codigo": "DFDR",
+    "significado": "Registrador digital de datos de vuelo"
+  },
+  {
+    "codigo": "DFTI",
+    "significado": "Indicador de la distancia al punto de toma de contacto"
+  },
+  {
+    "codigo": "DH",
+    "significado": "Altura de decisión"
+  },
+  {
+    "codigo": "DIF",
+    "significado": "Difusas (nubes)"
+  },
+  {
+    "codigo": "DIST",
+    "significado": "Distancia"
+  },
+  {
+    "codigo": "DIV",
+    "significado": "Desvíese de la ruta o desviándome de la ruta"
+  },
+  {
+    "codigo": "DLA",
+    "significado": "Demora (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "DLIC",
+    "significado": "Capacidad de iniciación de enlace de datos"
+  },
+  {
+    "codigo": "DLY",
+    "significado": "Diariamente"
+  },
+  {
+    "codigo": "DME",
+    "significado": "Equipo radiotelemétrico"
+  },
+  {
+    "codigo": "DNG",
+    "significado": "Peligro o peligroso"
+  },
+  {
+    "codigo": "DOF",
+    "significado": "Fecha del vuelo"
+  },
+  {
+    "codigo": "DOM",
+    "significado": "Nacional o interior"
+  },
+  {
+    "codigo": "DP",
+    "significado": "Temperatura del punto de rocío"
+  },
+  {
+    "codigo": "DPT",
+    "significado": "Profundidad"
+  },
+  {
+    "codigo": "DR",
+    "significado": ". . . Ventisca baja (seguida de DU = polvo,"
+  },
+  {
+    "codigo": "DRG",
+    "significado": "Durante"
+  },
+  {
+    "codigo": "DS",
+    "significado": "Tempestad de polvo"
+  },
+  {
+    "codigo": "DSB",
+    "significado": "Banda lateral doble"
+  },
+  {
+    "codigo": "DTAM",
+    "significado": "Descienda hacia y mantenga"
+  },
+  {
+    "codigo": "DTG",
+    "significado": "Grupo fecha-hora"
+  },
+  {
+    "codigo": "DTHR",
+    "significado": "Umbral de pista desplazado"
+  },
+  {
+    "codigo": "DTRT",
+    "significado": "Empeora o empeorando"
+  },
+  {
+    "codigo": "DTW",
+    "significado": "Ruedas gemelas en tándem"
+  },
+  {
+    "codigo": "DU",
+    "significado": "Polvo"
+  },
+  {
+    "codigo": "DUC",
+    "significado": "Nubes densas en altitud"
+  },
+  {
+    "codigo": "DUPE",
+    "significado": "Este es un mensaje duplicado (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "DUR",
+    "significado": "Duración D-VOLMET Enlace de datos VOLMET"
+  },
+  {
+    "codigo": "DVOR",
+    "significado": "VOR Doppler"
+  },
+  {
+    "codigo": "DW",
+    "significado": "Ruedas gemelas"
+  },
+  {
+    "codigo": "DZ",
+    "significado": "Llovizna como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "E",
+    "significado": "Este o longitud este"
+  },
+  {
+    "codigo": "EAT",
+    "significado": "Hora prevista de aproximación"
+  },
+  {
+    "codigo": "EB",
+    "significado": "Dirección este"
+  },
+  {
+    "codigo": "EDA",
+    "significado": "Área de elevación diferencial"
+  },
+  {
+    "codigo": "EDTO",
+    "significado": "Operaciones con tiempo de desviación extendido"
+  },
+  {
+    "codigo": "EEE",
+    "significado": "Error (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "EET",
+    "significado": "Duración prevista"
+  },
+  {
+    "codigo": "EFC",
+    "significado": "Prever nueva autorización"
+  },
+  {
+    "codigo": "EFIS",
+    "significado": "(debe pronunciarse “I-FIS”) sistema electrónico de instrumentos de vuelo"
+  },
+  {
+    "codigo": "EGNOS",
+    "significado": "(debe pronunciarse “EG-NOS”) Servicio europeo de complemento geoestacionario de navegación"
+  },
+  {
+    "codigo": "EHF",
+    "significado": "Frecuencia extremadamente alta [30 000 a 300 000 MHz]"
+  },
+  {
+    "codigo": "ELBA",
+    "significado": "Radiobaliza de emergencia para localización de aeronaves"
+  },
+  {
+    "codigo": "ELEV",
+    "significado": "Elevación"
+  },
+  {
+    "codigo": "ELR",
+    "significado": "Radio de acción sumamente grande"
+  },
+  {
+    "codigo": "ELT",
+    "significado": "Transmisor de localización de emergencia"
+  },
+  {
+    "codigo": "EM",
+    "significado": "Emisión"
+  },
+  {
+    "codigo": "EMBD",
+    "significado": "Inmersos en una capa (para indicar los cumulonimbus inmersos en las capas de otras nubes)"
+  },
+  {
+    "codigo": "EMERG",
+    "significado": "Emergencia"
+  },
+  {
+    "codigo": "END",
+    "significado": "Extremo de parada (relativo al RVR)"
+  },
+  {
+    "codigo": "ENE",
+    "significado": "Estenordeste"
+  },
+  {
+    "codigo": "ENG",
+    "significado": "Motor"
+  },
+  {
+    "codigo": "ENR",
+    "significado": "En ruta"
+  },
+  {
+    "codigo": "ENRC",
+    "significado": ". . . Carta en ruta (seguida del nombre/título)"
+  },
+  {
+    "codigo": "EOBT",
+    "significado": "Hora prevista de fuera calzos"
+  },
+  {
+    "codigo": "EQPT",
+    "significado": "Equipo"
+  },
+  {
+    "codigo": "ESE",
+    "significado": "Este-sudeste"
+  },
+  {
+    "codigo": "EST",
+    "significado": "Estimar o estimado o estimación (designador de tipo de mensaje) ETA*‡ Hora prevista de llegada o estimo llegar a las . . ."
+  },
+  {
+    "codigo": "ETD",
+    "significado": "Hora prevista de salida o estimo salir a las . . ."
+  },
+  {
+    "codigo": "ETO",
+    "significado": "Hora prevista sobre punto significativo"
+  },
+  {
+    "codigo": "EUR",
+    "significado": "RODEX Intercambio de datos OPMET en la Región Europa"
+  },
+  {
+    "codigo": "EV",
+    "significado": "Cada"
+  },
+  {
+    "codigo": "EVS",
+    "significado": "Sistema de visión mejorada"
+  },
+  {
+    "codigo": "EXC",
+    "significado": "Excepto"
+  },
+  {
+    "codigo": "EXER",
+    "significado": "Ejercicios o ejerciendo o ejercer"
+  },
+  {
+    "codigo": "EXP",
+    "significado": "Se espera o esperado o esperando"
+  },
+  {
+    "codigo": "EXTD",
+    "significado": "Se extiende o extendiéndose o Extendido"
+  },
+  {
+    "codigo": "F",
+    "significado": "Fijo(a)"
+  },
+  {
+    "codigo": "FA",
+    "significado": "Rumbo desde un punto de referencia hasta una altitud"
+  },
+  {
+    "codigo": "FAC",
+    "significado": "Instalaciones y servicios"
+  },
+  {
+    "codigo": "FAF",
+    "significado": "Punto de referencia de aproximación final"
+  },
+  {
+    "codigo": "FAL",
+    "significado": "Facilitación del transporte aéreo internacional"
+  },
+  {
+    "codigo": "FAP",
+    "significado": "Punto de aproximación final"
+  },
+  {
+    "codigo": "FAS",
+    "significado": "Tramo de aproximación final"
+  },
+  {
+    "codigo": "FATO",
+    "significado": "Área de aproximación final y de despegue"
+  },
+  {
+    "codigo": "FAX",
+    "significado": "Transmisión facsímil"
+  },
+  {
+    "codigo": "FBL",
+    "significado": "Ligera (utilizada para indicar la intensidad de los fenómenos meteorológicos, interferencia o informes sobre estática, por ejemplo"
+  },
+  {
+    "codigo": "FC",
+    "significado": "Tromba (tornado o tromba marina)"
+  },
+  {
+    "codigo": "FCST",
+    "significado": "Pronóstico"
+  },
+  {
+    "codigo": "FCT",
+    "significado": "Coeficiente de razonamiento"
+  },
+  {
+    "codigo": "FDPS",
+    "significado": "Sistema de procesamiento de datos de vuelo"
+  },
+  {
+    "codigo": "FEB",
+    "significado": "Febrero"
+  },
+  {
+    "codigo": "FEW",
+    "significado": "Algunas nubes"
+  },
+  {
+    "codigo": "FG",
+    "significado": "= niebla, FC = tromba, SH = chaparrón, PO = remolinos de polvo o arena, BLDU = ventisca alta de polvo,"
+  },
+  {
+    "codigo": "FIC",
+    "significado": "Centro de información de vuelo"
+  },
+  {
+    "codigo": "FIR",
+    "significado": "Región de información de vuelo"
+  },
+  {
+    "codigo": "FIS",
+    "significado": "Servicio de información de vuelo"
+  },
+  {
+    "codigo": "FISA",
+    "significado": "Servicio automático de información de vuelo"
+  },
+  {
+    "codigo": "FL",
+    "significado": "Nivel de vuelo"
+  },
+  {
+    "codigo": "FLD",
+    "significado": "Campo de aviación"
+  },
+  {
+    "codigo": "FLG",
+    "significado": "Destellos"
+  },
+  {
+    "codigo": "FLR",
+    "significado": "Luces de circunstancias"
+  },
+  {
+    "codigo": "FLT",
+    "significado": "Vuelo"
+  },
+  {
+    "codigo": "FLTCK",
+    "significado": "Verificación de vuelo"
+  },
+  {
+    "codigo": "FLUC",
+    "significado": "Fluctuante o fluctuación o fluctuado"
+  },
+  {
+    "codigo": "FLW",
+    "significado": "Sigue o siguiendo"
+  },
+  {
+    "codigo": "FLY",
+    "significado": "Volar o volando"
+  },
+  {
+    "codigo": "FM",
+    "significado": "Rumbo desde un punto de referencia hasta una terminación manual (se emplea en la codificación de la base de datos de navegación)"
+  },
+  {
+    "codigo": "FMC",
+    "significado": "Computadora de gestión de vuelo"
+  },
+  {
+    "codigo": "FMS",
+    "significado": "Sistema de gestión de vuelo"
+  },
+  {
+    "codigo": "FMU",
+    "significado": "Dependencia de organización de la afluencia"
+  },
+  {
+    "codigo": "FNA",
+    "significado": "Aproximación final"
+  },
+  {
+    "codigo": "FPAP",
+    "significado": "Punto de alineación de la trayectoria de vuelo"
+  },
+  {
+    "codigo": "FPL",
+    "significado": "Plan de vuelo"
+  },
+  {
+    "codigo": "FPM",
+    "significado": "Pies por minuto"
+  },
+  {
+    "codigo": "FPR",
+    "significado": "Ruta de plan de vuelo como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "FR",
+    "significado": "Combustible remanente"
+  },
+  {
+    "codigo": "FREQ",
+    "significado": "Frecuencia"
+  },
+  {
+    "codigo": "FRI",
+    "significado": "Viernes"
+  },
+  {
+    "codigo": "FRNG",
+    "significado": "Disparos"
+  },
+  {
+    "codigo": "FRONT",
+    "significado": "Frente (meteorológico)"
+  },
+  {
+    "codigo": "FROST",
+    "significado": "Helada (se emplea en los avisos de aeródromo)"
+  },
+  {
+    "codigo": "FRQ",
+    "significado": "Frecuente"
+  },
+  {
+    "codigo": "FSL",
+    "significado": "Aterrizaje completo"
+  },
+  {
+    "codigo": "FSS",
+    "significado": "Estación de servicio de vuelo"
+  },
+  {
+    "codigo": "FST",
+    "significado": "Primero"
+  },
+  {
+    "codigo": "FT",
+    "significado": "Pies (unidad de medida)"
+  },
+  {
+    "codigo": "FTE",
+    "significado": "Error técnico de vuelo"
+  },
+  {
+    "codigo": "FTP",
+    "significado": "Punto de umbral ficticio"
+  },
+  {
+    "codigo": "FTT",
+    "significado": "Tolerancia técnica de vuelo"
+  },
+  {
+    "codigo": "FU",
+    "significado": "Humo"
+  },
+  {
+    "codigo": "FZ",
+    "significado": "Engelante o congelación"
+  },
+  {
+    "codigo": "FZDZ",
+    "significado": "Llovizna engelante"
+  },
+  {
+    "codigo": "FZFG",
+    "significado": "Niebla engelante"
+  },
+  {
+    "codigo": "FZRA",
+    "significado": "Lluvia engelante G"
+  },
+  {
+    "codigo": "G",
+    "significado": ". . . Variaciones respecto a la velocidad media del viento (ráfagas) (seguida por cifras en METAR/SPECI y TAF)"
+  },
+  {
+    "codigo": "G/A",
+    "significado": "Tierra a aire"
+  },
+  {
+    "codigo": "G/A/G",
+    "significado": "Tierra a aire y aire a tierra"
+  },
+  {
+    "codigo": "GA",
+    "significado": "Continúe pasando su tráfico (para utilizar en"
+  },
+  {
+    "codigo": "GAGAN",
+    "significado": "Navegación aumentada por GPS y órbita Geoestacionaria"
+  },
+  {
+    "codigo": "GAIN",
+    "significado": "Ganancia de velocidad aerodinámica o viento de frente"
+  },
+  {
+    "codigo": "GAMET",
+    "significado": "Pronóstico de área para vuelos a baja altura"
+  },
+  {
+    "codigo": "GARP",
+    "significado": "Punto de referencia en azimut del GBAS"
+  },
+  {
+    "codigo": "GBAS",
+    "significado": "(debe pronunciarse “CHI-BAS”) Sistema de aumentación basado en tierra"
+  },
+  {
+    "codigo": "GCA",
+    "significado": "Sistema de aproximación dirigida desde tierra o aproximación dirigida desde tierra"
+  },
+  {
+    "codigo": "GEN",
+    "significado": "General"
+  },
+  {
+    "codigo": "GEO",
+    "significado": "Geográfico o verdadero"
+  },
+  {
+    "codigo": "GES",
+    "significado": "Estación terrena de tierra"
+  },
+  {
+    "codigo": "GLD",
+    "significado": "Planeador"
+  },
+  {
+    "codigo": "GLONASS",
+    "significado": "(debe pronunciarse “GLO-NAS”) Sistema mundial de navegación por satélite"
+  },
+  {
+    "codigo": "GLS",
+    "significado": "Sistema de aterrizaje GBAS"
+  },
+  {
+    "codigo": "GMC",
+    "significado": ". . . Carta de movimiento en la superficie (seguida del nombre/título)"
+  },
+  {
+    "codigo": "GND",
+    "significado": "Tierra"
+  },
+  {
+    "codigo": "GNDCK",
+    "significado": "Verificación en tierra"
+  },
+  {
+    "codigo": "GNSS",
+    "significado": "Sistema mundial de navegación por satélite"
+  },
+  {
+    "codigo": "GOV",
+    "significado": "Gobierno"
+  },
+  {
+    "codigo": "GP",
+    "significado": "Trayectoria de planeo"
+  },
+  {
+    "codigo": "GPA",
+    "significado": "Ángulo de trayectoria de planeo"
+  },
+  {
+    "codigo": "GPIP",
+    "significado": "Punto de intersección de la trayectoria de planeo"
+  },
+  {
+    "codigo": "GPS",
+    "significado": "Sistema mundial de determinación de la posición"
+  },
+  {
+    "codigo": "GPU",
+    "significado": "Unidad de energía generada en tierra"
+  },
+  {
+    "codigo": "GPWS",
+    "significado": "Sistema de advertencia de la proximidad del terreno"
+  },
+  {
+    "codigo": "GR",
+    "significado": "Granizo"
+  },
+  {
+    "codigo": "GRAS",
+    "significado": "(debe pronunciarse “CHI-RAS”) Sistema de aumentación regional basado en tierra"
+  },
+  {
+    "codigo": "GRASS",
+    "significado": "Área de aterrizaje cubierta de césped"
+  },
+  {
+    "codigo": "GRIB",
+    "significado": "Datos meteorológicos procesados como valores reticulares expresados en forma binaria (en clave meteorológica)"
+  },
+  {
+    "codigo": "GRVL",
+    "significado": "Grava"
+  },
+  {
+    "codigo": "GS",
+    "significado": "= granizo menudo, o combinaciones, por ejemplo SHRASN = chaparrones de lluvia y nieve)"
+  },
+  {
+    "codigo": "GUND",
+    "significado": "Ondulación geoidal H"
+  },
+  {
+    "codigo": "H",
+    "significado": "Área de alta presión o centro de alta presión"
+  },
+  {
+    "codigo": "H.",
+    "significado": ". . Altura significativa de las olas (seguida de cifras en METAR/SPECI)"
+  },
+  {
+    "codigo": "H24",
+    "significado": "Servicio continuo de día y de noche"
+  },
+  {
+    "codigo": "HA",
+    "significado": "Espera/en hipódromo hasta una altitud"
+  },
+  {
+    "codigo": "HAPI",
+    "significado": "Indicador de trayectoria de aproximación para helicópteros"
+  },
+  {
+    "codigo": "HBN",
+    "significado": "Faro de peligro"
+  },
+  {
+    "codigo": "HCH",
+    "significado": "Altura de franqueamiento del helipuerto"
+  },
+  {
+    "codigo": "HDF",
+    "significado": "Estación radiogoniométrica de alta frecuencia"
+  },
+  {
+    "codigo": "HDG",
+    "significado": "Rumbo"
+  },
+  {
+    "codigo": "HEL",
+    "significado": "Helicóptero"
+  },
+  {
+    "codigo": "HF",
+    "significado": "Espera/en hipódromo hasta un punto de referencia"
+  },
+  {
+    "codigo": "HGT",
+    "significado": "Altura o altura sobre"
+  },
+  {
+    "codigo": "HJ",
+    "significado": "Desde la salida hasta la puesta del sol"
+  },
+  {
+    "codigo": "HLDG",
+    "significado": "Espera"
+  },
+  {
+    "codigo": "HLP",
+    "significado": "Helipuerto"
+  },
+  {
+    "codigo": "HLS",
+    "significado": "Sitio de aterrizaje de helicópteros"
+  },
+  {
+    "codigo": "HM",
+    "significado": "Espera/en hipódromo hasta una terminación manual como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "HN",
+    "significado": "Desde la puesta hasta la salida del sol"
+  },
+  {
+    "codigo": "HO",
+    "significado": "Servicio disponible para atender a las necesidades de las operaciones"
+  },
+  {
+    "codigo": "HOL",
+    "significado": "Vacaciones"
+  },
+  {
+    "codigo": "HOSP",
+    "significado": "Aeronave hospital"
+  },
+  {
+    "codigo": "HPA",
+    "significado": "Hectopascal"
+  },
+  {
+    "codigo": "HR",
+    "significado": "Horas"
+  },
+  {
+    "codigo": "HRP",
+    "significado": "Punto de referencia del helipuerto"
+  },
+  {
+    "codigo": "HS",
+    "significado": "Servicio disponible durante las horas de los vuelos regulares"
+  },
+  {
+    "codigo": "HUD",
+    "significado": "Visualizador de “cabeza alta”"
+  },
+  {
+    "codigo": "HUM",
+    "significado": "Humanitario(a)"
+  },
+  {
+    "codigo": "HURCN",
+    "significado": "Huracán"
+  },
+  {
+    "codigo": "HVDF",
+    "significado": "Estaciones radiogoniométricas de alta y muy alta frecuencias (situadas en el mismo lugar)"
+  },
+  {
+    "codigo": "HVY",
+    "significado": "Fuerte (se utiliza para indicar la intensidad del fenómeno meteorológico, por ejemplo, lluvia fuerte = HVY RA)"
+  },
+  {
+    "codigo": "HX",
+    "significado": "Sin horas determinadas de servicio"
+  },
+  {
+    "codigo": "HYR",
+    "significado": "Más elevado"
+  },
+  {
+    "codigo": "HZ",
+    "significado": "Hertzio (ciclo por segundo) I"
+  },
+  {
+    "codigo": "IAC",
+    "significado": ". . . Carta de aproximación por instrumentos (seguida del nombre/título)"
+  },
+  {
+    "codigo": "IAF",
+    "significado": "Punto de referencia de aproximación inicial"
+  },
+  {
+    "codigo": "IAO",
+    "significado": "Dentro y fuera de las nubes"
+  },
+  {
+    "codigo": "IAP",
+    "significado": "Procedimiento de aproximación por instrumentos"
+  },
+  {
+    "codigo": "IAR",
+    "significado": "Intersección de rutas aéreas"
+  },
+  {
+    "codigo": "IAS",
+    "significado": "Velocidad indicada"
+  },
+  {
+    "codigo": "IBN",
+    "significado": "Faro de identificación"
+  },
+  {
+    "codigo": "ICAO",
+    "significado": "Organización de Aviación Civil Internacional"
+  },
+  {
+    "codigo": "ICE",
+    "significado": "Engelamiento"
+  },
+  {
+    "codigo": "ID",
+    "significado": "Identificador o identificar"
+  },
+  {
+    "codigo": "IDENT",
+    "significado": "Identificación"
+  },
+  {
+    "codigo": "IF",
+    "significado": "Punto de referencia de aproximación intermedia"
+  },
+  {
+    "codigo": "IFF",
+    "significado": "Identificación amigo/enemigo"
+  },
+  {
+    "codigo": "IFR",
+    "significado": "Reglas de vuelo por instrumentos"
+  },
+  {
+    "codigo": "IGA",
+    "significado": "Aviación general internacional"
+  },
+  {
+    "codigo": "ILS",
+    "significado": "Sistema de aterrizaje por instrumentos"
+  },
+  {
+    "codigo": "IM",
+    "significado": "Radiobaliza interna"
+  },
+  {
+    "codigo": "IMC",
+    "significado": "Condiciones meteorológicas de vuelo por instrumentos"
+  },
+  {
+    "codigo": "IMG",
+    "significado": "Inmigración"
+  },
+  {
+    "codigo": "IMI",
+    "significado": "Signo de interrogación (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "IMPR",
+    "significado": "Mejora o mejorando"
+  },
+  {
+    "codigo": "IMT",
+    "significado": "Inmediato o inmediatamente"
+  },
+  {
+    "codigo": "INA",
+    "significado": "Aproximación inicial"
+  },
+  {
+    "codigo": "INBD",
+    "significado": "De entrada, de llegada"
+  },
+  {
+    "codigo": "INC",
+    "significado": "Dentro de nubes"
+  },
+  {
+    "codigo": "INCERFA",
+    "significado": "Fase de incertidumbre"
+  },
+  {
+    "codigo": "INCORP",
+    "significado": "Incorporado(a)"
+  },
+  {
+    "codigo": "INFO",
+    "significado": "Información"
+  },
+  {
+    "codigo": "INOP",
+    "significado": "Fuera de servicio"
+  },
+  {
+    "codigo": "INP",
+    "significado": "Si no es posible"
+  },
+  {
+    "codigo": "INPR",
+    "significado": "En marcha"
+  },
+  {
+    "codigo": "INS",
+    "significado": "Sistema de navegación inercial"
+  },
+  {
+    "codigo": "INSTL",
+    "significado": "Instalar o instalado o instalación"
+  },
+  {
+    "codigo": "INSTR",
+    "significado": "Instrumento (por instrumento)"
+  },
+  {
+    "codigo": "INT",
+    "significado": "Intersección"
+  },
+  {
+    "codigo": "INTL",
+    "significado": "Internacional"
+  },
+  {
+    "codigo": "INTRG",
+    "significado": "Interrogador"
+  },
+  {
+    "codigo": "INTRP",
+    "significado": "Interrumpir o interrupción o interrumpido"
+  },
+  {
+    "codigo": "INTSF",
+    "significado": "Intensificación o intensificándose"
+  },
+  {
+    "codigo": "INTST",
+    "significado": "Intensidad"
+  },
+  {
+    "codigo": "IR",
+    "significado": "Hielo en la pista"
+  },
+  {
+    "codigo": "IRS",
+    "significado": "Sistema de referencia inercial"
+  },
+  {
+    "codigo": "ISA",
+    "significado": "Atmósfera tipo internacional"
+  },
+  {
+    "codigo": "ISB",
+    "significado": "Banda lateral independiente"
+  },
+  {
+    "codigo": "ISOL",
+    "significado": "Aisladoo J"
+  },
+  {
+    "codigo": "JAN",
+    "significado": "Enero"
+  },
+  {
+    "codigo": "JTST",
+    "significado": "Corriente en chorro"
+  },
+  {
+    "codigo": "JUL",
+    "significado": "Julio"
+  },
+  {
+    "codigo": "JUN",
+    "significado": "Junio K"
+  },
+  {
+    "codigo": "KG",
+    "significado": "Kilogramos"
+  },
+  {
+    "codigo": "KHZ",
+    "significado": "Kilohertzio"
+  },
+  {
+    "codigo": "KIAS",
+    "significado": "Velocidad indicada en nudos"
+  },
+  {
+    "codigo": "KM",
+    "significado": "Kilómetros"
+  },
+  {
+    "codigo": "KMH",
+    "significado": "Kilómetros por hora"
+  },
+  {
+    "codigo": "KPA",
+    "significado": "Kilopascal"
+  },
+  {
+    "codigo": "KT",
+    "significado": "Nudos"
+  },
+  {
+    "codigo": "KW",
+    "significado": "Kilovatios como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "L",
+    "significado": "Área de baja presión o centro de baja presión"
+  },
+  {
+    "codigo": "LAM",
+    "significado": "Acuse de recibo lógico (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "LAN",
+    "significado": "Tierra adentro"
+  },
+  {
+    "codigo": "LAT",
+    "significado": "Latitud"
+  },
+  {
+    "codigo": "LCA",
+    "significado": "Local o localmente o emplazamiento o situado"
+  },
+  {
+    "codigo": "LDA",
+    "significado": "Distancia de aterrizaje disponible"
+  },
+  {
+    "codigo": "LDAH",
+    "significado": "Distancia de aterrizaje disponible para helicópteros"
+  },
+  {
+    "codigo": "LDG",
+    "significado": "Aterrizaje"
+  },
+  {
+    "codigo": "LDI",
+    "significado": "Indicador de dirección de aterrizaje"
+  },
+  {
+    "codigo": "LEN",
+    "significado": "Longitud"
+  },
+  {
+    "codigo": "LF",
+    "significado": "Baja frecuencia [30 a 300 kHz]"
+  },
+  {
+    "codigo": "LGT",
+    "significado": "Luz o iluminación"
+  },
+  {
+    "codigo": "LGTD",
+    "significado": "Iluminado"
+  },
+  {
+    "codigo": "LIH",
+    "significado": "Luz de gran intensidad"
+  },
+  {
+    "codigo": "LIL",
+    "significado": "Luz de baja intensidad"
+  },
+  {
+    "codigo": "LIM",
+    "significado": "Luz de intensidad media"
+  },
+  {
+    "codigo": "LINE",
+    "significado": "Línea (se emplea en SIGMET)"
+  },
+  {
+    "codigo": "LM",
+    "significado": "Radiofaro de localización intermedio"
+  },
+  {
+    "codigo": "LMT",
+    "significado": "Hora media local"
+  },
+  {
+    "codigo": "LNAV",
+    "significado": "(debe pronunciarse “EL-NAV”) navegación lateral"
+  },
+  {
+    "codigo": "LNG",
+    "significado": "Larga (utilizada para indicar el tipo de aproximación deseado o requerido)"
+  },
+  {
+    "codigo": "LO",
+    "significado": "Radiofaro de localización exterior"
+  },
+  {
+    "codigo": "LOC",
+    "significado": "Localizador"
+  },
+  {
+    "codigo": "LONG",
+    "significado": "Longitud"
+  },
+  {
+    "codigo": "LORAN",
+    "significado": "LORAN (sistema de navegación de larga distancia)"
+  },
+  {
+    "codigo": "LOSS",
+    "significado": "Pérdida de velocidad aerodinámica o viento de frente"
+  },
+  {
+    "codigo": "LPV",
+    "significado": "Actuación del localizador con guía vertical"
+  },
+  {
+    "codigo": "LR",
+    "significado": "El último mensaje que recibí fue... (para utili- zar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "LRG",
+    "significado": "De larga distancia"
+  },
+  {
+    "codigo": "LS",
+    "significado": "El último mensaje que envié fue... o El último mensaje fue... (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "LTA",
+    "significado": "Área de control inferior"
+  },
+  {
+    "codigo": "LTD",
+    "significado": "Limitado"
+  },
+  {
+    "codigo": "LTP",
+    "significado": "Punto del umbral de aterrizaje"
+  },
+  {
+    "codigo": "LV",
+    "significado": "Ligero y variable (con respecto al viento)"
+  },
+  {
+    "codigo": "LVE",
+    "significado": "Abandone o abandonado"
+  },
+  {
+    "codigo": "LVL",
+    "significado": "Nivel"
+  },
+  {
+    "codigo": "LVP",
+    "significado": "Procedimientos para escasa visibilidad"
+  },
+  {
+    "codigo": "LYR",
+    "significado": "Capa o en capas M . . . M Metros (precedido por cifras)"
+  },
+  {
+    "codigo": "M",
+    "significado": ". . . Valor mínimo del alcance visual en la pista (seguido por cifras en METAR/SPECI)"
+  },
+  {
+    "codigo": "MAA",
+    "significado": "Altitud máxima autorizada"
+  },
+  {
+    "codigo": "MAG",
+    "significado": "Magnético"
+  },
+  {
+    "codigo": "MAHF",
+    "significado": "Punto de referencia de espera en aproximación frustrada"
+  },
+  {
+    "codigo": "MAINT",
+    "significado": "Mantenimiento"
+  },
+  {
+    "codigo": "MAP",
+    "significado": "Mapas y cartas aeronáuticas"
+  },
+  {
+    "codigo": "MAPT",
+    "significado": "Punto de aproximación frustrada"
+  },
+  {
+    "codigo": "MAR",
+    "significado": "En el mar"
+  },
+  {
+    "codigo": "MATF",
+    "significado": "Punto de referencia de viraje en aproximación frustrada"
+  },
+  {
+    "codigo": "MATZ",
+    "significado": "Zona de tránsito de aeródromo militar"
+  },
+  {
+    "codigo": "MAX",
+    "significado": "Máximo(a)"
+  },
+  {
+    "codigo": "MAY",
+    "significado": "Mayo"
+  },
+  {
+    "codigo": "MBST",
+    "significado": "Microrráfaga"
+  },
+  {
+    "codigo": "MCA",
+    "significado": "Altitud mínima de cruce"
+  },
+  {
+    "codigo": "MCTR",
+    "significado": "Zona de control militar"
+  },
+  {
+    "codigo": "MCW",
+    "significado": "Onda continua modulada"
+  },
+  {
+    "codigo": "MDA",
+    "significado": "Altitud mínima de descenso"
+  },
+  {
+    "codigo": "MDF",
+    "significado": "Estación radiogoniométrica de frecuencia media"
+  },
+  {
+    "codigo": "MDH",
+    "significado": "Altura mínima de descenso"
+  },
+  {
+    "codigo": "MEA",
+    "significado": "Altitud mínima en ruta"
+  },
+  {
+    "codigo": "MEDEVAC",
+    "significado": "Vuelo de evacuación médica"
+  },
+  {
+    "codigo": "MEHT",
+    "significado": "Altura mínima de los ojos del piloto sobre el umbral (para sistemas visuales indicadores de pendiente de aproximación)"
+  },
+  {
+    "codigo": "MEL",
+    "significado": "Lista de equipo mínimo"
+  },
+  {
+    "codigo": "MET",
+    "significado": "Informe meteorológico ordinario local"
+  },
+  {
+    "codigo": "METAR",
+    "significado": "Informe meteorológico ordinario de aeródromo (en clave meteorológica)"
+  },
+  {
+    "codigo": "MF",
+    "significado": "Frecuencia media [300 a 3 000 kHz]"
+  },
+  {
+    "codigo": "MHA",
+    "significado": "Altitud mínima de espera"
+  },
+  {
+    "codigo": "MHDF",
+    "significado": "Estaciones radiogoniométricas de frecuencias media y alta (situadas en el mismo lugar)"
+  },
+  {
+    "codigo": "MHVDF",
+    "significado": "Estaciones radiogoniométricas de frecuencias media, alta y muy alta (situadas en el mismo lugar)"
+  },
+  {
+    "codigo": "MHZ",
+    "significado": "Megahertzio como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "MID",
+    "significado": "Punto medio (relativo al RVR)"
+  },
+  {
+    "codigo": "MIFG",
+    "significado": "Niebla baja"
+  },
+  {
+    "codigo": "MIL",
+    "significado": "Militar"
+  },
+  {
+    "codigo": "MIN",
+    "significado": "Minutos"
+  },
+  {
+    "codigo": "MIS",
+    "significado": "Falta. . . (identificación de la transmisión) (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "MKR",
+    "significado": "Radiobaliza"
+  },
+  {
+    "codigo": "MLS",
+    "significado": "Sistema de aterrizaje por microondas"
+  },
+  {
+    "codigo": "MM",
+    "significado": "Radiobaliza intermedia"
+  },
+  {
+    "codigo": "MNM",
+    "significado": "Mínimo(a)"
+  },
+  {
+    "codigo": "MNPS",
+    "significado": "Especificaciones de performance mínima de navegación"
+  },
+  {
+    "codigo": "MNT",
+    "significado": "Monitor o vigilando o vigilado"
+  },
+  {
+    "codigo": "MNTN",
+    "significado": "Mantenga"
+  },
+  {
+    "codigo": "MOA",
+    "significado": "Área de operaciones militares"
+  },
+  {
+    "codigo": "MOC",
+    "significado": "Margen mínimo de franqueamiento de obstáculos (necesario)"
+  },
+  {
+    "codigo": "MOCA",
+    "significado": "Altitud mínima de franqueamiento de Obstáculos"
+  },
+  {
+    "codigo": "MOD",
+    "significado": "Moderado(a) (utilizada para indicar la intensidad de los fenómenos meteorológicos, la interferencia o informes de estática, por ejemplo MODRA = lluvia moderada)"
+  },
+  {
+    "codigo": "MON",
+    "significado": "Sobre montañas"
+  },
+  {
+    "codigo": "MOPS",
+    "significado": "Normas de performance mínima operacional"
+  },
+  {
+    "codigo": "MOV",
+    "significado": "Desplácese o desplazándose o desplazamiento"
+  },
+  {
+    "codigo": "MPS",
+    "significado": "Metros por segundo"
+  },
+  {
+    "codigo": "MRA",
+    "significado": "Altitud mínima de recepción"
+  },
+  {
+    "codigo": "MRG",
+    "significado": "Alcance medio"
+  },
+  {
+    "codigo": "MRP",
+    "significado": "Punto de notificación ATS/MET"
+  },
+  {
+    "codigo": "MS",
+    "significado": "Menos"
+  },
+  {
+    "codigo": "MSA",
+    "significado": "Altitud mínima de sector"
+  },
+  {
+    "codigo": "MSAS",
+    "significado": "(debe pronunciarse “EM-SAS”) Sistema de aumentación basado en satélites con satélite de transporte multifuncional (MTSAT)"
+  },
+  {
+    "codigo": "MSAW",
+    "significado": "Advertencia de altitud mínima de seguridad"
+  },
+  {
+    "codigo": "MSG",
+    "significado": "Mensaje"
+  },
+  {
+    "codigo": "MSL",
+    "significado": "Nivel medio del mar"
+  },
+  {
+    "codigo": "MSR",
+    "significado": "Mensaje. . . (identificación de la transmisión) transmitido por vía indebida (para utilizar en"
+  },
+  {
+    "codigo": "MSRR",
+    "significado": "Radar secundario de vigilancia de monoimpulso"
+  },
+  {
+    "codigo": "MT",
+    "significado": "Montaña"
+  },
+  {
+    "codigo": "MTOM",
+    "significado": "Masa máxima de despegue"
+  },
+  {
+    "codigo": "MTU",
+    "significado": "Unidades métricas"
+  },
+  {
+    "codigo": "MTW",
+    "significado": "Ondas orográficas"
+  },
+  {
+    "codigo": "MVDF",
+    "significado": "Estaciones radiogoniométricas de frecuencias media y muy alta (situadas en el mismo lugar)"
+  },
+  {
+    "codigo": "MWO",
+    "significado": "Oficina de vigilancia meteorológica"
+  },
+  {
+    "codigo": "MX",
+    "significado": "Tipo mixto de formación de hielo (blanco y cristalino) N"
+  },
+  {
+    "codigo": "N",
+    "significado": "Ninguna tendencia marcada (del RVR durante los 10 minutos previos)"
+  },
+  {
+    "codigo": "NADP",
+    "significado": "Procedimiento de salida para atenuación del ruido"
+  },
+  {
+    "codigo": "NASC",
+    "significado": "Centro nacional de sistemas AIS"
+  },
+  {
+    "codigo": "NAT",
+    "significado": "Atlántico septentrional"
+  },
+  {
+    "codigo": "NAV",
+    "significado": "Navegación"
+  },
+  {
+    "codigo": "NAVAID",
+    "significado": "Ayuda para la navegación aérea"
+  },
+  {
+    "codigo": "NB",
+    "significado": "Dirección norte"
+  },
+  {
+    "codigo": "NBFR",
+    "significado": "No antes de"
+  },
+  {
+    "codigo": "NC",
+    "significado": "Sin variación"
+  },
+  {
+    "codigo": "NCD",
+    "significado": "No se detectaron nubes (utilizada en METAR/"
+  },
+  {
+    "codigo": "NDB",
+    "significado": "Radiofaro no direccional"
+  },
+  {
+    "codigo": "NDV",
+    "significado": "No hay variaciones direccionales disponibles (utilizada en METAR/SPECI automatizados)"
+  },
+  {
+    "codigo": "NE",
+    "significado": "Nordeste"
+  },
+  {
+    "codigo": "NEB",
+    "significado": "Dirección nordeste"
+  },
+  {
+    "codigo": "NEG",
+    "significado": "No o negativo o niego permiso o incorrecto"
+  },
+  {
+    "codigo": "NGT",
+    "significado": "Noche NIL*† Nada o no tengo nada que transmitirle a usted"
+  },
+  {
+    "codigo": "NM",
+    "significado": "Millas marinas"
+  },
+  {
+    "codigo": "NML",
+    "significado": "Normal"
+  },
+  {
+    "codigo": "NN",
+    "significado": "Sin nombre"
+  },
+  {
+    "codigo": "NNE",
+    "significado": "Nornordeste"
+  },
+  {
+    "codigo": "NNW",
+    "significado": "Nornoroeste"
+  },
+  {
+    "codigo": "NO",
+    "significado": "No (negativo) (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "NOF",
+    "significado": "Oficina NOTAM internacional"
+  },
+  {
+    "codigo": "NONSTD",
+    "significado": "No estándar"
+  },
+  {
+    "codigo": "NOSIG",
+    "significado": "Sin ningún cambio importante (se utiliza en los pronósticos de aterrizaje de tipo “tendencia”)"
+  },
+  {
+    "codigo": "NOTAM",
+    "significado": "Aviso distribuido por medios de telecomu- nicaciones que contiene información relativa al establecimiento, condición o modificación de cualquier instalación aeronáutica, servicio, procedimiento o peligro, cuyo conocimiento oportuno es esencial para el personal encargado de las operaciones de vuelo como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "NOTAMC",
+    "significado": "Cancelación de NOTAM"
+  },
+  {
+    "codigo": "NOTAMN",
+    "significado": "Nuevo NOTAM"
+  },
+  {
+    "codigo": "NOTAMR",
+    "significado": "Remplazo de NOTAM"
+  },
+  {
+    "codigo": "NOV",
+    "significado": "Noviembre"
+  },
+  {
+    "codigo": "NOZ",
+    "significado": "Zona normal de operaciones"
+  },
+  {
+    "codigo": "NPA",
+    "significado": "Aproximación que no es de precisión"
+  },
+  {
+    "codigo": "NR",
+    "significado": "Número"
+  },
+  {
+    "codigo": "NRH",
+    "significado": "No se escucha respuesta"
+  },
+  {
+    "codigo": "NS",
+    "significado": "Nimbostratus"
+  },
+  {
+    "codigo": "NSC",
+    "significado": "Sin nubes de importancia"
+  },
+  {
+    "codigo": "NSE",
+    "significado": "Error del sistema de navegación"
+  },
+  {
+    "codigo": "NSW",
+    "significado": "Ningún tiempo significativo"
+  },
+  {
+    "codigo": "NTL",
+    "significado": "Nacional"
+  },
+  {
+    "codigo": "NTZ",
+    "significado": "Zona inviolable"
+  },
+  {
+    "codigo": "NW",
+    "significado": "Noroeste"
+  },
+  {
+    "codigo": "NWB",
+    "significado": "Dirección noroeste"
+  },
+  {
+    "codigo": "NXT",
+    "significado": "Siguiente O"
+  },
+  {
+    "codigo": "O/R",
+    "significado": "A solicitud"
+  },
+  {
+    "codigo": "OAC",
+    "significado": "Centro de control de área oceánica"
+  },
+  {
+    "codigo": "OAS",
+    "significado": "Superficie de evaluación de obstáculos"
+  },
+  {
+    "codigo": "OBS",
+    "significado": "Observe u observado u observación"
+  },
+  {
+    "codigo": "OBSC",
+    "significado": "Oscuro u oscurecido u oscureciendo"
+  },
+  {
+    "codigo": "OBST",
+    "significado": "Obstáculo"
+  },
+  {
+    "codigo": "OCA",
+    "significado": "Altitud de franqueamiento de obstáculos"
+  },
+  {
+    "codigo": "OCC",
+    "significado": "Intermitente (luz)"
+  },
+  {
+    "codigo": "OCH",
+    "significado": "Altura de franqueamiento de obstáculos"
+  },
+  {
+    "codigo": "OCNL",
+    "significado": "Ocasional u ocasionalmente"
+  },
+  {
+    "codigo": "OCS",
+    "significado": "Superficie de franqueamiento de obstáculos"
+  },
+  {
+    "codigo": "OCT",
+    "significado": "Octubre"
+  },
+  {
+    "codigo": "OFZ",
+    "significado": "Zona despejada de obstáculos"
+  },
+  {
+    "codigo": "OGN",
+    "significado": "Empiece (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "OHD",
+    "significado": "Por encima"
+  },
+  {
+    "codigo": "OIS",
+    "significado": "Superficie de identificación de obstáculos"
+  },
+  {
+    "codigo": "OK",
+    "significado": "Estamos de acuerdo o Está bien (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "OLDI",
+    "significado": "Intercambio directo de datos"
+  },
+  {
+    "codigo": "OM",
+    "significado": "Radiobaliza exterior"
+  },
+  {
+    "codigo": "OPA",
+    "significado": "Formación de hielo de tipo blanco, opaco"
+  },
+  {
+    "codigo": "OPC",
+    "significado": "Control indicado es el control de operaciones"
+  },
+  {
+    "codigo": "OPMET",
+    "significado": "Información meteorológica relativa a las operaciones"
+  },
+  {
+    "codigo": "OPN",
+    "significado": "Abrir o abriendo o abierto"
+  },
+  {
+    "codigo": "OPR",
+    "significado": "Operador (explotador) u operar (explotar) o utilización u operacional"
+  },
+  {
+    "codigo": "OPS",
+    "significado": "Operaciones"
+  },
+  {
+    "codigo": "ORD",
+    "significado": "Orden"
+  },
+  {
+    "codigo": "OSV",
+    "significado": "Barco de estación oceánica"
+  },
+  {
+    "codigo": "OTP",
+    "significado": "Sobre nubes"
+  },
+  {
+    "codigo": "OTS",
+    "significado": "Sistema organizado de derrotas"
+  },
+  {
+    "codigo": "OUBD",
+    "significado": "Dirección de salida"
+  },
+  {
+    "codigo": "OVC",
+    "significado": "Cielo cubierto P"
+  },
+  {
+    "codigo": "P",
+    "significado": ". . . Valor máximo de la velocidad del viento o del alcance visual en la pista (seguida por cifras en METAR/SPECI y TAF)"
+  },
+  {
+    "codigo": "PA",
+    "significado": "Aproximación de precisión"
+  },
+  {
+    "codigo": "PALS",
+    "significado": "Sistema de iluminación para la aproximación de precisión (especifica la categoría)"
+  },
+  {
+    "codigo": "PANS",
+    "significado": "Procedimiento para los servicios de navegación aérea"
+  },
+  {
+    "codigo": "PAPI",
+    "significado": "Indicador de trayectoria de aproximación de precisión"
+  },
+  {
+    "codigo": "PAR",
+    "significado": "Radar de aproximación de precisión"
+  },
+  {
+    "codigo": "PARL",
+    "significado": "Paralelo"
+  },
+  {
+    "codigo": "PATC",
+    "significado": ". . . Carta topográfica para aproximaciones de precisión (seguida del nombre/título)"
+  },
+  {
+    "codigo": "PAX",
+    "significado": "Pasajero(s)"
+  },
+  {
+    "codigo": "PBC",
+    "significado": "Comunicación basada en la performance"
+  },
+  {
+    "codigo": "PBN",
+    "significado": "Navegación basada en la performance"
+  },
+  {
+    "codigo": "PBS",
+    "significado": "Vigilancia basada en la performance"
+  },
+  {
+    "codigo": "PCD",
+    "significado": "Prosiga o prosigo"
+  },
+  {
+    "codigo": "PCL",
+    "significado": "Iluminación controlada por el piloto"
+  },
+  {
+    "codigo": "PCN",
+    "significado": "Número de clasificación de pavimentos"
+  },
+  {
+    "codigo": "PCT",
+    "significado": "Por ciento"
+  },
+  {
+    "codigo": "PDC",
+    "significado": "Autorización previa a la salida"
+  },
+  {
+    "codigo": "PDG",
+    "significado": "Gradiente del procedimiento de diseño"
+  },
+  {
+    "codigo": "PER",
+    "significado": "Performance"
+  },
+  {
+    "codigo": "PERM",
+    "significado": "Permanente"
+  },
+  {
+    "codigo": "PIB",
+    "significado": "Boletín de información previa al vuelo"
+  },
+  {
+    "codigo": "PJE",
+    "significado": "Ejercicios de lanzamiento de paracaidistas"
+  },
+  {
+    "codigo": "PL",
+    "significado": "= hielo granulado, GR = granizo, GS = granizo menudo, o combinaciones, por ejemplo, TRSASN = tormenta con lluvia y nieve)"
+  },
+  {
+    "codigo": "PLA",
+    "significado": "Aproximación baja, de práctica"
+  },
+  {
+    "codigo": "PLVL",
+    "significado": "Nivel actual"
+  },
+  {
+    "codigo": "PN",
+    "significado": "Se requiere aviso previo"
+  },
+  {
+    "codigo": "PNR",
+    "significado": "Punto de no retorno"
+  },
+  {
+    "codigo": "PO",
+    "significado": "Remolinos de polvo/arena (remolinos de polvo)"
+  },
+  {
+    "codigo": "POB",
+    "significado": "Personas a bordo"
+  },
+  {
+    "codigo": "POSS",
+    "significado": "Posible"
+  },
+  {
+    "codigo": "PPI",
+    "significado": "Indicador panorámico"
+  },
+  {
+    "codigo": "PPR",
+    "significado": "Se requiere permiso previo como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "PPSN",
+    "significado": "Posición actual"
+  },
+  {
+    "codigo": "PRFG",
+    "significado": "Aeródromo parcialmente cubierto de niebla"
+  },
+  {
+    "codigo": "PRI",
+    "significado": "Primario"
+  },
+  {
+    "codigo": "PRKG",
+    "significado": "Estacionamiento"
+  },
+  {
+    "codigo": "PROB",
+    "significado": "Probabilidad"
+  },
+  {
+    "codigo": "PROC",
+    "significado": "Procedimiento"
+  },
+  {
+    "codigo": "PROP",
+    "significado": "Hélice"
+  },
+  {
+    "codigo": "PROV",
+    "significado": "Provisional"
+  },
+  {
+    "codigo": "PRP",
+    "significado": "Punto de referencia de un punto en el espacio"
+  },
+  {
+    "codigo": "PS",
+    "significado": "Más"
+  },
+  {
+    "codigo": "PSG",
+    "significado": "Pasando por"
+  },
+  {
+    "codigo": "PSN",
+    "significado": "Posición"
+  },
+  {
+    "codigo": "PSP",
+    "significado": "Chapa de acero perforada"
+  },
+  {
+    "codigo": "PSR",
+    "significado": "Radar primario de vigilancia"
+  },
+  {
+    "codigo": "PSYS",
+    "significado": "Sistema de presión"
+  },
+  {
+    "codigo": "PTN",
+    "significado": "Viraje reglamentario"
+  },
+  {
+    "codigo": "PTS",
+    "significado": "Estructura de derrotas polares"
+  },
+  {
+    "codigo": "PWR",
+    "significado": "Potencia Q"
+  },
+  {
+    "codigo": "QDL",
+    "significado": "¿Piensa usted pedirme una serie de marcaciones? o Pienso pedirle una serie de marcaciones (para utilizar en radiotelegrafía como un código Q)"
+  },
+  {
+    "codigo": "QDM",
+    "significado": "Rumbo magnético (viento nulo)"
+  },
+  {
+    "codigo": "QDR",
+    "significado": "Marcación magnética"
+  },
+  {
+    "codigo": "QFE",
+    "significado": "Presión atmosférica a la elevación del aeródromo (o en el umbral de la pista)"
+  },
+  {
+    "codigo": "QFU",
+    "significado": "Dirección magnética de la pista"
+  },
+  {
+    "codigo": "QGE",
+    "significado": "¿Cuál es mi distancia a su estación? o Su distancia a mi estación es (cifras de distancia y sistema de unidades) (para utilizar en radiotelegrafía como un código Q)"
+  },
+  {
+    "codigo": "QJH",
+    "significado": "¿Debo pasar mi cinta de prueba/una frase de prueba? o Pase su cinta de prueba/una frase de prueba (para utilizar en AFS como un código Q)"
+  },
+  {
+    "codigo": "QNH",
+    "significado": "Reglaje de la subescala del altímetro para obtener elevación estando en tierra"
+  },
+  {
+    "codigo": "QSP",
+    "significado": "¿Quiere retransmitir gratuitamente a . . . ? o Retransmitiré gratuitamente a . . . (para utilizar en AFS como un código Q)"
+  },
+  {
+    "codigo": "QTA",
+    "significado": "¿Debo anular el telegrama núm. . . . ? o Anule el telegrama núm. . . . (para utilizar en AFS como un código Q)"
+  },
+  {
+    "codigo": "QTE",
+    "significado": "Marcación verdadera"
+  },
+  {
+    "codigo": "QTF",
+    "significado": "¿Quiere indicarme la posición de mi estación con arreglo a las marcaciones tomadas por las estaciones radiogoniométricas que usted controla? o La posición de su estación, basada en las marcaciones tomadas por las estaciones radiogoniométricas que controlo, era . . . latitud, . . . longitud (o cualquier otra indicación de posición), tipo . . . a . . . horas (para utilizar en radiotelegrafía como un código Q)"
+  },
+  {
+    "codigo": "QUAD",
+    "significado": "Cuadrante"
+  },
+  {
+    "codigo": "QUJ",
+    "significado": "¿Quiere indicarme el rumbo VERDADERO que debo seguir para dirigirme hacia usted? o El rumbo VERDADERO que debe seguir para dirigirse hacia mí es de . . . grados a las . . . (para utilizar en radiotelegrafía como un código Q) R . . . R Derecha (precedida por el número de designación para identificar una pista paralela)"
+  },
+  {
+    "codigo": "R",
+    "significado": ". . . Zona restringida (seguida de la identificación)"
+  },
+  {
+    "codigo": "R.",
+    "significado": ". . Radial respecto de un VOR (seguido de tres cifras)"
+  },
+  {
+    "codigo": "RA",
+    "significado": "Aviso de resolución"
+  },
+  {
+    "codigo": "RAC",
+    "significado": "Reglamento del aire y servicios de tránsito aéreo"
+  },
+  {
+    "codigo": "RAG",
+    "significado": "Dispositivo de parada en la pista"
+  },
+  {
+    "codigo": "RAI",
+    "significado": "Indicador de alineación de pista"
+  },
+  {
+    "codigo": "RAIM",
+    "significado": "Vigilancia autónoma de la integridad en el receptor"
+  },
+  {
+    "codigo": "RASC",
+    "significado": "Centro regional de sistemas AIS"
+  },
+  {
+    "codigo": "RASS",
+    "significado": "Fuente de reglaje del altímetro a distancia"
+  },
+  {
+    "codigo": "RB",
+    "significado": "Lancha de salvamento"
+  },
+  {
+    "codigo": "RCA",
+    "significado": "Alcance la altitud de crucero"
+  },
+  {
+    "codigo": "RCC",
+    "significado": "Centro coordinador de salvamento"
+  },
+  {
+    "codigo": "RCF",
+    "significado": "Falla de radiocomunicaciones (designador de como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "RCH",
+    "significado": "Llegar a o llegando a"
+  },
+  {
+    "codigo": "RCL",
+    "significado": "Eje de pista"
+  },
+  {
+    "codigo": "RCLL",
+    "significado": "Luces de eje de pista"
+  },
+  {
+    "codigo": "RCLR",
+    "significado": "Nueva autorización"
+  },
+  {
+    "codigo": "RCP",
+    "significado": "Performance de comunicación requerida"
+  },
+  {
+    "codigo": "RDH",
+    "significado": "Altura de referencia"
+  },
+  {
+    "codigo": "RDL",
+    "significado": "Radial"
+  },
+  {
+    "codigo": "RDO",
+    "significado": "Radio"
+  },
+  {
+    "codigo": "RDOACT",
+    "significado": "Radiactivo(a)"
+  },
+  {
+    "codigo": "RE",
+    "significado": "Reciente (utilizado para calificar fenómenos meteorológicos, RERA = lluvia reciente)"
+  },
+  {
+    "codigo": "REC",
+    "significado": "Recibir o receptor"
+  },
+  {
+    "codigo": "REDL",
+    "significado": "Luces de borde de pista"
+  },
+  {
+    "codigo": "REF",
+    "significado": "Referente a . . . o consulte a . . ."
+  },
+  {
+    "codigo": "REG",
+    "significado": "Matrícula"
+  },
+  {
+    "codigo": "RENL",
+    "significado": "Luces de extremo de pista"
+  },
+  {
+    "codigo": "REP",
+    "significado": "Notificar o notificación o punto de notificación"
+  },
+  {
+    "codigo": "REPORT",
+    "significado": "(en lenguaje claro abreviado)"
+  },
+  {
+    "codigo": "REQ",
+    "significado": "Solicitar o solicitado"
+  },
+  {
+    "codigo": "RERTE",
+    "significado": "Cambio de ruta"
+  },
+  {
+    "codigo": "RESA",
+    "significado": "Zona de seguridad de fin de pista"
+  },
+  {
+    "codigo": "RF",
+    "significado": "Arco de radio constante hasta un punto de referencia"
+  },
+  {
+    "codigo": "RFFS",
+    "significado": "Servicios de salvamento yextinción de incendios"
+  },
+  {
+    "codigo": "RG",
+    "significado": "Alineación (luces)"
+  },
+  {
+    "codigo": "RHC",
+    "significado": "Circuito del lado derecho"
+  },
+  {
+    "codigo": "RIF",
+    "significado": "Renovación en vuelo de la autorización"
+  },
+  {
+    "codigo": "RIME",
+    "significado": "Cencellada (se emplea en los avisos de aeródromo)"
+  },
+  {
+    "codigo": "RL",
+    "significado": "Notifique salida de"
+  },
+  {
+    "codigo": "RLA",
+    "significado": "Retransmisión a"
+  },
+  {
+    "codigo": "RLCE",
+    "significado": "Solicite cambio de nivel en ruta"
+  },
+  {
+    "codigo": "RLLS",
+    "significado": "Sistema de iluminación de guía a la pista"
+  },
+  {
+    "codigo": "RLNA",
+    "significado": "Nivel solicitado no disponible"
+  },
+  {
+    "codigo": "RMK",
+    "significado": "Observación"
+  },
+  {
+    "codigo": "RNAV",
+    "significado": "(debe pronunciarse “AR-NAV”) Navegación de área"
+  },
+  {
+    "codigo": "RNG",
+    "significado": "Radiofaro direccional"
+  },
+  {
+    "codigo": "RNP",
+    "significado": "Performance de navegación requerida"
+  },
+  {
+    "codigo": "ROBEX",
+    "significado": "Intercambio de boletines regionales OPMET (sistema)"
+  },
+  {
+    "codigo": "ROC",
+    "significado": "Velocidad ascensional"
+  },
+  {
+    "codigo": "ROD",
+    "significado": "Velocidad vertical de descenso"
+  },
+  {
+    "codigo": "RON",
+    "significado": "Recepción solamente"
+  },
+  {
+    "codigo": "RPA",
+    "significado": "Aeronave pilotada a distancia"
+  },
+  {
+    "codigo": "RPDS",
+    "significado": "Selector de datos de trayectoria de referencia"
+  },
+  {
+    "codigo": "RPI",
+    "significado": "Indicación de posición radar"
+  },
+  {
+    "codigo": "RPL",
+    "significado": "Plan de vuelo repetitivo"
+  },
+  {
+    "codigo": "RPLC",
+    "significado": "Remplazar o remplazado"
+  },
+  {
+    "codigo": "RPS",
+    "significado": "Símbolo de posición radar"
+  },
+  {
+    "codigo": "RPT",
+    "significado": "Repita o repito (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "RQ",
+    "significado": "Petición (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "RQMNTS",
+    "significado": "Requisitos"
+  },
+  {
+    "codigo": "RQP",
+    "significado": "Solicitud de plan de vuelo (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "RQS",
+    "significado": "Solicitud de plan de vuelo suplementario (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "RR",
+    "significado": "Notifique llegada a"
+  },
+  {
+    "codigo": "RRA",
+    "significado": "(o RRB, RRC, . . . etc., en orden) Mensaje meteorológico demorado (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "RSC",
+    "significado": "Subcentro de salvamento"
+  },
+  {
+    "codigo": "RSCD",
+    "significado": "Estado de la superficie de la pista"
+  },
+  {
+    "codigo": "RSP",
+    "significado": "Performance de vigilancia requerida"
+  },
+  {
+    "codigo": "RSR",
+    "significado": "Radar de vigilancia en ruta"
+  },
+  {
+    "codigo": "RSS",
+    "significado": "Raíz cuadrada de la suma de los cuadrados (media cuadrática)"
+  },
+  {
+    "codigo": "RTD",
+    "significado": "Demorado (se utiliza para indicar un mensaje meteorológico demorado; designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "RTE",
+    "significado": "Ruta"
+  },
+  {
+    "codigo": "RTF",
+    "significado": "Radiotelefonía"
+  },
+  {
+    "codigo": "RTG",
+    "significado": "Radiotelegrafía"
+  },
+  {
+    "codigo": "RTHL",
+    "significado": "Luces de umbral de pista"
+  },
+  {
+    "codigo": "RTN",
+    "significado": "Dé la vuelta o doy la vuelta o volviendo a"
+  },
+  {
+    "codigo": "RTODAH",
+    "significado": "Distancia de despegue interrumpido disponible para helicópteros"
+  },
+  {
+    "codigo": "RTS",
+    "significado": "Nuevamente en servicio"
+  },
+  {
+    "codigo": "RTT",
+    "significado": "Radioteletipo"
+  },
+  {
+    "codigo": "RTZL",
+    "significado": "Luces de zona de toma de contacto"
+  },
+  {
+    "codigo": "RUT",
+    "significado": "Frecuencias de transmisión en ruta reglamentarias en las regiones"
+  },
+  {
+    "codigo": "RV",
+    "significado": "Barco de salvamento"
+  },
+  {
+    "codigo": "RVA",
+    "significado": "Área de guía vectorial radar"
+  },
+  {
+    "codigo": "RVR",
+    "significado": "Alcance visual en la pista"
+  },
+  {
+    "codigo": "RVSM",
+    "significado": "Separación vertical mínima reducida [300 m (1 000 ft) entre FL 290 y FL 410]"
+  },
+  {
+    "codigo": "RWY",
+    "significado": "Pista S"
+  },
+  {
+    "codigo": "S",
+    "significado": ". . . Estado del mar (seguida por cifras en METAR/SPECI)"
+  },
+  {
+    "codigo": "SA",
+    "significado": "= arena o SN = nieve)"
+  },
+  {
+    "codigo": "SALS",
+    "significado": "Sistema sencillo de iluminación de aproximación"
+  },
+  {
+    "codigo": "SAN",
+    "significado": "Sanitario"
+  },
+  {
+    "codigo": "SAR",
+    "significado": "Búsqueda y salvamento como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "SARPS",
+    "significado": "Normas y métodos recomendados [OACI]"
+  },
+  {
+    "codigo": "SAT",
+    "significado": "Sábado"
+  },
+  {
+    "codigo": "SATCOM",
+    "significado": "Comunicación por satélite (se utiliza sólo al referirse en general a la comunicación oral y de datos por satélite o sólo a la comunicación de datos por satélite) SATVOICE† Comunicación oral por satélite"
+  },
+  {
+    "codigo": "SB",
+    "significado": "Dirección sur"
+  },
+  {
+    "codigo": "SBAS",
+    "significado": "(debe pronunciarse “ES-BAS”) Sistema de aumentación basado en satélites"
+  },
+  {
+    "codigo": "SC",
+    "significado": "Stratocumulus"
+  },
+  {
+    "codigo": "SCT",
+    "significado": "Nubes dispersas"
+  },
+  {
+    "codigo": "SD",
+    "significado": "Desviación característica"
+  },
+  {
+    "codigo": "SDBY",
+    "significado": "Estar a la escucha o de reserva"
+  },
+  {
+    "codigo": "SDF",
+    "significado": "Punto de referencia de escalón de descenso"
+  },
+  {
+    "codigo": "SE",
+    "significado": "Sudeste"
+  },
+  {
+    "codigo": "SEA",
+    "significado": "Mar (utilizada en relación con la temperatura de la superficie del mar y el estado del mar)"
+  },
+  {
+    "codigo": "SEB",
+    "significado": "Dirección sudeste"
+  },
+  {
+    "codigo": "SEC",
+    "significado": "Segundos"
+  },
+  {
+    "codigo": "SECN",
+    "significado": "Sección"
+  },
+  {
+    "codigo": "SECT",
+    "significado": "Sector"
+  },
+  {
+    "codigo": "SELCAL",
+    "significado": "Sistema de llamada selectiva"
+  },
+  {
+    "codigo": "SEP",
+    "significado": "Septiembre"
+  },
+  {
+    "codigo": "SER",
+    "significado": "Servicio o dando servicio o servido"
+  },
+  {
+    "codigo": "SEV",
+    "significado": "Fuerte (utilizada en los informes para calificar la formación de hielo y turbulencia)"
+  },
+  {
+    "codigo": "SFC",
+    "significado": "Superficie"
+  },
+  {
+    "codigo": "SG",
+    "significado": "Cinarra"
+  },
+  {
+    "codigo": "SGL",
+    "significado": "Señal"
+  },
+  {
+    "codigo": "SH",
+    "significado": ". . . Chaparrón (seguida de RA = lluvia, SN = nieve, PL = hielo granulado, GR = granizo,"
+  },
+  {
+    "codigo": "SHF",
+    "significado": "Frecuencia supraalta [3 000 a 30 000 MHz]"
+  },
+  {
+    "codigo": "SI",
+    "significado": "Sistema internacional de unidades"
+  },
+  {
+    "codigo": "SID",
+    "significado": "Salida normalizada por instrumentos"
+  },
+  {
+    "codigo": "SIF",
+    "significado": "Dispositivo selectivo de identificación"
+  },
+  {
+    "codigo": "SIG",
+    "significado": "Significativo"
+  },
+  {
+    "codigo": "SIGMET",
+    "significado": "Información relativa a condiciones meteorológicas en ruta y otros fenómenos en la atmósfera que puedan afectar la seguridad de las operaciones de las aeronaves"
+  },
+  {
+    "codigo": "SIMUL",
+    "significado": "Simultáneo o simultáneamente"
+  },
+  {
+    "codigo": "SIWL",
+    "significado": "Carga de rueda simple aislada"
+  },
+  {
+    "codigo": "SKED",
+    "significado": "Horario o sujeto a horario o regular"
+  },
+  {
+    "codigo": "SLP",
+    "significado": "Punto de limitación de velocidad"
+  },
+  {
+    "codigo": "SLW",
+    "significado": "Despacio"
+  },
+  {
+    "codigo": "SMC",
+    "significado": "Control de la circulación en la superficie"
+  },
+  {
+    "codigo": "SMR",
+    "significado": "Radar de movimiento en la superficie"
+  },
+  {
+    "codigo": "SN",
+    "significado": "Nieve"
+  },
+  {
+    "codigo": "SNOCLO",
+    "significado": "Aeródromo cerrado debido a nieve (se utiliza en METAR/ SPECI)"
+  },
+  {
+    "codigo": "SNOWTAM",
+    "significado": "NOTAM de una serie especial que notifica, por medio de un formato específico, la presencia o eliminación de condiciones peligrosas debidas a nieve, nieve fundente, hielo o agua estancada relacionada con nieve, nieve fundente o hielo en el área de movimiento"
+  },
+  {
+    "codigo": "SOC",
+    "significado": "Comienzo del ascenso"
+  },
+  {
+    "codigo": "SPECI",
+    "significado": "Informe meteorológico especial de aeródromo (en clave meteorológica)"
+  },
+  {
+    "codigo": "SPECIAL",
+    "significado": "Informe meteorológico especial local (en lenguaje claro abreviado)"
+  },
+  {
+    "codigo": "SPI",
+    "significado": "Impulso especial de identificación de posición"
+  },
+  {
+    "codigo": "SPL",
+    "significado": "Plan de vuelo suplementario (designador de tipo de mensaje)"
+  },
+  {
+    "codigo": "SPOC",
+    "significado": "Punto de contacto SAR"
+  },
+  {
+    "codigo": "SPOT",
+    "significado": "Viento instantáneo"
+  },
+  {
+    "codigo": "SQ",
+    "significado": "Turbonada"
+  },
+  {
+    "codigo": "SQL",
+    "significado": "Línea de turbonada"
+  },
+  {
+    "codigo": "SR",
+    "significado": "Salida del sol"
+  },
+  {
+    "codigo": "SRA",
+    "significado": "Aproximación con radar de vigilancia"
+  },
+  {
+    "codigo": "SRE",
+    "significado": "Radar de vigilancia que forma parte del sistema de radar para aproximación de precisión"
+  },
+  {
+    "codigo": "SRG",
+    "significado": "De corta distancia"
+  },
+  {
+    "codigo": "SRR",
+    "significado": "Región de búsqueda y salvamento"
+  },
+  {
+    "codigo": "SRY",
+    "significado": "Secundario"
+  },
+  {
+    "codigo": "SS",
+    "significado": "Tempestad de arena"
+  },
+  {
+    "codigo": "SSB",
+    "significado": "Banda lateral única"
+  },
+  {
+    "codigo": "SSE",
+    "significado": "Sudsudeste"
+  },
+  {
+    "codigo": "SSR",
+    "significado": "Radar secundario de vigilancia"
+  },
+  {
+    "codigo": "SST",
+    "significado": "Avión supersónico de transporte"
+  },
+  {
+    "codigo": "SSW",
+    "significado": "Sudsudoeste"
+  },
+  {
+    "codigo": "ST",
+    "significado": "Stratus"
+  },
+  {
+    "codigo": "STA",
+    "significado": "Aproximación directa"
+  },
+  {
+    "codigo": "STAR",
+    "significado": "Llegada normalizada por instrumentos"
+  },
+  {
+    "codigo": "STD",
+    "significado": "Normal o estándar"
+  },
+  {
+    "codigo": "STF",
+    "significado": "Estratiforme"
+  },
+  {
+    "codigo": "STN",
+    "significado": "Estación"
+  },
+  {
+    "codigo": "STNR",
+    "significado": "Estacionario"
+  },
+  {
+    "codigo": "STOL",
+    "significado": "Despegue y aterrizaje cortos"
+  },
+  {
+    "codigo": "STS",
+    "significado": "Estado"
+  },
+  {
+    "codigo": "STWL",
+    "significado": "Luces de zona de parada"
+  },
+  {
+    "codigo": "SUBJ",
+    "significado": "Sujeto a"
+  },
+  {
+    "codigo": "SUN",
+    "significado": "Domingo"
+  },
+  {
+    "codigo": "SUP",
+    "significado": "Suplemento (Suplemento AIP)"
+  },
+  {
+    "codigo": "SUPPS",
+    "significado": "Procedimientos suplementarios regionales"
+  },
+  {
+    "codigo": "SVC",
+    "significado": "Servicio (tipo de mensaje solamente) como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "SVCBL",
+    "significado": "En condiciones de servicio"
+  },
+  {
+    "codigo": "SW",
+    "significado": "Sudoeste"
+  },
+  {
+    "codigo": "SWB",
+    "significado": "Dirección sudoeste"
+  },
+  {
+    "codigo": "SWY",
+    "significado": "Zona de parada T"
+  },
+  {
+    "codigo": "T",
+    "significado": "Temperatura . . .T Verdadero (precedido de una marcación para indicar referencia al norte verdadero)"
+  },
+  {
+    "codigo": "TA",
+    "significado": "Altitud de transición"
+  },
+  {
+    "codigo": "TA/H",
+    "significado": "Viraje a una altitud/altura"
+  },
+  {
+    "codigo": "TAA",
+    "significado": "Altitud de llegada a terminal"
+  },
+  {
+    "codigo": "TACAN",
+    "significado": "Sistema TACAN"
+  },
+  {
+    "codigo": "TAF",
+    "significado": "Pronóstico de aeródromo (en clave meteorológica)"
+  },
+  {
+    "codigo": "TAIL",
+    "significado": "Viento de cola"
+  },
+  {
+    "codigo": "TAR",
+    "significado": "Radar de vigilancia de área terminal"
+  },
+  {
+    "codigo": "TAS",
+    "significado": "Velocidad verdadera"
+  },
+  {
+    "codigo": "TAX",
+    "significado": "Rodaje"
+  },
+  {
+    "codigo": "TC",
+    "significado": "Ciclón tropical"
+  },
+  {
+    "codigo": "TCAC",
+    "significado": "Centro de avisos de ciclones tropicales"
+  },
+  {
+    "codigo": "TCAS",
+    "significado": "RA† (debe pronunciarse “TI-CAS-AR-EY”) Aviso de resolución del sistema de alerta de tránsito y anticolisión"
+  },
+  {
+    "codigo": "TCH",
+    "significado": "Altura de franqueamiento del umbral"
+  },
+  {
+    "codigo": "TCU",
+    "significado": "Cumulus acastillados"
+  },
+  {
+    "codigo": "TDO",
+    "significado": "Tornado"
+  },
+  {
+    "codigo": "TDZ",
+    "significado": "Zona de toma de contacto"
+  },
+  {
+    "codigo": "TECR",
+    "significado": "Motivos técnicos"
+  },
+  {
+    "codigo": "TEL",
+    "significado": "Teléfono"
+  },
+  {
+    "codigo": "TEMPO",
+    "significado": "Temporal o temporalmente"
+  },
+  {
+    "codigo": "TF",
+    "significado": "Derrota a punto de referencia"
+  },
+  {
+    "codigo": "TFC",
+    "significado": "Tráfico"
+  },
+  {
+    "codigo": "TGL",
+    "significado": "Aterrizaje y despegue inmediato"
+  },
+  {
+    "codigo": "TGS",
+    "significado": "Sistema de guía para el rodaje"
+  },
+  {
+    "codigo": "THR",
+    "significado": "Umbral"
+  },
+  {
+    "codigo": "THRU",
+    "significado": "Por entre, por mediación de"
+  },
+  {
+    "codigo": "THU",
+    "significado": "Jueves"
+  },
+  {
+    "codigo": "TIBA",
+    "significado": "Radiodifusión en vuelo de información sobre el tránsito aéreo"
+  },
+  {
+    "codigo": "TIL",
+    "significado": "Hasta"
+  },
+  {
+    "codigo": "TIP.",
+    "significado": ". . Hasta pasar . . . (seguida del lugar)"
+  },
+  {
+    "codigo": "TKOF",
+    "significado": "Despegue"
+  },
+  {
+    "codigo": "TL",
+    "significado": ". . . Hasta (seguida de la hora a la que se pronostica que terminará el cambio meteorológico)"
+  },
+  {
+    "codigo": "TLOF",
+    "significado": "Área de toma de contacto y de elevación inicial"
+  },
+  {
+    "codigo": "TMA",
+    "significado": "Área de control terminal"
+  },
+  {
+    "codigo": "TN",
+    "significado": ". . . Temperatura mínima (seguida por cifras en TAF)"
+  },
+  {
+    "codigo": "TNA",
+    "significado": "Altitud de viraje"
+  },
+  {
+    "codigo": "TNH",
+    "significado": "Altura de viraje"
+  },
+  {
+    "codigo": "TO",
+    "significado": ". . . A . . . (seguida del lugar)"
+  },
+  {
+    "codigo": "TOC",
+    "significado": "Cima de la subida"
+  },
+  {
+    "codigo": "TODA",
+    "significado": "Distancia de despegue disponible"
+  },
+  {
+    "codigo": "TODAH",
+    "significado": "Distancia de despegue disponible para helicópteros"
+  },
+  {
+    "codigo": "TOP",
+    "significado": "Cima de nubes"
+  },
+  {
+    "codigo": "TORA",
+    "significado": "Recorrido de despegue disponible"
+  },
+  {
+    "codigo": "TOX",
+    "significado": "Tóxico"
+  },
+  {
+    "codigo": "TP",
+    "significado": "Punto de viraje"
+  },
+  {
+    "codigo": "TR",
+    "significado": "Derrota"
+  },
+  {
+    "codigo": "TRA",
+    "significado": "Espacio aéreo temporalmente reservado"
+  },
+  {
+    "codigo": "TRANS",
+    "significado": "Transmitir o transmisor"
+  },
+  {
+    "codigo": "TREND",
+    "significado": "Pronóstico de tendencia"
+  },
+  {
+    "codigo": "TRG",
+    "significado": "Instrucción"
+  },
+  {
+    "codigo": "TRL",
+    "significado": "Nivel de transición"
+  },
+  {
+    "codigo": "TROP",
+    "significado": "Tropopausa"
+  },
+  {
+    "codigo": "TS",
+    "significado": "sola significa que se oyen truenos pero no se observa ninguna precipitación en el aeródromo)"
+  },
+  {
+    "codigo": "TSUNAMI",
+    "significado": "Tsunami (se emplea en los avisos de aeródromo)"
+  },
+  {
+    "codigo": "TT",
+    "significado": "Teletipo"
+  },
+  {
+    "codigo": "TUE",
+    "significado": "Martes"
+  },
+  {
+    "codigo": "TURB",
+    "significado": "Turbulencia T-VASIS† (debe pronunciarse “TI-VASIS”) Sistema visual indicador de pendiente de aproximación en T"
+  },
+  {
+    "codigo": "TVE",
+    "significado": "Error vertical total"
+  },
+  {
+    "codigo": "TVOR",
+    "significado": "VOR terminal"
+  },
+  {
+    "codigo": "TWR",
+    "significado": "Torre de control de aeródromo o control de aeródromo"
+  },
+  {
+    "codigo": "TWY",
+    "significado": "Calle de rodaje"
+  },
+  {
+    "codigo": "TX",
+    "significado": ". . . Temperatura máxima (seguida por cifras en TAF)"
+  },
+  {
+    "codigo": "TXL",
+    "significado": "Calle de acceso"
+  },
+  {
+    "codigo": "TXT",
+    "significado": "Texto [cuando se usa esta abreviatura para pedir repetición, el signo de interrogación (IMI) precede a la abreviatura, por ejemplo,"
+  },
+  {
+    "codigo": "TYP",
+    "significado": "Tipo de aeronave"
+  },
+  {
+    "codigo": "TYPH",
+    "significado": "Tifón como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "U",
+    "significado": "En aumento (tendencia del RVR durante los 10 minutos previos)"
+  },
+  {
+    "codigo": "U/S",
+    "significado": "Inutilizable"
+  },
+  {
+    "codigo": "UA",
+    "significado": "Aeronaves no tripuladas"
+  },
+  {
+    "codigo": "UAB",
+    "significado": "Hasta ser notificado por . . ."
+  },
+  {
+    "codigo": "UAC",
+    "significado": "Centro de control de área superior"
+  },
+  {
+    "codigo": "UAR",
+    "significado": "Ruta aérea superior"
+  },
+  {
+    "codigo": "UAS",
+    "significado": "Sistema de aeronaves no tripuladas"
+  },
+  {
+    "codigo": "UDF",
+    "significado": "Estación radiogoniométrica de frecuencia ultraalta"
+  },
+  {
+    "codigo": "UFN",
+    "significado": "Hasta nuevo aviso"
+  },
+  {
+    "codigo": "UHDT",
+    "significado": "Imposibilidad de ascender por causa del tránsito"
+  },
+  {
+    "codigo": "UHF",
+    "significado": "Frecuencia ultraalta [300 a 3 000 MHz]"
+  },
+  {
+    "codigo": "UIC",
+    "significado": "Centro de región superior de información de vuelo"
+  },
+  {
+    "codigo": "UIR",
+    "significado": "Región superior de información de vuelo"
+  },
+  {
+    "codigo": "ULM",
+    "significado": "Aeronave ultraligera motorizada"
+  },
+  {
+    "codigo": "ULR",
+    "significado": "Radio de acción excepcionalmente grande"
+  },
+  {
+    "codigo": "UNA",
+    "significado": "Imposible"
+  },
+  {
+    "codigo": "UNAP",
+    "significado": "Imposible conceder aprobación"
+  },
+  {
+    "codigo": "UNL",
+    "significado": "Ilimitado"
+  },
+  {
+    "codigo": "UNREL",
+    "significado": "Inseguro, no fiable"
+  },
+  {
+    "codigo": "UP",
+    "significado": "Precipitación no identificada (utilizada en"
+  },
+  {
+    "codigo": "UTA",
+    "significado": "Área superior de control"
+  },
+  {
+    "codigo": "UTC",
+    "significado": "Tiempo universal coordinado V . . . V . . . Variaciones respecto a la dirección media del viento (precedida y seguida por cifras en METAR/SPECI p. ej., 350V070)"
+  },
+  {
+    "codigo": "VA",
+    "significado": "Rumbo de la aeronave hasta una altitud"
+  },
+  {
+    "codigo": "VAAC",
+    "significado": "Centro de avisos de cenizas volcánicas"
+  },
+  {
+    "codigo": "VAC",
+    "significado": ". . . Carta de aproximación visual (seguida del nombre/título)"
+  },
+  {
+    "codigo": "VAL",
+    "significado": "En los valles"
+  },
+  {
+    "codigo": "VAN",
+    "significado": "Camión de control de pista"
+  },
+  {
+    "codigo": "VAR",
+    "significado": "Radiofaro direccional audiovisual"
+  },
+  {
+    "codigo": "VASIS",
+    "significado": "Sistema visual indicador de pendiente de aproximación"
+  },
+  {
+    "codigo": "VC",
+    "significado": ". . . Inmediaciones del aeródromo (seguida de"
+  },
+  {
+    "codigo": "VCY",
+    "significado": "Inmediaciones"
+  },
+  {
+    "codigo": "VDF",
+    "significado": "Estación radiogoniométrica de muy alta frecuencia"
+  },
+  {
+    "codigo": "VER",
+    "significado": "Vertical"
+  },
+  {
+    "codigo": "VFR",
+    "significado": "Reglas de vuelo visual"
+  },
+  {
+    "codigo": "VHF",
+    "significado": "Muy alta frecuencia [30 a 300 MHz]"
+  },
+  {
+    "codigo": "VI",
+    "significado": "Rumbo de la aeronave hasta un punto de interceptación"
+  },
+  {
+    "codigo": "VIP",
+    "significado": "Persona muy importante"
+  },
+  {
+    "codigo": "VIS",
+    "significado": "Visibilidad"
+  },
+  {
+    "codigo": "VLF",
+    "significado": "Muy baja frecuencia [3 a 30 kHz]"
+  },
+  {
+    "codigo": "VLR",
+    "significado": "De muy larga distancia"
+  },
+  {
+    "codigo": "VM",
+    "significado": "Rumbo de la aeronave hasta una terminación manual"
+  },
+  {
+    "codigo": "VMC",
+    "significado": "Condiciones meteorológicas de vuelo visual"
+  },
+  {
+    "codigo": "VNAV",
+    "significado": "(debe pronunciarse “VI-NAV”) navegación vertical"
+  },
+  {
+    "codigo": "VOL",
+    "significado": ". . . Volumen (seguido de I, II . . .)"
+  },
+  {
+    "codigo": "VOLMET",
+    "significado": "Información meteorológica para aeronaves en vuelo"
+  },
+  {
+    "codigo": "VOR",
+    "significado": "Radiofaro omnidireccional VHF"
+  },
+  {
+    "codigo": "VORTAC",
+    "significado": "VOR y TACAN combinados"
+  },
+  {
+    "codigo": "VOT",
+    "significado": "Instalación de pruebas del equipo VOR de a bordo"
+  },
+  {
+    "codigo": "VPA",
+    "significado": "Ángulo de trayectoria vertical"
+  },
+  {
+    "codigo": "VPT",
+    "significado": "Maniobra visual con derrota prescrita"
+  },
+  {
+    "codigo": "VRB",
+    "significado": "Variable"
+  },
+  {
+    "codigo": "VSA",
+    "significado": "Por referencia visual al terreno"
+  },
+  {
+    "codigo": "VSP",
+    "significado": "Velocidad vertical"
+  },
+  {
+    "codigo": "VTF",
+    "significado": "Vector a final"
+  },
+  {
+    "codigo": "VTOL",
+    "significado": "Despegue y aterrizaje verticales"
+  },
+  {
+    "codigo": "VV",
+    "significado": ". . . Visibilidad vertical (seguida por cifras en METAR/SPECI y TAF) W"
+  },
+  {
+    "codigo": "W",
+    "significado": "Blanco como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  },
+  {
+    "codigo": "WAAS",
+    "significado": "Sistema de aumentación de área amplia"
+  },
+  {
+    "codigo": "WAC",
+    "significado": ". . . Carta aeronáutica mundial — OACI 1:1 000 000 (seguida del nombre/título)"
+  },
+  {
+    "codigo": "WAFC",
+    "significado": "Centro mundial de pronósticos de área"
+  },
+  {
+    "codigo": "WB",
+    "significado": "Dirección oeste"
+  },
+  {
+    "codigo": "WBAR",
+    "significado": "Luces de barra de ala"
+  },
+  {
+    "codigo": "WDI",
+    "significado": "Indicador de la dirección del viento"
+  },
+  {
+    "codigo": "WDSPR",
+    "significado": "Extenso"
+  },
+  {
+    "codigo": "WED",
+    "significado": "Miércoles"
+  },
+  {
+    "codigo": "WEF",
+    "significado": "Con efecto a partir de WGS-84 Sistema Geodésico Mundial — 1984"
+  },
+  {
+    "codigo": "WI",
+    "significado": "Dentro de o dentro de un margen de . . ."
+  },
+  {
+    "codigo": "WID",
+    "significado": "Anchura o ancho"
+  },
+  {
+    "codigo": "WIE",
+    "significado": "Con efecto inmediato"
+  },
+  {
+    "codigo": "WILCO",
+    "significado": "Cumpliré"
+  },
+  {
+    "codigo": "WIND",
+    "significado": "Viento"
+  },
+  {
+    "codigo": "WIP",
+    "significado": "Obras en progreso"
+  },
+  {
+    "codigo": "WKN",
+    "significado": "Decrece o decreciendo"
+  },
+  {
+    "codigo": "WNW",
+    "significado": "Oestenoroeste"
+  },
+  {
+    "codigo": "WO",
+    "significado": "Sin"
+  },
+  {
+    "codigo": "WPT",
+    "significado": "Punto de recorrido"
+  },
+  {
+    "codigo": "WRNG",
+    "significado": "Aviso"
+  },
+  {
+    "codigo": "WS",
+    "significado": "Cizalladura del viento"
+  },
+  {
+    "codigo": "WSPD",
+    "significado": "Velocidad del viento"
+  },
+  {
+    "codigo": "WSW",
+    "significado": "Oestesudoeste"
+  },
+  {
+    "codigo": "WT",
+    "significado": "Peso"
+  },
+  {
+    "codigo": "WTSPT",
+    "significado": "Tromba marina 1-16"
+  },
+  {
+    "codigo": "WWW",
+    "significado": "Worldwide web (Red mundial)"
+  },
+  {
+    "codigo": "WX",
+    "significado": "Condiciones meteorológica"
+  },
+  {
+    "codigo": "WXR",
+    "significado": "Radar metereológico X"
+  },
+  {
+    "codigo": "X",
+    "significado": "Cruce"
+  },
+  {
+    "codigo": "XBAR",
+    "significado": "Barra transversal (de sistema de iluminación de aproximación)"
+  },
+  {
+    "codigo": "XNG",
+    "significado": "Cruzando"
+  },
+  {
+    "codigo": "XS",
+    "significado": "Atmosféricos Y"
+  },
+  {
+    "codigo": "Y",
+    "significado": "Amarillo"
+  },
+  {
+    "codigo": "YCZ",
+    "significado": "Zona amarilla de precaución (iluminación de pista)"
+  },
+  {
+    "codigo": "YES",
+    "significado": "Sí (afirmativo) (para utilizar en AFS como señal de procedimiento)"
+  },
+  {
+    "codigo": "YR",
+    "significado": "Su (de usted) Z"
+  },
+  {
+    "codigo": "Z",
+    "significado": "Tiempo universal coordinado (en mensajes meteorológicos) como palabras habladas. enunciando cada letra en forma no fonética. del servicio móvil marítimo."
+  }
+]

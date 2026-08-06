@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:49Z",
+ "hf_metadata": {
+  "sha": "a0249d2fc9edd15cc21590753fb1a06701610ff0"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "vodofon/redmi",
+ "repo_type": "spaces",
+ "sha": "a0249d2fc9edd15cc21590753fb1a06701610ff0",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/vodofon/redmi"
+}

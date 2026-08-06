@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:59:40Z",
+ "hf_metadata": {
+  "sha": "0c179cca62505b81b53a43f902b5957e2768ded2"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "silveroxides/EmDashCounter",
+ "repo_type": "spaces",
+ "sha": "0c179cca62505b81b53a43f902b5957e2768ded2",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/silveroxides/EmDashCounter"
+}

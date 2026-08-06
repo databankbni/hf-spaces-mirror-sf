@@ -1,0 +1,106 @@
+{
+ "captured_at": "2026-08-04T13:34:19Z",
+ "hf_metadata": {
+  "_id": "6a4950b5e48400161b1fc4b2",
+  "author": "EcoTensors",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "pink",
+   "emoji": "✍️",
+   "license": "mit",
+   "pinned": false,
+   "python_version": 3.11,
+   "sdk": "gradio",
+   "title": "Automated Copywriting & Tone Transformer"
+  },
+  "createdAt": "2026-07-04T18:28:05.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://ecotensors-automatedcopywriting-tonetransformer.hf.space",
+  "id": "EcoTensors/automatedcopywriting-tonetransformer",
+  "lastModified": "2026-07-05T16:16:52.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "ecotensors-automatedcopywriting-tonetransformer.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "cc7d6138f495e1f386e9b3d90a1209954cb4527a",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "batch_input.jsonl"
+   },
+   {
+    "rfilename": "batch_output.jsonl"
+   },
+   {
+    "rfilename": "bulk_pipeline.py"
+   },
+   {
+    "rfilename": "cli.py"
+   },
+   {
+    "rfilename": "models.py"
+   },
+   {
+    "rfilename": "prompt_compiler.py"
+   },
+   {
+    "rfilename": "realtime_pipeline.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "run.py"
+   },
+   {
+    "rfilename": "sample_inputs.csv"
+   },
+   {
+    "rfilename": "test_pipeline.py"
+   }
+  ],
+  "subdomain": "ecotensors-automatedcopywriting-tonetransformer",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "EcoTensors/automatedcopywriting-tonetransformer",
+ "repo_type": "spaces",
+ "sha": "cc7d6138f495e1f386e9b3d90a1209954cb4527a",
+ "web_url": "https://huggingface.co/spaces/EcoTensors/automatedcopywriting-tonetransformer"
+}

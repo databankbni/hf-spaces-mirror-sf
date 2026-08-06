@@ -1,0 +1,10 @@
+// ensure roleId is sent
+        // (already in form data)
+        try {
+            if (staffId) {
+                await db.updateStaff(staffId, data);
+                this.showToast('Staff member updated');
+            } else {
+                await db.addStaff(data);
+                this.showToast('Staff member added');
+            }

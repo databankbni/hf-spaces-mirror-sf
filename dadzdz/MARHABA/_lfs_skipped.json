@@ -1,0 +1,20 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "fbf23ebe2a69099cfa48bd44ccfaf4e1bb101cbc3fc6edcc87b7e0c0a902c672",
+   "path": "data/demo.mp4",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmJmMjNlYmUyYTY5MDk5Y2ZhNDhiZDQ0Y2NmYWY0ZTFiYjEwMWNiYzNmYzZlZGNjODdiN2UwYzBhOTAyYzY3MgpzaXplIDExMTU5Nzc4MAo=",
+   "size": 111597780,
+   "url": "https://huggingface.co/spaces/dadzdz/MARHABA/resolve/34490ce999dd6a7eaa06276044fae0587455bfc6/data/demo.mp4"
+  },
+  {
+   "oid": "fbf23ebe2a69099cfa48bd44ccfaf4e1bb101cbc3fc6edcc87b7e0c0a902c672",
+   "path": "demo.mp4",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmJmMjNlYmUyYTY5MDk5Y2ZhNDhiZDQ0Y2NmYWY0ZTFiYjEwMWNiYzNmYzZlZGNjODdiN2UwYzBhOTAyYzY3MgpzaXplIDExMTU5Nzc4MAo=",
+   "size": 111597780,
+   "url": "https://huggingface.co/spaces/dadzdz/MARHABA/resolve/34490ce999dd6a7eaa06276044fae0587455bfc6/demo.mp4"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

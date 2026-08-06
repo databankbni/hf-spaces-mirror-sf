@@ -1,0 +1,10 @@
+torch
+transformers
+gradio
+moviepy==1.0.3
+Pillow
+soundfile
+numpy
+sentencepiece
+requests
+imageio_ffmpeg

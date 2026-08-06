@@ -1,0 +1,9 @@
+google/lyria-3-pro-preview	http_403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspac
+google/lyria-3-clip-preview	http_403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspac
+nvidia/nemotron-nano-12b-v2-vl:free	curl_error
+qwen/qwen3-next-80b-a3b-instruct:free	rate_limited_giveup
+qwen/qwen3-coder:free	rate_limited_giveup
+cognitivecomputations/dolphin-mistral-24b-venice-edition:free	rate_limited_giveup
+meta-llama/llama-3.3-70b-instruct:free	rate_limited_giveup
+meta-llama/llama-3.2-3b-instruct:free	rate_limited_giveup
+nousresearch/hermes-3-llama-3.1-405b:free	rate_limited_giveup

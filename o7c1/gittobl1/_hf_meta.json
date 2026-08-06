@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T16:44:52Z",
+ "hf_metadata": {
+  "sha": "c64dc6115ab81a94e5d87c3ec75c137d07b5b09e"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "o7c1/gittobl1",
+ "repo_type": "spaces",
+ "sha": "c64dc6115ab81a94e5d87c3ec75c137d07b5b09e",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/o7c1/gittobl1"
+}

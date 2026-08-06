@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:02:05Z",
+ "hf_metadata": {
+  "sha": "19d66d4d034adf55fb1291278beb4fe5845b2c70"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "chuarylee/AIEXPO",
+ "repo_type": "spaces",
+ "sha": "19d66d4d034adf55fb1291278beb4fe5845b2c70",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/chuarylee/AIEXPO"
+}

@@ -1,0 +1,124 @@
+{
+ "captured_at": "2026-08-05T02:52:23Z",
+ "hf_metadata": {
+  "_id": "6a7274c69e29af7fcfe9cd49",
+  "author": "DrCreepyData",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "indigo",
+   "emoji": "⚡",
+   "pinned": false,
+   "python_version": "3.12",
+   "sdk": "gradio",
+   "sdk_version": "6.22.0",
+   "title": "Creepcast Recent"
+  },
+  "createdAt": "2026-08-04T23:24:54.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://drcreepydata-creepcast-recent.hf.space",
+  "id": "DrCreepyData/creepcast-recent",
+  "lastModified": "2026-08-04T23:35:25.000Z",
+  "likes": 0,
+  "models": [
+   "BAAI/bge-small-en-v1.5",
+   "cross-encoder/ms-marco-MiniLM-L6-v2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "drcreepydata-creepcast-recent.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "errorMessage": "No @spaces.GPU function detected during startup",
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "zero-a10g"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "RUNTIME_ERROR"
+  },
+  "sdk": "gradio",
+  "sha": "fc6c20adf492800ad8a66ed13d60a49a95762326",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "cache/episode_index.idx"
+   },
+   {
+    "rfilename": "cache/episode_index_chunks.json"
+   },
+   {
+    "rfilename": "cache/episode_index_data.json"
+   },
+   {
+    "rfilename": "cache/episodes.json"
+   },
+   {
+    "rfilename": "cache/faiss_index.idx"
+   },
+   {
+    "rfilename": "cache/faiss_index_chunks.json"
+   },
+   {
+    "rfilename": "cache/faiss_index_posts.json"
+   },
+   {
+    "rfilename": "cache/last_updated.json"
+   },
+   {
+    "rfilename": "cache/tftc_posts.json"
+   },
+   {
+    "rfilename": "data_collector.py"
+   },
+   {
+    "rfilename": "rag_engine.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "update_posts.py"
+   }
+  ],
+  "subdomain": "drcreepydata-creepcast-recent",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 13539930
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "DrCreepyData/creepcast-recent",
+ "repo_type": "spaces",
+ "sha": "fc6c20adf492800ad8a66ed13d60a49a95762326",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/DrCreepyData/creepcast-recent"
+}

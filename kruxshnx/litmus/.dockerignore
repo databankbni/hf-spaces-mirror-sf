@@ -1,0 +1,48 @@
+# Keep the build context small and free of secrets. Anything the production
+# `next build` doesn't need is excluded.
+
+# dependencies & build output (reinstalled/rebuilt inside the image)
+node_modules
+.next
+out
+build
+
+# secrets & local env — NEVER ship these into an image layer
+.env
+.env.local
+.env*.local
+.env.production
+
+# vcs & CI
+.git
+.gitignore
+.gitattributes
+.github
+.husky
+
+# runtime artifacts & test output
+.litmus-runs
+tmp
+coverage
+test-results
+playwright-report
+blob-report
+*.tsbuildinfo
+
+# docs, tests & one-off scripts (not needed to build or run)
+docs
+tests
+scripts
+*.md
+LICENSE
+
+# editor & OS cruft
+.idea
+.vscode
+.DS_Store
+Thumbs.db
+
+# the deploy tooling itself
+Dockerfile
+.dockerignore
+docker-compose*.yml

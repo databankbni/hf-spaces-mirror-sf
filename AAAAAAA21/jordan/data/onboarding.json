@@ -1,0 +1,11 @@
+{
+  "priority_question": "What's your top priority right now?",
+  "reprompt_priorities_after_free_text": true,
+  "priorities": [
+    { "label": "1. Weight loss", "message": "Weight loss" },
+    { "label": "2. Energy boost", "message": "Energy boost" },
+    { "label": "3. Faster recovery", "message": "Faster recovery" },
+    { "label": "4. Sharper focus", "message": "Sharper focus" },
+    { "label": "5. Vitality", "message": "Vitality" }
+  ]
+}

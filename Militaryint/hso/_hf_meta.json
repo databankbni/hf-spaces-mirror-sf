@@ -1,0 +1,234 @@
+{
+ "captured_at": "2026-08-04T14:31:40Z",
+ "hf_metadata": {
+  "_id": "6a43d73ac2497caa4c0a6d7d",
+  "author": "Militaryint",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🛡️",
+   "pinned": false,
+   "sdk": "streamlit",
+   "sdk_version": "1.30.0",
+   "title": "VKN COMMAND CONSOLE"
+  },
+  "createdAt": "2026-06-30T14:48:26.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://militaryint-hso.hf.space",
+  "id": "Militaryint/hso",
+  "lastModified": "2026-07-31T18:40:41.000Z",
+  "likes": 1,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "militaryint-hso.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "500fc59ba41623ab226955a3c05217361530f849",
+   "stage": "RUNNING"
+  },
+  "sdk": "streamlit",
+  "sha": "500fc59ba41623ab226955a3c05217361530f849",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "HSO/2 WEEKS COURSE PREVIEW BRIEF2.docx"
+   },
+   {
+    "rfilename": "HSO/AFSOD Garrison Physical Security SOP.docx"
+   },
+   {
+    "rfilename": "HSO/BATCH 3 2 WEEK TTABLE.docx"
+   },
+   {
+    "rfilename": "HSO/CLASSIFIED CO BRIEF.docx"
+   },
+   {
+    "rfilename": "HSO/Exercise vigilant shadow.docx"
+   },
+   {
+    "rfilename": "HSO/FIELD MANUAL ANY DOMAIN SOPS.docx"
+   },
+   {
+    "rfilename": "HSO/HUMINT SOURCE OPS OPLAN 1.docx"
+   },
+   {
+    "rfilename": "HSO/HUMINT SOURCE OPS OPLAN 2.docx"
+   },
+   {
+    "rfilename": "HSO/INTELLIGENCE SUMMARY.docx"
+   },
+   {
+    "rfilename": "HSO/INTERIM REPORT ON TRAINING.docx"
+   },
+   {
+    "rfilename": "HSO/PPP/cd"
+   },
+   {
+    "rfilename": "HSO/STANDARD OPERATING PROCEDUR hague.docx"
+   },
+   {
+    "rfilename": "HSO/TEAM BATCH 3 DEBRIEF.docx"
+   },
+   {
+    "rfilename": "HSO/TEAM BATCH 3 OPS PITCH.docx"
+   },
+   {
+    "rfilename": "HSO/TEAM BATCH 3 SOP.docx"
+   },
+   {
+    "rfilename": "HSO/THE AL.docx"
+   },
+   {
+    "rfilename": "HSO/This Field Manual.docx"
+   },
+   {
+    "rfilename": "HSO/This is the Master Operational Booklet for the AFSOD INT Squad.docx"
+   },
+   {
+    "rfilename": "HSO/WEEK 1.docx"
+   },
+   {
+    "rfilename": "HSO/abc.txt"
+   },
+   {
+    "rfilename": "PPP/m"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "ZZZ/1784577959231_FM 1.pdf"
+   },
+   {
+    "rfilename": "ZZZ/1784577959231_FM 1_merged.pdf"
+   },
+   {
+    "rfilename": "ZZZ/5D_Doctrine_FOR_PARA_SF.pdf"
+   },
+   {
+    "rfilename": "ZZZ/AFSOD Garrison Physical Security SOP.docx"
+   },
+   {
+    "rfilename": "ZZZ/AFSOD_Field_Manual_A4.pdf"
+   },
+   {
+    "rfilename": "ZZZ/Combined_RAW1_then_Part2_then_RAW2.pdf"
+   },
+   {
+    "rfilename": "ZZZ/Core Benefits of 5Ds Framework.pdf"
+   },
+   {
+    "rfilename": "ZZZ/Exercise vigilant shadow.docx"
+   },
+   {
+    "rfilename": "ZZZ/FIELD MANUAL 1.03.docx"
+   },
+   {
+    "rfilename": "ZZZ/FIELD MANUAL 1.04.docx"
+   },
+   {
+    "rfilename": "ZZZ/FIELD MANUAL ANY DOMAIN SOPS.docx"
+   },
+   {
+    "rfilename": "ZZZ/FM 1.10.docx"
+   },
+   {
+    "rfilename": "ZZZ/FM 1.10.pdf"
+   },
+   {
+    "rfilename": "ZZZ/FM 1.pdf"
+   },
+   {
+    "rfilename": "ZZZ/HUMINT SOURCE OPS OPLAN 1.docx"
+   },
+   {
+    "rfilename": "ZZZ/HUMINT SOURCE OPS OPLAN 2.docx"
+   },
+   {
+    "rfilename": "ZZZ/INT WAR AND BOS 5D PAPER .pdf"
+   },
+   {
+    "rfilename": "ZZZ/INTERIM REPORT ON TRAINING.docx"
+   },
+   {
+    "rfilename": "ZZZ/Military_Operations_Planning_Logic.pdf"
+   },
+   {
+    "rfilename": "ZZZ/PROJECT ARMY.docx"
+   },
+   {
+    "rfilename": "ZZZ/Strategic Overview.pdf"
+   },
+   {
+    "rfilename": "ZZZ/Strategic_Overview_Doctrine.txt"
+   },
+   {
+    "rfilename": "ZZZ/TAC SOURCE FORM.pdf"
+   },
+   {
+    "rfilename": "ZZZ/This Field Manual.docx"
+   },
+   {
+    "rfilename": "ZZZ/This is the Master Operational Booklet for the AFSOD INT Squad.docx"
+   },
+   {
+    "rfilename": "ZZZ/by.txt"
+   },
+   {
+    "rfilename": "ZZZ/keshav1RH.html"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "auth_db.py"
+   },
+   {
+    "rfilename": "logo.png"
+   },
+   {
+    "rfilename": "logo1.png"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "vcmk.jpg"
+   }
+  ],
+  "subdomain": "militaryint-hso",
+  "tags": [
+   "streamlit",
+   "region:us"
+  ],
+  "usedStorage": 34846661
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Militaryint/hso",
+ "repo_type": "spaces",
+ "sha": "500fc59ba41623ab226955a3c05217361530f849",
+ "web_url": "https://huggingface.co/spaces/Militaryint/hso"
+}

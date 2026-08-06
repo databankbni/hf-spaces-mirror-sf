@@ -1,0 +1,77 @@
+{
+ "captured_at": "2026-08-04T14:32:16Z",
+ "hf_metadata": {
+  "_id": "6a49781f8a91d410b564c316",
+  "author": "Nour774",
+  "cardData": {
+   "colorFrom": "yellow",
+   "colorTo": "blue",
+   "emoji": "🐢",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Blacksky Api"
+  },
+  "createdAt": "2026-07-04T21:16:15.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://nour774-blacksky-api.hf.space",
+  "id": "Nour774/blacksky-api",
+  "lastModified": "2026-07-06T02:05:19.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "nour774-blacksky-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "aee961c630f18c94a63dca45e58191a6815e4e8d",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "server.js"
+   }
+  ],
+  "subdomain": "nour774-blacksky-api",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Nour774/blacksky-api",
+ "repo_type": "spaces",
+ "sha": "aee961c630f18c94a63dca45e58191a6815e4e8d",
+ "web_url": "https://huggingface.co/spaces/Nour774/blacksky-api"
+}

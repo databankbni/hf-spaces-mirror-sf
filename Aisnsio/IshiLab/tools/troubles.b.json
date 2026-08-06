@@ -1,0 +1,284 @@
+[
+{
+  "id": "food-stain",
+  "look": "dark", "place": ["floor","entrance"], "stone": ["marble","limestone","granite"],
+  "who": "daily",
+  "ja": {
+    "name": "飲食物のシミ（コーヒー・ワイン・醤油）",
+    "sub": "こぼした跡が輪郭のはっきりしたシミとして残る",
+    "tell": "こぼした形そのままに残り、時間が経つほど濃くなる。表面に凹凸はなく、色だけが変わっています。",
+    "cause": "石の細孔に液体が浸み込んだ状態です。無処理の石ほど短時間で入り、ライムストーンや大理石のような吸水率の高い石は1時間で定着します。使用者の使い方によって起きる「汚れ」であり、日常清掃で防げる種類のトラブルです。",
+    "ignore": "深く入るほど染抜きに時間がかかり、濃い色のシミは完全には戻らないこともあります。",
+    "fix": [
+      "こぼした直後であれば、擦らず吸い取る。擦ると細孔に押し込むことになります。",
+      "残ったシミには染抜き剤を原液〜2倍で塗布し、汚れが浮いたら拭き取って十分に水洗いする。",
+      "落ちにくい場合は湿布（ポルティス）にして時間をかけ、必要に応じてスチームを併用する。",
+      "乾燥後、撥油性のある表面保護剤を塗布して再発を防ぐ。",
+      "大理石で艶が引けている場合は、洗浄では戻らないため研磨での再生を検討する。"
+    ],
+    "materials": [
+      {"n":"染抜き剤（過酸化水素系）","r":"石に入り込んだ有機系のシミを分解する。原液〜2倍希釈"},
+      {"n":"表面保護剤（撥水・撥油）","r":"次にこぼしても浸み込まず、拭くだけで済む状態にする"}
+    ],
+    "mistake": "研磨剤入りの家庭用クレンザーで擦って、鏡面に細かい傷を入れてしまう例が多く見られます。また、染抜き剤は漂白作用があるため周囲の養生が必要です。",
+    "prevent": "飲食エリア・エントランスの石には表面保護剤を。「こぼしても拭けば済む」状態にするだけで、清掃スタッフの負担とクレームが激減します。"
+  },
+  "en": {
+    "name": "Food and drink stains",
+    "sub": "Spills that leave a sharply outlined mark in the stone",
+    "tell": "It keeps the shape of the spill and darkens with time. The surface is not damaged — only the colour has changed.",
+    "cause": "Liquid absorbed into the pores. Untreated stone takes it up fast, and absorbent stones like limestone and marble fix a stain within an hour. This is genuine use-related soiling — the kind daily practice can prevent.",
+    "ignore": "The deeper it goes the longer removal takes, and dark stains sometimes never fully recover.",
+    "fix": [
+      "Immediately after a spill, blot — do not rub. Rubbing drives it into the pores.",
+      "For a set stain, apply peroxide stain remover neat to 2× dilution, wipe when the stain lifts, and rinse thoroughly.",
+      "If stubborn, poultice it and give it time, with steam if needed.",
+      "Once dry, apply an oil-repellent surface protectant to prevent recurrence.",
+      "If marble has lost gloss, cleaning will not restore it — consider re-polishing."
+    ],
+    "materials": [
+      {"n":"Peroxide stain remover","r":"Breaks down organic staining inside the stone. Neat to 2× dilution"},
+      {"n":"Water- and oil-repellent surface protectant","r":"Makes the next spill wipe away instead of absorbing"}
+    ],
+    "mistake": "Scrubbing with an abrasive household cleanser and scratching a polished finish. Stain removers also bleach, so mask the surroundings.",
+    "prevent": "Protect stone in dining areas and entrances. Simply reaching the state where a spill wipes off cuts both cleaning workload and complaints dramatically."
+  }
+},
+{
+  "id": "acid-etch",
+  "look": "white", "place": ["floor","entrance","water"], "stone": ["marble","limestone"],
+  "who": "specialist",
+  "ja": {
+    "name": "酸焼け・艶引け（大理石の白いくもり）",
+    "sub": "大理石の鏡面が、部分的に白くぼやけて艶を失う",
+    "tell": "角度を変えて見ると、その部分だけ光が反射しない。触るとわずかにザラつく。洗っても、拭いても戻りません。",
+    "cause": "大理石・ライムストーンは炭酸カルシウムでできているため、酸に触れると表面が化学的に溶けます。酸性洗剤の誤使用、酸性雨、レモン・酢・炭酸飲料・トイレ用洗剤など日常の酸が原因です。汚れではなく表面の物理的な損傷です。",
+    "ignore": "範囲が広がると全面研磨が必要になり、費用が跳ね上がります。早期であれば部分研磨で戻せます。",
+    "fix": [
+      "原因となっている酸の使用を止める。清掃会社が使用中の薬剤を必ず確認してください。",
+      "洗浄では戻りません。ダイヤモンド研磨による再生が唯一の方法です。",
+      "番手を上げながら研磨し、周囲の艶と合わせる。範囲と石種により工程数が変わります。",
+      "研磨で使用した水が石に入るため、乾燥後に浸透性吸水防止剤を再塗布する。",
+      "以後は中性洗剤のみを使う運用に切り替え、清掃スタッフへ薬剤の指定を行う。"
+    ],
+    "materials": [
+      {"n":"ダイヤモンド研磨材","r":"番手を上げながら表面を再生する"},
+      {"n":"浸透性吸水防止剤","r":"研磨後の再処理。一度浸透したコートは研磨でも簡単には失われませんが、再塗布が確実です"},
+      {"n":"中性洗剤","r":"再発防止のための日常清掃用"}
+    ],
+    "mistake": "「白いくもり＝水垢」と判断して酸性洗浄剤をかけ、被害を一気に広げてしまう事故が最も多い。大理石かどうかの判別が、清掃現場で最も重要な判断です。",
+    "prevent": "浸透性吸水防止剤を塗っていても、酸・アルカリによる大理石の艶とびは防げません。防ぐ方法は「酸性洗剤を使わせないこと」だけです。ここは仕組みで管理する必要があります。"
+  },
+  "en": {
+    "name": "Acid etching / loss of gloss on marble",
+    "sub": "Polished marble goes dull and cloudy in patches",
+    "tell": "Viewed at an angle, that area no longer reflects light, and it feels slightly rough. Washing and wiping do nothing.",
+    "cause": "Marble and limestone are calcium carbonate, so acid dissolves the surface chemically. Misused acid cleaners, acid rain, lemon, vinegar, soft drinks and toilet cleaner all do it. This is physical damage, not soiling.",
+    "ignore": "As it spreads, full-area re-polishing becomes necessary and costs rise sharply. Caught early, a local polish restores it.",
+    "fix": [
+      "Stop the source of acid. Always audit what the cleaning contractor is currently using.",
+      "Cleaning will not recover it. Diamond polishing is the only route.",
+      "Polish through progressive grits until the gloss matches the surroundings; the number of passes depends on area and stone.",
+      "Polishing water enters the stone, so re-apply the penetrating inhibitor once dry.",
+      "Move the site to neutral detergent only and specify permitted chemicals to the cleaning team."
+    ],
+    "materials": [
+      {"n":"Diamond abrasives","r":"Restores the surface through progressive grits"},
+      {"n":"Penetrating water-absorption inhibitor","r":"Re-treatment after polishing. An established layer survives grinding surprisingly well, but re-application is the safe course"},
+      {"n":"Neutral detergent","r":"Daily cleaning, to stop it happening again"}
+    ],
+    "mistake": "By far the most common accident: reading the cloudiness as water scale, applying acid cleaner, and spreading the damage instantly. Telling marble from granite is the single most important judgement on a cleaning floor.",
+    "prevent": "A penetrating inhibitor does NOT prevent acid or alkali etching on marble. The only prevention is making sure acid cleaner is never used — which has to be managed as a system, not a reminder."
+  }
+},
+{
+  "id": "delamination",
+  "look": "flaking", "place": ["exterior","floor"], "stone": ["limestone","concrete","granite"],
+  "who": "specialist",
+  "ja": {
+    "name": "表層剥離・ポップアウト",
+    "sub": "石の表面が薄く浮き、パラパラと剥がれ落ちる",
+    "tell": "叩くと浮いた音がする。剥がれた裏側が白い粉状になっていることが多い。砂岩では層に沿って剥がれます。",
+    "cause": "二つの典型があります。①通気性のない塗膜（ワックス・樹脂コーティング）の下に水分が溜まり、逃げ場を失って表層を押し上げる。②砂岩・軟石で乾湿の繰り返しにより層間に隙間ができる。いずれも根本は石の中の水です。",
+    "ignore": "剥離は進行性です。落下の危険があり、外壁高所では安全上の問題に直結します。範囲が広がると張り替え以外の選択肢がなくなります。",
+    "fix": [
+      "浮き・剥離の範囲を打診で確定し、落下の危険がある箇所は先に安全処理を行う。",
+      "原因となっている塗膜が残っている場合は除去する。塗膜を残したまま何を塗っても再発します。",
+      "水の供給源を断ち、十分に乾燥させる。",
+      "欠損部を石種に合った材料で補修する（文化財・意匠部は専門判断が必要）。",
+      "通気性のある浸透性吸水防止剤で処理し、内部の水分が抜けられる状態を保つ。"
+    ],
+    "materials": [
+      {"n":"補修材（石種対応）","r":"欠損部の充填・成形"},
+      {"n":"浸透性吸水防止剤","r":"塗膜を作らず通気性を保ったまま吸水を止める。ここが塗膜系との決定的な違い"},
+      {"n":"防水・目地材","r":"水の供給源の遮断"}
+    ],
+    "mistake": "剥離を止めようとして、さらに塗膜系のコーティングを重ねること。通気が完全に止まり、剥離が加速します。原因が「塗膜」である以上、対策は塗膜ではありません。",
+    "prevent": "石には通気性のある浸透タイプを使う。ワックス・樹脂系の塗膜は、石の風合いを損なうだけでなく剥離の原因そのものです。"
+  },
+  "en": {
+    "name": "Surface delamination / pop-out",
+    "sub": "The face of the stone lifts in thin layers and flakes away",
+    "tell": "It sounds hollow when tapped, the back of a flake is often chalky white, and sandstone separates along its bedding.",
+    "cause": "Two typical routes. One: moisture trapped under a non-breathable film — wax or resin coating — with nowhere to go, pushing the surface off. Two: repeated wet-dry cycling opening the bedding planes of sandstone and soft stone. Both come back to water inside the stone.",
+    "ignore": "Delamination is progressive. Falling material is a genuine safety issue on high elevations, and once it spreads, replacement is the only option left.",
+    "fix": [
+      "Sound out the full extent of debonding and make anything at risk of falling safe first.",
+      "Remove any remaining film coating. Anything applied over a retained film will fail again.",
+      "Cut off the water source and dry the stone thoroughly.",
+      "Repair losses with materials matched to the stone (heritage and feature areas need specialist judgement).",
+      "Treat with a breathable penetrating inhibitor so internal moisture can still escape."
+    ],
+    "materials": [
+      {"n":"Stone-matched repair mortar","r":"Filling and forming losses"},
+      {"n":"Penetrating water-absorption inhibitor","r":"Stops absorption without forming a film, keeping the stone breathable — the decisive difference from film coatings"},
+      {"n":"Waterproofing and joint materials","r":"Cuts off the water source"}
+    ],
+    "mistake": "Trying to stop the flaking by applying another film coating over it. Breathability stops completely and the delamination accelerates. If the cause is a film, the answer is not another film.",
+    "prevent": "Use breathable penetrating products on stone. Wax and resin films not only change the character of the stone, they are the cause of delamination."
+  }
+},
+{
+  "id": "mortar-residue",
+  "look": "white", "place": ["exterior","floor","entrance"], "stone": ["granite","tile","limestone"],
+  "who": "guided",
+  "ja": {
+    "name": "モルタル・セメント汚れ（引渡し時）",
+    "sub": "新築・改修直後、石やタイルの柄が見えないほど白く汚れている",
+    "tell": "施工直後から出ている。目地際や貼り付け面に多く、爪で引っ掻くと硬い付着物として取れることがあります。",
+    "cause": "石張り施工時のモルタル・ノロ・セメント灰汁の付着。引渡し清掃の範囲で処理されるべきものですが、処理方法を誤ると石を傷めるため、管理会社側で受領前に確認しておきたい項目です。",
+    "ignore": "時間が経つほど硬化して落ちにくくなり、そのまま吸水すると白華の起点にもなります。引渡し前に処理するのが最も安価です。",
+    "fix": [
+      "石種を必ず確認する。大理石であれば酸性洗浄は使えません。",
+      "厚い付着はケレンで物理的に落とす。",
+      "目地・コンクリート部分に中和剤を先に塗って養生する。",
+      "酸性洗浄剤を希釈して塗布し、ブラシまたは洗浄機で処理する。",
+      "中和剤で中和し、汚水を全量回収して水洗いする。",
+      "乾燥後、浸透性吸水防止剤を塗布して以後の白華・汚れを予防する。"
+    ],
+    "materials": [
+      {"n":"酸性洗浄剤","r":"モルタル・セメント灰汁の除去。大理石には使用不可"},
+      {"n":"中和剤","r":"目地の事前養生と洗浄後の中和"},
+      {"n":"浸透性吸水防止剤","r":"引渡し後のトラブルを未然に防ぐ最も安価なタイミング"}
+    ],
+    "mistake": "引渡し清掃で酸洗いを行う際、目地を養生せず目地を痛める例が多く見られます。なお、既に浸透性吸水防止剤を処理してある石であれば、引渡し清掃の酸洗い程度でコートは壊れません。",
+    "prevent": "石張り前に保護処理を行っておくのが最善です。引渡し前の是正であれば施工者側の責任範囲で処理できるため、管理会社の費用負担がゼロで済みます。"
+  },
+  "en": {
+    "name": "Mortar and cement residue at handover",
+    "sub": "New or refurbished stone so clouded the pattern cannot be seen",
+    "tell": "Present from the moment of installation, concentrated near joints and bedding, and hard enough to scrape off with a fingernail.",
+    "cause": "Mortar, slurry and cement alkali deposited during installation. It belongs to the handover clean, but the wrong method damages the stone — so it is worth checking before you accept the building.",
+    "ignore": "It hardens with time and becomes far harder to remove, and once it absorbs water it seeds efflorescence. Dealing with it before handover is by far the cheapest option.",
+    "fix": [
+      "Confirm the stone type first. If it is marble, acid cleaning is off the table.",
+      "Scrape off heavy deposits mechanically.",
+      "Pre-treat joints and concrete with neutraliser.",
+      "Apply diluted acid cleaner and work it with brush or machine.",
+      "Neutralise, recover all waste water and rinse.",
+      "Once dry, apply the penetrating inhibitor to pre-empt future efflorescence and soiling."
+    ],
+    "materials": [
+      {"n":"Acid cleaner","r":"Removes mortar and cement alkali. Never on marble"},
+      {"n":"Neutraliser","r":"Protects joints beforehand, neutralises afterwards"},
+      {"n":"Penetrating water-absorption inhibitor","r":"The cheapest moment there is to prevent later trouble"}
+    ],
+    "mistake": "Acid washing at handover without masking the joints and damaging them. Note that stone already treated with a penetrating inhibitor is not harmed by a normal handover acid wash.",
+    "prevent": "Protective treatment before the stone is laid is best. Correcting it before handover keeps it inside the contractor's scope — at zero cost to the building owner."
+  }
+},
+{
+  "id": "coating-failure",
+  "look": "white", "place": ["floor","entrance"], "stone": ["marble","granite","limestone","tile"],
+  "who": "specialist",
+  "ja": {
+    "name": "既存コーティング・ワックスの白化／劣化",
+    "sub": "以前に塗った膜が白くなり、斑になり、歩行部だけ剥げている",
+    "tell": "人がよく歩く動線だけ艶がなく、隅は艶が残っている。爪や樹脂ヘラで引っ掻くと膜が削れる。濡らすと一時的に白さが消えます。",
+    "cause": "石の表面に塗膜（ワックス・樹脂コーティング）を作った場合の典型的な末路です。塗膜は摩擦と紫外線に弱く、歩行部から先に摩耗します。さらに通気が止まるため、下地の水分が逃げ場を失って膜の下で白濁・斑模様になります。",
+    "ignore": "斑と摩耗が進むほど、除去にかかる費用が増えます。放置すればポップアウト（表層剥離）に進行します。",
+    "fix": [
+      "既存の膜の種類を特定する（ワックス系・樹脂系・不明）。ここで方針が変わります。",
+      "剥離剤またはポリッシャーで既存の膜を全面除去する。部分的に残すと必ず斑になります。",
+      "中和・汚水回収を行い、石を十分に乾燥させる。",
+      "鏡面が損なわれている場合はダイヤモンド研磨で再生する。",
+      "以後は塗膜を作らない浸透タイプへ切り替える。浸透性吸水防止剤＋必要に応じて表面保護剤のダブルコート。"
+    ],
+    "materials": [
+      {"n":"剥離剤","r":"既存塗膜の全面除去"},
+      {"n":"浸透性吸水防止剤","r":"塗膜を作らず内部に浸透層をつくる。摩擦で削れても効果が残る"},
+      {"n":"表面保護剤","r":"必要に応じて浸透タイプの上に重ね、防汚性を追加する"}
+    ],
+    "mistake": "白化した膜の上から新しいワックスを重ねること。一時的にごまかせても、次の周期でさらに厚い斑になります。「毎年ワックスを塗り直す」運用そのものが、費用を積み上げる原因になっています。",
+    "prevent": "塗膜ではなく浸透層で守る方式へ切り替えると、年次のワックス費用が不要になり、再施工目安は床で5年、外壁で10年程度に伸びます。"
+  },
+  "en": {
+    "name": "Failed wax or coating film",
+    "sub": "An older applied film gone white, blotchy and worn off along walking lines",
+    "tell": "Gloss is missing exactly where people walk while corners still shine, a blade scrapes film off, and wetting temporarily clears the whiteness.",
+    "cause": "The standard end state for any film built on top of stone. Films are weak against abrasion and UV, so traffic lanes wear first. Because breathability stops, substrate moisture has nowhere to go and clouds or blotches under the film.",
+    "ignore": "The more blotching and wear, the more removal costs. Left long enough, it progresses to pop-out.",
+    "fix": [
+      "Identify the existing film — wax, resin, or unknown. The approach depends on it.",
+      "Strip the film completely, chemically or by machine. Leaving patches guarantees a blotchy result.",
+      "Neutralise, recover the waste and dry the stone thoroughly.",
+      "Where the polish is damaged, restore it by diamond polishing.",
+      "Switch to a penetrating system that builds no film — inhibitor plus, where useful, a surface protectant."
+    ],
+    "materials": [
+      {"n":"Stripper","r":"Complete removal of the existing film"},
+      {"n":"Penetrating water-absorption inhibitor","r":"Builds a layer inside instead of a film on top; keeps working even as the surface wears"},
+      {"n":"Surface protectant","r":"Optional top coat over the penetrating layer for extra stain resistance"}
+    ],
+    "mistake": "Applying fresh wax over the whitened film. It hides the problem for one cycle and comes back thicker and blotchier. The annual re-wax routine is itself the cost driver.",
+    "prevent": "Switching from film to penetrating protection removes the annual wax cost entirely, and stretches re-treatment intervals to roughly 5 years on floors and 10 on facades."
+  }
+},
+{
+  "id": "slip",
+  "look": "other", "place": ["floor","entrance","water"], "stone": ["granite","marble","tile"],
+  "who": "specialist",
+  "ja": {
+    "name": "床が滑る（防滑不足）",
+    "sub": "雨天時や水回りで、石・タイルの床が滑りやすい",
+    "tell": "エントランス、階段、浴室・厨房まわりで、濡れると急に滑る。鏡面仕上げやコーティング直後に多い。",
+    "cause": "鏡面仕上げの石や吸水の少ないタイルは、濡れると水膜ができて摩擦係数が下がります。塗膜系コーティングやワックスを重ねている場合はさらに滑りやすくなります。ビル管理では転倒事故の直接的なリスク要因です。",
+    "ignore": "転倒事故は施設管理者の責任問題に直結します。事故が起きてからの対応は、予防処理とは比較にならない負担になります。",
+    "fix": [
+      "滑りやすい範囲と条件（雨天時・清掃直後・特定の動線）を特定する。",
+      "原因が塗膜・ワックスであれば、まずそれを除去する。多くの場合これだけで改善します。",
+      "石種とデザインを確認のうえ、防滑処理（表面のごく微細な凹凸形成）を行う。",
+      "防滑処理後は凹凸に汚れが溜まりやすくなるため、凹凸を埋めない防汚剤を選定して併用する。",
+      "日常清掃の手順（濯ぎ水を残さない・使用薬剤）を清掃スタッフに指導する。"
+    ],
+    "materials": [
+      {"n":"防滑処理剤","r":"意匠を保ったまま摩擦係数を上げる"},
+      {"n":"防汚剤（凹凸を埋めないタイプ）","r":"防滑処理後の汚れ溜まりを防ぐ。凹凸を埋めると防滑の意味がなくなるため、選定と拭き取りが重要"},
+      {"n":"中性洗剤","r":"日常清掃用"}
+    ],
+    "mistake": "滑り対策として、かえって塗膜系のコーティングを重ねてしまうこと。多くの場合、滑りは悪化します。また防滑処理後に一般の防汚剤を厚塗りして凹凸を埋め、処理を無意味にしてしまう例もあります。",
+    "prevent": "エントランス・階段・水回りは、設計段階で仕上げを選ぶのが最善です。既存であれば、防滑処理＋適切な防汚剤の組み合わせで、意匠を変えずに対応できます。"
+  },
+  "en": {
+    "name": "Slippery floors",
+    "sub": "Stone and tile floors that become slippery in rain or wet areas",
+    "tell": "Entrances, stairs, bathrooms and kitchen routes turn slippery the moment they are wet — most often on polished finishes or right after coating.",
+    "cause": "Polished stone and low-absorption tile form a water film when wet, dropping the friction coefficient. Wax and film coatings make it worse. In building management this is a direct fall-risk factor.",
+    "ignore": "A fall becomes a facility-liability matter. Responding after an incident costs incomparably more than preventing it.",
+    "fix": [
+      "Define where and when it is slippery — rain, immediately after cleaning, specific routes.",
+      "If wax or film is the cause, strip it first. That alone often resolves it.",
+      "Confirm the stone and the design intent, then apply anti-slip treatment (creating very fine surface texture).",
+      "Because texture traps soiling, pair it with a protectant that does not fill the texture.",
+      "Instruct the cleaning team on procedure — no residual rinse water, permitted chemicals."
+    ],
+    "materials": [
+      {"n":"Anti-slip treatment","r":"Raises the friction coefficient without changing the look"},
+      {"n":"Non-filling stain protectant","r":"Prevents soiling in the new texture. Filling the texture defeats the treatment, so product choice and wipe-off matter"},
+      {"n":"Neutral detergent","r":"Daily cleaning"}
+    ],
+    "mistake": "Adding another film coating in the name of slip resistance — usually making it worse. Or over-applying an ordinary protectant after anti-slip treatment, filling the texture and voiding the work.",
+    "prevent": "For entrances, stairs and wet areas the best answer is finish selection at design stage. On existing floors, anti-slip treatment plus the right protectant solves it without altering the design."
+  }
+}
+]

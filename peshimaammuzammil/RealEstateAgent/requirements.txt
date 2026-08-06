@@ -1,0 +1,7 @@
+gradio>=5.9.1
+pydantic>=2.10.6
+google-genai
+sarvamai
+numpy
+audioop-lts; python_version>='3.13'
+pillow>=10.4.0

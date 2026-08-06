@@ -1,0 +1,51 @@
+async deletePayment(id) {
+        ... (existing code)
+    }
+
+    // Roles
+    getRoles() {
+        return this.data.roles || [];
+    }
+
+    async addRole(role) {
+        role.id = 'ROLE-' + Date.now();
+        role.createdAt = new Date().toISOString();
+        role.permissions = role.permissions || [];
+        try {
+            await this.syncToServer('add_role', role);
+            this.data.roles.push(role);
+            this.notifyListeners();
+            return role;
+        } catch (e) {
+            console.error('Failed to add role:', e);
+            throw e;
+        }
+    }
+
+    async updateRole(id, updates) {
+        const idx = this.data.roles?.findIndex(r => r.id === id);
+        if (idx !== -1) {
+            const updated = { ...this.data.roles[idx], ...updates };
+            try {
+                await this.syncToServer('update_role', updated);
+                this.data.roles[idx] = updated;
+                this.notifyListeners();
+                return updated;
+            } catch (e) {
+                console.error('Failed to update role:', e);
+                throw e;
+            }
+        }
+        return null;
+    }
+
+    async deleteRole(id) {
+        try {
+            await this.syncToServer('delete_role', { id });
+            this.data.roles = this.data.roles?.filter(r => r.id !== id);
+            this.notifyListeners();
+        } catch (e) {
+            console.error('Failed to delete role:', e);
+            throw e;
+        }
+    }

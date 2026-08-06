@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block title %}Diagnosis Results | LeafSense{% endblock %}
+
+{% block content %}
+<section class="page-section">
+    <div class="container">
+        <div class="page-header">
+            <span class="page-badge">📋 Diagnosis Complete</span>
+            <h1>Your Results</h1>
+        </div>
+
+        <div class="result-grid">
+            <!-- Left: Uploaded Image -->
+            <div class="result-image-card">
+                <img src="{{ url_for('static', filename=image_path) }}" alt="Uploaded leaf">
+                <div class="result-image-info">Uploaded leaf image</div>
+            </div>
+
+            <!-- Right: Diagnosis Details -->
+            <div class="result-details-card">
+                <div class="result-header">
+                    <h2>{{ top.plant }} -> {{ top.disease }}</h2>
+                    <p class="result-plant-name">{{ top.class_name }}</p>
+                    {% if disease_info and disease_info.severity %}
+                    <span class="severity-badge severity-{{ disease_info.severity }}">{{ disease_info.severity |
+                        capitalize }}</span>
+                    {% endif %}
+                </div>
+
+                <!-- Confidence -->
+                <div class="confidence-section">
+                    <div class="confidence-label">
+                        <span>Confidence</span>
+                        <span>{{ top.confidence }}%</span>
+                    </div>
+                    <div class="confidence-bar">
+                        <div class="confidence-fill" data-width="{{ top.confidence }}"></div>
+                    </div>
+                </div>
+
+                <!-- Top-3 Predictions -->
+                <div class="top-predictions">
+                    <h4>Top 3 Predictions</h4>
+                    {% for r in results %}
+                    <div class="prediction-chip">
+                        <span class="pred-name">#{{ loop.index }} {{ r.plant }} -> {{ r.disease }}</span>
+                        <span class="pred-conf">{{ r.confidence }}%</span>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- Disease Info -->
+                {% if disease_info %}
+                <div class="disease-info-box">
+                    <h4>📋 Disease Information</h4>
+                    <div class="info-row">
+                        <div class="info-label">Description</div>
+                        <div class="info-value">{{ disease_info.description }}</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Treatment</div>
+                        <div class="info-value">{{ disease_info.treatment }}</div>
+                    </div>
+                </div>
+                {% endif %}
+
+                <div class="result-action">
+                    <a href="{{ url_for('diagnose') }}" class="btn btn-primary btn-lg">🔄 Analyze Another Leaf</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

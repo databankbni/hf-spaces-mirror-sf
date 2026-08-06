@@ -1,0 +1,409 @@
+[
+  {
+    "id": "weight-optimization",
+    "type": "program",
+    "name": "Weight Optimization",
+    "status": "active",
+    "price_from": "$299/mo",
+    "url": "https://aryvv-staging.web.app/programs/weight",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=weight",
+    "tagline": "Not a diet. A metabolic reset.",
+    "stat_highlight": "87% report sustained results at 6 mo.",
+    "physician_oversight": "Board-certified oversight",
+    "goals": [
+      "lose weight",
+      "metabolic health",
+      "appetite control",
+      "body composition",
+      "stubborn cravings"
+    ],
+    "keywords": [
+      "semaglutide",
+      "tirzepatide",
+      "glp-1",
+      "weight loss",
+      "obesity",
+      "overweight",
+      "cravings",
+      "scale stuck",
+      "metabolism"
+    ],
+    "treatments": [
+      "Semaglutide",
+      "Tirzepatide",
+      "GLP-1 agonists"
+    ],
+    "includes": [
+      "GLP-1 Therapy (Semaglutide/Tirzepatide)",
+      "Metabolic Support Stack (NAD+, B12, amino acids)",
+      "Quarterly Labs & Physician Review",
+      "Progress Tracking & Biomarker Dashboard",
+      "1:1 Coaching Support",
+      "2-Day Nationwide Delivery"
+    ],
+    "intake_steps": "Set baseline → Define goals → Physician review → Receive custom protocol",
+    "description": "Physician-guided protocols using GLP-1 therapies and advanced metabolic support — each plan built around your labs, your history, and your goals."
+  },
+  {
+    "id": "longevity-protocol",
+    "type": "program",
+    "name": "Longevity Protocol",
+    "status": "active",
+    "price_from": "$349/mo",
+    "url": "https://aryvv-staging.web.app/programs/longevity",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=longevity",
+    "tagline": "Live longer. Function better.",
+    "stat_highlight": "12+ biomarkers tracked quarterly",
+    "physician_oversight": "Functional medicine oversight",
+    "goals": [
+      "longevity",
+      "anti-aging",
+      "energy",
+      "biomarker optimization",
+      "heart health",
+      "cardiovascular"
+    ],
+    "keywords": [
+      "nad+",
+      "longevity",
+      "anti-aging",
+      "biomarkers",
+      "cellular repair",
+      "low energy",
+      "aging",
+      "heart health",
+      "cardiovascular",
+      "cardiac",
+      "cholesterol"
+    ],
+    "treatments": [
+      "NAD+",
+      "HRT",
+      "peptides (BPC-157",
+      "TB-500",
+      "Sermorelin",
+      "CJC-1295)"
+    ],
+    "includes": [
+      "NAD+ Restoration (IV or subcutaneous)",
+      "Hormonal Optimization (HRT)",
+      "Peptide Therapy",
+      "Comprehensive Quarterly Labs",
+      "Senolytic & Anti-Aging Compounds",
+      "Annual Deep Review"
+    ],
+    "intake_steps": "Share health history → Define longevity goals → Physician review & lab order → Protocol delivered",
+    "description": "Evidence-based longevity protocols including NAD+ therapies, metabolic panels, and physician-supervised biomarker optimization."
+  },
+  {
+    "id": "performance-recovery-program",
+    "type": "program",
+    "name": "Performance/Recovery Program",
+    "status": "active",
+    "price_from": "$279/mo",
+    "url": "https://aryvv-staging.web.app/programs/performance",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=performance",
+    "tagline": "Recovery is the new performance.",
+    "stat_highlight": "48 hr faster recovery reported at 60 days",
+    "physician_oversight": "Sports medicine oversight",
+    "goals": [
+      "performance",
+      "recovery",
+      "athletic recovery",
+      "enhance performance"
+    ],
+    "keywords": [
+      "bpc-157",
+      "tb-500",
+      "athlete",
+      "recovery",
+      "inflammation",
+      "training",
+      "sports"
+    ],
+    "treatments": [
+      "BPC-157",
+      "TB-500",
+      "GH secretagogues",
+      "testosterone optimization"
+    ],
+    "includes": [
+      "BPC-157 & TB-500 Tissue Repair",
+      "Growth Hormone Secretagogues",
+      "Testosterone Optimization",
+      "IV Recovery Therapy",
+      "Anti-Inflammatory Stack",
+      "30-Day Check-in & Protocol Adjustment"
+    ],
+    "intake_steps": "Tell us about training → Define performance goals → Physician review → Protocol ships within 48 hours",
+    "description": "Athletic performance and body composition programs combining peptide therapies with structured monitoring and physician protocols."
+  },
+  {
+    "id": "fertility",
+    "type": "program",
+    "name": "Fertility",
+    "status": "active",
+    "price_from": "$329/mo",
+    "url": "https://aryvv-staging.web.app/programs/fertility",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=fertility",
+    "tagline": "Your body. Ready when you are.",
+    "stat_highlight": "Hormonal optimization within 6 months (both partners)",
+    "physician_oversight": "Reproductive medicine oversight",
+    "goals": [
+      "fertility",
+      "conception",
+      "reproductive health"
+    ],
+    "keywords": [
+      "fertility",
+      "conceive",
+      "pcos",
+      "ivf",
+      "hcg",
+      "clomiphene",
+      "reproductive"
+    ],
+    "treatments": [
+      "CoQ10",
+      "inositol",
+      "hCG",
+      "clomiphene",
+      "progesterone support"
+    ],
+    "includes": [
+      "Reproductive Hormone Panel",
+      "CoQ10 & Mitochondrial Support",
+      "Inositol & Cycle Regulation",
+      "Progesterone & Luteal Support",
+      "Male Partner Protocol",
+      "60-Day Monitoring Cycle"
+    ],
+    "intake_steps": "Share reproductive history → Timeline and goals → Physician review & lab order → Protocol begins within 48 hours of labs",
+    "description": "Comprehensive fertility support with hormone optimization, nutritional guidance, and physician-supervised treatment protocols."
+  },
+  {
+    "id": "sexual-wellness",
+    "type": "program",
+    "name": "Sexual Wellness",
+    "status": "active",
+    "price_from": "$199/mo",
+    "url": "https://aryvv-staging.web.app/programs/sexual-wellness",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=sexual-wellness",
+    "tagline": "Confidence begins with biology.",
+    "stat_highlight": "Men & women served",
+    "physician_oversight": "Physician-prescribed protocol",
+    "goals": [
+      "sexual wellness",
+      "libido",
+      "vitality",
+      "optimize hormones"
+    ],
+    "keywords": [
+      "libido",
+      "ed",
+      "erectile",
+      "testosterone",
+      "trt",
+      "pt-141",
+      "sexual health",
+      "hormone"
+    ],
+    "treatments": [
+      "TRT",
+      "PT-141 (Bremelanotide)",
+      "PDE5 inhibitors",
+      "bioidentical HRT"
+    ],
+    "includes": [
+      "Testosterone Therapy (Men & Women)",
+      "PT-141 Peptide",
+      "PDE5 Therapy (Men)",
+      "Bioidentical HRT (Women)",
+      "Full Hormone Panel — Quarterly",
+      "Ongoing Physician Support"
+    ],
+    "intake_steps": "Share current situation → Define goals → Physician review within 24 hours → Discreet delivery",
+    "description": "Sexual health programs addressing performance, vitality, and overall wellness with discreet physician care for men and women."
+  },
+  {
+    "id": "strength",
+    "type": "program",
+    "name": "Strength",
+    "status": "active",
+    "price_from": "$269/mo",
+    "url": "https://aryvv-staging.web.app/programs/strength",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=strength",
+    "tagline": "Build more. Keep it longer.",
+    "stat_highlight": "+18% avg lean mass gain at 6 months",
+    "physician_oversight": "Physician-prescribed protocol",
+    "goals": [
+      "strength",
+      "muscle building",
+      "lean mass",
+      "body composition"
+    ],
+    "keywords": [
+      "muscle",
+      "strength",
+      "lean mass",
+      "testosterone",
+      "creatine",
+      "bodybuilding",
+      "plateau",
+      "abs",
+      "six pack",
+      "abdominal",
+      "core definition",
+      "shredded",
+      "muscle definition"
+    ],
+    "treatments": [
+      "TRT",
+      "Ipamorelin",
+      "CJC-1295",
+      "creatine",
+      "leucine",
+      "BPC-157"
+    ],
+    "includes": [
+      "Testosterone Optimization",
+      "Growth Hormone Secretagogues",
+      "Creatine & Leucine Stack",
+      "Cortisol & Stress Management",
+      "Tissue Repair Support",
+      "Quarterly Lab Review"
+    ],
+    "intake_steps": "Share training background → Define strength goals → Physician review & hormone panel → Protocol ships within 48 hours",
+    "description": "Muscle building and strength optimization programs with peptide therapies, recovery protocols, and progress tracking."
+  },
+  {
+    "id": "hair-loss",
+    "type": "program",
+    "name": "Hair Loss",
+    "status": "active",
+    "price_from": "$219/mo",
+    "url": "https://aryvv-staging.web.app/programs/hair-loss",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=hair-loss",
+    "tagline": "Address the cause. Not just the symptom.",
+    "stat_highlight": "78% report visible improvement at 6 months",
+    "physician_oversight": "Physician-prescribed protocol",
+    "goals": [
+      "hair loss",
+      "hair restoration"
+    ],
+    "keywords": [
+      "hair loss",
+      "balding",
+      "finasteride",
+      "minoxidil",
+      "thinning hair",
+      "dht"
+    ],
+    "treatments": [
+      "Finasteride",
+      "dutasteride",
+      "minoxidil",
+      "spironolactone",
+      "GHK-Cu peptide"
+    ],
+    "includes": [
+      "Finasteride/Dutasteride (Men)",
+      "Spironolactone/Minoxidil (Women)",
+      "GHK-Cu Peptide Topical",
+      "Hormonal & Thyroid Optimization",
+      "Nutritional Repletion",
+      "90-Day Response Review"
+    ],
+    "intake_steps": "Describe hair loss pattern → Share health history → Physician review & lab order → Protocol prescribed & shipped",
+    "description": "Physician-formulated hair restoration treatments including topical and oral medications with ongoing monitoring and root-cause assessment."
+  },
+  {
+    "id": "acne",
+    "type": "program",
+    "name": "Acne",
+    "status": "active",
+    "price_from": "$199/mo",
+    "url": "https://aryvv-staging.web.app/programs/acne",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=acne",
+    "tagline": "Clear skin starts beneath the surface.",
+    "stat_highlight": "83% report significant clearing at 90 days",
+    "physician_oversight": "Physician-prescribed protocol",
+    "goals": [
+      "acne",
+      "clear skin",
+      "dermatology"
+    ],
+    "keywords": [
+      "acne",
+      "cystic acne",
+      "tretinoin",
+      "skin",
+      "breakouts",
+      "dermatology"
+    ],
+    "treatments": [
+      "Tretinoin",
+      "spironolactone",
+      "targeted antibiotics",
+      "gut-skin axis support"
+    ],
+    "includes": [
+      "Tretinoin Compounded Topical",
+      "Spironolactone/Hormonal Support",
+      "Targeted Antibiotic Protocol",
+      "Gut-Skin Axis Support",
+      "Anti-Inflammatory Stack",
+      "Barrier Repair & Scar Support"
+    ],
+    "intake_steps": "Describe acne pattern → Share treatment history → Physician review & targeted labs → Protocol prescribed & shipped",
+    "description": "Personalized acne treatment programs with prescription medications, topical therapies, and dermatological guidance addressing systemic drivers."
+  },
+  {
+    "id": "peptides",
+    "type": "program",
+    "name": "Peptides",
+    "status": "active",
+    "price_from": "$289/mo",
+    "url": "https://aryvv-staging.web.app/programs/peptides",
+    "eligibility_url": "https://aryvv-staging.web.app/eligibility?program=peptides",
+    "tagline": "Precision compounds. Physician oversight.",
+    "stat_highlight": "12+ clinically researched peptides available",
+    "physician_oversight": "Physician-supervised protocol",
+    "goals": [
+      "peptide therapy",
+      "recovery",
+      "longevity",
+      "performance"
+    ],
+    "keywords": [
+      "peptides",
+      "bpc-157",
+      "tb-500",
+      "sermorelin",
+      "ipamorelin",
+      "peptide stack"
+    ],
+    "treatments": [
+      "BPC-157",
+      "TB-500",
+      "Sermorelin",
+      "Ipamorelin",
+      "CJC-1295",
+      "PT-141",
+      "GHK-Cu",
+      "Selank",
+      "Epithalon",
+      "KPV"
+    ],
+    "includes": [
+      "Third-Party Purity Verification Every Lot",
+      "Physician-Designed Stack",
+      "Research Citations On File",
+      "Licensed Pharmacy Compounding",
+      "30-Day Check-In",
+      "Temperature-Controlled Delivery"
+    ],
+    "intake_steps": "Define primary goals → Share health context → Physician review within 24 hours → Protocol ships within 48 hours",
+    "description": "Physician-prescribed, purity-verified peptide protocols built around specific goals and biology."
+  }
+]

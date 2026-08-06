@@ -1,0 +1,17 @@
+{
+  "task_id": "task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260524t230000z",
+  "dataset_id": "nasa_power_shanghai_hourly",
+  "target_entity_id": "point_shanghai_31.2304_121.4737",
+  "target_variable_id": "T2M",
+  "forecast_issue_time": "2026-05-29T02:50:04.998727Z",
+  "context_start": "2026-05-22T03:00:00Z",
+  "context_end": "2026-05-24T23:00:00Z",
+  "horizon_start": "2026-05-25T00:00:00Z",
+  "horizon_end": "2026-05-25T23:00:00Z",
+  "input_length": "69",
+  "horizon_length": "24",
+  "frequency": "1h",
+  "covariate_variable_ids": "[\"PRECTOTCORR\", \"RH2M\", \"WS10M\"]",
+  "task_split": "sample_week",
+  "created_at": "2026-05-29T02:50:04.998727Z"
+}

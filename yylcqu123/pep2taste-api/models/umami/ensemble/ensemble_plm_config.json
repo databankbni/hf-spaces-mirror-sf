@@ -1,0 +1,54 @@
+{
+  "script": "ensemble_plm.py",
+  "output_dir": "results/final/ensemble_plm",
+  "threshold": 0.5,
+  "weight_step": 0.01,
+  "min_weight": 0.0,
+  "random_state": 2026,
+  "selection_rule": "Best three-branch strategy selected by OOF_MCC",
+  "selected_method": "SoftVoting_GridOOF_MCC",
+  "selected_weights": {
+    "ESM2": 0.4,
+    "PepBERT": 0.2,
+    "ProtT5": 0.4
+  },
+  "input_files": {
+    "ESM2": {
+      "oof": "results/final/esm2_lora/predictions/esm2_lora_final_oof_predictions.csv",
+      "test": "results/final/esm2_lora/predictions/esm2_lora_final_test_predictions.csv"
+    },
+    "PepBERT": {
+      "oof": "results/final/pepbert_lora/predictions/pepbert_lora_final_oof_predictions.csv",
+      "test": "results/final/pepbert_lora/predictions/pepbert_lora_final_test_predictions.csv"
+    },
+    "ProtT5": {
+      "oof": "results/final/prott5_lora/predictions/prott5_lora_final_oof_predictions.csv",
+      "test": "results/final/prott5_lora/predictions/prott5_lora_final_test_predictions.csv"
+    }
+  },
+  "probability_columns": {
+    "ESM2": {
+      "oof": "ESM2_LoRA_OOF_Prob",
+      "test": "ESM2_LoRA_Test_Prob"
+    },
+    "PepBERT": {
+      "oof": "PepBERT_LoRA_OOF_Prob",
+      "test": "PepBERT_LoRA_Test_Prob"
+    },
+    "ProtT5": {
+      "oof": "ProtT5_LoRA_OOF_Prob",
+      "test": "ProtT5_LoRA_Test_Prob"
+    }
+  },
+  "outputs": {
+    "branch_single_summary": "results/final/ensemble_plm\\metrics\\branch_single_summary.csv",
+    "ensemble_strategy_summary": "results/final/ensemble_plm\\metrics\\ensemble_strategy_summary.csv",
+    "ablation_summary": "results/final/ensemble_plm\\metrics\\ablation_summary.csv",
+    "best_model_summary": "results/final/ensemble_plm\\metrics\\best_model_summary.csv",
+    "ensemble_oof_predictions": "results/final/ensemble_plm\\predictions\\ensemble_plm_oof_predictions.csv",
+    "ensemble_test_predictions": "results/final/ensemble_plm\\predictions\\ensemble_plm_test_predictions.csv",
+    "ablation_oof_predictions": "results/final/ensemble_plm\\predictions\\ablation_oof_predictions.csv",
+    "ablation_test_predictions": "results/final/ensemble_plm\\predictions\\ablation_test_predictions.csv"
+  },
+  "elapsed_seconds": 36.47
+}

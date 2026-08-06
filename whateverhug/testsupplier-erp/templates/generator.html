@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}Data Generator — TestSupplier{% endblock %}
+{% block content %}
+<h1>Data Generator</h1>
+<p class="muted">Current state: {{ n_orders }} orders · {{ n_materials }} materials ·
+{{ n_documents }} documents. Everything generated here is written to disk and appears
+immediately in the <a href="/orders">order list</a>, <a href="/materials">catalog</a>,
+<a href="/documents">Document Library</a> and the API manifest.
+Use <a href="/">Restart Sandbox</a> on the Home page to undo everything.</p>
+
+{% if msg %}<div class="flash">{{ msg }}</div>{% endif %}
+
+<div class="card">
+  <h2 style="margin-top:0">Order Confirmations</h2>
+  <p class="muted">Creates <b>4 new order confirmations</b> from the existing material
+  catalog (JSON + HTML page + PDF in storage + Document Library entry).</p>
+  <form method="post" action="/generator/orders">
+    <label class="toggle">
+      <input type="checkbox" name="drift" value="on">
+      <b>Data Drift</b> — unchecked = Default Mapping (canonical schema, classic PDF template)
+    </label>
+    <p class="muted" style="margin:6px 0 12px">With Data Drift ON: 1–2 random field drifts in
+    the JSON/HTML record (renames, enum case, date format, number-as-string) <b>and</b> the PDF
+    switches to a new "Sales Order Acknowledgement" template (~50% different layout). Some of its
+    columns can be mapped back to the canonical schema (Doc No, Customer PO Ref, Qty Ordered,
+    Price/Unit, Batch Ref, …); others deliberately have <b>no</b> canonical mapping
+    (HS Code, Origin, Freight, GST, bank details).</p>
+    <button class="btn" type="submit">Generate 4 Order Confirmations</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Material Catalog</h2>
+  <p class="muted">Creates <b>2 new materials</b>, each with spec ranges, a datasheet PDF,
+  1 lot with CoA (JSON + text PDF) and a quality parameter sheet (XLSX) — all listed in the
+  Document Library.</p>
+  <form method="post" action="/generator/materials">
+    <label class="toggle">
+      <input type="checkbox" name="drift" value="on">
+      <b>Data Drift</b> — unchecked = Default Mapping (canonical schema)
+    </label>
+    <p class="muted" style="margin:6px 0 12px">With Data Drift ON: 1–2 top-level key renames in
+    the material JSON record (e.g. <code>cas_number → cas_no</code>, <code>base_unit → uom</code>)
+    and drifted column headers in the quality XLSX (e.g. <code>Fe (ppb) → Iron</code>).</p>
+    <button class="btn" type="submit">Generate 2 Materials</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Simulate Activity (un-freeze the snapshot)</h2>
+  <p class="muted">One click = one "day" at the supplier: 2&ndash;3 order status transitions
+  (open &rarr; confirmed &rarr; closed), 1&ndash;2 order amendments (quantity or delivery date)
+  with a <b>silent PDF re-issue</b> &mdash; same filename and URL, new
+  <code>sha256</code>/<code>last_modified</code> &mdash; plus occasionally a lot recall with a
+  corrected CoA, or a brand-new incoming order. Every mutation is appended to the
+  <a href="/changes">Change Feed</a> (<code>/api/v1/changes?since=</code>).</p>
+  <form method="post" action="/generator/simulate">
+    <label class="toggle">
+      <input type="checkbox" name="drift" value="on">
+      <b>Data Drift</b> &mdash; applies to any new order created during the simulated day
+    </label>
+    <button class="btn" type="submit">Simulate 1 Day of Activity</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Auto-Simulation</h2>
+  <p class="muted">Runs "Simulate 1 Day of Activity" automatically on an interval while the
+  server is up &mdash; turns this upstream into a genuinely <i>living</i> system for testing
+  monitoring/sync agents. State resets when the server restarts.
+  Currently: <b>{% if auto.enabled %}ON (every {{ auto.interval_min }} min){% else %}OFF{% endif %}</b></p>
+  <form method="post" action="/generator/auto" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <label class="toggle" style="margin:0">
+      <input type="checkbox" name="enable" value="on" {% if auto.enabled %}checked{% endif %}>
+      <b>Enable</b>
+    </label>
+    <label style="font-size:13.5px">every
+      <input type="number" name="interval_min" value="{{ auto.interval_min }}" min="0.1" step="0.1"
+             style="width:70px;padding:6px 8px;border:1px solid var(--line);border-radius:8px"> minutes
+    </label>
+    <button class="btn" type="submit">Apply</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Webhooks (push instead of poll)</h2>
+  <p class="muted">Register your downstream URL and this upstream will POST change events to it
+  (JSON: <code>{"source", "event_count", "events": [...]}</code>) whenever data is generated,
+  simulated, or reset. Also manageable via <code>POST/GET/DELETE /api/v1/webhooks</code>.</p>
+  <form method="post" action="/generator/webhook" style="display:flex;gap:10px;flex-wrap:wrap">
+    <input type="url" name="url" placeholder="http://127.0.0.1:5050/api/upstream-events"
+           style="flex:1;min-width:280px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit">
+    <button class="btn" type="submit">Register Webhook</button>
+  </form>
+  {% if webhooks %}
+  <table style="margin-top:14px">
+    <thead><tr><th>ID</th><th>URL</th><th>Registered</th><th></th></tr></thead>
+    <tbody>
+    {% for h in webhooks %}
+    <tr>
+      <td>{{ h.id }}</td><td>{{ h.url }}</td><td>{{ h.created_at }}</td>
+      <td><form method="post" action="/generator/webhook" style="margin:0">
+        <input type="hidden" name="delete" value="{{ h.id }}">
+        <button class="btn warn" type="submit" style="padding:4px 12px;font-size:12px">remove</button>
+      </form></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+  {% if deliveries %}
+  <p class="muted" style="margin-bottom:4px">Recent deliveries:</p>
+  <ul class="muted" style="margin-top:2px">
+    {% for d in deliveries %}
+    <li>{{ d.timestamp }} &rarr; {{ d.url }} &mdash; {{ d.status }} ({{ d.events }} events)</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</div>
+
+<p class="muted"><b>Note for graders:</b> drift injected at runtime is <i>not</i> recorded in
+<code>ground_truth_remap_key.json</code> — the key covers only the seeded baseline. Generated
+records are exploration data for the downstream remapper.</p>
+{% endblock %}

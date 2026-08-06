@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+
+{% block title %}About - Proxy Pool Manager{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1 class="card-title">
+        关于系统
+        <span class="version-badge">v2.0.0</span>
+    </h1>
+    <p class="about-lead">基于 FastAPI 构建的高性能代理池管理系统，支持多协议代理验证、自动更新订阅、智能评分。</p>
+
+    <h2 class="card-title about-section">核心功能</h2>
+    <ul class="feature-list">
+        <li>
+            <span class="feature-icon">📡</span>
+            <div class="feature-text">
+                <strong>订阅源管理</strong> - 支持多个订阅源，自动解析 Clash/V2Ray 订阅格式
+            </div>
+        </li>
+        <li>
+            <span class="feature-icon">✅</span>
+            <div class="feature-text">
+                <strong>自动验证</strong> - 定期测试代理可用性，基于多维度评分筛选优质代理
+            </div>
+        </li>
+        <li>
+            <span class="feature-icon">🔄</span>
+            <div class="feature-text">
+                <strong>配置导出</strong> - 支持 Clash、V2Ray 配置文件格式，直接导入使用
+            </div>
+        </li>
+        <li>
+            <span class="feature-icon">📊</span>
+            <div class="feature-text">
+                <strong>实时统计</strong> - 代理池状态可视化，支持按国家、协议等维度统计
+            </div>
+        </li>
+        <li>
+            <span class="feature-icon">⚡</span>
+            <div class="feature-text">
+                <strong>异步架构</strong> - 基于 asyncio/httpx 的异步设计，高效处理大量请求
+            </div>
+        </li>
+    </ul>
+
+    <h2 class="card-title about-section">技术栈</h2>
+    <div class="tech-stack">
+        <span class="tech-tag">Python 3.10+</span>
+        <span class="tech-tag">FastAPI</span>
+        <span class="tech-tag">SQLite3</span>
+        <span class="tech-tag">APScheduler</span>
+        <span class="tech-tag">httpx</span>
+        <span class="tech-tag">Jinja2</span>
+        <span class="tech-tag">Pydantic</span>
+    </div>
+
+    <h2 class="card-title about-section">架构设计</h2>
+    <div class="architecture-grid">
+        <div class="arch-item">
+            <strong>API Layer</strong>
+            <p>FastAPI 路由</p>
+        </div>
+        <div class="arch-item">
+            <strong>Services</strong>
+            <p>业务逻辑层</p>
+        </div>
+        <div class="arch-item">
+            <strong>Repositories</strong>
+            <p>数据访问层</p>
+        </div>
+        <div class="arch-item">
+            <strong>Database</strong>
+            <p>SQLite 存储</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

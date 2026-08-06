@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shortlist | Elemento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .shortlist-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .back-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-panel);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background: rgba(255, 255, 255, 0.05);
+            font-weight: 600;
+            color: var(--accent-secondary);
+        }
+
+        tr:hover {
+            background: var(--bg-panel-hover);
+        }
+
+        .player-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .player-link:hover {
+            color: var(--accent-secondary);
+        }
+        
+        .action-btn {
+            background: rgba(239, 68, 68, 0.2);
+            border: 1px solid rgba(239, 68, 68, 0.5);
+            color: #ef4444;
+            padding: 6px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .action-btn:hover {
+            background: #ef4444;
+            color: white;
+        }
+        
+        #loading, #error-msg {
+            text-align: center;
+            padding: 40px;
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="shortlist-container">
+        <div class="header-bar">
+            <div>
+                <h1 style="margin: 0; font-size: 2.5rem; background: linear-gradient(90deg, #ffffff, var(--accent-secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">My Shortlist</h1>
+                <p style="color: var(--text-muted); margin-top: 5px;">Saved players available across all your sessions.</p>
+            </div>
+            <a href="index.html" class="back-btn">← Back to Hub</a>
+        </div>
+
+        <div id="loading">Loading your shortlist...</div>
+        <div id="error-msg" style="display: none; color: #ef4444;"></div>
+        
+        <div style="display: flex; gap: 30px;">
+            <div id="sidebar-lists" style="width: 250px; flex-shrink: 0; display: flex; flex-direction: column; gap: 10px;">
+                <!-- Lists populated here -->
+            </div>
+            
+            <div style="flex-grow: 1;">
+                <table id="shortlist-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Player</th>
+                            <th>Team</th>
+                            <th>Season</th>
+                            <th>Position</th>
+                            <th>Age</th>
+                            <th>Added On</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="shortlist-body">
+                        <!-- Data populated here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    <script src="js/shortlist.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "178c911735efbf33c3ec4ff8adc9b966922ef7281ccbd9d9ad44f65cb85e74d7",
+   "path": "superkart_sales_model.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTc4YzkxMTczNWVmYmYzM2MzZWM0ZmY4YWRjOWI5NjY5MjJlZjcyODFjY2JkOWQ5YWQ0NGY2NWNiODVlNzRkNwpzaXplIDYyODAwODUxCg==",
+   "size": 62800851,
+   "url": "https://huggingface.co/spaces/ebanarp/superkart-backend-api/resolve/6196554a7a7ea85539a139265dda0efa177a8b88/superkart_sales_model.pkl"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

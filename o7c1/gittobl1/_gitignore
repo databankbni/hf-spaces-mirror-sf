@@ -1,0 +1,10 @@
+# Prevent accidental exposure of tokens
+config.py
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database (will be recreated automatically)
+subscriptions.db

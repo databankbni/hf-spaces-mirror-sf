@@ -1,0 +1,124 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CVE Risk Advisor Agent</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">AI security assistant</p>
+      <h1>CVE Risk Advisor Agent</h1>
+      <p class="subtitle">Check package and CVE risk using OSV, NVD, optional GitHub advisories, and Mistral explanations grounded in tool results.</p>
+    </div>
+    <div class="status-pill" id="llmStatus" data-enabled="{{ mistral_enabled | lower }}" data-model="{{ mistral_model }}">
+      {% if mistral_enabled %}
+      Mistral enabled: {{ mistral_model }}
+      {% else %}
+      LLM disabled: missing MISTRAL_API_KEY
+      {% endif %}
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="workspace" aria-label="Risk analysis form">
+      <div class="toolbar" role="tablist" aria-label="Input mode">
+        <button class="mode-button active" type="button" data-mode="natural">Natural query</button>
+        <button class="mode-button" type="button" data-mode="package">Package check</button>
+        <button class="mode-button" type="button" data-mode="cve">CVE check</button>
+      </div>
+
+      <form id="advisorForm" class="input-panel">
+        <div class="field natural-field">
+          <label for="query">Natural-language query</label>
+          <textarea id="query" rows="5" placeholder="Explain the risk of CVE-2023-4863"></textarea>
+        </div>
+
+        <div class="field-grid package-fields hidden">
+          <div class="field">
+            <label for="packageName">Package name</label>
+            <input id="packageName" type="text" placeholder="django">
+          </div>
+          <div class="field">
+            <label for="version">Version</label>
+            <input id="version" type="text" placeholder="2.2.0">
+          </div>
+          <div class="field">
+            <label for="ecosystem">Ecosystem</label>
+            <select id="ecosystem">
+              <option>PyPI</option>
+              <option>npm</option>
+              <option>Maven</option>
+              <option>Go</option>
+              <option>crates.io</option>
+              <option>NuGet</option>
+              <option>RubyGems</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field cve-fields hidden">
+          <label for="cveId">CVE ID</label>
+          <input id="cveId" type="text" placeholder="CVE-2023-4863">
+        </div>
+
+        <div class="form-row">
+          <label class="checkbox-row">
+            <input id="includeGithub" type="checkbox">
+            <span>Include GitHub advisories</span>
+          </label>
+          <button class="primary-button" type="submit">Analyze risk</button>
+        </div>
+      </form>
+
+      <div class="examples" aria-label="Examples">
+        <button type="button" data-example="django">Check Django 2.2.0</button>
+        <button type="button" data-example="lodash">Check lodash 4.17.20</button>
+        <button type="button" data-example="cve">Explain CVE-2023-4863</button>
+        <button type="button" data-example="unsafe">Try unsafe request</button>
+      </div>
+    </section>
+
+    <section class="result-area" aria-live="polite">
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <span>Analyzing verified vulnerability data...</span>
+      </div>
+
+      <div id="emptyState" class="empty-state">
+        <h2>Ready for assessment</h2>
+        <p>Select an example or submit a CVE/package check to generate a source-grounded risk brief.</p>
+      </div>
+
+      <article id="result" class="result hidden"></article>
+    </section>
+
+    <aside class="metrics-panel" aria-label="Monitoring preview">
+      <div class="panel-header">
+        <h2>Monitoring</h2>
+        <button id="refreshMetrics" type="button">Refresh</button>
+      </div>
+      <div class="metric-grid">
+        <div>
+          <span class="metric-label">Requests</span>
+          <strong id="metricTotal">0</strong>
+        </div>
+        <div>
+          <span class="metric-label">Avg latency</span>
+          <strong id="metricLatency">0 ms</strong>
+        </div>
+        <div>
+          <span class="metric-label">Blocked</span>
+          <strong id="metricBlocked">0</strong>
+        </div>
+      </div>
+      <h3>Recent requests</h3>
+      <ul id="recentRequests" class="recent-list"></ul>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

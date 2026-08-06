@@ -1,0 +1,219 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ── Roles & Permissions ──────────────────────────────────
+enum Role {
+  owner
+  admin
+  subscriber
+  guest
+}
+
+// ── Users ────────────────────────────────────────────────
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  supabaseUid   String?   @unique // Supabase Auth user ID (auth.users.id)
+  name          String?
+  passwordHash  String?   // Legacy — kept for fallback/migration; Supabase handles passwords in production
+  role          Role      @default(guest)
+  isVerified    Boolean   @default(false)
+  avatarUrl     String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  subscriptions Subscription[]
+  usageRecords  UsageRecord[]
+  auditLogs     AuditLog[]
+  exportJobs    ExportJob[]
+  modelRequests ModelRequest[]
+  billingEvents BillingEvent[]
+}
+
+// ── Plans ────────────────────────────────────────────────
+model Plan {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  slug        String   @unique
+  priceUsd    Float    @default(0)
+  priceCrypto String?  // e.g. "50 USDT" — stored as display string; actual verification via tx
+  interval    String   @default("monthly") // monthly | annual | lifetime
+  aiCallsMax  Int      @default(50)
+  exportsMax  Int      @default(10)
+  storageMb   Int      @default(100)
+  features    String   @default("[]") // JSON array of feature strings
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  subscriptions Subscription[]
+}
+
+// ── Subscriptions ────────────────────────────────────────
+enum SubscriptionStatus {
+  active
+  past_due
+  grace_period
+  expired
+  cancelled
+  trial
+}
+
+model Subscription {
+  id             String             @id @default(cuid())
+  userId         String
+  planId         String
+  status         SubscriptionStatus @default(trial)
+  currentPeriodStart DateTime       @default(now())
+  currentPeriodEnd   DateTime
+  cancelledAt    DateTime?
+  createdAt      DateTime           @default(now())
+  updatedAt      DateTime           @updatedAt
+
+  user User @relation(fields: [userId], references: [id])
+  plan Plan @relation(fields: [planId], references: [id])
+
+  billingEvents BillingEvent[]
+}
+
+// ── Usage Records ────────────────────────────────────────
+model UsageRecord {
+  id        String   @id @default(cuid())
+  userId    String
+  category  String   // ai_call | export | storage | api_request
+  quantity  Int      @default(1)
+  metadata  String?  // JSON: { model, endpoint, ... }
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+// ── Audit Logs ───────────────────────────────────────────
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String
+  action    String   // e.g. "user.role_change", "plan.create", "billing.verify"
+  target    String?  // affected entity id
+  details   String?  // JSON with old/new values or context
+  ip        String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+// ── Model Requests (AI) ─────────────────────────────────
+model ModelRequest {
+  id            String   @id @default(cuid())
+  userId        String
+  modelId       String   // e.g. "aglegends-code-v3"
+  endpoint      String   // HF Space URL
+  inputTokens   Int      @default(0)
+  outputTokens  Int      @default(0)
+  latencyMs     Int      @default(0)
+  status        String   @default("success") // success | error | timeout
+  errorMessage  String?
+  createdAt     DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+// ── Export Jobs ──────────────────────────────────────────
+enum ExportFormat {
+  zip
+  pdf
+  docx
+  csv
+  json
+}
+
+enum ExportStatus {
+  pending
+  processing
+  completed
+  failed
+}
+
+model ExportJob {
+  id           String       @id @default(cuid())
+  userId       String
+  format       ExportFormat
+  status       ExportStatus @default(pending)
+  fileName     String?
+  fileSize     Int          @default(0)
+  fileData     String?      // base64 for dev; in production: Cloudflare R2 or signed URL
+  error        String?
+  completedAt  DateTime?
+  createdAt    DateTime     @default(now())
+  expiresAt    DateTime?    // auto-cleanup
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+// ── Billing Events ───────────────────────────────────────
+enum BillingEventType {
+  payment_received
+  payment_confirmed
+  payment_failed
+  subscription_activated
+  subscription_renewed
+  subscription_expired
+  subscription_cancelled
+  grace_period_started
+  manual_override
+  refund
+}
+
+model BillingEvent {
+  id                String           @id @default(cuid())
+  userId            String
+  subscriptionId    String?
+  eventType         BillingEventType
+  cryptoCurrency    String?          // BTC, ETH, SOL, BNB, USDT, DOGE, XMR
+  txHash            String?          // on-chain transaction hash
+  amount            String?          // amount in crypto
+  amountUsd         Float?           // approximate USD value
+  status            String           @default("pending") // pending | confirmed | failed
+  verifiedBy        String?          // admin user id for manual overrides
+  details           String?          // JSON
+  createdAt         DateTime         @default(now())
+
+  user         User         @relation(fields: [userId], references: [id])
+  subscription Subscription? @relation(fields: [subscriptionId], references: [id])
+}
+
+// ── Telemetry (Web Vitals + Business Events) ─────────────
+model TelemetryEvent {
+  id          String   @id @default(cuid())
+  userId      String?  // null for anonymous
+  session_id  String?
+  event_type  String   // lcp | fid | cls | inp | ttfb | route_change | business_event | error
+  event_name  String?
+  value       Float?
+  rating      String?  // good | needs-improvement | poor
+  path        String?
+  metadata    String?  // JSON
+  userAgent   String?
+  timestamp   DateTime @default(now())
+}
+
+// ── Sessions (D1-backed, also in local SQLite) ───────────
+model Session {
+  token     String   @id
+  userId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+}
+
+// ── System Config (key-value store for admin) ────────────
+model SystemConfig {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}

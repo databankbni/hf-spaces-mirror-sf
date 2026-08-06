@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "40529edb133241818c3614e4e8d794344d4068b0dd48a98d7e7c3e168fd275da",
+   "path": "Document from iniko",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDA1MjllZGIxMzMyNDE4MThjMzYxNGU0ZThkNzk0MzQ0ZDQwNjhiMGRkNDhhOThkN2U3YzNlMTY4ZmQyNzVkYQpzaXplIDY3OTY1MTEwCg==",
+   "size": 67965110,
+   "url": "https://huggingface.co/spaces/oluinioluwa814/Fraud_detection/resolve/ac990830c391964c1f8c54f19c7cb9ebfea2fe17/Document%20from%20iniko"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

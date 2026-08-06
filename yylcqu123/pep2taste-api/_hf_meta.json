@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T17:15:28Z",
+ "hf_metadata": {
+  "sha": "173d91e563e91b154cb6df537f7738b95801fa1f"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "yylcqu123/pep2taste-api",
+ "repo_type": "spaces",
+ "sha": "173d91e563e91b154cb6df537f7738b95801fa1f",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/yylcqu123/pep2taste-api"
+}

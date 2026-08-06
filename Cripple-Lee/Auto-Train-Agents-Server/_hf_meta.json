@@ -1,0 +1,124 @@
+{
+ "captured_at": "2026-08-04T13:23:59Z",
+ "hf_metadata": {
+  "_id": "6a60561d951736f497a0412c",
+  "author": "Cripple-Lee",
+  "cardData": {
+   "app_port": 2024,
+   "colorFrom": "yellow",
+   "colorTo": "indigo",
+   "emoji": "🐳",
+   "sdk": "docker",
+   "title": "Auto Train Agents Server"
+  },
+  "createdAt": "2026-07-22T05:33:17.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://cripple-lee-auto-train-agents-server.hf.space",
+  "id": "Cripple-Lee/Auto-Train-Agents-Server",
+  "lastModified": "2026-07-24T04:59:43.000Z",
+  "likes": 0,
+  "models": [
+   "meta-llama/Llama-3.1-8B-Instruct"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "cripple-lee-auto-train-agents-server.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "4cfc2e4b4500299e8aba7053282bdb9bc5d04350",
+  "siblings": [
+   {
+    "rfilename": ".codespellignore"
+   },
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "Makefile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "docker-compose.yml"
+   },
+   {
+    "rfilename": "langgraph.json"
+   },
+   {
+    "rfilename": "pyproject.toml"
+   },
+   {
+    "rfilename": "src/agent/__init__.py"
+   },
+   {
+    "rfilename": "src/agent/graph.py"
+   },
+   {
+    "rfilename": "static/studio_ui.png"
+   },
+   {
+    "rfilename": "tests/conftest.py"
+   },
+   {
+    "rfilename": "tests/integration_tests/__init__.py"
+   },
+   {
+    "rfilename": "tests/integration_tests/test_graph.py"
+   },
+   {
+    "rfilename": "tests/unit_tests/__init__.py"
+   },
+   {
+    "rfilename": "tests/unit_tests/test_configuration.py"
+   },
+   {
+    "rfilename": "uv.lock"
+   }
+  ],
+  "subdomain": "cripple-lee-auto-train-agents-server",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 287630
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Cripple-Lee/Auto-Train-Agents-Server",
+ "repo_type": "spaces",
+ "sha": "4cfc2e4b4500299e8aba7053282bdb9bc5d04350",
+ "web_url": "https://huggingface.co/spaces/Cripple-Lee/Auto-Train-Agents-Server"
+}

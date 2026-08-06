@@ -1,0 +1,7 @@
+gradio
+pandas
+scikit-learn
+tensorflow
+joblib
+shap
+groq

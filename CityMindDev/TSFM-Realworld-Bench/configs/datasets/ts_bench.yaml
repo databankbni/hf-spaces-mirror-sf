@@ -1,0 +1,29 @@
+source_type: ts_bench
+
+settings:
+  ts_bench_root: vendor/ts_bench
+  output_subdir: data/sample_week
+  collect_days: 7
+  collect_timeout: 45
+  limit_entities: 10
+  task_limit: 20
+  max_tasks_per_dataset: 1
+  min_future_steps: 2
+  skip_frequencies:
+    - snapshot
+  auto_refresh: true
+
+source_domains:
+  open_meteo_weather: Weather
+  open_meteo_air_quality: Air Quality
+  nasa_power: Weather
+  usgs_water: Hydrology
+  noaa_coops: Ocean
+  noaa_ndbc: Ocean
+  gbfs_citibike: Transport
+  binance: Finance
+  coingecko: Finance
+  wikimedia_pageviews: Web
+  nws_observations: Weather
+  usgs_earthquake: Hazards
+  noaa_ncei: Weather

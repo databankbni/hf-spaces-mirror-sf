@@ -1,0 +1,9 @@
+async savePoster(e) {
+        if (!this.hasPermission('create_posters')) {
+            this.showToast('You do not have permission to create posters', 'error');
+            return;
+        }
+        e.preventDefault();
+        const form = e.target;
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());

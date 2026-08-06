@@ -1,0 +1,76 @@
+{
+  "fuente_pdf": "AD 2 SKYP - EL YOPAL - EL ALCARAVÁN.pdf",
+  "rutas": [
+    {
+      "id": "vfr-sw",
+      "nombre": "Ruta Normalizada VFR \"SW\"",
+      "tipo": "avion",
+      "pagina": 16,
+      "puntos": [
+        {"nombre": "INDEPENDENCIA", "coordenadas": "05°11'53\"N 072°19'07\"W"},
+        {"nombre": "SAN JOSÉ DE BUBUY (BUBUY)", "coordenadas": "05°05'22\"N 072°26'59\"W"},
+        {"nombre": "TILODIRÁN", "coordenadas": "05°08'31\"N 072°13'12\"W"}
+      ],
+      "procedimiento_pista_05": "Despegando pista 05: viraje a la derecha hacia la población de Independencia, luego hacia San José de Bubuy o Tilodirán.",
+      "procedimiento_pista_23": "Despegando pista 23: viraje a la izquierda hacia la población de Independencia, luego hacia San José de Bubuy o Tilodirán.",
+      "altitud_saliendo": "2000 FT (QNH)",
+      "altitud_entrando": "2500 FT (QNH)",
+      "punto_transferencia_comunicaciones": "San José de Bubuy o Tilodirán",
+      "frecuencia_torre": "118.3 MHZ (Torre El Yopal)",
+      "frecuencia_aproximacion": "126.8 MHZ (Aproximación El Yopal)",
+      "nota_adicional": "Para tránsito que proceda desde o hacia el TMA de Villavicencio, el punto de cambio se establece sobre Barranca de Upía."
+    },
+    {
+      "id": "vfr-ne",
+      "nombre": "Ruta Normalizada VFR \"NE\"",
+      "tipo": "avion",
+      "pagina": 16,
+      "puntos": [
+        {"nombre": "VELADERO", "coordenadas": "05°20'07\"N 072°13'29\"W"}
+      ],
+      "procedimiento_pista_05": "Despegando pista 05: viraje a la derecha hacia el punto visual Veladero.",
+      "procedimiento_pista_23": "Despegando pista 23: viraje a la derecha hacia el punto visual Veladero.",
+      "altitud_saliendo": "2000 FT (QNH)",
+      "altitud_entrando": "2500 FT (QNH)",
+      "punto_transferencia_comunicaciones": "Veladero",
+      "frecuencia_torre": "118.3 MHZ (Torre El Yopal)",
+      "frecuencia_aproximacion": "126.8 MHZ (Aproximación El Yopal)",
+      "nota_adicional": null
+    },
+    {
+      "id": "vfr-heli-sw",
+      "nombre": "Ruta Normalizada para Helicópteros \"SW\"",
+      "tipo": "helicoptero",
+      "pagina": 17,
+      "puntos": [
+        {"nombre": "BODEGAS", "coordenadas": "05°18'18\"N 072°26'41\"W"},
+        {"nombre": "AGUAZUL", "coordenadas": "05°10'00\"N 072°32'27\"W"}
+      ],
+      "procedimiento": "Para helicópteros, proceder hacia los cerros ubicados al oeste del aeródromo, hacia el punto Bodegas, para luego proceder hacia Aguazul.",
+      "altitud_saliendo": "2000 FT",
+      "altitud_entrando": "2500 FT",
+      "punto_transferencia_comunicaciones": null,
+      "frecuencia_torre": null,
+      "frecuencia_aproximacion": null,
+      "nota_adicional": "El documento no especifica un punto de transferencia de comunicaciones ni frecuencias distintas para esta ruta de helicópteros."
+    },
+    {
+      "id": "vfr-heli-ne",
+      "nombre": "Ruta Normalizada para Helicópteros \"NE\"",
+      "tipo": "helicoptero",
+      "pagina": 17,
+      "puntos": [
+        {"nombre": "CANACABARÉ", "coordenadas": "05°22'14\"N 072°23'20\"W"},
+        {"nombre": "CHAPARRERA", "coordenadas": "05°29'33\"N 072°14'19\"W"}
+      ],
+      "procedimiento_pista_05": "Despegando pista 05: viraje a la izquierda hacia el punto visual Canacabaré, luego hacia Chaparrera.",
+      "procedimiento_pista_23": "Despegando pista 23: viraje a la derecha hacia el punto visual Canacabaré, luego hacia Chaparrera.",
+      "altitud_saliendo": "2000 FT",
+      "altitud_entrando": "2500 FT",
+      "punto_transferencia_comunicaciones": "Chaparrera",
+      "frecuencia_torre": "118.3 MHZ (Torre El Yopal)",
+      "frecuencia_aproximacion": "126.8 MHZ (Aproximación El Yopal)",
+      "nota_adicional": null
+    }
+  ]
+}

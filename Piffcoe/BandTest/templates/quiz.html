@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>乐队印象测试</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "等线", "Microsoft YaHei", sans-serif;
+            background: #f5f5f7;
+            color: #222;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+        h1 { text-align: center; font-size: 24px; margin-bottom: 8px; }
+        .subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 36px; }
+
+        .progress-wrap { margin-bottom: 32px; }
+        .progress-bar { height: 8px; background: #e0e0e0; border-radius: 8px; overflow: hidden; }
+        .progress-bar .fill { height: 100%; width: 0; background: #222; border-radius: 8px; transition: .3s; }
+        .progress-text { text-align: right; font-size: 13px; color: #999; margin-top: 4px; }
+
+        .question-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 28px 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 16px rgba(0,0,0,.04);
+        }
+        .q-num { font-size: 13px; color: #999; margin-bottom: 6px; }
+        .q-text { font-size: 17px; margin-bottom: 20px; }
+
+        .opts { display: flex; gap: 14px; }
+        .opt-btn {
+            flex: 1;
+            padding: 14px 10px;
+            border-radius: 14px;
+            border: 2px solid #e0e0e0;
+            background: #fff;
+            font-size: 15px;
+            cursor: pointer;
+            transition: .2s;
+            font-family: inherit;
+        }
+        .opt-btn:hover { border-color: #bbb; }
+        .opt-btn.selected { border-color: #222; background: #222; color: #fff; }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border-radius: 40px;
+            border: none;
+            background: #222;
+            color: #fff;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 28px;
+            transition: .2s;
+            font-family: inherit;
+        }
+        .submit-btn:disabled { opacity: .4; cursor: not-allowed; }
+        .submit-btn:hover:not(:disabled) { background: #444; }
+
+        .toast {
+            position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%);
+            background: rgba(0,0,0,.75); color: #fff; padding: 14px 28px;
+            border-radius: 12px; font-size: 15px; display: none; z-index: 99;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>乐队印象测试</h1>
+    <p class="subtitle">共 20 题，请凭第一直觉作答</p>
+
+    <div class="progress-wrap">
+        <div class="progress-bar"><div class="fill" id="progressFill"></div></div>
+        <div class="progress-text" id="progressText">0 / 20</div>
+    </div>
+
+    <form id="quizForm">
+        <!-- 题目由 JS 渲染 -->
+    </form>
+    <button class="submit-btn" id="submitBtn" disabled>查看结果</button>
+</div>
+
+<div class="toast" id="toast">请先完成所有题目</div>
+
+<script>
+const questions = {{ questions | tojson }};
+const form = document.getElementById("quizForm");
+const fill = document.getElementById("progressFill");
+const pText = document.getElementById("progressText");
+const submitBtn = document.getElementById("submitBtn");
+const toast = document.getElementById("toast");
+
+let answers = {};  // { id: "A"|"B" }
+
+function render() {
+    form.innerHTML = "";
+    questions.forEach(q => {
+        const card = document.createElement("div");
+        card.className = "question-card";
+        card.innerHTML = `
+            <div class="q-num">第 ${q.id} 题 · ${["R","Y"].includes(q.A)?"热情/阴郁":["Q","K"].includes(q.A)?"轻松/抗争":["S","W"].includes(q.A)?"生命/死亡":"亲近/隔离"}</div>
+            <div class="q-text">${q.text}</div>
+            <div class="opts">
+                <button type="button" class="opt-btn${answers[q.id]==="A"?" selected":""}" data-id="${q.id}" data-ans="A">${q.optA}</button>
+                <button type="button" class="opt-btn${answers[q.id]==="B"?" selected":""}" data-id="${q.id}" data-ans="B">${q.optB}</button>
+            </div>`;
+        form.appendChild(card);
+    });
+    updateProgress();
+}
+
+function updateProgress() {
+    const done = Object.keys(answers).length;
+    fill.style.width = (done / 20 * 100) + "%";
+    pText.textContent = done + " / 20";
+    submitBtn.disabled = done < 20;
+}
+
+form.addEventListener("click", e => {
+    if (!e.target.classList.contains("opt-btn")) return;
+    const id = e.target.dataset.id;
+    const ans = e.target.dataset.ans;
+    answers[id] = ans;
+    // 同一题两个按钮去高亮
+    const card = e.target.closest(".question-card");
+    card.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("selected"));
+    e.target.classList.add("selected");
+    updateProgress();
+});
+
+render();
+
+submitBtn.addEventListener("click", () => {
+    if (Object.keys(answers).length < 20) {
+        toast.style.display = "block";
+        setTimeout(() => toast.style.display = "none", 1500);
+        return;
+    }
+    fetch("/api/submit", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(answers)
+    })
+    .then(r => r.json())
+    .then(data => {
+        sessionStorage.setItem("bandResult", JSON.stringify(data));
+        window.location.href = "/result";
+    });
+});
+</script>
+</body>
+</html>

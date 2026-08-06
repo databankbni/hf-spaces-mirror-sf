@@ -1,0 +1,51 @@
+model:
+  weights: yolo26s.pt
+  tracker: bytetrack.yaml
+  confidence: 0.25
+  iou: 0.70
+  image_size: 960
+  device: "cpu"
+  inference_fps: 10
+  vehicle_classes: [2, 3, 5, 7]
+
+initial_occupancy:
+  A: 0
+  B: 0
+  C: 0
+
+cameras:
+  - id: CAM-01
+    name: Entrée principale
+    zone: A
+    source: ${CAMERA_01_SOURCE}
+    enabled: true
+    roi: [[80, 120], [1180, 120], [1240, 680], [40, 680]]
+    line:
+      name: entree-zone-a
+      p1: [120, 500]
+      p2: [1160, 500]
+      in_direction: negative_to_positive
+      min_track_age: 3
+      cooldown_frames: 20
+
+  - id: CAM-05
+    name: Passage Zone A vers B
+    zone: B
+    source: ${CAMERA_05_SOURCE}
+    enabled: false
+    line:
+      name: entree-zone-b
+      p1: [100, 500]
+      p2: [1180, 500]
+      in_direction: negative_to_positive
+
+  - id: CAM-09
+    name: Passage Zone B vers C
+    zone: C
+    source: ${CAMERA_09_SOURCE}
+    enabled: false
+    line:
+      name: entree-zone-c
+      p1: [100, 500]
+      p2: [1180, 500]
+      in_direction: negative_to_positive

@@ -1,0 +1,108 @@
+{
+ "captured_at": "2026-08-04T13:40:18Z",
+ "hf_metadata": {
+  "_id": "6a21fde179603ac03e66e081",
+  "author": "HyannisHarborHawksCCBL",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "yellow",
+   "emoji": "📚",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "short_description": "App for Hitter Statistics for the Hyannis Harbor Hawks",
+   "title": "HarborHawksHitterApp"
+  },
+  "createdAt": "2026-06-04T22:36:17.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://hyannisharborhawksccbl-harborhawkshitterapp.hf.space",
+  "id": "HyannisHarborHawksCCBL/HarborHawksHitterApp",
+  "lastModified": "2026-07-27T03:50:42.000Z",
+  "likes": 1,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "hyannisharborhawksccbl-harborhawkshitterapp.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "08e6d19c7a6c0886d1078b24069835af1830ba7f",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "08e6d19c7a6c0886d1078b24069835af1830ba7f",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "HHLogo.png"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.R"
+   },
+   {
+    "rfilename": "catcher_framing_by_season.csv"
+   },
+   {
+    "rfilename": "catcher_framing_results.csv"
+   },
+   {
+    "rfilename": "catcher_throw_stats.csv"
+   },
+   {
+    "rfilename": "catcher_zone_framing.csv"
+   },
+   {
+    "rfilename": "expected_zone_surface.csv"
+   },
+   {
+    "rfilename": "framing_pitches.csv"
+   },
+   {
+    "rfilename": "packages.txt"
+   },
+   {
+    "rfilename": "theme.R"
+   }
+  ],
+  "subdomain": "hyannisharborhawksccbl-harborhawkshitterapp",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 223398
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "HyannisHarborHawksCCBL/HarborHawksHitterApp",
+ "repo_type": "spaces",
+ "sha": "08e6d19c7a6c0886d1078b24069835af1830ba7f",
+ "web_url": "https://huggingface.co/spaces/HyannisHarborHawksCCBL/HarborHawksHitterApp"
+}

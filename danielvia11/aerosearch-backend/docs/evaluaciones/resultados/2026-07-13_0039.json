@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "def-notam",
+    "consulta": "que es un NOTAM",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "AIP Colombia — GEN 3.1 (Sección General)",
+      "Manual de Fraseología Aeronáutica 2020",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "Un NOTAM (Notice to Airmen) es un aviso que contiene información relativa al establecimiento, condición o modificación de cualquier instalación, servicio, procedimiento o riesgo aeronáutico. Según los fragmentos proporcionados, un NOTAM se distribuye por medios de telecomunicaciones y puede incluir información sobre:\n\n* Establecimiento, condición o modificación de cualquier instalación aeronáutica (Fuente 1, Fuente 2, Fuente 3 y Fuente 4)\n* Servicios aeronáuticos (Fuente 2)\n* Procedimientos aeronáuticos (Fuente 2)\n* Riesgos aeronáuticos (Fuente 2)\n\nLa responsabilidad de la distribución de los NOTAM a nivel internacional recae en la oficina NOTAM internacional (NOF), que verifica y distribuye la información en formato NOTAM Sistema, en cuatro series: Serie A de distribución Internacional (Fuente 2).\n\nEn resumen, un NOTAM es un aviso importante que proporciona información relevante para la seguridad y eficiencia de las operaciones aeronáuticas, y se distribuye a través de medios de telecomunicaciones para informar a los pilotos y demás personal aeronáutico sobre cambios o condiciones en las instalaciones, servicios, procedimientos y riesgos aeronáuticos.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "def-incursion-pista",
+    "consulta": "procedimiento de incursion en pista",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9643 — Operaciones en Pistas Paralelas",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99240, Requested 1322. Please try again in 8m5.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "def-pbn",
+    "consulta": "que es la navegacion basada en performance PBN",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "Aeronáutica Civil — Circular 26 de 2014",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "Aeronáutica Civil — Circular 26 de 2014"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99239, Requested 2397. Please try again in 23m33.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "def-espacio-aereo-controlado",
+    "consulta": "que es el espacio aereo controlado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99237, Requested 2458. Please try again in 24m24.48s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "ad-yopal-limite-vertical",
+    "consulta": "cual es el limite vertical del espacio aereo de la torre de control de yopal",
+    "categoria": "dato_tabular",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 6.2 (Espacio Aéreo)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99233, Requested 1074. Please try again in 4m25.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "ad-yopal-clasificacion-espacio",
+    "consulta": "cual es la clasificacion del espacio aereo CTR Yopal",
+    "categoria": "dato_tabular",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "Aeronáutica Civil — Circular 08 de 2024",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99231, Requested 1308. Please try again in 7m45.696s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "ad-yopal-altitud-transicion",
+    "consulta": "cual es la altitud de transicion del aeropuerto de yopal",
+    "categoria": "dato_tabular",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99228, Requested 2613. Please try again in 26m30.624s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "ad-yopal-frecuencia-aproximacion",
+    "consulta": "cual es la frecuencia de aproximacion APP del aeropuerto el yopal",
+    "categoria": "dato_tabular",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99225, Requested 1392. Please try again in 8m53.087999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "ad-yopal-distintivo-torre",
+    "consulta": "cual es el indicativo de llamada de la torre de control de yopal",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99222, Requested 2289. Please try again in 21m45.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "neg-fuera-de-corpus",
+    "consulta": "cual es el telefono de contacto de la torre de control del aeropuerto de Madrid Barajas",
+    "categoria": "negativo_anti_alucinacion",
+    "paso": null,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)",
+      "AIP Colombia — GEN 3.6 (Sección General)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99219, Requested 1188. Please try again in 5m51.647999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-accidente",
+    "consulta": "que se considera un accidente",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99217, Requested 2180. Please try again in 20m7.008s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-interferencia-ilicita",
+    "consulta": "cuales son los actos de interferencia ilicita",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.13 (Espacio Aéreo)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99214, Requested 2488. Please try again in 24m30.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aerodino",
+    "consulta": "que es un aerodino",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99212, Requested 1218. Please try again in 6m11.52s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aerodromo",
+    "consulta": "cual es la definicion de aerodromo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 17 de 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99210, Requested 1300. Please try again in 7m20.64s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aerodromo-alterno",
+    "consulta": "que es un aerodromo alterno",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 1.10 (Espacio Aéreo)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99207, Requested 1351. Please try again in 8m2.111999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aerodromo-despegue",
+    "consulta": "un aerodromo de despegue",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99205, Requested 1236. Please try again in 6m21.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aerodromo-alterno-nota",
+    "consulta": "el aerodromo del que despega un vuelo tambien puede ser aerodromo alterno en ruta o aerodromo alterno de destino para dicho vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 28 de 2012",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99203, Requested 1523. Please try again in 10m27.264s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aeronave-estado",
+    "consulta": "que es una aeronave de estado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "AIP Colombia — ENR 1.10 (Espacio Aéreo)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99200, Requested 1303. Please try again in 7m14.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rpa",
+    "consulta": "que es una aeronave pilotada a distancia RPA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99198, Requested 1541. Please try again in 10m38.496s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aerovia",
+    "consulta": "que es una aerovia",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99196, Requested 1205. Please try again in 5m46.464s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rvr",
+    "consulta": "que es alcance visual en la pista RVR",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "AIP Colombia — Circular de Información Aeronáutica 10/2025",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99193, Requested 1568. Please try again in 10m57.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-altitud",
+    "consulta": "definicion de altitud",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99191, Requested 1519. Please try again in 10m13.44s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-altitud-decision",
+    "consulta": "que es altitud de decision DA o altura de decision DH",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99189, Requested 1281. Please try again in 6m46.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-referencia-visual-requerida",
+    "consulta": "que significa la referencia visual requerida",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99187, Requested 2360. Please try again in 22m16.608s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-oca-och",
+    "consulta": "que es altitud de franqueamiento de obstaculos OCA o altura de franqueamiento de obstaculos OCH",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99184, Requested 1334. Please try again in 7m27.551999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-och-circuito",
+    "consulta": "para la altura de franqueamiento de obstaculos en procedimientos de aproximacion en circuito que se toma como referencia",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99182, Requested 1319. Please try again in 7m12.864s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-altitud-transicion",
+    "consulta": "que es altitud de transicion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 6.1 (Espacio Aéreo)",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — Suplemento 01/2026 SKBO",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99180, Requested 2476. Please try again in 23m50.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-mda-mdh",
+    "consulta": "que es altitud minima de descenso MDA o altura minima de descenso MDH",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99177, Requested 1330. Please try again in 7m18.048s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-altitud-vuelo",
+    "consulta": "que es altitud de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99175, Requested 2549. Please try again in 24m49.535999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-altura",
+    "consulta": "que es altura",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99172, Requested 973. Please try again in 2m5.279999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-altura-vs-altitud",
+    "consulta": "cual es la diferencia entre altura y altitud de vuelo",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.7 (Espacio Aéreo)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99170, Requested 1004. Please try again in 2m30.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aprobacion-especifica",
+    "consulta": "que es aprobacion especifica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99167, Requested 1264. Please try again in 6m12.383999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-cdfa",
+    "consulta": "que es aproximacion final en descenso continuo CDFA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99165, Requested 1297. Please try again in 6m39.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-area-congestionada",
+    "consulta": "cual es la definicion de area congestionada",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-area-aterrizaje",
+    "consulta": "que es area de aterrizaje",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99161, Requested 2418. Please try again in 22m44.255999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-area-control",
+    "consulta": "definicion de area de control",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99158, Requested 1303. Please try again in 6m38.304s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-area-control-terminal",
+    "consulta": "que es area de control terminal",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — ENR 2.1 (Espacio Aéreo)",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "AIP Colombia — Circular de Información Aeronáutica 07/2025"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99156, Requested 1568. Please try again in 10m25.536s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-area-maniobras",
+    "consulta": "que es area de maniobras",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99154, Requested 1346. Please try again in 7m12s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-area-movimiento",
+    "consulta": "que es area de movimiento",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "Aeronáutica Civil — Circular 17 de 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99151, Requested 1416. Please try again in 8m9.888s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-maniobras-vs-movimiento",
+    "consulta": "cual es la diferencia entre area de maniobras y area de movimiento",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99149, Requested 2474. Please try again in 23m22.272s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-area-senales",
+    "consulta": "que es area de senales",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-ascenso-crucero",
+    "consulta": "que es ascenso en crucero",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9993 — Operaciones de Ascenso Continuo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99143, Requested 1569. Please try again in 10m15.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-asesoramiento-anticolision",
+    "consulta": "que es asesoramiento anticolision",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99141, Requested 1182. Please try again in 4m39.072s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-aterrizaje-forzoso-seguro",
+    "consulta": "que se considera un aterrizaje forzoso seguro",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99138, Requested 2118. Please try again in 18m5.184s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-autoridad-aeronautica",
+    "consulta": "quien es la autoridad aeronautica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — GEN 3.5 (Sección General)",
+      "AIP Colombia — Circular de Información Aeronáutica 13/2025",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 11 de 2021",
+      "AIP Colombia — Circular de Información Aeronáutica 13/2025"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99136, Requested 1258. Please try again in 5m40.416s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-autoridad-ats-competente",
+    "consulta": "que es la autoridad ATS competente",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99134, Requested 1309. Please try again in 6m22.752s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-autoridad-competente",
+    "consulta": "cual es la autoridad competente",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99132, Requested 1307. Please try again in 6m19.296s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-autoridad-aero-vs-ats",
+    "consulta": "cual es la diferencia entre autoridad aeronautica y autoridad ATS competente",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99130, Requested 1552. Please try again in 9m49.247999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-autorizacion",
+    "consulta": "definicion de autorizacion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": false,
+    "fuentes_devueltas": [
+      "AIP Colombia — ENR 6.3 (Espacio Aéreo)"
+    ],
+    "respuesta": "Desafortunadamente, con la información proporcionada en los fragmentos, no es posible ofrecer una definición completa y clara de \"autorización\" en el contexto de la aviación civil y el control de tráfico aéreo. El fragmento disponible parece estar incompleto y no proporciona una definición explícita o clara del término.\n\nEl fragmento menciona \"ida autorización\" y hace referencia a una \"comunicación efectiva entre la ncia de control pertinente\" y la \"ción del ART mantener la separación es\", pero esta información es insuficiente para entender el concepto de autorización de manera integral.\n\nEn resumen, no hay suficiente información en los fragmentos proporcionados para dar una respuesta detallada y completa sobre la definición de autorización en el contexto de la aviación civil y el control de tráfico aéreo.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-autorizacion-atc",
+    "consulta": "que es una autorizacion del control de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "Aeronáutica Civil — Circular 17 de 2020",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99752, Requested 2414. Please try again in 31m11.424s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-avion",
+    "consulta": "que es un avion aeroplano",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99749, Requested 1196. Please try again in 13m36.48s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-avion-grande",
+    "consulta": "que es un avion grande",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99747, Requested 1393. Please try again in 16m24.96s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-srvsop",
+    "consulta": "que es SRVSOP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Aeronáutica Civil — Circular 16 de 2011",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99745, Requested 1311. Please try again in 15m12.384s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-base-operacion",
+    "consulta": "que es base de operacion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99743, Requested 1064. Please try again in 11m37.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-calle-rodaje",
+    "consulta": "que es calle de rodaje",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99740, Requested 1153. Please try again in 12m51.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-centro-control-area",
+    "consulta": "que es centro de control de area",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99738, Requested 1292. Please try again in 14m49.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-centro-informacion-vuelo",
+    "consulta": "que es centro de informacion de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99735, Requested 1310. Please try again in 15m2.879999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-certificado-aeronavegabilidad",
+    "consulta": "que es certificado de aeronavegabilidad",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99733, Requested 1293. Please try again in 14m46.464s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-clases-espacio-aereo",
+    "consulta": "cuales son las clases de espacio aereo de los servicios de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99731, Requested 1292. Please try again in 14m43.872s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-pbc",
+    "consulta": "que es comunicacion basada en la performance PBC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99729, Requested 1311. Please try again in 14m58.56s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-enlace-datos",
+    "consulta": "que es comunicaciones por enlace de datos",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99727, Requested 1492. Please try again in 17m33.215999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-cpdlc",
+    "consulta": "que es comunicaciones por enlace de datos controlador piloto CPDLC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99725, Requested 1539. Please try again in 18m12.096s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-cpdlc-acronimo",
+    "consulta": "que significa el acronimo CPDLC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99723, Requested 1321. Please try again in 15m2.016s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-condicion-aeronavegabilidad",
+    "consulta": "que significa o cual es la definicion de condicion de aeronavegabilidad",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99720, Requested 1274. Please try again in 14m18.815999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-imc",
+    "consulta": "cuales son las condiciones meteorologicas de vuelo por instrumentos IMC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99718, Requested 1347. Please try again in 15m20.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-vmc",
+    "consulta": "que son las condiciones meteorologicas de vuelo visual VMC",
+    "categoria": "vocabulario_oaci",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99716, Requested 1309. Please try again in 14m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-credito-operacional",
+    "consulta": "que es un credito operacional",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99714, Requested 1283. Please try again in 14m21.408s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-datos-seguridad-operacional",
+    "consulta": "que son los datos sobre seguridad operacional",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 9643 — Operaciones en Pistas Paralelas"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99711, Requested 1495. Please try again in 17m21.983999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-declaracion-combustible-minimo",
+    "consulta": "que es una declaracion de combustible minimo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99709, Requested 1309. Please try again in 14m39.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-mayday-combustible",
+    "consulta": "que es una declaracion de MAYDAY combustible",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99707, Requested 1533. Please try again in 17m51.359999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-dependencia-control-aproximacion",
+    "consulta": "que es una dependencia de control de aproximacion",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99705, Requested 2404. Please try again in 30m22.176s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-dependencia-control-transito-aereo",
+    "consulta": "que es dependencia de control de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99703, Requested 1318. Please try again in 14m42.144s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-dependencia-servicios-transito-aereo",
+    "consulta": "que es dependencia de servicios de transito aereo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99701, Requested 1342. Please try again in 15m1.152s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-derrota",
+    "consulta": "definicion de derrota",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99698, Requested 1119. Please try again in 11m45.888s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-detectar-evitar",
+    "consulta": "que significa detectar y evitar",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99696, Requested 1307. Please try again in 14m26.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-asda",
+    "consulta": "que es distancia disponible aceleracion parada ASDA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99693, Requested 2359. Please try again in 29m32.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-lda",
+    "consulta": "que es distancia de aterrizaje disponible LDA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 2.2 (Sección General)",
+      "OACI Doc 8400 — Abreviaturas y Códigos"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99691, Requested 1339. Please try again in 14m49.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-toda",
+    "consulta": "que es distancia de despegue disponible TODA",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — AD2 SKYP Aeropuerto El Yopal",
+      "OACI Doc 8400 — Abreviaturas y Códigos",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99688, Requested 1319. Please try again in 14m30.048s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-duracion-total-prevista",
+    "consulta": "que es duracion total prevista",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99686, Requested 1532. Please try again in 17m32.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-entorno-hostil",
+    "consulta": "que se considera un entorno hostil",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99684, Requested 998. Please try again in 9m49.247999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-clases-entorno-hostil",
+    "consulta": "cuantas clases de entorno hostil hay",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-entorno-no-hostil",
+    "consulta": "que es un entorno no hostil",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99680, Requested 1079. Please try again in 10m55.776s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-ase",
+    "consulta": "que es error del sistema altimetrico ASE",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99677, Requested 1529. Please try again in 17m21.983999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-tve",
+    "consulta": "que es error vertical total TVE",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99674, Requested 1547. Please try again in 17m34.944s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rvsm",
+    "consulta": "que es espacio aereo con separacion vertical minima reducida RVSM",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99672, Requested 1355. Please try again in 14m47.328s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-espacio-servicio-asesoramiento",
+    "consulta": "que es espacio aereo con servicio de asesoramiento",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99670, Requested 1264. Please try again in 13m26.976s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rcp",
+    "consulta": "que es especificacion de performance de comunicacion requerida RCP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99667, Requested 2410. Please try again in 29m54.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rsp",
+    "consulta": "que es especificacion de performance de vigilancia requerida RSP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99665, Requested 2435. Please try again in 30m14.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-especificacion-navegacion",
+    "consulta": "que son las especificacion para la navegacion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99663, Requested 2420. Please try again in 29m59.712s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-clases-especificacion-navegacion",
+    "consulta": "cuantas clases de especificaciones para la navegacion existen",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Aeronáutica Civil — Circular 26 de 2014",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9993 — Operaciones de Ascenso Continuo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99661, Requested 2374. Please try again in 29m18.24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rnp",
+    "consulta": "que es o en que consiste la especificacion para la performance de navegacion requerida RNP",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "Aeronáutica Civil — Circular 26 de 2014",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99658, Requested 1523. Please try again in 17m0.383999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rnav",
+    "consulta": "que es o en que consiste la especificacion para navegacion de area RNAV",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9931 — Operaciones de Descenso Continuo",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "Aeronáutica Civil — Circular 08 de 2013"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99655, Requested 2456. Please try again in 30m23.904s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-rnp-vs-rnav",
+    "consulta": "cual es la diferencia entre especificacion para la performance de navegacion requerida RNP y la especificacion para navegacion de area RNAV",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance",
+      "OACI Doc 9613 — Manual de Navegación Basada en Performance"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99653, Requested 1526. Please try again in 16m58.656s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-estacion-aeronautica",
+    "consulta": "que es una estacion aeronautica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99650, Requested 1287. Please try again in 13m29.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-estacion-radio-aeroterrestre",
+    "consulta": "que es una estacion de radio de control aeroterrestre",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99647, Requested 1387. Please try again in 14m53.376s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-estacion-radio-vs-dependencia",
+    "consulta": "cual es la diferencia entre una estacion de radio de control terrestre y una dependencia de control de transito aereo",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99645, Requested 2480. Please try again in 30m36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-explotador-aeronave",
+    "consulta": "quien es el explotador de aeronave",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99642, Requested 2419. Please try again in 29m40.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-explotador-rpas",
+    "consulta": "quien es un explotador de RPAS",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99641, Requested 1328. Please try again in 13m57.216s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fases-criticas-vuelo",
+    "consulta": "cuales son las fases criticas de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99638, Requested 2227. Please try again in 26m51.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fase-aproximacion-aterrizaje-heli",
+    "consulta": "cual es la fase de aproximacion y aterrizaje helicopteros",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99636, Requested 1514. Please try again in 16m33.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fase-despegue-ascenso-heli",
+    "consulta": "cual es fase de despegue y ascenso inicial de un helicoptero",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99633, Requested 1311. Please try again in 13m35.616s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-fase-en-ruta",
+    "consulta": "que es la fase en ruta",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-globo-libre-no-tripulado",
+    "consulta": "que es globo libre no tripulado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99628, Requested 1561. Please try again in 17m7.296s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helicoptero",
+    "consulta": "cual es la definicion de helicoptero",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99626, Requested 1295. Please try again in 13m15.743999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-heliplataforma",
+    "consulta": "que es una heliplataforma",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99624, Requested 847. Please try again in 6m46.943999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto",
+    "consulta": "que es un helipuerto",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99621, Requested 999. Please try again in 8m55.679999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto-aislado",
+    "consulta": "que es un helipuerto aislado o remoto",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99619, Requested 876. Please try again in 7m7.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto-alterno",
+    "consulta": "que es un helipuerto alterno",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — ENR 1.10 (Espacio Aéreo)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99616, Requested 2104. Please try again in 24m46.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-tipos-helipuerto-alterno",
+    "consulta": "cuantos tipos de helipuerto alternos hay y cuales son",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "AIP Colombia — AD 1.1 (Aeródromos)"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99614, Requested 1089. Please try again in 10m7.392s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-helipuerto-elevado",
+    "consulta": "que es un helipuerto elevado",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99611, Requested 1086. Please try again in 10m2.208s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-prevista-aproximacion",
+    "consulta": "cual es la definicion de hora prevista de aproximacion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99609, Requested 1294. Please try again in 13m0.192s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-prevista-fuera-calzos",
+    "consulta": "cual es la hora prevista de fuera calzos",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "Manual de Fraseología Aeronáutica 2020",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99606, Requested 1255. Please try again in 12m23.904s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-prevista-llegada",
+    "consulta": "que es la hora prevista de llegada",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99604, Requested 1495. Please try again in 15m49.536s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-hora-aprox-vs-llegada",
+    "consulta": "cual es la diferencia entre hora prevista de aproximacion y hora prevista de llegada",
+    "categoria": "comparacion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "Manual de Fraseología Aeronáutica 2020",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99601, Requested 1316. Please try again in 13m12.287999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-ifr",
+    "consulta": "que significa la sigla del ingles IFR",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99597, Requested 1074. Please try again in 9m39.744s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-imc-sigla",
+    "consulta": "que significa la sigla del ingles IMC",
+    "categoria": "vocabulario_oaci",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99593, Requested 862. Please try again in 6m33.12s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-informacion-transito",
+    "consulta": "que es informacion de transito",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99591, Requested 2415. Please try again in 28m53.184s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-incidente",
+    "consulta": "que es un incidente",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9868 — Competencias para Controladores ATC"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99589, Requested 2407. Please try again in 28m44.543999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-informacion-seguridad-operacional",
+    "consulta": "en que consiste la informacion sobre seguridad operacional",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9735 — Manual del Programa Universal de Auditoría",
+      "OACI Doc 9734 — Manual de Vigilancia de la Seguridad Operacional"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99587, Requested 2371. Please try again in 28m11.712s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-informacion-meteorologica",
+    "consulta": "que es la informacion meteorologica",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — Circular de Información Aeronáutica 01/2026",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "Aeronáutica Civil — Circular 03 de 2022",
+      "Manual de Fraseología Aeronáutica 2020"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99584, Requested 2396. Please try again in 28m30.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-instalaciones-navegacion-aerea",
+    "consulta": "que se considera instalaciones y servicios de navegacion aerea",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9993 — Operaciones de Ascenso Continuo",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99582, Requested 2427. Please try again in 28m55.776s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-lesion-grave",
+    "consulta": "que es lesion grave",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": true,
+    "fuentes_devueltas": [],
+    "respuesta": "No encontré información suficiente en los manuales disponibles para responder esta consulta.",
+    "error": null,
+    "error_generacion": null
+  },
+  {
+    "id": "rac91-libro-a-bordo",
+    "consulta": "que es libro de a bordo bitacora de vuelo",
+    "categoria": "definicion",
+    "paso": true,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "AIP Colombia — GEN 1.5 (Sección General)",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99577, Requested 2267. Please try again in 26m33.216s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-limite-autorizacion",
+    "consulta": "que es limite de autorizacion",
+    "categoria": "definicion",
+    "paso": false,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 9870 — Prevención de Incursiones en Pista",
+      "OACI Doc 4444 — Gestión del Tránsito Aéreo"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99575, Requested 2127. Please try again in 24m30.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "id": "rac91-mel",
+    "consulta": "que es listado de equipo minimo MEL",
+    "categoria": "vocabulario_oaci",
+    "paso": null,
+    "se_abstuvo": null,
+    "fuentes_devueltas": [
+      "OACI Doc 10019 — Manual sobre RPAS",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "OACI Doc 9868 — Competencias para Controladores ATC",
+      "RAC 91 — Reglas Generales de Vuelo y Operación",
+      "RAC 91 — Reglas Generales de Vuelo y Operación"
+    ],
+    "respuesta": "No fue posible generar una respuesta redactada (error del proveedor del modelo de lenguaje), pero se encontraron los siguientes fragmentos relevantes en los manuales.",
+    "error": null,
+    "error_generacion": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kq43rxhdfnwvqs8vrwr918s9` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99572, Requested 2399. Please try again in 28m22.944s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  }
+]

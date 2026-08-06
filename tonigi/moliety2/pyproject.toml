@@ -1,0 +1,14 @@
+[project]
+name = "moliety2"
+version = "0.2.0"
+description = "Molecular moieties highlighter"
+authors = [
+    { name = "Toni", email = "toni.giorgino@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "rdkit",
+    "pillow",
+    "gradio",
+    "dimorphite-dl>=2.0.2",
+]

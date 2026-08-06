@@ -1,0 +1,1 @@
+HTTPSConnectionPool(host='power.larc.nasa.gov', port=443): Max retries exceeded with url: /api/temporal/hourly/point?parameters=T2M%2CRH2M%2CWS10M%2CPRECTOTCORR&community=RE&longitude=121.4737&latitude=31.2304&start=20260522&end=20260528&format=JSON (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))

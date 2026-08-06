@@ -1,0 +1,12 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "a0be37372b2617f0f35cd563dcdb91439774b4805d3722aa2c5bf0c2cef5d3c2",
+   "path": "model.pkl",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YTBiZTM3MzcyYjI2MTdmMGYzNWNkNTYzZGNkYjkxNDM5Nzc0YjQ4MDVkMzcyMmFhMmM1YmYwYzJjZWY1ZDNjMgpzaXplIDE1MjMxMDc1Cg==",
+   "size": 15231075,
+   "url": "https://huggingface.co/spaces/24691A3267/ai-jobs-market/resolve/52ef4897733e891ef72fb4522d6be06e9c68fb08/model.pkl"
+  }
+ ],
+ "oversize_not_stored": []
+}

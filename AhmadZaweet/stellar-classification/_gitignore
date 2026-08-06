@@ -1,0 +1,7 @@
+*.code-workspace
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info

@@ -1,0 +1,8 @@
+data/sdss-18-classification.csv filter=lfs diff=lfs merge=lfs -text
+images/favicon.png filter=lfs diff=lfs merge=lfs -text
+images/stellar-classfication-cover-image.png filter=lfs diff=lfs merge=lfs -text
+models/** filter=lfs diff=lfs merge=lfs -text
+*.ipynb filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.html filter=lfs diff=lfs merge=lfs -text
+*.bz2 filter=lfs diff=lfs merge=lfs -text

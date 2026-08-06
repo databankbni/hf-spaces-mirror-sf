@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-08-04T17:09:44Z",
+ "hf_metadata": {
+  "sha": "fd39eb479a7e552b4882c8d5adacedb786dd96f4"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "utkarshpathak48/trade-copilot",
+ "repo_type": "spaces",
+ "sha": "fd39eb479a7e552b4882c8d5adacedb786dd96f4",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/utkarshpathak48/trade-copilot"
+}

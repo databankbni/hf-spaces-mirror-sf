@@ -1,0 +1,320 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Proxy Pool Manager{% endblock %}
+
+{% block content %}
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.total }}</div>
+        <div class="stat-label">Total Proxies</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.active }}</div>
+        <div class="stat-label">Active</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.inactive }}</div>
+        <div class="stat-label">Inactive</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{ sources|length }}</div>
+        <div class="stat-label">Sources</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">Quick Actions</span>
+        <div class="quick-actions">
+            <button id="btn-validate-all" class="btn btn-primary" onclick="refreshProxies(event)">Validate All</button>
+            <button class="btn btn-success" onclick="getRandomProxy()">Random Proxy</button>
+            <button class="btn btn-danger" onclick="clearInactiveProxies(event)">Clear Inactive</button>
+            <button class="btn btn-danger" onclick="clearAllProxies(event)">Clear All</button>
+            <a href="/config" class="btn">Download Config</a>
+            <a href="/sources" class="btn">Manage Sources</a>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">Active Sources</span>
+    </div>
+    <div class="source-list">
+        {% for source in sources %}
+        <span class="source-tag">{{ source }}</span>
+        {% else %}
+        <span class="source-tag">No sources configured</span>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <span class="card-title">Recent Proxies</span>
+        <a href="/proxies" class="btn">View All</a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Proxy</th>
+                    <th>Protocol</th>
+                    <th>Country</th>
+                    <th>Score</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for proxy in recent_proxies %}
+                <tr>
+                    <td><code>{{ proxy.ip }}:{{ proxy.port }}</code></td>
+                    <td><span class="protocol-badge">{{ proxy.protocol }}</span></td>
+                    <td>{{ proxy.country or 'Unknown' }}</td>
+                    <td>{{ proxy.score }}</td>
+                    <td>
+                        <span class="badge {{ 'badge-active' if proxy.is_active else 'badge-inactive' }}">
+                            {{ 'Active' if proxy.is_active else 'Inactive' }}
+                        </span>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+        // ---- Validation progress state (survives page refresh via backend polling) ----
+        let _validationPollInterval = null;
+
+        function resetValidationButton(btn) {
+            btn.textContent = 'Validate All';
+            btn.disabled = false;
+            btn.classList.remove('validating', 'success', 'error');
+            if (_validationPollInterval) {
+                clearInterval(_validationPollInterval);
+                _validationPollInterval = null;
+            }
+        }
+
+        async function pollValidationStatus(btn) {
+            try {
+                const res = await fetch('/api/proxy/refresh/status', { cache: 'no-store' });
+                if (!res.ok) {
+                    console.warn('Status API returned', res.status);
+                    return;
+                }
+                const data = await res.json();
+                console.log('[poll]', data.status, data.completed, '/', data.total, 'active=', data.active);
+
+                if (data.status === 'running') {
+                    const pct = data.total > 0 ? Math.round((data.completed / data.total) * 100) : 0;
+                    btn.textContent = `Validating... ${data.completed}/${data.total} (${pct}%)`;
+                } else {
+                    // Completed
+                    if (_validationPollInterval) {
+                        clearInterval(_validationPollInterval);
+                        _validationPollInterval = null;
+                    }
+                    btn.textContent = '✓ Done!';
+                    btn.classList.remove('validating');
+                    btn.classList.add('success');
+                    showToast(
+                        `Validation complete! Active ${data.active}, Inactive ${data.inactive}`,
+                        'success'
+                    );
+                    setTimeout(() => {
+                        resetValidationButton(btn);
+                        location.reload();
+                    }, 1500);
+                }
+            } catch (e) {
+                console.error('Poll status error:', e);
+            }
+        }
+
+        function startValidationPolling(btn) {
+            if (_validationPollInterval) {
+                console.log('[startValidationPolling] already polling, skip');
+                return;
+            }
+            console.log('[startValidationPolling] locking button');
+            btn.disabled = true;
+            btn.classList.add('validating');
+            btn.textContent = 'Validating... 0/0 (0%)';
+            _validationPollInterval = setInterval(() => pollValidationStatus(btn), 2000);
+            pollValidationStatus(btn); // immediate first poll
+        }
+
+        async function checkValidationOnLoad() {
+            const btn = document.getElementById('btn-validate-all');
+            if (!btn) {
+                console.warn('btn-validate-all not found');
+                return;
+            }
+            try {
+                const res = await fetch('/api/proxy/refresh/status', { cache: 'no-store' });
+                if (!res.ok) {
+                    console.warn('Initial status check failed', res.status);
+                    return;
+                }
+                const data = await res.json();
+                console.log('[onload] status=', data.status, data.completed, '/', data.total);
+                if (data.status === 'running') {
+                    startValidationPolling(btn);
+                }
+            } catch (e) {
+                console.error('Check validation on load error:', e);
+            }
+        }
+
+        async function refreshProxies(event) {
+            const btn = event.currentTarget;
+            if (_validationPollInterval) return; // already running
+
+            try {
+                const res = await fetch('/api/proxy/refresh', {
+                    method: 'POST',
+                    headers: {
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                if (!res.ok) {
+                    throw new Error(`HTTP ${res.status}: ${res.statusText}`);
+                }
+
+                const data = await res.json();
+                if (data.status === 'error') {
+                    throw new Error(data.message);
+                }
+
+                startValidationPolling(btn);
+            } catch (e) {
+                console.error('Refresh proxies error:', e);
+                btn.textContent = '✗ Failed';
+                btn.classList.remove('validating');
+                btn.classList.add('error');
+                showToast(`Validation failed: ${e.message}`, 'error');
+                setTimeout(() => resetValidationButton(btn), 2000);
+            }
+        }
+
+        function showToast(message, type = 'info') {
+            // Remove existing toast if present
+            const existingToast = document.querySelector('.toast');
+            if (existingToast) {
+                existingToast.remove();
+            }
+
+            // Create toast element
+            const toast = document.createElement('div');
+            toast.className = `toast toast-${type}`;
+            toast.textContent = message;
+
+            // Style the toast
+            Object.assign(toast.style, {
+                position: 'fixed',
+                top: '20px',
+                right: '20px',
+                padding: '12px 16px',
+                borderRadius: '6px',
+                color: 'white',
+                fontSize: '14px',
+                fontWeight: '500',
+                zIndex: '1000',
+                maxWidth: '300px',
+                wordWrap: 'break-word',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
+                animation: 'slideIn 0.3s ease-out'
+            });
+
+            // Set background color based on type
+            if (type === 'success') {
+                toast.style.backgroundColor = '#34a853';
+            } else if (type === 'error') {
+                toast.style.backgroundColor = '#ea4335';
+            } else {
+                toast.style.backgroundColor = '#1967d2';
+            }
+
+            // Add to document
+            document.body.appendChild(toast);
+
+            // Remove after delay
+            setTimeout(() => {
+                if (toast.parentNode) {
+                    toast.style.animation = 'slideOut 0.3s ease-in forwards';
+                    setTimeout(() => {
+                        if (toast.parentNode) {
+                            toast.remove();
+                        }
+                    }, 300);
+                }
+            }, 3000);
+        }
+
+        async function getRandomProxy() {
+            try {
+                const res = await fetch('/api/proxy/random');
+                if (!res.ok) throw new Error('No proxy available');
+                const proxy = await res.json();
+                alert('Proxy: ' + proxy.ip + ':' + proxy.port + '\nProtocol: ' + proxy.protocol + '\nScore: ' + proxy.score);
+            } catch (e) {
+                alert('Error: ' + e.message);
+            }
+        }
+
+        async function clearAllProxies(event) {
+            if (!confirm('Are you sure you want to delete ALL proxies? This action cannot be undone.')) {
+                return;
+            }
+            const btn = event.currentTarget;
+            btn.textContent = 'Clearing...';
+            btn.disabled = true;
+            try {
+                const res = await fetch('/api/proxy/all', { method: 'DELETE' });
+                const data = await res.json();
+                btn.textContent = 'Cleared!';
+                setTimeout(() => { location.reload(); }, 1000);
+            } catch (e) {
+                btn.textContent = 'Error';
+                setTimeout(() => { btn.textContent = 'Clear All'; btn.disabled = false; }, 1000);
+            }
+        }
+
+        async function clearInactiveProxies(event) {
+            if (!confirm('Are you sure you want to delete all INACTIVE proxies? This action cannot be undone.')) {
+                return;
+            }
+            const btn = event.currentTarget;
+            btn.textContent = 'Clearing...';
+            btn.disabled = true;
+            try {
+                const res = await fetch('/api/proxy/inactive', { method: 'DELETE' });
+                if (!res.ok) {
+                    throw new Error(`HTTP ${res.status}: ${res.statusText}`);
+                }
+                const data = await res.json();
+                showToast(data.message || 'Inactive proxies cleared', 'success');
+                btn.textContent = 'Cleared!';
+                setTimeout(() => { location.reload(); }, 1000);
+            } catch (e) {
+                showToast(`Clear inactive failed: ${e.message}`, 'error');
+                btn.textContent = 'Error';
+                setTimeout(() => { btn.textContent = 'Clear Inactive'; btn.disabled = false; }, 1000);
+            }
+        }
+
+        // On page load, check if a validation is already running and lock the button
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', checkValidationOnLoad);
+        } else {
+            checkValidationOnLoad();
+        }
+    </script>
+{% endblock %}

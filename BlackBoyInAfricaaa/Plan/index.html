@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Trigger Comment System — Roadmap</title>
+<style>
+  :root{
+    --ink:#14171a; --ink-2:#191d21; --card:#1d2226; --card-2:#20262b;
+    --line:#2b3238; --line-soft:#252b30; --paper:#edece6; --paper-dim:#9aa0a6; --paper-faint:#6b7278;
+    --amber:#e8a33d; --amber-dim:#8a5f22; --teal:#49b8a6; --teal-dim:#265950; --red:#e0645a; --red-dim:#6e2f2b;
+    --serif: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+    --mono: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+    --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--ink);color:var(--paper);font-family:var(--sans);}
+  ::selection{background:var(--amber);color:#1a1300;}
+  ::-webkit-scrollbar{width:10px;height:10px;}
+  ::-webkit-scrollbar-thumb{background:#31383e;border-radius:6px;}
+  ::-webkit-scrollbar-track{background:transparent;}
+
+  .wrap{max-width:1220px;margin:0 auto;padding:36px 24px 90px;}
+
+  header.top{display:flex;flex-direction:column;gap:6px;margin-bottom:28px;border-bottom:1px solid var(--line);padding-bottom:24px;}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);}
+  h1.title{font-family:var(--serif);font-weight:400;font-size:32px;margin:2px 0 4px;color:var(--paper);line-height:1.15;}
+  .subtitle{color:var(--paper-dim);font-size:14px;max-width:640px;line-height:1.5;}
+  .target-pill{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-family:var(--mono);font-size:12px;color:var(--paper);background:var(--card-2);border:1px solid var(--line);padding:6px 12px;border-radius:20px;width:fit-content;}
+  .target-pill b{color:var(--amber);font-weight:600;}
+
+  nav.tabs{display:flex;gap:2px;margin-bottom:24px;flex-wrap:wrap;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--ink);z-index:20;}
+  nav.tabs button{background:none;border:none;color:var(--paper-faint);font-family:var(--mono);font-size:12px;letter-spacing:.03em;padding:12px 14px;cursor:pointer;position:relative;transition:color .15s;}
+  nav.tabs button:hover{color:var(--paper);}
+  nav.tabs button.active{color:var(--amber);}
+  nav.tabs button.active::after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:2px;background:var(--amber);}
+
+  section.view{display:none;animation:fade .2s ease;}
+  section.view.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
+
+  .grid{display:grid;gap:16px;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:1.1fr .9fr;}
+  @media(max-width:860px){.grid-3{grid-template-columns:1fr;}.grid-2{grid-template-columns:1fr;}}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:17px;margin:0 0 4px;color:var(--paper);}
+  .card .stat{font-family:var(--mono);font-size:28px;color:var(--amber);margin:6px 0 2px;}
+  .card .stat.teal{color:var(--teal);}
+  .card .stat.red{color:var(--red);}
+  .card .cap{color:var(--paper-faint);font-size:12px;}
+  .bar-track{height:6px;background:#2a3136;border-radius:4px;overflow:hidden;margin-top:10px;}
+  .bar-fill{height:100%;background:var(--amber);border-radius:4px;transition:width .4s ease;}
+  .bar-fill.teal{background:var(--teal);}
+
+  .gauge-card{display:flex;align-items:center;gap:28px;flex-wrap:wrap;}
+  .gauge-ring-outer{position:relative;width:200px;height:200px;flex:0 0 auto;}
+  .gauge-ring{position:absolute;inset:0;border-radius:50%;transform:rotate(-135deg);}
+  .gauge-mask{position:absolute;left:20px;top:20px;right:20px;bottom:20px;border-radius:50%;background:var(--card);}
+  .gauge-needle{position:absolute;left:50%;top:50%;width:2px;height:78px;background:var(--paper);transform-origin:top center;margin-left:-1px;border-radius:2px;box-shadow:0 0 6px rgba(237,236,230,.5);}
+  .gauge-hub{position:absolute;left:50%;top:50%;width:10px;height:10px;background:var(--paper);border-radius:50%;margin:-5px 0 0 -5px;}
+  .gauge-readout{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:120px;pointer-events:none;}
+  .gauge-readout .n{font-family:var(--mono);font-size:30px;color:var(--paper);line-height:1;}
+  .gauge-readout .l{font-family:var(--mono);font-size:8.5px;letter-spacing:.09em;color:var(--paper-faint);text-transform:uppercase;margin-top:3px;line-height:1.35;}
+  .gauge-side{flex:1;min-width:220px;}
+  .gauge-side .row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line-soft);font-size:13px;}
+  .gauge-side .row:last-child{border-bottom:none;}
+  .gauge-side .row span.k{color:var(--paper-dim);}
+  .gauge-side .row span.v{font-family:var(--mono);color:var(--paper);}
+  .verdict{margin-top:14px;padding:12px 14px;border-radius:8px;background:var(--card-2);border:1px solid var(--line);font-size:13px;color:var(--paper-dim);line-height:1.5;}
+  .verdict b{color:var(--amber);}
+
+  .phase{border:1px solid var(--line);border-radius:10px;margin-bottom:14px;background:var(--card);overflow:hidden;}
+  .phase-head{display:flex;align-items:center;gap:16px;padding:16px 20px;cursor:pointer;}
+  .phase-num{font-family:var(--mono);font-size:12px;color:var(--ink);background:var(--amber);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto;font-weight:700;}
+  .phase-num.done{background:var(--teal);}
+  .phase-titles{flex:1;}
+  .phase-titles h4{margin:0;font-family:var(--serif);font-size:17px;font-weight:400;}
+  .phase-titles p{margin:2px 0 0;font-size:12.5px;color:var(--paper-faint);}
+  .phase-pct{font-family:var(--mono);font-size:13px;color:var(--paper-dim);width:44px;text-align:right;}
+  .phase-caret{color:var(--paper-faint);transition:transform .2s;font-size:12px;}
+  .phase.open .phase-caret{transform:rotate(90deg);}
+  .phase-track{height:3px;background:#2a3136;}
+  .phase-track-fill{height:100%;background:var(--amber);}
+  .phase-body{display:none;padding:4px 20px 18px 66px;}
+  .phase.open .phase-body{display:block;}
+  .check-item{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid var(--line-soft);}
+  .check-item:last-child{border-bottom:none;}
+  .check-item input{margin-top:3px;accent-color:var(--amber);width:15px;height:15px;cursor:pointer;}
+  .check-item label{font-size:13.5px;color:var(--paper-dim);line-height:1.45;cursor:pointer;}
+  .check-item.done label{color:var(--paper-faint);text-decoration:line-through;}
+
+  .btn{font-family:var(--mono);font-size:12px;letter-spacing:.03em;background:var(--amber);color:#1a1300;border:none;border-radius:6px;padding:9px 15px;cursor:pointer;font-weight:600;}
+  .btn:hover{filter:brightness(1.08);}
+  .btn.ghost{background:transparent;color:var(--paper-dim);border:1px solid var(--line);}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--paper-faint);}
+  .btn.danger{background:transparent;color:var(--red);border:1px solid var(--red-dim);}
+  .btn.teal{background:var(--teal);color:#062622;}
+  .btn.sm{padding:5px 10px;font-size:11px;}
+  .btn[disabled]{opacity:.4;cursor:not-allowed;}
+  .toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px;}
+  .toolbar .count{font-family:var(--mono);font-size:12px;color:var(--paper-faint);}
+  .sort-bar{display:flex;gap:8px;align-items:center;font-family:var(--mono);font-size:11px;color:var(--paper-faint);}
+  .sort-bar select{background:var(--ink-2);border:1px solid var(--line);color:var(--paper);border-radius:6px;padding:5px 8px;font-size:11px;font-family:var(--mono);}
+
+  .panel{background:var(--card-2);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:20px;}
+  .panel h4{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:16px;}
+  .fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  @media(max-width:860px){.fgrid{grid-template-columns:1fr;}}
+  .field{display:flex;flex-direction:column;gap:5px;}
+  .field.wide{grid-column:1/-1;}
+  .field label{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--paper-faint);}
+  .field input,.field select,.field textarea{background:var(--ink-2);border:1px solid var(--line);color:var(--paper);border-radius:6px;padding:8px 10px;font-size:13px;font-family:var(--sans);}
+  .field textarea{resize:vertical;min-height:60px;font-family:var(--sans);}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--amber);}
+  .field .hint{font-size:11px;color:var(--paper-faint);}
+  .form-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+
+  .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;}
+  table{border-collapse:collapse;width:100%;font-size:12.5px;}
+  thead th{text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--paper-faint);background:var(--card-2);padding:10px 12px;white-space:nowrap;border-bottom:1px solid var(--line);}
+  tbody td{padding:10px 12px;border-bottom:1px solid var(--line-soft);color:var(--paper-dim);white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis;}
+  tbody tr:hover{background:var(--card-2);}
+  tbody tr:last-child td{border-bottom:none;}
+  td.rate{font-family:var(--mono);color:var(--paper);}
+  td.rate.hit{color:var(--teal);}
+  td.rate.miss{color:var(--red);}
+  .tag{display:inline-block;font-family:var(--mono);font-size:10px;padding:2px 7px;border-radius:10px;background:var(--card-2);border:1px solid var(--line);color:var(--paper-dim);}
+  .tag.validated{color:var(--teal);border-color:var(--teal-dim);}
+  .tag.rejected{color:var(--red);border-color:var(--red-dim);}
+  .tag.testing{color:var(--amber);border-color:var(--amber-dim);}
+  .tag.untested{color:var(--paper-faint);}
+  .row-actions{display:flex;gap:6px;}
+  .icon-btn{background:none;border:none;color:var(--paper-faint);cursor:pointer;font-size:13px;padding:2px 4px;}
+  .icon-btn:hover{color:var(--paper);}
+  .empty-state{padding:40px 20px;text-align:center;color:var(--paper-faint);font-size:13px;}
+
+  .hyp-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:14px;}
+  .hyp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;}
+  .hyp-statement{font-family:var(--serif);font-size:16px;color:var(--paper);line-height:1.4;margin:0 0 6px;}
+  .hyp-vars{font-family:var(--mono);font-size:11px;color:var(--paper-faint);}
+  .hyp-backtest{margin-top:14px;padding-top:14px;border-top:1px solid var(--line-soft);}
+  .backtest-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px;}
+  .backtest-row select,.backtest-row input{background:var(--ink-2);border:1px solid var(--line);color:var(--paper);border-radius:6px;padding:6px 9px;font-size:12px;}
+  .backtest-results{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;}
+  @media(max-width:760px){.backtest-results{grid-template-columns:repeat(2,1fr);}}
+  .bt-stat{background:var(--ink-2);border:1px solid var(--line-soft);border-radius:8px;padding:10px 12px;}
+  .bt-stat .v{font-family:var(--mono);font-size:18px;color:var(--paper);}
+  .bt-stat .l{font-size:10.5px;color:var(--paper-faint);margin-top:2px;}
+  .bt-verdict{margin-top:10px;font-size:12.5px;color:var(--paper-dim);padding:10px 12px;background:var(--ink-2);border-radius:8px;border-left:3px solid var(--amber);}
+  .coverage-wrap{margin:12px 0;}
+  .coverage-label{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--paper-faint);margin-bottom:4px;}
+  .status-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px;}
+  .status-row select{background:var(--ink-2);border:1px solid var(--line);color:var(--paper);border-radius:6px;padding:6px 9px;font-size:12px;}
+  .lock-note{font-size:11px;color:var(--paper-faint);font-family:var(--mono);}
+  .warn-strip{margin-top:10px;padding:8px 12px;border-radius:8px;background:rgba(224,100,90,.1);border:1px solid var(--red-dim);color:var(--red);font-size:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;}
+  .judg-table{margin-top:12px;max-height:280px;overflow-y:auto;border:1px solid var(--line-soft);border-radius:8px;}
+  .judg-row{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line-soft);font-size:12px;}
+  .judg-row:last-child{border-bottom:none;}
+  .judg-row .jt{flex:1;color:var(--paper-dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .judg-row .jr{font-family:var(--mono);color:var(--paper-faint);width:52px;text-align:right;flex:0 0 auto;}
+  .judg-btns{display:flex;gap:4px;flex:0 0 auto;}
+  .judg-btn{font-family:var(--mono);font-size:10px;padding:4px 8px;border-radius:5px;border:1px solid var(--line);background:var(--ink-2);color:var(--paper-faint);cursor:pointer;}
+  .judg-btn.on-yes{background:var(--teal-dim);border-color:var(--teal);color:var(--teal);}
+  .judg-btn.on-no{background:var(--red-dim);border-color:var(--red);color:var(--red);}
+  .chart-box{margin-top:12px;background:var(--ink-2);border:1px solid var(--line-soft);border-radius:8px;padding:12px;}
+
+  .chip-wrap{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+  .chip{font-family:var(--mono);font-size:11px;padding:5px 10px;border-radius:14px;border:1px solid var(--line);background:var(--ink-2);color:var(--paper-faint);cursor:pointer;user-select:none;}
+  .chip.active{background:var(--teal-dim);border-color:var(--teal);color:var(--teal);}
+  .chip.retired{opacity:.5;text-decoration:line-through;}
+
+  .tmpl-grid{display:grid;grid-template-columns:1fr;gap:14px;}
+  .tmpl-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;}
+  .tmpl-card.retired{opacity:.55;}
+  .tmpl-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
+  .tmpl-name{font-family:var(--serif);font-size:16px;color:var(--paper);margin:0 0 4px;}
+  .tmpl-meta{font-family:var(--mono);font-size:11px;color:var(--paper-faint);display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+  .tmpl-meta b{color:var(--amber);}
+  .tmpl-content{font-size:12.5px;color:var(--paper-dim);white-space:pre-wrap;line-height:1.55;background:var(--ink-2);border-radius:8px;padding:10px 12px;margin-top:6px;max-height:160px;overflow-y:auto;}
+  .var-token{color:var(--amber);}
+
+  .var-panel{background:var(--ink-2);border:1px solid var(--line-soft);border-radius:8px;padding:10px;max-height:220px;overflow-y:auto;}
+  .var-panel input{width:100%;background:var(--card-2);border:1px solid var(--line);color:var(--paper);border-radius:6px;padding:6px 8px;font-size:12px;margin-bottom:8px;}
+  .var-item{display:flex;justify-content:space-between;align-items:center;padding:5px 7px;border-radius:5px;font-family:var(--mono);font-size:11.5px;color:var(--paper-dim);cursor:pointer;}
+  .var-item:hover{background:var(--card-2);color:var(--amber);}
+  .editor-split{display:grid;grid-template-columns:2fr 1fr;gap:12px;}
+  @media(max-width:760px){.editor-split{grid-template-columns:1fr;}}
+
+  .perf-section{margin-top:22px;}
+  .perf-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:760px){.perf-cols{grid-template-columns:1fr;}}
+  .perf-item{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line-soft);font-size:12.5px;}
+  .perf-item:last-child{border-bottom:none;}
+  .perf-item .pt{color:var(--paper-dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:10px;}
+  .perf-item .pr{font-family:var(--mono);flex:0 0 auto;}
+
+  .section-title{font-family:var(--serif);font-weight:400;font-size:20px;margin:0 0 4px;}
+  .section-sub{color:var(--paper-faint);font-size:13px;margin:0 0 20px;}
+  .sub-head{font-family:var(--serif);font-size:17px;margin:26px 0 4px;color:var(--paper);}
+
+  footer.note{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--paper-faint);font-size:11.5px;font-family:var(--mono);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="eyebrow">Content Acquisition System — Trigger Comment Engine</div>
+    <h1 class="title">From random creativity to a predictable system</h1>
+    <p class="subtitle">Research, hypothesis, backtest, template, live test, optimise — a closed loop for hitting a 5–10% trigger comment rate on demand.</p>
+    <div class="target-pill">Target trigger comment conversion: <b>5–10%</b> on every published video, by design, not by luck.</div>
+  </header>
+
+  <div id="loadingNote" style="font-family:var(--mono);font-size:12px;color:var(--paper-faint);margin-bottom:16px;">Loading saved data…</div>
+
+  <div id="mainContent" style="display:none;">
+
+  <nav class="tabs" id="tabs">
+    <button data-view="dashboard" class="active">Dashboard</button>
+    <button data-view="roadmap">Roadmap</button>
+    <button data-view="videos">Video Database</button>
+    <button data-view="hypotheses">Hypotheses &amp; Backtest</button>
+    <button data-view="templates">Script &amp; Lead Magnet Templates</button>
+    <button data-view="testing">Live Testing</button>
+  </nav>
+
+  <!-- DASHBOARD -->
+  <section class="view active" id="view-dashboard">
+    <div class="card gauge-card" style="margin-bottom:16px;">
+      <div class="gauge-ring-outer">
+        <div class="gauge-ring" id="gaugeRing"></div>
+        <div class="gauge-mask"></div>
+        <div class="gauge-needle" id="gaugeNeedle"></div>
+        <div class="gauge-hub"></div>
+        <div class="gauge-readout"><div class="n" id="gaugeNum">0%</div><div class="l">System<br>Confidence</div></div>
+      </div>
+      <div class="gauge-side">
+        <div class="row"><span class="k">Videos analysed</span><span class="v" id="dRow1">0 / 200</span></div>
+        <div class="row"><span class="k">Hypotheses validated</span><span class="v" id="dRow2">0</span></div>
+        <div class="row"><span class="k">Templates built</span><span class="v" id="dRow3">0</span></div>
+        <div class="row"><span class="k">Live tests in 5–10% range</span><span class="v" id="dRow4">0 / 0</span></div>
+        <div class="row"><span class="k">Formats retired</span><span class="v" id="dRow5">0</span></div>
+        <div class="verdict" id="dVerdict">Start logging analysed videos to calibrate the system.</div>
+      </div>
+    </div>
+
+    <div class="grid grid-3" style="margin-bottom:16px;">
+      <div class="card">
+        <h3>Research corpus</h3>
+        <div class="stat" id="statVideos">0</div>
+        <div class="cap">of 200 target examples logged</div>
+        <div class="bar-track"><div class="bar-fill" id="statVideosBar" style="width:0%"></div></div>
+      </div>
+      <div class="card">
+        <h3>Hypothesis bank</h3>
+        <div class="stat teal" id="statHyp">0</div>
+        <div class="cap"><span id="statHypSub">0 validated · 0 testing · 0 rejected</span></div>
+        <div class="bar-track"><div class="bar-fill teal" id="statHypBar" style="width:0%"></div></div>
+      </div>
+      <div class="card">
+        <h3>Predictive accuracy</h3>
+        <div class="stat" id="statAccuracy">—</div>
+        <div class="cap" id="statAccuracySub">no live tests logged yet</div>
+        <div class="bar-track"><div class="bar-fill" id="statAccuracyBar" style="width:0%"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Phase completion</h3>
+      <div id="dashPhases"></div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="view" id="view-roadmap">
+    <p class="section-title">The five-phase system</p>
+    <p class="section-sub">Check off each step as you complete it. Progress here feeds the confidence dial on the dashboard.</p>
+    <div id="phaseList"></div>
+  </section>
+
+  <!-- VIDEO DATABASE -->
+  <section class="view" id="view-videos">
+    <p class="section-title">Video research database</p>
+    <p class="section-sub">Log every trigger-comment video you analyse. Tag its format before you even break it down, log views and comments, and let the system compute conversion rate for you.</p>
+    <div class="toolbar">
+      <span class="count" id="videoCount">0 videos logged</span>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <div class="sort-bar">
+          SORT
+          <select id="videoSortField">
+            <option value="date">Date added</option>
+            <option value="views">Views</option>
+            <option value="rate">Conversion rate</option>
+            <option value="title">Title</option>
+          </select>
+          <button class="icon-btn" id="videoSortDir" title="Toggle direction">↓</button>
+        </div>
+        <button class="btn" id="btnAddVideo">+ Log a video</button>
+      </div>
+    </div>
+    <div class="panel" id="videoForm" style="display:none;"></div>
+    <div class="tbl-wrap">
+      <table id="videoTable">
+        <thead><tr>
+          <th>Title / URL</th><th>Format tag</th><th>Hook type</th><th>Topic</th><th>Pain point</th><th>Structure</th>
+          <th>Length</th><th>CTA placement</th><th>Lead magnet</th><th>Wording</th><th>Emotional trigger</th>
+          <th>Views</th><th>Comments</th><th>Conv. rate</th><th></th>
+        </tr></thead>
+        <tbody id="videoBody"></tbody>
+      </table>
+    </div>
+    <div class="perf-section" id="videoPerf"></div>
+  </section>
+
+  <!-- HYPOTHESES -->
+  <section class="view" id="view-hypotheses">
+    <p class="section-title">Hypothesis tracker &amp; backtest engine</p>
+    <p class="section-sub">Judge every logged video by hand — did it have the hypothesised feature or not — then see whether that feature actually correlates with a higher conversion rate. A hypothesis can only be confirmed or rejected once every logged video has been judged.</p>
+    <div class="toolbar">
+      <span class="count" id="hypCount">0 hypotheses</span>
+      <button class="btn" id="btnAddHyp">+ New hypothesis</button>
+    </div>
+    <div class="panel" id="hypForm" style="display:none;"></div>
+    <div id="hypList"></div>
+  </section>
+
+  <!-- TEMPLATES -->
+  <section class="view" id="view-templates">
+    <p class="section-title">Script &amp; lead magnet templates</p>
+    <p class="section-sub">Build reusable scripts and lead magnets. Use [Brackets] for any variable part — a name, a number, a proof point — and reuse it across templates from the panel on the right. Tag each template with the confirmed (validated) hypotheses it applies.</p>
+
+    <div class="toolbar">
+      <span class="count" id="scriptTmplCount">0 script templates</span>
+      <button class="btn" id="btnAddScriptTmpl">+ New script template</button>
+    </div>
+    <div class="panel" id="scriptTmplForm" style="display:none;"></div>
+    <div class="tmpl-grid" id="scriptTmplList"></div>
+
+    <div class="sub-head">Lead magnet templates</div>
+    <div class="toolbar">
+      <span class="count" id="lmTmplCount">0 lead magnet templates</span>
+      <button class="btn" id="btnAddLmTmpl">+ New lead magnet template</button>
+    </div>
+    <div class="panel" id="lmTmplForm" style="display:none;"></div>
+    <div class="tmpl-grid" id="lmTmplList"></div>
+  </section>
+
+  <!-- TESTING -->
+  <section class="view" id="view-testing">
+    <p class="section-title">Live testing &amp; validation log</p>
+    <p class="section-sub">Pick a script template and a lead magnet template, layer on any extra confirmed hypotheses you want to try, publish, then come back and log views and comments to see the real conversion rate.</p>
+    <div class="toolbar">
+      <span class="count" id="testCount">0 videos tested</span>
+      <div class="sort-bar">
+        SORT
+        <select id="testSortField">
+          <option value="date">Date added</option>
+          <option value="views">Views</option>
+          <option value="rate">Conversion rate</option>
+        </select>
+        <button class="icon-btn" id="testSortDir" title="Toggle direction">↓</button>
+      </div>
+      <button class="btn" id="btnAddTest">+ Set up a live test</button>
+    </div>
+    <div class="panel" id="testForm" style="display:none;"></div>
+    <div class="tbl-wrap">
+      <table id="testTable">
+        <thead><tr>
+          <th>Video</th><th>Script template</th><th>Lead magnet template</th><th>Predicted</th><th>Views</th><th>Comments</th><th>Conv. rate</th><th>Status</th><th></th>
+        </tr></thead>
+        <tbody id="testBody"></tbody>
+      </table>
+    </div>
+    <div class="perf-section" id="testPerf"></div>
+    <div class="sub-head">Retired formats &amp; combinations</div>
+    <div id="retiredList"></div>
+  </section>
+
+  <footer class="note">TRIGGER-COMMENT-OS · data saved locally to your account · v2</footer>
+
+  </div><!-- /mainContent -->
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // Standalone shim: replicates the window.storage API with plain localStorage
+  // so this file also works outside claude.ai (Hugging Face Spaces, local file, etc).
+  if (!window.storage){
+    window.storage = {
+      get: function(key){
+        return new Promise(function(resolve, reject){
+          try{
+            var v = localStorage.getItem("tcos:" + key);
+            if (v === null){ reject(new Error("not found")); return; }
+            resolve({ key: key, value: v, shared: false });
+          }catch(e){ reject(e); }
+        });
+      },
+      set: function(key, value){
+        return new Promise(function(resolve, reject){
+          try{
+            localStorage.setItem("tcos:" + key, value);
+            resolve({ key: key, value: value, shared: false });
+          }catch(e){ reject(e); }
+        });
+      }
+    };
+  }
+
+  var VIDEO_FIELDS = ["hookType","topic","painPoint","structure","ctaPlacement","leadMagnetType","emotionalTrigger","reasonCommented"];
+  var VIDEO_FIELD_LABELS = {hookType:"Hook type",topic:"Topic",painPoint:"Pain point",structure:"Structure",ctaPlacement:"CTA placement",leadMagnetType:"Lead magnet type",emotionalTrigger:"Emotional trigger",reasonCommented:"Why they commented"};
+
+  var state = {
+    videos: [],
+    hypotheses: [],
+    scriptTemplates: [],
+    leadMagnetTemplates: [],
+    tests: [],
+    retiredFormats: [],
+    checklist: {}
+  };
+
+  var DEFAULT_CHECKLIST = {
+    p1: [
+      "Define selection criteria for a qualifying trigger comment video",
+      "Set up the collection method (sheet, board, or this database)",
+      "Log videos 1–50", "Log videos 51–100", "Log videos 101–150", "Log videos 151–200+",
+      "Tag every logged video across all ten variables",
+      "Review the dataset for gaps, niche bias, or platform skew"
+    ],
+    p2: [
+      "Draft 5–10 initial hypotheses from patterns observed in the data",
+      "Write every hypothesis as a specific, falsifiable statement",
+      "Define the measurable success threshold (5–10% trigger rate)",
+      "Backtest each hypothesis against every video in the database"
+    ],
+    p3: [
+      "Build script templates from validated patterns, tagged with confirmed hypotheses",
+      "Build lead magnet templates, tagged with confirmed hypotheses",
+      "Map out reusable [variables] across templates",
+      "Review each template's confirmed-hypothesis coverage score"
+    ],
+    p4: [
+      "Publish the first batch of template-based videos",
+      "Log a predicted trigger rate before each video goes live",
+      "Log views and comments once results are in",
+      "Compare actual vs predicted and retire weak formats"
+    ],
+    p5: [
+      "Identify variable combinations consistently hitting 5–10%",
+      "Retire or rewrite underperforming patterns",
+      "Expand the database with new examples",
+      "Document the finalised, repeatable system"
+    ]
+  };
+
+  var PHASE_META = [
+    {id:"p1", n:1, title:"Content research", sub:"Collect 200+ trigger-comment videos and break each one into measurable variables."},
+    {id:"p2", n:2, title:"Hypothesis creation", sub:"Convert observations into specific, testable claims about what drives trigger comments."},
+    {id:"p3", n:3, title:"Template creation", sub:"Convert validated patterns into reusable, tagged script and lead magnet templates."},
+    {id:"p4", n:4, title:"Testing & validation", sub:"Publish template-based videos and track trigger rate against predictions."},
+    {id:"p5", n:5, title:"Optimisation", sub:"Keep what works, retire what doesn't, and expand the dataset to raise confidence."}
+  ];
+
+  function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+  function clamp(n,a,b){ return Math.max(a, Math.min(b, n)); }
+  function esc(s){ return (s==null?"":String(s)).replace(/[&<>"']/g, function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  function avg(arr){ return arr.length ? arr.reduce(function(a,b){return a+b;},0)/arr.length : null; }
+
+  // ---------------- STORAGE ----------------
+  var STORE_KEY = "system-data";
+  var saveTimer = null;
+
+  function loadAll(){
+    return window.storage.get(STORE_KEY, false).then(function(r){
+      if (r && r.value){
+        var parsed = JSON.parse(r.value);
+        Object.keys(parsed).forEach(function(k){ state[k] = parsed[k]; });
+      }
+    }).catch(function(){ /* no saved data yet */ }).then(function(){
+      if (!state.checklist || Object.keys(state.checklist).length===0){
+        var c = {};
+        Object.keys(DEFAULT_CHECKLIST).forEach(function(p){
+          c[p] = DEFAULT_CHECKLIST[p].map(function(text){ return {id:uid(), text:text, done:false}; });
+        });
+        state.checklist = c;
+      }
+      if (!state.scriptTemplates) state.scriptTemplates = [];
+      if (!state.leadMagnetTemplates) state.leadMagnetTemplates = [];
+      if (!state.retiredFormats) state.retiredFormats = [];
+      // migrate legacy single-array template shape if present
+      if (state.templates && !state._migrated){
+        var t = state.templates;
+        ["hook","script","structure","cta"].forEach(function(k){
+          (t[k]||[]).forEach(function(it){
+            state.scriptTemplates.push({id: it.id || uid(), name: it.name||"Untitled", content: it.content||"", tags:[], notes:"", retired:false, dateAdded: Date.now()});
+          });
+        });
+        (t.leadMagnet||[]).forEach(function(it){
+          state.leadMagnetTemplates.push({id: it.id || uid(), name: it.name||"Untitled", content: it.content||"", tags:[], notes:"", retired:false, dateAdded: Date.now()});
+        });
+        state._migrated = true;
+        delete state.templates;
+      }
+      state.hypotheses.forEach(function(h){
+        if (!h.filters) h.filters = [{field:"hookType",keyword:""},{field:"ctaPlacement",keyword:""}];
+        if (!h.judgments) h.judgments = {};
+        if (!h.status) h.status = "untested";
+      });
+      state.videos.forEach(function(v){ if (!v.dateAdded) v.dateAdded = Date.now(); });
+      state.tests.forEach(function(t){ if (!t.dateAdded) t.dateAdded = Date.now(); if (!t.status) t.status = (t.views&&t.comments)?"complete":"pending"; if(!t.extraScriptTags) t.extraScriptTags=[]; if(!t.extraLeadMagnetTags) t.extraLeadMagnetTags=[]; });
+    });
+  }
+
+  function save(){
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(function(){
+      try{
+        window.storage.set(STORE_KEY, JSON.stringify(state), false).catch(function(e){ console.error("save failed", e); });
+      }catch(e){ console.error(e); }
+    }, 250);
+  }
+
+  // ---------------- SHARED CALCS ----------------
+  function findVideo(id){ return state.videos.find(function(v){ return v.id===id; }); }
+  function findHyp(id){ return state.hypotheses.find(function(h){ return h.id===id; }); }
+
+  function videoRate(v){
+    if (!v) return null;
+    var views = parseFloat(v.views), comments = parseFloat(v.comments);
+    if (!isNaN(views) && !isNaN(comments) && views>0) return (comments/views)*100;
+    if (v.triggerRate!==undefined && v.triggerRate!==null && v.triggerRate!==""){ var r=parseFloat(v.triggerRate); if(!isNaN(r)) return r; }
+    return null;
+  }
+  function testRate(t){
+    if (!t) return null;
+    var views = parseFloat(t.views), comments = parseFloat(t.comments);
+    if (!isNaN(views) && !isNaN(comments) && views>0) return (comments/views)*100;
+    if (t.actualRate!==undefined && t.actualRate!==null && t.actualRate!==""){ var r=parseFloat(t.actualRate); if(!isNaN(r)) return r; }
+    return null;
+  }
+  function validatedHyps(){ return state.hypotheses.filter(function(h){ return h.status==="validated"; }); }
+  function templateScore(tmpl){
+    var vh = validatedHyps();
+    if (!vh.length) return null;
+    var tagged = (tmpl.tags||[]).filter(function(id){ return vh.some(function(h){ return h.id===id; }); });
+    return Math.round((tagged.length/vh.length)*100);
+  }
+  function templateConversion(tmplId, kind){
+    var relevant = state.tests.filter(function(t){ return (kind==="script"? t.scriptTemplateId : t.leadMagnetTemplateId)===tmplId; });
+    var rates = relevant.map(testRate).filter(function(r){ return r!==null; });
+    return rates.length ? avg(rates) : null;
+  }
+  function extractVariables(){
+    var set = {};
+    state.scriptTemplates.concat(state.leadMagnetTemplates).forEach(function(t){
+      var content = t.content || "";
+      var re = /\[([^\[\]]+)\]/g, m;
+      while ((m = re.exec(content))){
+        var name = m[1].trim();
+        if (name) set[name.toLowerCase()] = name;
+      }
+    });
+    return Object.keys(set).sort().map(function(k){ return set[k]; });
+  }
+  function highlightVars(content){
+    return esc(content).replace(/\[([^\[\]]+)\]/g, '<span class="var-token">[$1]</span>');
+  }
+  function insertAtCursor(el, text){
+    var start = el.selectionStart==null? el.value.length : el.selectionStart;
+    var end = el.selectionEnd==null? el.value.length : el.selectionEnd;
+    el.value = el.value.slice(0,start) + text + el.value.slice(end);
+    var pos = start + text.length;
+    el.focus();
+    try{ el.setSelectionRange(pos,pos); }catch(e){}
+    el.dispatchEvent(new Event("input"));
+  }
+  function tagPills(ids, kind){
+    return (ids||[]).map(function(id){
+      var h = findHyp(id);
+      if (!h) return "";
+      return '<span class="tag validated" title="'+esc(h.statement)+'">'+esc((h.statement||"").slice(0,36))+((h.statement||"").length>36?"…":"")+'</span>';
+    }).join(" ");
+  }
+  function miniBarChart(labelA, valA, labelB, valB){
+    var max = Math.max(valA||0, valB||0, 10) * 1.15;
+    var h = 110, w = 220, barW = 56;
+    function barH(v){ return v===null ? 0 : Math.round((v/max)*(h-30)); }
+    var ha = barH(valA), hb = barH(valB);
+    var targetY5 = h - 20 - Math.round((5/max)*(h-30));
+    var targetY10 = h - 20 - Math.round((10/max)*(h-30));
+    return '<svg width="100%" viewBox="0 0 '+w+' '+h+'" style="max-width:260px;">'+
+      '<line x1="0" y1="'+targetY5+'" x2="'+w+'" y2="'+targetY5+'" stroke="#3a4148" stroke-dasharray="3,3" stroke-width="1"/>'+
+      '<line x1="0" y1="'+targetY10+'" x2="'+w+'" y2="'+targetY10+'" stroke="#3a4148" stroke-dasharray="3,3" stroke-width="1"/>'+
+      '<rect x="30" y="'+(h-20-ha)+'" width="'+barW+'" height="'+ha+'" rx="4" fill="#49b8a6"/>'+
+      '<text x="'+(30+barW/2)+'" y="'+(h-20-ha-6)+'" fill="#edece6" font-size="11" font-family="monospace" text-anchor="middle">'+(valA===null?"—":valA.toFixed(1)+"%")+'</text>'+
+      '<text x="'+(30+barW/2)+'" y="'+(h-6)+'" fill="#9aa0a6" font-size="9" font-family="monospace" text-anchor="middle">'+esc(labelA)+'</text>'+
+      '<rect x="'+(w-30-barW)+'" y="'+(h-20-hb)+'" width="'+barW+'" height="'+hb+'" rx="4" fill="#6b7278"/>'+
+      '<text x="'+(w-30-barW/2)+'" y="'+(h-20-hb-6)+'" fill="#edece6" font-size="11" font-family="monospace" text-anchor="middle">'+(valB===null?"—":valB.toFixed(1)+"%")+'</text>'+
+      '<text x="'+(w-30-barW/2)+'" y="'+(h-6)+'" fill="#9aa0a6" font-size="9" font-family="monospace" text-anchor="middle">'+esc(labelB)+'</text>'+
+    '</svg>';
+  }
+
+  // ---------------- TABS ----------------
+  document.getElementById("tabs").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-view]");
+    if (!btn) return;
+    document.querySelectorAll("nav.tabs button").forEach(function(b){ b.classList.remove("active"); });
+    btn.classList.add("active");
+    document.querySelectorAll("section.view").forEach(function(v){ v.classList.remove("active"); });
+    document.getElementById("view-"+btn.dataset.view).classList.add("active");
+  });
+
+  // ================= DASHBOARD =================
+  function phaseCompletion(pid){
+    var items = state.checklist[pid] || [];
+    if (items.length===0) return 0;
+    var done = items.filter(function(i){ return i.done; }).length;
+    return Math.round((done/items.length)*100);
+  }
+  function computeConfidence(){
+    var researchScore = clamp(state.videos.length/200,0,1)*100;
+    var hyps = state.hypotheses;
+    var validated = hyps.filter(function(h){ return h.status==="validated"; }).length;
+    var hypScore = clamp(validated/5,0,1)*100;
+    var tmplTotal = state.scriptTemplates.length + state.leadMagnetTemplates.length;
+    var tmplScore = clamp(tmplTotal/6,0,1)*100;
+    var tests = state.tests.filter(function(t){ return testRate(t)!==null; });
+    var inRange = tests.filter(function(t){ var r=testRate(t); return r>=5 && r<=10; });
+    var hitRate = tests.length>0 ? (inRange.length/tests.length)*100 : 0;
+    var sampleFactor = clamp(tests.length/10,0,1);
+    var testScore = hitRate * sampleFactor;
+    var p5Score = phaseCompletion("p5");
+    var overall = researchScore*0.22 + hypScore*0.18 + tmplScore*0.15 + testScore*0.30 + p5Score*0.15;
+    return {
+      overall: Math.round(overall), researchScore: Math.round(researchScore), hypScore: Math.round(hypScore),
+      tmplScore: Math.round(tmplScore), testScore: Math.round(testScore), p5Score: p5Score,
+      validated: validated, totalHyp: hyps.length,
+      testing: hyps.filter(function(h){return h.status==="testing";}).length,
+      rejected: hyps.filter(function(h){return h.status==="rejected";}).length,
+      tmplTotal: tmplTotal, testsRun: tests.length, inRange: inRange.length, hitRate: hitRate
+    };
+  }
+  function renderGauge(c){
+    var pct = c.overall;
+    var angle = -135 + (pct/100)*270;
+    document.getElementById("gaugeNeedle").style.transform = "rotate("+angle+"deg)";
+    document.getElementById("gaugeRing").style.background =
+      "conic-gradient(from -135deg, #e0645a 0deg 90deg, #e8a33d 90deg 180deg, #49b8a6 180deg 270deg, transparent 270deg 360deg)";
+    document.getElementById("gaugeNum").textContent = pct + "%";
+    document.getElementById("dRow1").textContent = state.videos.length + " / 200";
+    document.getElementById("dRow2").textContent = c.validated + " of " + c.totalHyp;
+    document.getElementById("dRow3").textContent = c.tmplTotal;
+    document.getElementById("dRow4").textContent = c.inRange + " / " + c.testsRun;
+    document.getElementById("dRow5").textContent = state.retiredFormats.length;
+    var verdict;
+    if (pct < 20) verdict = "Early stage. The system is mostly hypothesis, not yet evidence — keep logging videos.";
+    else if (pct < 45) verdict = "Pattern-spotting stage. You have signal, but not enough validated hypotheses or live tests to trust predictions yet.";
+    else if (pct < 70) verdict = "The system is starting to work. Some templates are backed by real backtests and live results — keep expanding the sample.";
+    else verdict = "High confidence. Your templates are backed by a large dataset, validated hypotheses, and live tests consistently landing in the 5–10% range.";
+    document.getElementById("dVerdict").innerHTML = "<b>" + pct + "% confident</b> — " + verdict;
+  }
+  function renderDashboardStats(c){
+    document.getElementById("statVideos").textContent = state.videos.length;
+    document.getElementById("statVideosBar").style.width = clamp(state.videos.length/200,0,1)*100 + "%";
+    document.getElementById("statHyp").textContent = c.totalHyp;
+    document.getElementById("statHypSub").textContent = c.validated + " validated · " + c.testing + " testing · " + c.rejected + " rejected";
+    document.getElementById("statHypBar").style.width = c.hypScore + "%";
+    if (c.testsRun>0){
+      document.getElementById("statAccuracy").textContent = Math.round(c.hitRate) + "%";
+      document.getElementById("statAccuracySub").textContent = c.inRange + " of " + c.testsRun + " tests landed in the 5–10% target range";
+      document.getElementById("statAccuracyBar").style.width = c.hitRate + "%";
+    } else {
+      document.getElementById("statAccuracy").textContent = "—";
+      document.getElementById("statAccuracySub").textContent = "no live tests logged yet";
+      document.getElementById("statAccuracyBar").style.width = "0%";
+    }
+    var wrap = document.getElementById("dashPhases");
+    wrap.innerHTML = PHASE_META.map(function(p){
+      var pct = phaseCompletion(p.id);
+      return '<div style="margin-bottom:12px;">'+
+        '<div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px;">'+
+          '<span style="color:var(--paper-dim);">Phase '+p.n+' — '+esc(p.title)+'</span>'+
+          '<span style="font-family:var(--mono);color:var(--paper-faint);">'+pct+'%</span>'+
+        '</div>'+
+        '<div class="bar-track"><div class="bar-fill" style="width:'+pct+'%"></div></div>'+
+      '</div>';
+    }).join("");
+  }
+  function refreshDashboard(){ var c = computeConfidence(); renderGauge(c); renderDashboardStats(c); }
+
+  // ================= ROADMAP =================
+  var openPhases = {p1:true};
+  function renderRoadmap(){
+    var wrap = document.getElementById("phaseList");
+    wrap.innerHTML = PHASE_META.map(function(p){
+      var items = state.checklist[p.id] || [];
+      var pct = phaseCompletion(p.id);
+      var isOpen = !!openPhases[p.id];
+      return '<div class="phase '+(isOpen?"open":"")+'" data-phase="'+p.id+'">'+
+        '<div class="phase-head" data-toggle="'+p.id+'">'+
+          '<div class="phase-num '+(pct===100?"done":"")+'">'+p.n+'</div>'+
+          '<div class="phase-titles"><h4>'+esc(p.title)+'</h4><p>'+esc(p.sub)+'</p></div>'+
+          '<div class="phase-pct">'+pct+'%</div>'+
+          '<div class="phase-caret">&#9656;</div>'+
+        '</div>'+
+        '<div class="phase-track"><div class="phase-track-fill" style="width:'+pct+'%"></div></div>'+
+        '<div class="phase-body">'+
+          items.map(function(it){
+            return '<div class="check-item '+(it.done?"done":"")+'">'+
+              '<input type="checkbox" data-check="'+p.id+'|'+it.id+'" '+(it.done?"checked":"")+'>'+
+              '<label data-check="'+p.id+'|'+it.id+'">'+esc(it.text)+'</label>'+
+            '</div>';
+          }).join("")+
+        '</div>'+
+      '</div>';
+    }).join("");
+  }
+  document.getElementById("phaseList").addEventListener("click", function(e){
+    var toggle = e.target.closest("[data-toggle]");
+    if (toggle){ openPhases[toggle.dataset.toggle] = !openPhases[toggle.dataset.toggle]; renderRoadmap(); return; }
+    var label = e.target.closest("label[data-check]");
+    if (label) toggleCheck(label.dataset.check);
+  });
+  document.getElementById("phaseList").addEventListener("change", function(e){
+    if (e.target.matches("input[data-check]")) toggleCheck(e.target.dataset.check);
+  });
+  function toggleCheck(key){
+    var parts = key.split("|"), pid = parts[0], iid = parts[1];
+    var item = state.checklist[pid].find(function(i){ return i.id===iid; });
+    if (item){ item.done = !item.done; save(); renderRoadmap(); refreshDashboard(); }
+  }
+
+  // ================= VIDEO DATABASE =================
+  var editingVideoId = null;
+  var videoSort = {field:"date", dir:"desc"};
+
+  function field(label,name,value,wide,type,placeholder){
+    value = value==null? "" : value;
+    var cls = "field" + (wide==="wide" ? " wide" : "");
+    if (type==="textarea"){
+      return '<div class="'+cls+'"><label>'+esc(label)+'</label><textarea data-field="'+name+'" placeholder="'+esc(placeholder||"")+'">'+esc(value)+'</textarea></div>';
+    }
+    return '<div class="'+cls+'"><label>'+esc(label)+'</label><input type="'+type+'" data-field="'+name+'" value="'+esc(value)+'" placeholder="'+esc(placeholder||"")+'" '+(type==="number"?'step="0.1" min="0"':'')+'></div>';
+  }
+
+  function videoFormHTML(v){
+    v = v || {};
+    return '<h4>'+(editingVideoId?"Edit video":"Log a new video")+'</h4>'+
+      '<div class="fgrid">'+
+        field("Format tag — templatise before you analyse","format",v.format,"wide","text","e.g. Question Hook + Template CTA + Checklist Lead Magnet")+
+        field("Title / URL","title",v.title,"wide","text","e.g. youtube.com/watch?v=... or a short title")+
+        field("Hook type","hookType",v.hookType,"","text","e.g. curiosity loop, callout, shock stat")+
+        field("Topic","topic",v.topic,"","text","")+
+        field("Audience pain point","painPoint",v.painPoint,"","text","")+
+        field("Video structure","structure",v.structure,"","text","e.g. problem-agitate-solve")+
+        field("Length","length",v.length,"","text","e.g. 0:42")+
+        field("CTA placement","ctaPlacement",v.ctaPlacement,"","text","e.g. mid-roll, end")+
+        field("Lead magnet type","leadMagnetType",v.leadMagnetType,"","text","e.g. template, checklist")+
+        field("Exact wording used","wording",v.wording,"wide","text","the comment-trigger phrase, e.g. 'comment GUIDE'")+
+        field("Emotional trigger","emotionalTrigger",v.emotionalTrigger,"","text","e.g. FOMO, relief, validation")+
+        field("Views","views",v.views,"","number","")+
+        field("Trigger comments","comments",v.comments,"","number","comment count that used the trigger phrase")+
+        field("Reason viewers felt compelled to comment","reasonCommented",v.reasonCommented,"wide","textarea","")+
+        field("Notes","notes",v.notes,"wide","textarea","")+
+      '</div>'+
+      '<div class="form-actions">'+
+        '<button class="btn" id="saveVideoBtn">'+(editingVideoId?"Save changes":"Add to database")+'</button>'+
+        '<button class="btn ghost" id="cancelVideoBtn">Cancel</button>'+
+      '</div>';
+  }
+
+  document.getElementById("btnAddVideo").addEventListener("click", function(){
+    editingVideoId = null;
+    var panel = document.getElementById("videoForm");
+    panel.innerHTML = videoFormHTML({});
+    panel.style.display = "block";
+    panel.scrollIntoView({behavior:"smooth", block:"nearest"});
+  });
+  document.getElementById("videoForm").addEventListener("click", function(e){
+    if (e.target.id === "cancelVideoBtn"){ document.getElementById("videoForm").style.display = "none"; editingVideoId = null; }
+    if (e.target.id === "saveVideoBtn"){
+      var panel = document.getElementById("videoForm");
+      var data = {};
+      panel.querySelectorAll("[data-field]").forEach(function(el){ data[el.dataset.field] = el.value; });
+      if (editingVideoId){
+        var vid = state.videos.find(function(v){ return v.id===editingVideoId; });
+        Object.assign(vid, data);
+      } else {
+        data.id = uid(); data.dateAdded = Date.now();
+        state.videos.push(data);
+      }
+      save(); panel.style.display = "none"; editingVideoId = null;
+      renderVideos(); refreshDashboard(); renderHypotheses();
+    }
+  });
+
+  document.getElementById("videoSortField").addEventListener("change", function(e){ videoSort.field = e.target.value; renderVideos(); });
+  document.getElementById("videoSortDir").addEventListener("click", function(){
+    videoSort.dir = videoSort.dir==="desc" ? "asc" : "desc";
+    document.getElementById("videoSortDir").textContent = videoSort.dir==="desc" ? "↓" : "↑";
+    renderVideos();
+  });
+
+  function sortedVideos(){
+    var arr = state.videos.slice();
+    arr.sort(function(a,b){
+      var av, bv;
+      if (videoSort.field==="views"){ av=parseFloat(a.views)||0; bv=parseFloat(b.views)||0; }
+      else if (videoSort.field==="rate"){ av=videoRate(a); av=av===null?-1:av; bv=videoRate(b); bv=bv===null?-1:bv; }
+      else if (videoSort.field==="title"){ av=(a.title||"").toLowerCase(); bv=(b.title||"").toLowerCase(); }
+      else { av=a.dateAdded||0; bv=b.dateAdded||0; }
+      if (av<bv) return videoSort.dir==="asc"?-1:1;
+      if (av>bv) return videoSort.dir==="asc"?1:-1;
+      return 0;
+    });
+    return arr;
+  }
+
+  function td(v){ return '<td title="'+esc(v)+'">'+esc(v||"—")+'</td>'; }
+
+  function renderVideos(){
+    document.getElementById("videoCount").textContent = state.videos.length + " video" + (state.videos.length===1?"":"s") + " logged  ·  target 200";
+    var body = document.getElementById("videoBody");
+    var list = sortedVideos();
+    if (list.length===0){
+      body.innerHTML = '<tr><td colspan="15"><div class="empty-state">No videos logged yet. Start collecting your 200+ trigger-comment examples.</div></td></tr>';
+    } else {
+      body.innerHTML = list.map(function(v){
+        var rate = videoRate(v);
+        var rateClass = rate===null ? "" : (rate>=5 && rate<=10 ? "hit" : "miss");
+        var rateTxt = rate===null ? "—" : rate.toFixed(1)+"%";
+        return '<tr>'+
+          td(v.title)+td(v.format)+td(v.hookType)+td(v.topic)+td(v.painPoint)+td(v.structure)+
+          td(v.length)+td(v.ctaPlacement)+td(v.leadMagnetType)+td(v.wording)+td(v.emotionalTrigger)+
+          td(v.views)+td(v.comments)+
+          '<td class="rate '+rateClass+'">'+rateTxt+'</td>'+
+          '<td><div class="row-actions">'+
+            '<button class="icon-btn" data-edit-video="'+v.id+'" title="Edit">&#9998;</button>'+
+            '<button class="icon-btn" data-del-video="'+v.id+'" title="Delete">&#10005;</button>'+
+          '</div></td>'+
+        '</tr>';
+      }).join("");
+    }
+    renderVideoPerf();
+  }
+
+  function renderVideoPerf(){
+    var withRate = state.videos.filter(function(v){ return videoRate(v)!==null; });
+    var wrap = document.getElementById("videoPerf");
+    if (withRate.length<2){ wrap.innerHTML = ""; return; }
+    var sorted = withRate.slice().sort(function(a,b){ return videoRate(b)-videoRate(a); });
+    var best = sorted.slice(0,3), worst = sorted.slice(-3).reverse();
+    wrap.innerHTML = '<div class="sub-head">Best &amp; worst performers</div><div class="perf-cols">'+
+      '<div class="card"><h3 style="margin-bottom:8px;">Top performers</h3>'+
+        best.map(function(v){
+          return '<div class="perf-item"><span class="pt">'+esc(v.title||v.format||"untitled")+'</span><span class="pr" style="color:var(--teal);">'+videoRate(v).toFixed(1)+'%</span></div>';
+        }).join("")+
+      '</div>'+
+      '<div class="card"><h3 style="margin-bottom:8px;">Weakest performers</h3>'+
+        worst.map(function(v){
+          return '<div class="perf-item"><span class="pt">'+esc(v.title||v.format||"untitled")+'</span>'+
+            '<span style="display:flex;gap:8px;align-items:center;">'+
+            '<span class="pr" style="color:var(--red);">'+videoRate(v).toFixed(1)+'%</span>'+
+            '<button class="btn danger sm" data-retire-video="'+v.id+'">Retire format</button>'+
+            '</span></div>';
+        }).join("")+
+      '</div>'+
+    '</div>';
+  }
+
+  document.getElementById("videoBody").addEventListener("click", function(e){
+    var editBtn = e.target.closest("[data-edit-video]");
+    var delBtn = e.target.closest("[data-del-video]");
+    if (editBtn){
+      var v = state.videos.find(function(x){ return x.id===editBtn.dataset.editVideo; });
+      editingVideoId = v.id;
+      var panel = document.getElementById("videoForm");
+      panel.innerHTML = videoFormHTML(v);
+      panel.style.display = "block";
+      panel.scrollIntoView({behavior:"smooth", block:"nearest"});
+    }
+    if (delBtn){
+      if (confirm("Delete this video from the database?")){
+        state.videos = state.videos.filter(function(x){ return x.id!==delBtn.dataset.delVideo; });
+        state.hypotheses.forEach(function(h){ delete h.judgments[delBtn.dataset.delVideo]; });
+        save(); renderVideos(); refreshDashboard(); renderHypotheses();
+      }
+    }
+  });
+  document.getElementById("videoPerf").addEventListener("click", function(e){
+    var btn = e.target.closest("[data-retire-video]");
+    if (!btn) return;
+    var v = findVideo(btn.dataset.retireVideo);
+    var label = v.format || v.title || "untitled format";
+    state.retiredFormats.push({id:uid(), label:label, reason:"Weak performer: "+(videoRate(v)!==null?videoRate(v).toFixed(1):"—")+"% conversion on \""+(v.title||"")+"\"", dateAdded:Date.now()});
+    save(); renderRetired(); refreshDashboard();
+    alert("Retired: " + label);
+  });
+
+  // ================= HYPOTHESES =================
+  var editingHypId = null;
+  var openHypBacktest = {};
+
+  function selectField(label,name,value,options){
+    value = value || options[0];
+    return '<div class="field"><label>'+esc(label)+'</label><select data-field="'+name+'">'+
+      options.map(function(o){ return '<option value="'+o+'" '+(o===value?"selected":"")+'>'+o+'</option>'; }).join("")+
+    '</select></div>';
+  }
+  function hypFormHTML(h){
+    h = h || {};
+    return '<h4>'+(editingHypId?"Edit hypothesis":"New hypothesis")+'</h4>'+
+      '<div class="fgrid">'+
+        field("Hypothesis statement","statement",h.statement,"wide","textarea","e.g. Specific problem-focused hooks combined with a valuable template CTA produce higher trigger comment rates.")+
+        field("Key variables involved (comma-separated)","variables",h.variables,"wide","text","e.g. hook: problem-focused, cta: template")+
+      '</div>'+
+      '<div class="form-actions">'+
+        '<button class="btn" id="saveHypBtn">'+(editingHypId?"Save changes":"Add hypothesis")+'</button>'+
+        '<button class="btn ghost" id="cancelHypBtn">Cancel</button>'+
+      '</div>';
+  }
+  document.getElementById("btnAddHyp").addEventListener("click", function(){
+    editingHypId = null;
+    var panel = document.getElementById("hypForm");
+    panel.innerHTML = hypFormHTML({});
+    panel.style.display = "block";
+  });
+  document.getElementById("hypForm").addEventListener("click", function(e){
+    if (e.target.id==="cancelHypBtn"){ document.getElementById("hypForm").style.display="none"; editingHypId=null; }
+    if (e.target.id==="saveHypBtn"){
+      var panel = document.getElementById("hypForm");
+      var data = {};
+      panel.querySelectorAll("[data-field]").forEach(function(el){ data[el.dataset.field]=el.value; });
+      if (editingHypId){
+        var h = state.hypotheses.find(function(x){ return x.id===editingHypId; });
+        Object.assign(h, data);
+      } else {
+        data.id = uid(); data.status = "untested";
+        data.filters = [{field:"hookType",keyword:""},{field:"ctaPlacement",keyword:""}];
+        data.judgments = {};
+        state.hypotheses.push(data);
+      }
+      save(); panel.style.display="none"; editingHypId=null;
+      renderHypotheses(); refreshDashboard();
+    }
+  });
+  function fieldOptions(selected){
+    return VIDEO_FIELDS.map(function(f){ return '<option value="'+f+'" '+(f===selected?"selected":"")+'>'+VIDEO_FIELD_LABELS[f]+'</option>'; }).join("");
+  }
+  function bulkMatch(h){
+    var filters = (h.filters||[]).filter(function(f){ return f.keyword && f.keyword.trim()!==""; });
+    if (!filters.length) return [];
+    return state.videos.filter(function(v){
+      return filters.every(function(f){ return (v[f.field]||"").toLowerCase().indexOf(f.keyword.toLowerCase())!==-1; });
+    });
+  }
+  function hypBacktestStats(h){
+    var total = state.videos.length;
+    var judgedIds = Object.keys(h.judgments||{}).filter(function(id){ return findVideo(id); });
+    var judged = judgedIds.length;
+    var yesIds = judgedIds.filter(function(id){ return h.judgments[id]===true; });
+    var noIds = judgedIds.filter(function(id){ return h.judgments[id]===false; });
+    var yesRates = yesIds.map(function(id){ return videoRate(findVideo(id)); }).filter(function(r){ return r!==null; });
+    var noRates = noIds.map(function(id){ return videoRate(findVideo(id)); }).filter(function(r){ return r!==null; });
+    return { total:total, judged:judged, yesCount:yesIds.length, noCount:noIds.length,
+      avgYes: avg(yesRates), avgNo: avg(noRates), canConfirm: total>0 && judged===total };
+  }
+  function renderHypotheses(){
+    document.getElementById("hypCount").textContent = state.hypotheses.length + " hypothesis" + (state.hypotheses.length===1?"":"es");
+    var wrap = document.getElementById("hypList");
+    if (state.hypotheses.length===0){
+      wrap.innerHTML = '<div class="empty-state">No hypotheses yet. Turn a pattern you noticed in the video database into a specific, testable claim.</div>';
+      return;
+    }
+    wrap.innerHTML = state.hypotheses.map(function(h){
+      var stats = hypBacktestStats(h);
+      var stale = (h.status==="validated"||h.status==="rejected") && stats.judged < stats.total;
+      var isOpen = !!openHypBacktest[h.id];
+      var statuses = ["untested","testing","validated","rejected"];
+      var chart = miniBarChart("Has feature", stats.avgYes, "No feature", stats.avgNo);
+      var diffNote;
+      if (stats.avgYes===null || stats.avgNo===null) diffNote = "Judge more videos on both sides (yes and no) to see a correlation.";
+      else {
+        var diff = stats.avgYes - stats.avgNo;
+        diffNote = diff>0.5 ? "Videos with this feature average "+diff.toFixed(1)+" points higher — supports the hypothesis."
+          : diff<-0.5 ? "Videos with this feature average "+Math.abs(diff).toFixed(1)+" points lower — undermines the hypothesis."
+          : "Almost no difference between the two groups — weak or no correlation.";
+      }
+      return '<div class="hyp-card">'+
+        '<div class="hyp-top">'+
+          '<div><p class="hyp-statement">'+esc(h.statement||"(no statement)")+'</p>'+
+            '<div class="hyp-vars">'+esc(h.variables||"")+'</div></div>'+
+          '<div style="display:flex;gap:8px;align-items:center;flex:0 0 auto;">'+
+            '<span class="tag '+h.status+'">'+h.status+'</span>'+
+            '<button class="icon-btn" data-edit-hyp="'+h.id+'">&#9998;</button>'+
+            '<button class="icon-btn" data-del-hyp="'+h.id+'">&#10005;</button>'+
+          '</div>'+
+        '</div>'+
+        (stale ? '<div class="warn-strip"><span>'+(stats.total-stats.judged)+' new video(s) added since this was '+h.status+' — judgments are incomplete.</span><button class="btn ghost sm" data-reopen-hyp="'+h.id+'">Reopen for backtest</button></div>' : '')+
+        '<div class="status-row">'+
+          '<span class="lock-note">Status:</span>'+
+          '<select data-status-hyp="'+h.id+'">'+
+            statuses.map(function(s){
+              var locked = (s==="validated"||s==="rejected") && !stats.canConfirm;
+              return '<option value="'+s+'" '+(s===h.status?"selected":"")+' '+(locked?"disabled":"")+'>'+s+(locked?" (needs full backtest)":"")+'</option>';
+            }).join("")+
+          '</select>'+
+          '<span class="lock-note">'+stats.judged+' / '+stats.total+' videos judged'+(stats.canConfirm?" — ready to confirm":"")+'</span>'+
+        '</div>'+
+        '<div class="hyp-backtest">'+
+          '<button class="btn ghost sm" data-toggle-bt="'+h.id+'">'+(isOpen?"Hide":"Judge videos & view")+' backtest ('+stats.judged+'/'+stats.total+')</button>'+
+          (isOpen ? renderBacktestPanel(h, stats, chart, diffNote) : '')+
+        '</div>'+
+      '</div>';
+    }).join("");
+  }
+  function renderBacktestPanel(h, stats, chart, diffNote){
+    var filters = h.filters || [{field:"hookType",keyword:""},{field:"ctaPlacement",keyword:""}];
+    var matches = bulkMatch(h);
+    return '<div style="margin-top:12px;">'+
+      '<div class="backtest-row">'+
+        '<span style="font-family:var(--mono);font-size:11px;color:var(--paper-faint);">QUICK FILTER (optional, to bulk-suggest)</span>'+
+        '<select data-bt="field0|'+h.id+'">'+fieldOptions(filters[0].field)+'</select>'+
+        '<input type="text" placeholder="keyword" value="'+esc(filters[0].keyword)+'" data-bt="kw0|'+h.id+'">'+
+        '<span style="color:var(--paper-faint);font-size:12px;">AND</span>'+
+        '<select data-bt="field1|'+h.id+'">'+fieldOptions(filters[1]?filters[1].field:"ctaPlacement")+'</select>'+
+        '<input type="text" placeholder="keyword" value="'+esc(filters[1]?filters[1].keyword:"")+'" data-bt="kw1|'+h.id+'">'+
+        '<button class="btn ghost sm" data-bulk-mark="'+h.id+'">Mark '+matches.length+' matches as Yes</button>'+
+      '</div>'+
+      '<div class="backtest-results">'+
+        '<div class="bt-stat"><div class="v">'+stats.yesCount+' / '+stats.total+'</div><div class="l">videos confirmed to have this feature</div></div>'+
+        '<div class="bt-stat"><div class="v">'+(stats.avgYes!==null?stats.avgYes.toFixed(1)+"%":"—")+'</div><div class="l">avg rate — has feature</div></div>'+
+        '<div class="bt-stat"><div class="v">'+(stats.avgNo!==null?stats.avgNo.toFixed(1)+"%":"—")+'</div><div class="l">avg rate — no feature</div></div>'+
+        '<div class="bt-stat"><div class="v">'+stats.judged+' / '+stats.total+'</div><div class="l">videos judged</div></div>'+
+      '</div>'+
+      '<div class="chart-box">'+chart+'</div>'+
+      '<div class="bt-verdict">'+diffNote+'</div>'+
+      '<div class="coverage-wrap"><div class="coverage-label"><span>Judgment coverage</span><span>'+stats.judged+'/'+stats.total+'</span></div>'+
+        '<div class="bar-track"><div class="bar-fill teal" style="width:'+(stats.total?Math.round(stats.judged/stats.total*100):0)+'%"></div></div></div>'+
+      '<div class="judg-table">'+
+        (state.videos.length===0 ? '<div class="empty-state">No videos logged yet.</div>' :
+        state.videos.map(function(v){
+          var j = h.judgments[v.id];
+          var r = videoRate(v);
+          return '<div class="judg-row">'+
+            '<span class="jt" title="'+esc(v.title)+'">'+esc(v.title||v.format||"untitled")+'</span>'+
+            '<span class="jr">'+(r!==null?r.toFixed(1)+"%":"—")+'</span>'+
+            '<span class="judg-btns">'+
+              '<button class="judg-btn '+(j===true?"on-yes":"")+'" data-judge="'+h.id+'|'+v.id+'|yes">Yes</button>'+
+              '<button class="judg-btn '+(j===false?"on-no":"")+'" data-judge="'+h.id+'|'+v.id+'|no">No</button>'+
+              '<button class="judg-btn" data-judge="'+h.id+'|'+v.id+'|clear">–</button>'+
+            '</span>'+
+          '</div>';
+        }).join(""))+
+      '</div>'+
+    '</div>';
+  }
+  document.getElementById("hypList").addEventListener("change", function(e){
+    var bt = e.target.closest("[data-bt]");
+    if (bt){
+      var parts = bt.dataset.bt.split("|"), kind=parts[0], hid=parts[1];
+      var h = findHyp(hid);
+      if (!h.filters) h.filters=[{field:"hookType",keyword:""},{field:"ctaPlacement",keyword:""}];
+      if (kind==="field0") h.filters[0].field = bt.value;
+      if (kind==="kw0") h.filters[0].keyword = bt.value;
+      if (kind==="field1") h.filters[1].field = bt.value;
+      if (kind==="kw1") h.filters[1].keyword = bt.value;
+      save(); renderHypotheses();
+      return;
+    }
+    var st = e.target.closest("[data-status-hyp]");
+    if (st){
+      var h2 = findHyp(st.dataset.statusHyp);
+      h2.status = st.value; save(); renderHypotheses(); refreshDashboard();
+    }
+  });
+  document.getElementById("hypList").addEventListener("click", function(e){
+    var editBtn = e.target.closest("[data-edit-hyp]");
+    var delBtn = e.target.closest("[data-del-hyp]");
+    var toggleBt = e.target.closest("[data-toggle-bt]");
+    var reopenBtn = e.target.closest("[data-reopen-hyp]");
+    var bulkBtn = e.target.closest("[data-bulk-mark]");
+    var judgeBtn = e.target.closest("[data-judge]");
+
+    if (editBtn){
+      var h = state.hypotheses.find(function(x){ return x.id===editBtn.dataset.editHyp; });
+      editingHypId = h.id;
+      var panel = document.getElementById("hypForm");
+      panel.innerHTML = hypFormHTML(h);
+      panel.style.display = "block";
+    }
+    if (delBtn){
+      if (confirm("Delete this hypothesis?")){
+        state.hypotheses = state.hypotheses.filter(function(x){ return x.id!==delBtn.dataset.delHyp; });
+        save(); renderHypotheses(); refreshDashboard();
+      }
+    }
+    if (toggleBt){ openHypBacktest[toggleBt.dataset.toggleBt] = !openHypBacktest[toggleBt.dataset.toggleBt]; renderHypotheses(); }
+    if (reopenBtn){ findHyp(reopenBtn.dataset.reopenHyp).status = "testing"; save(); renderHypotheses(); refreshDashboard(); }
+    if (bulkBtn){
+      var h3 = findHyp(bulkBtn.dataset.bulkMark);
+      bulkMatch(h3).forEach(function(v){ h3.judgments[v.id] = true; });
+      save(); renderHypotheses();
+    }
+    if (judgeBtn){
+      var p = judgeBtn.dataset.judge.split("|"), hid2=p[0], vid2=p[1], val=p[2];
+      var h4 = findHyp(hid2);
+      if (val==="yes") h4.judgments[vid2] = true;
+      else if (val==="no") h4.judgments[vid2] = false;
+      else delete h4.judgments[vid2];
+      save(); renderHypotheses();
+    }
+  });
+
+  // ================= TEMPLATES (SCRIPT + LEAD MAGNET) =================
+  var editingScriptTmplId = null, editingLmTmplId = null;
+
+  function varPanelHTML(target){
+    var vars = extractVariables();
+    return '<div class="var-panel">'+
+      '<input type="text" placeholder="Search variables…" data-varsearch="'+target+'">'+
+      '<div id="varList-'+target+'">'+
+        (vars.length ? vars.map(function(v){ return '<div class="var-item" data-varinsert="'+target+'" data-varname="'+esc(v)+'">['+esc(v)+']</div>'; }).join("") : '<div style="color:var(--paper-faint);font-size:11.5px;padding:6px;">No variables yet — type [Something] in the content field to create one.</div>')+
+      '</div>'+
+    '</div>';
+  }
+  function tmplTagChips(tags, target){
+    var vh = validatedHyps();
+    if (!vh.length) return '<div style="color:var(--paper-faint);font-size:11.5px;">No validated hypotheses yet — confirm one via the backtest tab to start tagging.</div>';
+    return '<div class="chip-wrap">'+ vh.map(function(h){
+      var active = (tags||[]).indexOf(h.id)!==-1;
+      return '<span class="chip '+(active?"active":"")+'" data-chiptag="'+target+'|'+h.id+'" title="'+esc(h.statement)+'">'+esc((h.statement||"").slice(0,34))+((h.statement||"").length>34?"…":"")+'</span>';
+    }).join("") + '</div>';
+  }
+  function scriptTmplFormHTML(t){
+    t = t || {}; var tags = t.tags || [];
+    var vh = validatedHyps();
+    var score = vh.length ? Math.round(((tags.filter(function(id){return vh.some(function(h){return h.id===id;});})).length/vh.length)*100) : null;
+    return '<h4>'+(editingScriptTmplId?"Edit script template":"New script template")+' '+(score!==null?'<span class="tag validated" style="margin-left:8px;">'+score+'% confirmed-hypothesis coverage</span>':'')+'</h4>'+
+      '<div class="fgrid">'+
+        field("Template name","name",t.name,"wide","text","e.g. Problem Hook + Template CTA v2")+
+      '</div>'+
+      '<div class="editor-split" style="margin-top:10px;">'+
+        '<div class="field"><label>Script content — use [Brackets] for variables</label><textarea id="scriptTmplContent" data-field="content" style="min-height:160px;">'+esc(t.content||"")+'</textarea></div>'+
+        varPanelHTML("script")+
+      '</div>'+
+      '<div class="field wide" style="margin-top:10px;"><label>Tag confirmed hypotheses used in this script</label>'+tmplTagChips(tags,"scriptForm")+'</div>'+
+      '<div class="field wide" style="margin-top:10px;"><label>Notes</label><textarea data-field="notes">'+esc(t.notes||"")+'</textarea></div>'+
+      '<div class="form-actions">'+
+        '<button class="btn" id="saveScriptTmplBtn" data-tags=\''+JSON.stringify(tags)+'\'>'+(editingScriptTmplId?"Save changes":"Save template")+'</button>'+
+        '<button class="btn ghost" id="cancelScriptTmplBtn">Cancel</button>'+
+      '</div>';
+  }
+  function lmTmplFormHTML(t){
+    t = t || {}; var tags = t.tags || [];
+    var vh = validatedHyps();
+    var score = vh.length ? Math.round(((tags.filter(function(id){return vh.some(function(h){return h.id===id;});})).length/vh.length)*100) : null;
+    return '<h4>'+(editingLmTmplId?"Edit lead magnet template":"New lead magnet template")+' '+(score!==null?'<span class="tag validated" style="margin-left:8px;">'+score+'% confirmed-hypothesis coverage</span>':'')+'</h4>'+
+      '<div class="fgrid">'+
+        field("Template name","name",t.name,"wide","text","e.g. 60-Second Swipe File")+
+      '</div>'+
+      '<div class="editor-split" style="margin-top:10px;">'+
+        '<div class="field"><label>Lead magnet details — use [Brackets] for variables</label><textarea id="lmTmplContent" data-field="content" style="min-height:160px;" placeholder="What it is, format, how fast someone gets value — e.g. takes [1 minute] from download to first result">'+esc(t.content||"")+'</textarea></div>'+
+        varPanelHTML("lm")+
+      '</div>'+
+      '<div class="field wide" style="margin-top:10px;"><label>Tag confirmed hypotheses used in this lead magnet</label>'+tmplTagChips(tags,"lmForm")+'</div>'+
+      '<div class="field wide" style="margin-top:10px;"><label>Notes</label><textarea data-field="notes">'+esc(t.notes||"")+'</textarea></div>'+
+      '<div class="form-actions">'+
+        '<button class="btn" id="saveLmTmplBtn" data-tags=\''+JSON.stringify(tags)+'\'>'+(editingLmTmplId?"Save changes":"Save template")+'</button>'+
+        '<button class="btn ghost" id="cancelLmTmplBtn">Cancel</button>'+
+      '</div>';
+  }
+
+  var pendingScriptTags = [], pendingLmTags = [];
+
+  document.getElementById("btnAddScriptTmpl").addEventListener("click", function(){
+    editingScriptTmplId = null; pendingScriptTags = [];
+    var panel = document.getElementById("scriptTmplForm");
+    panel.innerHTML = scriptTmplFormHTML({});
+    panel.style.display = "block";
+  });
+  document.getElementById("btnAddLmTmpl").addEventListener("click", function(){
+    editingLmTmplId = null; pendingLmTags = [];
+    var panel = document.getElementById("lmTmplForm");
+    panel.innerHTML = lmTmplFormHTML({});
+    panel.style.display = "block";
+  });
+
+  function wireVarPanel(container, target){
+    var search = container.querySelector('[data-varsearch="'+target+'"]');
+    if (search){
+      search.addEventListener("input", function(){
+        var q = search.value.toLowerCase();
+        container.querySelectorAll('[data-varinsert="'+target+'"]').forEach(function(item){
+          item.style.display = item.dataset.varname.toLowerCase().indexOf(q)!==-1 ? "" : "none";
+        });
+      });
+    }
+  }
+
+  document.getElementById("scriptTmplForm").addEventListener("click", function(e){
+    var chip = e.target.closest("[data-chiptag]");
+    if (chip){
+      var parts = chip.dataset.chiptag.split("|"), hid=parts[1];
+      var idx = pendingScriptTags.indexOf(hid);
+      if (idx===-1) pendingScriptTags.push(hid); else pendingScriptTags.splice(idx,1);
+      chip.classList.toggle("active");
+      return;
+    }
+    var varItem = e.target.closest('[data-varinsert="script"]');
+    if (varItem){
+      insertAtCursor(document.getElementById("scriptTmplContent"), "["+varItem.dataset.varname+"]");
+      return;
+    }
+    if (e.target.id === "cancelScriptTmplBtn"){ document.getElementById("scriptTmplForm").style.display="none"; editingScriptTmplId=null; }
+    if (e.target.id === "saveScriptTmplBtn"){
+      var panel = document.getElementById("scriptTmplForm");
+      var data = {};
+      panel.querySelectorAll("[data-field]").forEach(function(el){ data[el.dataset.field]=el.value; });
+      data.tags = pendingScriptTags.slice();
+      if (editingScriptTmplId){
+        var t = state.scriptTemplates.find(function(x){ return x.id===editingScriptTmplId; });
+        Object.assign(t, data);
+      } else {
+        data.id = uid(); data.retired=false; data.dateAdded=Date.now();
+        state.scriptTemplates.push(data);
+      }
+      save(); panel.style.display="none"; editingScriptTmplId=null;
+      renderScriptTemplates(); refreshDashboard();
+    }
+  });
+  document.getElementById("scriptTmplForm").addEventListener("input", function(e){
+    if (e.target.id==="scriptTmplContent"){
+      wireVarPanel(document.getElementById("scriptTmplForm"), "script");
+    }
+  });
+
+  document.getElementById("lmTmplForm").addEventListener("click", function(e){
+    var chip = e.target.closest("[data-chiptag]");
+    if (chip){
+      var parts = chip.dataset.chiptag.split("|"), hid=parts[1];
+      var idx = pendingLmTags.indexOf(hid);
+      if (idx===-1) pendingLmTags.push(hid); else pendingLmTags.splice(idx,1);
+      chip.classList.toggle("active");
+      return;
+    }
+    var varItem = e.target.closest('[data-varinsert="lm"]');
+    if (varItem){
+      insertAtCursor(document.getElementById("lmTmplContent"), "["+varItem.dataset.varname+"]");
+      return;
+    }
+    if (e.target.id === "cancelLmTmplBtn"){ document.getElementById("lmTmplForm").style.display="none"; editingLmTmplId=null; }
+    if (e.target.id === "saveLmTmplBtn"){
+      var panel = document.getElementById("lmTmplForm");
+      var data = {};
+      panel.querySelectorAll("[data-field]").forEach(function(el){ data[el.dataset.field]=el.value; });
+      data.tags = pendingLmTags.slice();
+      if (editingLmTmplId){
+        var t = state.leadMagnetTemplates.find(function(x){ return x.id===editingLmTmplId; });
+        Object.assign(t, data);
+      } else {
+        data.id = uid(); data.retired=false; data.dateAdded=Date.now();
+        state.leadMagnetTemplates.push(data);
+      }
+      save(); panel.style.display="none"; editingLmTmplId=null;
+      renderLmTemplates(); refreshDashboard();
+    }
+  });
+
+  function tmplCardHTML(t, kind){
+    var score = templateScore(t);
+    var conv = templateConversion(t.id, kind);
+    return '<div class="tmpl-card '+(t.retired?"retired":"")+'">'+
+      '<div class="tmpl-card-top">'+
+        '<div><p class="tmpl-name">'+esc(t.name||"Untitled")+(t.retired?' <span class="tag rejected">retired</span>':'')+'</p>'+
+        '<div class="tmpl-meta">'+
+          '<span>coverage: <b>'+(score!==null?score+"%":"—")+'</b></span>'+
+          '<span>live conversion: <b>'+(conv!==null?conv.toFixed(1)+"%":"no tests yet")+'</b></span>'+
+        '</div></div>'+
+        '<div class="row-actions">'+
+          '<button class="icon-btn" data-edit-tmpl="'+kind+'|'+t.id+'">&#9998;</button>'+
+          '<button class="icon-btn" data-retire-tmpl="'+kind+'|'+t.id+'" title="Toggle retired">'+(t.retired?'&#8635;':'&#9940;')+'</button>'+
+          '<button class="icon-btn" data-del-tmpl="'+kind+'|'+t.id+'">&#10005;</button>'+
+        '</div>'+
+      '</div>'+
+      (t.tags && t.tags.length ? '<div class="chip-wrap">'+tagPills(t.tags)+'</div>' : '')+
+      '<div class="tmpl-content">'+highlightVars(t.content||"")+'</div>'+
+      (t.notes ? '<div style="margin-top:8px;font-size:12px;color:var(--paper-faint);">'+esc(t.notes)+'</div>' : '')+
+    '</div>';
+  }
+  function renderScriptTemplates(){
+    document.getElementById("scriptTmplCount").textContent = state.scriptTemplates.length + " script template" + (state.scriptTemplates.length===1?"":"s");
+    var wrap = document.getElementById("scriptTmplList");
+    wrap.innerHTML = state.scriptTemplates.length ? state.scriptTemplates.map(function(t){ return tmplCardHTML(t,"script"); }).join("") :
+      '<div class="empty-state">No script templates yet.</div>';
+  }
+  function renderLmTemplates(){
+    document.getElementById("lmTmplCount").textContent = state.leadMagnetTemplates.length + " lead magnet template" + (state.leadMagnetTemplates.length===1?"":"s");
+    var wrap = document.getElementById("lmTmplList");
+    wrap.innerHTML = state.leadMagnetTemplates.length ? state.leadMagnetTemplates.map(function(t){ return tmplCardHTML(t,"leadMagnet"); }).join("") :
+      '<div class="empty-state">No lead magnet templates yet.</div>';
+  }
+  function handleTmplListClick(e, list, kind, editFn, renderFn){
+    var editBtn = e.target.closest("[data-edit-tmpl]");
+    var delBtn = e.target.closest("[data-del-tmpl]");
+    var retireBtn = e.target.closest("[data-retire-tmpl]");
+    if (editBtn){
+      var parts = editBtn.dataset.editTmpl.split("|");
+      if (parts[0]!==kind) return;
+      var t = list.find(function(x){ return x.id===parts[1]; });
+      editFn(t);
+    }
+    if (delBtn){
+      var parts2 = delBtn.dataset.delTmpl.split("|");
+      if (parts2[0]!==kind) return;
+      if (confirm("Delete this template?")){
+        if (kind==="script") state.scriptTemplates = state.scriptTemplates.filter(function(x){ return x.id!==parts2[1]; });
+        else state.leadMagnetTemplates = state.leadMagnetTemplates.filter(function(x){ return x.id!==parts2[1]; });
+        save(); renderFn(); refreshDashboard();
+      }
+    }
+    if (retireBtn){
+      var parts3 = retireBtn.dataset.retireTmpl.split("|");
+      if (parts3[0]!==kind) return;
+      var t3 = list.find(function(x){ return x.id===parts3[1]; });
+      t3.retired = !t3.retired;
+      if (t3.retired) state.retiredFormats.push({id:uid(), label:t3.name, reason:"Manually retired from template library", dateAdded:Date.now()});
+      save(); renderFn(); refreshDashboard(); renderRetired();
+    }
+  }
+  document.getElementById("scriptTmplList").addEventListener("click", function(e){
+    handleTmplListClick(e, state.scriptTemplates, "script", function(t){
+      editingScriptTmplId = t.id; pendingScriptTags = (t.tags||[]).slice();
+      var panel = document.getElementById("scriptTmplForm");
+      panel.innerHTML = scriptTmplFormHTML(t);
+      panel.style.display = "block";
+      panel.scrollIntoView({behavior:"smooth", block:"nearest"});
+    }, renderScriptTemplates);
+  });
+  document.getElementById("lmTmplList").addEventListener("click", function(e){
+    handleTmplListClick(e, state.leadMagnetTemplates, "leadMagnet", function(t){
+      editingLmTmplId = t.id; pendingLmTags = (t.tags||[]).slice();
+      var panel = document.getElementById("lmTmplForm");
+      panel.innerHTML = lmTmplFormHTML(t);
+      panel.style.display = "block";
+      panel.scrollIntoView({behavior:"smooth", block:"nearest"});
+    }, renderLmTemplates);
+  });
+
+  // ================= LIVE TESTING =================
+  var editingTestId = null;
+  var testSort = {field:"date", dir:"desc"};
+
+  function tmplOption(t, selectedId, kind){
+    var conv = templateConversion(t.id, kind);
+    var score = templateScore(t);
+    var label = (t.name||"Untitled") + (score!==null?" · "+score+"% cov.":"") + (conv!==null?" · "+conv.toFixed(1)+"% avg":"") + (t.retired?" (retired)":"");
+    return '<option value="'+t.id+'" '+(t.id===selectedId?"selected":"")+'>'+esc(label)+'</option>';
+  }
+  function extraTagChips(allTags, baseTags, extraTags, target){
+    var vh = validatedHyps().filter(function(h){ return (baseTags||[]).indexOf(h.id)===-1; });
+    if (!vh.length) return '<div style="color:var(--paper-faint);font-size:11.5px;">No extra confirmed hypotheses to layer on.</div>';
+    return '<div class="chip-wrap">'+vh.map(function(h){
+      var active = (extraTags||[]).indexOf(h.id)!==-1;
+      return '<span class="chip '+(active?"active":"")+'" data-extratag="'+target+'|'+h.id+'" title="'+esc(h.statement)+'">+ '+esc((h.statement||"").slice(0,30))+((h.statement||"").length>30?"…":"")+'</span>';
+    }).join("")+'</div>';
+  }
+  var testFormState = { scriptTemplateId:"", lmTemplateId:"", extraScriptTags:[], extraLeadMagnetTags:[] };
+
+  function testFormHTML(t){
+    t = t || {};
+    testFormState.scriptTemplateId = t.scriptTemplateId || "";
+    testFormState.lmTemplateId = t.leadMagnetTemplateId || "";
+    testFormState.extraScriptTags = (t.extraScriptTags||[]).slice();
+    testFormState.extraLeadMagnetTags = (t.extraLeadMagnetTags||[]).slice();
+    var scriptTmpl = state.scriptTemplates.find(function(x){ return x.id===testFormState.scriptTemplateId; });
+    var lmTmpl = state.leadMagnetTemplates.find(function(x){ return x.id===testFormState.lmTemplateId; });
+    return '<h4>'+(editingTestId?"Edit live test":"Set up a live test")+'</h4>'+
+      '<div class="fgrid">'+
+        field("Video working title","videoTitle",t.videoTitle,"wide","text","")+
+        '<div class="field wide"><label>Script template</label><select id="testScriptSelect"><option value="">— choose —</option>'+
+          state.scriptTemplates.map(function(x){ return tmplOption(x, testFormState.scriptTemplateId, "script"); }).join("")+
+        '</select></div>'+
+        '<div class="field wide" id="testScriptExtra"><label>Layer on extra confirmed hypotheses (script)</label>'+extraTagChips(null, scriptTmpl?scriptTmpl.tags:[], testFormState.extraScriptTags, "script")+'</div>'+
+        '<div class="field wide"><label>Script for this test (editable — pulled from the template)</label><textarea id="testScriptContent" data-field="scriptContent" style="min-height:120px;">'+esc(t.scriptContent!=null?t.scriptContent:(scriptTmpl?scriptTmpl.content:""))+'</textarea></div>'+
+        '<div class="field wide"><label>Lead magnet template</label><select id="testLmSelect"><option value="">— choose —</option>'+
+          state.leadMagnetTemplates.map(function(x){ return tmplOption(x, testFormState.lmTemplateId, "leadMagnet"); }).join("")+
+        '</select></div>'+
+        '<div class="field wide" id="testLmExtra"><label>Layer on extra confirmed hypotheses (lead magnet)</label>'+extraTagChips(null, lmTmpl?lmTmpl.tags:[], testFormState.extraLeadMagnetTags, "lm")+'</div>'+
+        '<div class="field wide"><label>Lead magnet for this test (editable — pulled from the template)</label><textarea id="testLmContent" data-field="leadMagnetContent" style="min-height:80px;">'+esc(t.leadMagnetContent!=null?t.leadMagnetContent:(lmTmpl?lmTmpl.content:""))+'</textarea></div>'+
+        field("Predicted trigger rate (%)","predictedRate",t.predictedRate,"","number","")+
+        field("Views (fill in once published)","views",t.views,"","number","")+
+        field("Trigger comments (fill in once published)","comments",t.comments,"","number","")+
+        field("Notes","notes",t.notes,"wide","textarea","")+
+      '</div>'+
+      '<div class="form-actions">'+
+        '<button class="btn" id="saveTestBtn">'+(editingTestId?"Save changes":"Save test")+'</button>'+
+        '<button class="btn ghost" id="cancelTestBtn">Cancel</button>'+
+      '</div>';
+  }
+  document.getElementById("btnAddTest").addEventListener("click", function(){
+    editingTestId = null;
+    var panel = document.getElementById("testForm");
+    panel.innerHTML = testFormHTML({});
+    panel.style.display = "block";
+  });
+  document.getElementById("testForm").addEventListener("change", function(e){
+    if (e.target.id==="testScriptSelect"){
+      testFormState.scriptTemplateId = e.target.value;
+      var t = state.scriptTemplates.find(function(x){ return x.id===e.target.value; });
+      document.getElementById("testScriptContent").value = t ? t.content : "";
+      document.getElementById("testScriptExtra").querySelector(".chip-wrap, div").outerHTML = extraTagChips(null, t?t.tags:[], testFormState.extraScriptTags, "script");
+    }
+    if (e.target.id==="testLmSelect"){
+      testFormState.lmTemplateId = e.target.value;
+      var t2 = state.leadMagnetTemplates.find(function(x){ return x.id===e.target.value; });
+      document.getElementById("testLmContent").value = t2 ? t2.content : "";
+      document.getElementById("testLmExtra").querySelector(".chip-wrap, div").outerHTML = extraTagChips(null, t2?t2.tags:[], testFormState.extraLeadMagnetTags, "lm");
+    }
+  });
+  document.getElementById("testForm").addEventListener("click", function(e){
+    var chip = e.target.closest("[data-extratag]");
+    if (chip){
+      var parts = chip.dataset.extratag.split("|"), target=parts[0], hid=parts[1];
+      var arr = target==="script" ? testFormState.extraScriptTags : testFormState.extraLeadMagnetTags;
+      var idx = arr.indexOf(hid);
+      if (idx===-1) arr.push(hid); else arr.splice(idx,1);
+      chip.classList.toggle("active");
+      return;
+    }
+    if (e.target.id==="cancelTestBtn"){ document.getElementById("testForm").style.display="none"; editingTestId=null; }
+    if (e.target.id==="saveTestBtn"){
+      var panel = document.getElementById("testForm");
+      var data = {};
+      panel.querySelectorAll("[data-field]").forEach(function(el){ data[el.dataset.field]=el.value; });
+      data.scriptTemplateId = testFormState.scriptTemplateId;
+      data.leadMagnetTemplateId = testFormState.lmTemplateId;
+      data.extraScriptTags = testFormState.extraScriptTags.slice();
+      data.extraLeadMagnetTags = testFormState.extraLeadMagnetTags.slice();
+      data.status = (data.views && data.comments) ? "complete" : "pending";
+      if (editingTestId){
+        var t = state.tests.find(function(x){ return x.id===editingTestId; });
+        Object.assign(t, data);
+      } else {
+        data.id = uid(); data.dateAdded = Date.now();
+        state.tests.push(data);
+      }
+      save(); panel.style.display="none"; editingTestId=null;
+      renderTests(); refreshDashboard();
+    }
+  });
+
+  document.getElementById("testSortField").addEventListener("change", function(e){ testSort.field=e.target.value; renderTests(); });
+  document.getElementById("testSortDir").addEventListener("click", function(){
+    testSort.dir = testSort.dir==="desc"?"asc":"desc";
+    document.getElementById("testSortDir").textContent = testSort.dir==="desc"?"↓":"↑";
+    renderTests();
+  });
+  function sortedTests(){
+    var arr = state.tests.slice();
+    arr.sort(function(a,b){
+      var av, bv;
+      if (testSort.field==="views"){ av=parseFloat(a.views)||0; bv=parseFloat(b.views)||0; }
+      else if (testSort.field==="rate"){ av=testRate(a); av=av===null?-1:av; bv=testRate(b); bv=bv===null?-1:bv; }
+      else { av=a.dateAdded||0; bv=b.dateAdded||0; }
+      if (av<bv) return testSort.dir==="asc"?-1:1;
+      if (av>bv) return testSort.dir==="asc"?1:-1;
+      return 0;
+    });
+    return arr;
+  }
+  function renderTests(){
+    document.getElementById("testCount").textContent = state.tests.length + " video" + (state.tests.length===1?"":"s") + " tested";
+    var body = document.getElementById("testBody");
+    var list = sortedTests();
+    if (list.length===0){
+      body.innerHTML = '<tr><td colspan="9"><div class="empty-state">No live tests logged yet.</div></td></tr>';
+    } else {
+      body.innerHTML = list.map(function(t){
+        var rate = testRate(t);
+        var inRange = rate!==null && rate>=5 && rate<=10;
+        var rateClass = rate===null?"":(inRange?"hit":"miss");
+        var scriptTmpl = state.scriptTemplates.find(function(x){ return x.id===t.scriptTemplateId; });
+        var lmTmpl = state.leadMagnetTemplates.find(function(x){ return x.id===t.leadMagnetTemplateId; });
+        return '<tr>'+
+          td(t.videoTitle)+
+          td(scriptTmpl?scriptTmpl.name:"—")+
+          td(lmTmpl?lmTmpl.name:"—")+
+          '<td class="rate">'+(t.predictedRate?parseFloat(t.predictedRate).toFixed(1)+"%":"—")+'</td>'+
+          td(t.views)+td(t.comments)+
+          '<td class="rate '+rateClass+'">'+(rate!==null?rate.toFixed(1)+"%":"—")+'</td>'+
+          '<td><span class="tag '+(t.status==="complete"?"validated":"testing")+'">'+t.status+'</span></td>'+
+          '<td><div class="row-actions">'+
+            '<button class="icon-btn" data-edit-test="'+t.id+'">&#9998;</button>'+
+            '<button class="icon-btn" data-retire-test="'+t.id+'" title="Retire this format">&#9940;</button>'+
+            '<button class="icon-btn" data-del-test="'+t.id+'">&#10005;</button>'+
+          '</div></td>'+
+        '</tr>';
+      }).join("");
+    }
+    renderTestPerf();
+  }
+  function renderTestPerf(){
+    var withRate = state.tests.filter(function(t){ return testRate(t)!==null; });
+    var wrap = document.getElementById("testPerf");
+    if (withRate.length<2){ wrap.innerHTML=""; return; }
+    var sorted = withRate.slice().sort(function(a,b){ return testRate(b)-testRate(a); });
+    var best = sorted.slice(0,3), worst = sorted.slice(-3).reverse();
+    wrap.innerHTML = '<div class="sub-head">Best &amp; worst performing tests</div><div class="perf-cols">'+
+      '<div class="card"><h3 style="margin-bottom:8px;">Top performers</h3>'+
+        best.map(function(t){ return '<div class="perf-item"><span class="pt">'+esc(t.videoTitle||"untitled")+'</span><span class="pr" style="color:var(--teal);">'+testRate(t).toFixed(1)+'%</span></div>'; }).join("")+
+      '</div>'+
+      '<div class="card"><h3 style="margin-bottom:8px;">Weakest performers</h3>'+
+        worst.map(function(t){
+          return '<div class="perf-item"><span class="pt">'+esc(t.videoTitle||"untitled")+'</span>'+
+          '<span style="display:flex;gap:8px;align-items:center;"><span class="pr" style="color:var(--red);">'+testRate(t).toFixed(1)+'%</span>'+
+          '<button class="btn danger sm" data-retire-testperf="'+t.id+'">Retire</button></span></div>';
+        }).join("")+
+      '</div>'+
+    '</div>';
+  }
+  function retireTest(t){
+    var scriptTmpl = state.scriptTemplates.find(function(x){ return x.id===t.scriptTemplateId; });
+    var lmTmpl = state.leadMagnetTemplates.find(function(x){ return x.id===t.leadMagnetTemplateId; });
+    var label = (scriptTmpl?scriptTmpl.name:"unnamed script") + (lmTmpl ? " + " + lmTmpl.name : "");
+    state.retiredFormats.push({id:uid(), label:label, reason:"Weak live test: "+(testRate(t)!==null?testRate(t).toFixed(1):"—")+"% on \""+(t.videoTitle||"")+"\"", dateAdded:Date.now()});
+    save(); renderRetired(); refreshDashboard();
+    alert("Retired: " + label);
+  }
+  document.getElementById("testBody").addEventListener("click", function(e){
+    var editBtn = e.target.closest("[data-edit-test]");
+    var delBtn = e.target.closest("[data-del-test]");
+    var retireBtn = e.target.closest("[data-retire-test]");
+    if (editBtn){
+      var t = state.tests.find(function(x){ return x.id===editBtn.dataset.editTest; });
+      editingTestId = t.id;
+      var panel = document.getElementById("testForm");
+      panel.innerHTML = testFormHTML(t);
+      panel.style.display = "block";
+      panel.scrollIntoView({behavior:"smooth", block:"nearest"});
+    }
+    if (delBtn){
+      if (confirm("Delete this test entry?")){
+        state.tests = state.tests.filter(function(x){ return x.id!==delBtn.dataset.delTest; });
+        save(); renderTests(); refreshDashboard();
+      }
+    }
+    if (retireBtn) retireTest(state.tests.find(function(x){ return x.id===retireBtn.dataset.retireTest; }));
+  });
+  document.getElementById("testPerf").addEventListener("click", function(e){
+    var btn = e.target.closest("[data-retire-testperf]");
+    if (btn) retireTest(state.tests.find(function(x){ return x.id===btn.dataset.retireTestperf; }));
+  });
+
+  function renderRetired(){
+    var wrap = document.getElementById("retiredList");
+    if (!state.retiredFormats.length){ wrap.innerHTML = '<div class="empty-state">Nothing retired yet.</div>'; return; }
+    wrap.innerHTML = state.retiredFormats.slice().reverse().map(function(r){
+      return '<div class="perf-item"><span class="pt"><b style="color:var(--red);">'+esc(r.label)+'</b> — '+esc(r.reason)+'</span>'+
+        '<button class="icon-btn" data-del-retired="'+r.id+'">&#10005;</button></div>';
+    }).join("");
+  }
+  document.getElementById("retiredList").addEventListener("click", function(e){
+    var btn = e.target.closest("[data-del-retired]");
+    if (btn){
+      state.retiredFormats = state.retiredFormats.filter(function(x){ return x.id!==btn.dataset.delRetired; });
+      save(); renderRetired(); refreshDashboard();
+    }
+  });
+
+  // ================= INIT =================
+  function renderAll(){
+    renderRoadmap(); renderVideos(); renderHypotheses();
+    renderScriptTemplates(); renderLmTemplates(); renderTests(); renderRetired();
+    refreshDashboard();
+  }
+  function reveal(){
+    document.getElementById("loadingNote").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+  }
+  loadAll().then(function(){ renderAll(); reveal(); }).catch(function(e){
+    console.error("load failed", e); renderAll(); reveal();
+  });
+
+})();
+</script>
+</body>
+</html>

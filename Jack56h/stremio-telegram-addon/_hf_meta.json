@@ -1,0 +1,145 @@
+{
+ "captured_at": "2026-08-06T02:53:37Z",
+ "hf_metadata": {
+  "_id": "6a37621eb22e71da5a5b6d6f",
+  "author": "Jack56h",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "indigo",
+   "emoji": "🍿",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Stremio Addon"
+  },
+  "createdAt": "2026-06-21T04:01:34.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://jack56h-stremio-telegram-addon.hf.space",
+  "id": "Jack56h/stremio-telegram-addon",
+  "lastModified": "2026-08-05T16:49:29.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "jack56h-stremio-telegram-addon.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "8ec9bebe08346aa6a4ea7d834419eb9ebded9631",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "8ec9bebe08346aa6a4ea7d834419eb9ebded9631",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".github/workflows/build-push-action.yml"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "cli.sh"
+   },
+   {
+    "rfilename": "docker-compose-local.yml"
+   },
+   {
+    "rfilename": "docker-compose-traefik.yml"
+   },
+   {
+    "rfilename": "docker-compose-tunnel.yml"
+   },
+   {
+    "rfilename": "docker-compose.yml"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "src/index.js"
+   },
+   {
+    "rfilename": "src/lib/cache.js"
+   },
+   {
+    "rfilename": "src/lib/config.js"
+   },
+   {
+    "rfilename": "src/lib/davio.js"
+   },
+   {
+    "rfilename": "src/lib/icon.js"
+   },
+   {
+    "rfilename": "src/lib/meta.js"
+   },
+   {
+    "rfilename": "src/lib/meta/cinemeta.js"
+   },
+   {
+    "rfilename": "src/lib/meta/tmdb.js"
+   },
+   {
+    "rfilename": "src/lib/util.js"
+   },
+   {
+    "rfilename": "src/static/css/bootstrap.min.css"
+   },
+   {
+    "rfilename": "src/static/img/icon.png"
+   },
+   {
+    "rfilename": "src/static/js/vue.global.prod.js"
+   },
+   {
+    "rfilename": "src/static/videos/error.mp4"
+   },
+   {
+    "rfilename": "src/template/configure.html"
+   }
+  ],
+  "subdomain": "jack56h-stremio-telegram-addon",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "Jack56h/stremio-telegram-addon",
+ "repo_type": "spaces",
+ "sha": "8ec9bebe08346aa6a4ea7d834419eb9ebded9631",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Jack56h/stremio-telegram-addon"
+}

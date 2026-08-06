@@ -1,0 +1,43 @@
+{
+    "model": "Moirai-1.1-Small",
+    "api_model_id": "Salesforce/moirai-1.1-R-small",
+    "evaluated_at": "2026-06-30T03:12:39.401231+00:00",
+    "datasets": [
+        {
+            "dataset": "task_binance_btcusdt_1h_crypto_btcusdt_close_20260629t020000z",
+            "data_fetched_at": "2026-06-30T02:35:52.487252Z",
+            "context_length": 96,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_nasa_power_shanghai_hourly_point_shanghai_31.2304_121.4737_t2m_20260625t230000z",
+            "data_fetched_at": "2026-06-30T02:35:52.487252Z",
+            "context_length": 69,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_nws_ksfo_observations_nws_station_ksfo_temperature_20260630t003000z",
+            "data_fetched_at": "2026-06-30T02:35:52.487252Z",
+            "context_length": 96,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_open_meteo_shanghai_hourly_grid_shanghai_31.2304_121.4737_temperature_2m_20260629t020000z",
+            "data_fetched_at": "2026-06-30T02:35:52.487252Z",
+            "context_length": 96,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_usgs_earthquake_all_week_hourly_earth_global_earthquake_count_20260629t010000z",
+            "data_fetched_at": "2026-06-30T02:35:52.487252Z",
+            "context_length": 96,
+            "prediction_length": 24
+        },
+        {
+            "dataset": "task_usgs_potomac_iv_usgs_site_01646500_usgs_00060_20260629t235000z",
+            "data_fetched_at": "2026-06-30T02:35:52.487252Z",
+            "context_length": 96,
+            "prediction_length": 24
+        }
+    ]
+}

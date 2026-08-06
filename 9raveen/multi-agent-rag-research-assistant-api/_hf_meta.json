@@ -1,0 +1,269 @@
+{
+ "captured_at": "2026-08-04T13:17:05Z",
+ "hf_metadata": {
+  "_id": "6a497d708a91d410b56583e3",
+  "author": "9raveen",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "purple",
+   "colorTo": "blue",
+   "emoji": "🔍",
+   "sdk": "docker",
+   "title": "Multi Agent RAG Research Assistant API"
+  },
+  "createdAt": "2026-07-04T21:38:56.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://9raveen-multi-agent-rag-research-assistant-api.hf.space",
+  "id": "9raveen/multi-agent-rag-research-assistant-api",
+  "lastModified": "2026-07-21T13:47:25.000Z",
+  "likes": 0,
+  "models": [
+   "BAAI/bge-small-en-v1.5"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "9raveen-multi-agent-rag-research-assistant-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.0",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "98b4d7d46a82ab0896c7cbf70da078181d6551be",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "98b4d7d46a82ab0896c7cbf70da078181d6551be",
+  "siblings": [
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "agents/__init__.py"
+   },
+   {
+    "rfilename": "agents/critique_agent.py"
+   },
+   {
+    "rfilename": "agents/graph.py"
+   },
+   {
+    "rfilename": "agents/query_rewrite_agent.py"
+   },
+   {
+    "rfilename": "agents/research_agent.py"
+   },
+   {
+    "rfilename": "agents/state.py"
+   },
+   {
+    "rfilename": "agents/synthesis_agent.py"
+   },
+   {
+    "rfilename": "api/__init__.py"
+   },
+   {
+    "rfilename": "api/main.py"
+   },
+   {
+    "rfilename": "api/routes_auth.py"
+   },
+   {
+    "rfilename": "api/routes_conversations.py"
+   },
+   {
+    "rfilename": "api/routes_evaluation.py"
+   },
+   {
+    "rfilename": "api/routes_query.py"
+   },
+   {
+    "rfilename": "api/routes_upload.py"
+   },
+   {
+    "rfilename": "api/schemas.py"
+   },
+   {
+    "rfilename": "auth/dependencies.py"
+   },
+   {
+    "rfilename": "auth/security.py"
+   },
+   {
+    "rfilename": "cleanup_guests.py"
+   },
+   {
+    "rfilename": "config.py"
+   },
+   {
+    "rfilename": "db/__init__.py"
+   },
+   {
+    "rfilename": "db/crud.py"
+   },
+   {
+    "rfilename": "db/database.py"
+   },
+   {
+    "rfilename": "db/init_db.py"
+   },
+   {
+    "rfilename": "db/models.py"
+   },
+   {
+    "rfilename": "deploy-railway.sh"
+   },
+   {
+    "rfilename": "evaluation/__init__.py"
+   },
+   {
+    "rfilename": "evaluation/benchmark_dataset.py"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260702_155638.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260702_195151.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_004655.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_015139.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_020736.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_123403.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_131639.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_140314.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_143639.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_145550.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260703_225403.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260704_111153.json"
+   },
+   {
+    "rfilename": "evaluation/results/raw_results_20260705_003445.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260702_155638.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260702_195151.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_004655.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_015139.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_020736.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_123403.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_131639.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_140314.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_143639.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_145550.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260703_225403.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260704_111153.json"
+   },
+   {
+    "rfilename": "evaluation/results/scores_20260705_003445.json"
+   },
+   {
+    "rfilename": "evaluation/run_evaluation.py"
+   },
+   {
+    "rfilename": "ingestion/__init__.py"
+   },
+   {
+    "rfilename": "ingestion/chunker.py"
+   },
+   {
+    "rfilename": "ingestion/embedder.py"
+   },
+   {
+    "rfilename": "ingestion/pdf_parser.py"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "migrations/001_add_is_guest_column.sql"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "retrieval/__init__.py"
+   },
+   {
+    "rfilename": "retrieval/embedding_model.py"
+   },
+   {
+    "rfilename": "retrieval/retriever.py"
+   },
+   {
+    "rfilename": "test"
+   },
+   {
+    "rfilename": "test_stream.py"
+   },
+   {
+    "rfilename": "test_tokens.py"
+   }
+  ],
+  "subdomain": "9raveen-multi-agent-rag-research-assistant-api",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [],
+ "repo_id": "9raveen/multi-agent-rag-research-assistant-api",
+ "repo_type": "spaces",
+ "sha": "98b4d7d46a82ab0896c7cbf70da078181d6551be",
+ "web_url": "https://huggingface.co/spaces/9raveen/multi-agent-rag-research-assistant-api"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@pronostics/pipeline",
+  "version": "0.1.0",
+  "description": "Pipeline de données Coupe du monde 2026 — collecte, stats par équipe, vérification post-match",
+  "type": "module",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "auto": "node src/cli.js auto",
+    "sync": "node src/cli.js sync",
+    "upcoming": "node src/cli.js upcoming",
+    "verify": "node src/cli.js verify"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "node-cron": "^4.6.0",
+    "pg": "^8.22.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "better-sqlite3": "^11.10.0"
+  }
+}

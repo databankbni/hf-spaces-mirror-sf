@@ -1,0 +1,144 @@
+{
+ "captured_at": "2026-08-06T03:07:59Z",
+ "hf_metadata": {
+  "_id": "6a2b3a337d28db389a20aacc",
+  "author": "Uris001",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "blue",
+   "emoji": "⚡",
+   "license": "mit",
+   "pinned": true,
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "Live quant scoring, OOS pairs stat-arb, volatility cones",
+   "tags": [
+    "finance",
+    "equity-research",
+    "pairs-trading",
+    "statistical-arbitrage",
+    "backtesting",
+    "embeddings",
+    "sentence-transformers",
+    "faiss",
+    "mistral-7b",
+    "text-generation",
+    "yfinance",
+    "quant"
+   ],
+   "title": "AI-Powered Equity Research Platform"
+  },
+  "createdAt": "2026-06-11T22:44:03.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://uris001-equity-research-platform.hf.space",
+  "id": "Uris001/equity-research-platform",
+  "lastModified": "2026-08-05T19:03:57.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "uris001-equity-research-platform.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "bbae1c8ef5c2c6d2b99210ad6bb37b8bbccd4e51",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "bbae1c8ef5c2c6d2b99210ad6bb37b8bbccd4e51",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "03_embeddings_recommendation.ipynb"
+   },
+   {
+    "rfilename": "04_generation.ipynb"
+   },
+   {
+    "rfilename": "05_classification.ipynb"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "faiss_ticker_index_v2.index"
+   },
+   {
+    "rfilename": "faiss_ticker_mapping_v2.pkl"
+   },
+   {
+    "rfilename": "price_predictor.ipynb"
+   },
+   {
+    "rfilename": "price_scenario_model.joblib"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "sentiment_classifier_multimodal.pkl"
+   },
+   {
+    "rfilename": "sentiment_clf.joblib"
+   },
+   {
+    "rfilename": "winner.json"
+   }
+  ],
+  "subdomain": "uris001-equity-research-platform",
+  "tags": [
+   "gradio",
+   "finance",
+   "equity-research",
+   "pairs-trading",
+   "statistical-arbitrage",
+   "backtesting",
+   "embeddings",
+   "sentence-transformers",
+   "faiss",
+   "mistral-7b",
+   "text-generation",
+   "yfinance",
+   "quant",
+   "region:us"
+  ],
+  "usedStorage": 45441494
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Uris001/equity-research-platform",
+ "repo_type": "spaces",
+ "sha": "bbae1c8ef5c2c6d2b99210ad6bb37b8bbccd4e51",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/Uris001/equity-research-platform"
+}

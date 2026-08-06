@@ -1,0 +1,18 @@
+services:
+  demo:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    restart: unless-stopped
+
+  cli-test:
+    build: .
+    command: python main.py
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models

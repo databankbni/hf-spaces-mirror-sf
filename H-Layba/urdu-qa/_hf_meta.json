@@ -1,0 +1,79 @@
+{
+ "captured_at": "2026-08-04T13:39:58Z",
+ "hf_metadata": {
+  "_id": "6a4a127e6f0b826071adc471",
+  "author": "H-Layba",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "gray",
+   "colorTo": "purple",
+   "emoji": "📉",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Urdu Qa"
+  },
+  "createdAt": "2026-07-05T08:14:54.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://h-layba-urdu-qa.hf.space",
+  "id": "H-Layba/urdu-qa",
+  "lastModified": "2026-07-05T08:24:31.000Z",
+  "likes": 0,
+  "models": [
+   "deepset/xlm-roberta-base-squad2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "h-layba-urdu-qa.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "PAUSED"
+  },
+  "sdk": "gradio",
+  "sha": "4f2e8b96fcd504f567feca600fd906557e2647e3",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "h-layba-urdu-qa",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "H-Layba/urdu-qa",
+ "repo_type": "spaces",
+ "sha": "4f2e8b96fcd504f567feca600fd906557e2647e3",
+ "web_url": "https://huggingface.co/spaces/H-Layba/urdu-qa"
+}

@@ -1,0 +1,171 @@
+{
+ "captured_at": "2026-08-04T13:54:15Z",
+ "hf_metadata": {
+  "_id": "69cdbd67ba6c0222405414df",
+  "author": "MGZON",
+  "cardData": {
+   "app_port": 7860,
+   "colorFrom": "purple",
+   "colorTo": "blue",
+   "emoji": "🚀",
+   "license": "apache-2.0",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Portfolio API"
+  },
+  "createdAt": "2026-04-02T00:50:47.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://mgzon-server.hf.space",
+  "id": "MGZON/server",
+  "lastModified": "2026-07-22T13:00:22.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "mgzon-server.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "4dd49baa84e196329f65b3f052ce3d43d7956c63",
+   "stage": "RUNNING"
+  },
+  "sdk": "docker",
+  "sha": "4dd49baa84e196329f65b3f052ce3d43d7956c63",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "docs/swagger.yaml"
+   },
+   {
+    "rfilename": "graphql/context.js"
+   },
+   {
+    "rfilename": "graphql/loaders.js"
+   },
+   {
+    "rfilename": "graphql/resolvers.js"
+   },
+   {
+    "rfilename": "graphql/schema.js"
+   },
+   {
+    "rfilename": "images/logo.png"
+   },
+   {
+    "rfilename": "models/StoreShortcode.js"
+   },
+   {
+    "rfilename": "models/TemplateStore.js"
+   },
+   {
+    "rfilename": "package-lock.json"
+   },
+   {
+    "rfilename": "package.json"
+   },
+   {
+    "rfilename": "public/BingSiteAuth.xml"
+   },
+   {
+    "rfilename": "public/google620570ce87abd87a.html"
+   },
+   {
+    "rfilename": "public/icons/logo.png"
+   },
+   {
+    "rfilename": "public/images/logo.png"
+   },
+   {
+    "rfilename": "public/images/mgzon-logo.png"
+   },
+   {
+    "rfilename": "public/images/profile.jpg"
+   },
+   {
+    "rfilename": "public/sitemap.xml"
+   },
+   {
+    "rfilename": "public/yandex_b820fb59d7fe880e.html"
+   },
+   {
+    "rfilename": "routes/aiRoutes.js"
+   },
+   {
+    "rfilename": "routes/templateRoutes.js"
+   },
+   {
+    "rfilename": "routes/visualBuilderRoutes.js"
+   },
+   {
+    "rfilename": "server.js"
+   },
+   {
+    "rfilename": "services/ShortcodeService.js"
+   },
+   {
+    "rfilename": "services/aiService.js"
+   },
+   {
+    "rfilename": "translations.json"
+   },
+   {
+    "rfilename": "utils/socket-client.js"
+   },
+   {
+    "rfilename": "views/images/logo.png"
+   },
+   {
+    "rfilename": "views/index.ejs"
+   },
+   {
+    "rfilename": "views/privacy.ejs"
+   },
+   {
+    "rfilename": "views/terms.ejs"
+   }
+  ],
+  "subdomain": "mgzon-server",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 255417
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "MGZON/server",
+ "repo_type": "spaces",
+ "sha": "4dd49baa84e196329f65b3f052ce3d43d7956c63",
+ "web_url": "https://huggingface.co/spaces/MGZON/server"
+}

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jagmeet Singh | Senior Software Engineer</title>
+    <meta name="description" content="Portfolio of Jagmeet Singh - Senior Software Engineer specializing in distributed systems, security platforms, and scalable architectures.">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='profile.png') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">JS</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#awards">Awards</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content reveal">
+                <div class="hero-photo">
+                    <img src="{{ url_for('static', filename='profile.png') }}" alt="Jagmeet Singh" class="hero-img">
+                </div>
+                <p class="hero-greeting">Hi, I'm</p>
+                <h1 class="hero-name">Jagmeet Singh</h1>
+                <p class="hero-tagline">Software Engineer with 5+ years of experience building scalable distributed systems</p>
+                <p class="hero-subtitle">Senior Software Engineer at Sumo Logic</p>
+                <div class="hero-actions">
+                    <a href="https://www.linkedin.com/in/jagmeetsingh84/" target="_blank" rel="noopener" class="btn btn-primary">LinkedIn</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <p class="about-text reveal">
+                Hi there! I'm a passionate Software Engineer with over 5 years of experience in creating innovative
+                solutions. My journey in the tech world began in 2020, and since then, I've been dedicated to
+                crafting efficient software systems that enhance user experiences and drive technological progress.
+                I thrive on challenges and believe in continuously refining my skills to stay at the forefront
+                of this dynamic field. Let's connect and explore the exciting possibilities that lie ahead!
+            </p>
+        </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Sumo Logic</h3>
+                            <span class="timeline-role">Senior Software Engineer I</span>
+                            <span class="timeline-date">Sep 2024 - Present | Noida, IN (Remote)</span>
+                        </div>
+                        <p class="timeline-summary">Part of the CSIEM (Cloud Security Information and Event Management) team, advancing UEBA detection capabilities and pipeline optimization.</p>
+                        <ul class="timeline-details">
+                            <li>Led design and delivery of Bulk Insight Management system that increased batch operation capacity, reducing analyst workflow time by up to 99%.</li>
+                            <li>Designed and implemented historical baselining for CSIEM pipeline rules (UEBA rules like First Seen and Outlier), reducing baseline computation time by approx 95% (from weeks to hours).</li>
+                            <li>Optimized Sumo rule queries, improving performance and enabling faster, more reliable baseline computations across all customers.</li>
+                            <li>Handled on-call and shield duties, responding to production incidents (service degradations, data quality issues) and collaborating with cross-service teams for resolution.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Walmart</h3>
+                            <span class="timeline-role">Software Engineer II</span>
+                            <span class="timeline-date">Mar 2022 - Sep 2024 | Bangalore, IN</span>
+                        </div>
+                        <p class="timeline-summary">Part of the chatbot team and catalog team.</p>
+                        <ul class="timeline-details">
+                            <li>Improved customer satisfaction by 30%, as measured by post-interaction surveys.</li>
+                            <li>Successfully integrated third-party agent's API with the chatbot platform enabling real-time communication between systems.</li>
+                            <li>Implemented intelligent routing logic to direct complex queries to human agents, reducing resolution time by 25%.</li>
+                            <li>Developed a user-friendly web-based dashboard for delivery partners and business teams to access real-time product information.</li>
+                            <li>Launched the Product Information Delivery System — 30% reduction in delivery errors, 20% increase in delivery speed, 10% revenue increase.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>OYO Rooms</h3>
+                            <span class="timeline-role">Software Engineer</span>
+                            <span class="timeline-date">Aug 2020 - Mar 2022 | Gurugram, IN</span>
+                        </div>
+                        <p class="timeline-summary">Worked in the finance team.</p>
+                        <ul class="timeline-details">
+                            <li>Designed and implemented a robust internal portal for accounting purposes across 40 countries.</li>
+                            <li>Revamped code structure and optimized database queries, achieving 30% reduction in accounting time.</li>
+                            <li>Significantly improved visibility for hotel owners by providing timely notifications regarding payout initiation.</li>
+                            <li>Transitioned codebase from Ruby on Rails to Java Spring Boot, optimizing performance and scalability.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Skills</h2>
+            <div class="skills-grid reveal">
+                <div class="skills-group">
+                    <h3 class="skills-group-title">Languages</h3>
+                    <div class="skills-chips">
+                        <span class="chip">Java</span>
+                        <span class="chip">Ruby</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">Scala</span>
+                    </div>
+                </div>
+                <div class="skills-group">
+                    <h3 class="skills-group-title">Frameworks</h3>
+                    <div class="skills-chips">
+                        <span class="chip">Java Spring Boot</span>
+                        <span class="chip">Ruby on Rails</span>
+                        <span class="chip">Node.js</span>
+                    </div>
+                </div>
+                <div class="skills-group">
+                    <h3 class="skills-group-title">Databases & Tools</h3>
+                    <div class="skills-chips">
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">DynamoDB</span>
+                        <span class="chip">NoSQL</span>
+                        <span class="chip">Kafka</span>
+                    </div>
+                </div>
+                <div class="skills-group">
+                    <h3 class="skills-group-title">Infrastructure</h3>
+                    <div class="skills-chips">
+                        <span class="chip">Kubernetes</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">Git</span>
+                        <span class="chip">REST API</span>
+                        <span class="chip">Microservices</span>
+                        <span class="chip">Distributed Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Awards & Highlights</h2>
+            <div class="awards-grid reveal">
+                <div class="award-card">
+                    <div class="award-icon">&#127942;</div>
+                    <h3>Business Blaster Coach</h3>
+                    <p>Appreciation by Deputy CM for participating in the Business Blaster program as a business coach.</p>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">&#127951;</div>
+                    <h3>Badminton Runner-up</h3>
+                    <p>Secured the runner-up position in a chit-based badminton tournament.</p>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">&#127951;</div>
+                    <h3>WSL Cricket Semifinals</h3>
+                    <p>Reached semifinals among 36 teams in Walmart Sport League cricket tournament.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Get in Touch</h2>
+            <p class="contact-intro reveal">Have a question or want to connect? Drop me a message below.</p>
+            <form id="contact-form" class="contact-form reveal">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required rows="5" placeholder="Your message..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Jagmeet Singh. Built with care.</p>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+{
+ "captured_at": "2026-08-04T14:37:54Z",
+ "hf_metadata": {
+  "_id": "6a4b3d780ef1d556bb74722b",
+  "author": "Shivanhs04",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "📊",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Fin Analytiker"
+  },
+  "createdAt": "2026-07-06T05:30:32.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://shivanhs04-finanalytiker.hf.space",
+  "id": "Shivanhs04/FinAnalytiker",
+  "lastModified": "2026-07-06T06:48:13.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "shivanhs04-finanalytiker.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "8b29d054f656e47077ccda86122cbe5d87d18e8f",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "EfficiencyAnalysis.py"
+   },
+   {
+    "rfilename": "LiquidityAnalysis.py"
+   },
+   {
+    "rfilename": "ProbailityAnalysis.py"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "SolvencyAnalysis.py"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "cleaning.py"
+   },
+   {
+    "rfilename": "observation.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "retrieval.py"
+   }
+  ],
+  "subdomain": "shivanhs04-finanalytiker",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Shivanhs04/FinAnalytiker",
+ "repo_type": "spaces",
+ "sha": "8b29d054f656e47077ccda86122cbe5d87d18e8f",
+ "web_url": "https://huggingface.co/spaces/Shivanhs04/FinAnalytiker"
+}

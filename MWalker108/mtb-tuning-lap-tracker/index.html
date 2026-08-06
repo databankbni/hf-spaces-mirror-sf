@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTB Lab — Setup & Lap Tracker</title>
+<style>
+  :root{
+    --bg:#0b1220;
+    --panel:#111a2b;
+    --panel2:#162033;
+    --text:#e2e8f0;
+    --muted:#94a3b8;
+    --accent:#10b981; /* emerald-500 */
+    --accent2:#34d399; /* emerald-400 */
+    --danger:#ef4444;
+    --warn:#f59e0b;
+    --border:#1f293b;
+    --input:#0f172a;
+  }
+  *{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+  .wrap{max-width:1100px;margin:0 auto;padding:20px}
+  header{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
+  h1{margin:0;font-size:1.5rem}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  button{background:var(--accent);color:#042f2e;border:0;padding:8px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+  button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--border)}
+  button.danger{background:var(--danger);color:#fff}
+  button.small{padding:6px 10px;font-size:.85rem}
+  .tabs{display:flex;gap:8px;margin:14px 0 6px}
+  .tab-btn{background:var(--panel);color:var(--muted);border:1px solid var(--border);padding:10px 14px;border-radius:8px;cursor:pointer}
+  .tab-btn.active{color:#fff;background:var(--accent);border-color:var(--accent)}
+  .tab-content{display:none;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px;margin-top:6px}
+  .tab-content.active{display:block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .field{display:flex;flex-direction:column;gap:5px}
+  label{font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  input,select,textarea{background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:.95rem}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+  textarea{min-height:80px;resize:vertical}
+  table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.95rem}
+  th,td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
+  th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:uppercase}
+  tr:hover td{background:var(--panel2)}
+  .badge{font-size:.75rem;padding:3px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--border);color:var(--text)}
+  .badge.geometry{background:#064e3b;color:#a7f3d0;border-color:#065f46}
+  .badge.cockpit{background:#172554;color:#c7d2fe;border-color:#1e3a8a}
+  .badge.suspension{background:#422006;color:#fde68a;border-color:#713f12}
+  .badge.tyres{background:#450a0a;color:#fecaca;border-color:#991b1b}
+  .badge.drivetrain{background:#111827;color:#e5e7eb;border-color:#374151}
+  .badge.brakes{background:#3f1808;color:#fed7aa;border-color:#7c2d12}
+  .card{background:var(--panel2);border:1px solid var(--border);padding:14px;border-radius:12px;margin-top:10px}
+  .card h3{margin:0 0 8px;font-size:1.05rem}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+  .row .field{flex:1 1 180px}
+  .slider-wrap{display:flex;gap:10px;align-items:center}
+  .slider-wrap input[type=range]{flex:1}
+  .slider-val{min-width:26px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent2)}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+  .stat{background:var(--panel);border:1px solid var(--border);padding:10px 12px;border-radius:10px;min-width:120px}
+  .stat .label{font-size:.75rem;color:var(--muted)}
+  .stat .value{font-size:1.2rem;font-weight:800}
+  .hiddenfile{width:.1px;height:.1px;opacity:0;overflow:hidden;position:absolute;z-index:-1}
+  .pastebox{width:100%;min-height:90px}
+  .toast{position:fixed;bottom:16px;right:16px;background:var(--panel2);border:1px solid var(--border);padding:10px 14px;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.4);color:var(--text);font-size:.9rem;opacity:0;transition:opacity .3s;pointer-events:none}
+  .toast.show{opacity:1}
+  hr{border:0;border-top:1px solid var(--border);margin:14px 0}
+  .empty{color:var(--muted);padding:14px 0}
+  .livebox{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-size:.82rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🚵 MTB Lab — Setup & Lap Tracker</h1>
+    <div class="actions">
+      <label for="fileIn" class="secondary" style="padding:8px 14px;border-radius:8px;font-weight:700;cursor:pointer;display:inline-block">📂 Load File</label>
+      <input id="fileIn" class="hiddenfile" type="file" accept=".json,application/json" onchange="importFile(event)">
+    </div>
+  </header>
+
+  <!-- LIVE SAVE / LOAD -->
+  <div class="card" style="margin:12px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <div style="flex:1 1 300px">
+      <label style="display:block;margin-bottom:4px;color:var(--accent2)">⚠️ Live Save String (copy before closing — browser sandbox blocks auto-save)</label>
+      <textarea id="liveExport" readonly class="livebox" style="width:100%;min-height:70px"></textarea>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <button onclick="copyLive()">📋 Copy Save String</button>
+      <button class="secondary" onclick="showPaste()">📋 Load from Paste</button>
+    </div>
+  </div>
+
+  <div id="pasteArea" style="display:none;margin:10px 0">
+    <textarea id="pasteBox" class="pastebox" placeholder="Paste your save JSON here..."></textarea>
+    <div style="margin-top:8px;display:flex;gap:8px">
+      <button onclick="loadFromPaste()">Load</button>
+      <button class="secondary" onclick="hidePaste()">Cancel</button>
+    </div>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab-btn active" onclick="setTab('base')" id="tab-base">Base Settings</button>
+    <button class="tab-btn" onclick="setTab('changes')" id="tab-changes">Changes Log</button>
+    <button class="tab-btn" onclick="setTab('sessions')" id="tab-sessions">Test Sessions</button>
+  </nav>
+
+  <!-- BASE SETTINGS -->
+  <section id="panel-base" class="tab-content active">
+    <div class="row" style="margin-bottom:10px">
+      <div class="field" style="flex:2 1 300px">
+        <label>Bike Model</label>
+        <input id="bikeModel" oninput="updateBase('bikeModel',this.value)">
+      </div>
+      <div class="field">
+        <label>Frame Size</label>
+        <input id="frameSize" oninput="updateBase('frameSize',this.value)">
+      </div>
+      <div class="field">
+        <label>Setup Name / Tag</label>
+        <input id="setupTag" placeholder="e.g. High chip / 40mm stem" oninput="updateBase('setupTag',this.value)">
+      </div>
+    </div>
+    <div class="grid">
+      <div class="field">
+        <label>Fork Air Pressure (PSI)</label>
+        <input id="forkPressure" type="number" oninput="updateBase('forkPressure',this.value)">
+      </div>
+      <div class="field">
+        <label>Fork Volume Spacers (Tokens)</label>
+        <input id="forkTokens" type="number" oninput="updateBase('forkTokens',this.value)">
+      </div>
+      <div class="field">
+        <label>Fork Compression</label>
+        <input id="forkCompression" placeholder="e.g.12 clicks out" oninput="updateBase('forkCompression',this.value)">
+      </div>
+      <div class="field">
+        <label>Fork Rebound</label>
+        <input id="forkRebound" placeholder="e.g. 9 clicks out" oninput="updateBase('forkRebound',this.value)">
+      </div>
+      <div class="field">
+        <label>Shock Spring Weight / Rate</label>
+        <input id="shockSpringWeight" placeholder="e.g. 450lb" oninput="updateBase('shockSpringWeight',this.value)">
+      </div>
+      <div class="field">
+        <label>Shock Preload</label>
+        <input id="shockPreload" placeholder="e.g. 2 turns" oninput="updateBase('shockPreload',this.value)">
+      </div>
+      <div class="field">
+        <label>Shock Compression</label>
+        <input id="shockCompression" oninput="updateBase('shockCompression',this.value)">
+      </div>
+      <div class="field">
+        <label>Shock Rebound</label>
+        <input id="shockRebound" oninput="updateBase('shockRebound',this.value)">
+      </div>
+      <div class="field">
+        <label>Front Tyre Pressure (PSI)</label>
+        <input id="tyreFrontPsi" type="number" step="0.5" oninput="updateBase('tyreFrontPsi',this.value)">
+      </div>
+      <div class="field">
+        <label>Rear Tyre Pressure (PSI)</label>
+        <input id="tyreRearPsi" type="number" step="0.5" oninput="updateBase('tyreRearPsi',this.value)">
+      </div>
+      <div class="field">
+        <label>Front Insert</label>
+        <input id="insertFront" oninput="updateBase('insertFront',this.value)">
+      </div>
+      <div class="field">
+        <label>Rear Insert</label>
+        <input id="insertRear" oninput="updateBase('insertRear',this.value)">
+      </div>
+      <div class="field">
+        <label>Bar Width (mm)</label>
+        <input id="barWidth" type="number" oninput="updateBase('barWidth',this.value)">
+      </div>
+      <div class="field">
+        <label>Stem Length (mm)</label>
+        <input id="stemLength" type="number" oninput="updateBase('stemLength',this.value)">
+      </div>
+      <div class="field">
+        <label>Stem Angle (deg)</label>
+        <input id="stemAngle" type="number" step="0.5" oninput="updateBase('stemAngle',this.value)">
+      </div>
+      <div class="field">
+        <label>Bar Roll</label>
+        <select id="barRoll" onchange="updateBase('barRoll',this.value)">
+          <option>Neutral</option>
+          <option>Rolled Forward</option>
+          <option>Rolled Back</option>
+          <option>Custom/Measured</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Grips</label>
+        <input id="grips" oninput="updateBase('grips',this.value)">
+      </div>
+      <div class="field">
+        <label>Flip Chip / Geo Setting</label>
+        <input id="flipChip" placeholder="e.g. High / Mid" oninput="updateBase('flipChip',this.value)">
+      </div>
+      <div class="field">
+        <label>Headset Cup / Reach Adjust</label>
+        <input id="headsetCup" placeholder="e.g. -5mm" oninput="updateBase('headsetCup',this.value)">
+      </div>
+      <div class="field">
+        <label>Frame Reach (mm)</label>
+        <input id="reachFrame" type="number" oninput="updateBase('reachFrame',this.value)">
+      </div>
+      <div class="field">
+        <label>Frame Stack (mm)</label>
+        <input id="stackFrame" type="number" oninput="updateBase('stackFrame',this.value)">
+      </div>
+      <div class="field">
+        <label>Notes / Other</label>
+        <input id="notes" oninput="updateBase('notes',this.value)">
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANGES LOG -->
+  <section id="panel-changes" class="tab-content">
+    <div class="card">
+      <div class="row">
+        <div class="field">
+          <label>Date</label>
+          <input type="date" id="cDate">
+        </div>
+        <div class="field">
+          <label>Category</label>
+          <select id="cCategory">
+            <option value="Geometry">Geometry</option>
+            <option value="Cockpit">Cockpit</option>
+            <option value="Suspension">Suspension</option>
+            <option value="Tyres">Tyres</option>
+            <option value="Drivetrain">Drivetrain</option>
+            <option value="Brakes">Brakes</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Component</label>
+          <input id="cComponent" placeholder="e.g. Stem / Bar Roll">
+        </div>
+        <div class="field">
+          <label>Change</label>
+          <input id="cChange" placeholder="e.g. Swapped 40mm to 35mm">
+        </div>
+      </div>
+      <div class="field" style="margin-top:10px">
+        <label>Notes</label>
+        <input id="cNotes" placeholder="Why, how, witness marks, torque specs...">
+      </div>
+      <div style="margin-top:10px">
+        <button onclick="addChange()">➕ Add Change</button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th><th>Category</th><th>Component</th><th>Change</th><th>Notes</th><th style="width:70px"></th>
+        </tr>
+      </thead>
+      <tbody id="changesBody"></tbody>
+    </table>
+  </section>
+
+  <!-- TEST SESSIONS -->
+  <section id="panel-sessions" class="tab-content">
+    <div class="card" style="margin-bottom:6px">
+      <div class="row">
+        <div class="field">
+          <label>Session Date</label>
+          <input type="date" id="sDate">
+        </div>
+        <div class="field">
+          <label>Location / Trail</label>
+          <input id="sLocation" placeholder="e.g. Gap Creek">
+        </div>
+        <div class="field">
+          <label>Conditions</label>
+          <input id="sConditions" placeholder="e.g. Dry, dusty, 22°C">
+        </div>
+      </div>
+      <div class="field" style="margin-top:10px">
+        <label>Setup Snapshot (auto-copied from current Base Settings — edit if needed)</label>
+        <textarea id="sSnapshot"></textarea>
+      </div>
+      <div style="margin-top:10px">
+        <button onclick="createSession()">➕ Start New Session</button>
+      </div>
+    </div>
+    <div id="sessionsList"></div>
+  </section>
+
+  <div class="toast" id="toast">Copied to clipboard</div>
+</div>
+
+<script>
+  const $ = id => document.getElementById(id);
+  let state = {
+    version: 1,
+    baseSettings: {
+      bikeModel: "Giant Reign E+ XL",
+      frameSize: "XL",
+      setupTag: "High chip / 40mm stem",
+      forkPressure: 85,
+      forkTokens: 2,
+      forkCompression: "12 clicks open",
+      forkRebound: "10 clicks open",
+      shockSpringWeight: "450 lb",
+      shockPreload: "2 turns",
+      shockCompression: "6 clicks open",
+      shockRebound: "8 clicks open",
+      tyreFrontPsi: 22,
+      tyreRearPsi: 24,
+      insertFront: "",
+      insertRear: "",
+      barWidth: 800,
+      stemLength: 40,
+      stemAngle: 0,
+      barRoll: "Neutral",
+      grips: "",
+      flipChip: "High",
+      headsetCup: "-5mm",
+      reachFrame: 514,
+      stackFrame: 678,
+      notes: "Witness marks on bar clamp. Set sag before every ride."
+    },
+    changes: [],
+    sessions: []
+  };
+
+  function seedBaseFields(){
+    const b = state.baseSettings;
+    Object.keys(b).forEach(k=>{
+      const el = $(k);
+      if(!el) return;
+      if(el.type==='checkbox') el.checked = !!b[k]; else el.value = b[k] ?? '';
+    });
+  }
+  function updateBase(key,val){ state.baseSettings[key]=val; refreshLiveExport(); }
+
+  function todayStr(){ return new Date().toISOString().split('T')[0]; }
+
+  // Tabs
+  function setTab(name){
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active', b.id==='tab-'+name));
+    document.querySelectorAll('.tab-content').forEach(p=>p.classList.toggle('active', p.id==='panel-'+name));
+    if(name==='sessions') refreshSessionSnapshot();
+  }
+
+  // Toast
+  function toast(msg){
+    const t=$('toast'); t.textContent=msg; t.classList.add('show');
+    setTimeout(()=>t.classList.remove('show'),2200);
+  }
+
+  // Live export / import
+  function refreshLiveExport(){
+    const le = $('liveExport');
+    if(le) le.value = JSON.stringify(state, null, 2);
+  }
+  function copyLive(){
+    const le = $('liveExport');
+    if(!le) return;
+    le.select();
+    navigator.clipboard.writeText(le.value).then(()=>toast('Save string copied')).catch(()=>toast('Copy failed'));
+  }
+  function importFile(e){
+    const f = e.target.files[0]; if(!f) return;
+    const r = new FileReader();
+    r.onload = ev=>{
+      try{ const o=JSON.parse(ev.target.result); if(o && o.baseSettings){ state=o; seedBaseFields(); renderChanges(); renderSessions(); refreshLiveExport(); toast('Loaded from file'); } else { toast('Invalid file'); } }
+      catch(err){ toast('JSON error'); }
+    };
+    r.readAsText(f);
+    e.target.value='';
+  }
+  function showPaste(){ $('pasteArea').style.display='block'; }
+  function hidePaste(){ $('pasteArea').style.display='none'; }
+  function loadFromPaste(){
+    try{ const o=JSON.parse($('pasteBox').value.trim()); if(o && o.baseSettings){ state=o; seedBaseFields(); renderChanges(); renderSessions(); hidePaste(); refreshLiveExport(); toast('Loaded from paste'); } else { toast('Invalid state JSON'); } }
+    catch(e){ toast('Bad JSON'); }
+  }
+
+  // Changes Log
+  $('cDate').value = todayStr();
+  function addChange(){
+    const date = $('cDate').value || todayStr();
+    const cat = $('cCategory').value;
+    const comp = $('cComponent').value.trim();
+    const change = $('cChange').value.trim();
+    const notes = $('cNotes').value.trim();
+    if(!comp || !change){ toast('Enter component and change'); return; }
+    state.changes.unshift({id: Date.now(), date, category: cat, component: comp, change, notes});
+    $('cComponent').value=''; $('cChange').value=''; $('cNotes').value='';
+    renderChanges(); refreshLiveExport();
+  }
+  function removeChange(id){
+    state.changes = state.changes.filter(c=>c.id!==id);
+    renderChanges(); refreshLiveExport();
+  }
+  function renderChanges(){
+    const tbody = $('changesBody'); tbody.innerHTML='';
+    if(!state.changes.length){ tbody.innerHTML='<tr><td colspan="6" class="empty">No changes logged yet.</td></tr>'; return; }
+    state.changes.forEach(c=>{
+      const tr=document.createElement('tr');
+      tr.innerHTML = `<td>${esc(c.date)}</td>
+        <td><span class="badge ${cssCat(c.category)}">${esc(c.category)}</span></td>
+        <td>${esc(c.component)}</td>
+        <td>${esc(c.change)}</td>
+        <td>${esc(c.notes)}</td>
+        <td><button class="small danger" onclick="removeChange(${c.id})">Remove</button></td>`;
+      tbody.appendChild(tr);
+    });
+  }
+  function cssCat(cat){
+    const m={Geometry:'geometry',Cockpit:'cockpit',Suspension:'suspension',Tyres:'tyres',Drivetrain:'drivetrain',Brakes:'brakes'};
+    return m[cat]||'';
+  }
+
+  // Sessions / Lap timing / Feelings
+  $('sDate').value = todayStr();
+  function refreshSessionSnapshot(){
+    const b=state.baseSettings;
+    const snap = `Bike: ${b.bikeModel} (${b.frameSize})
+Flip: ${b.flipChip} | Headset: ${b.headsetCup}
+Fork: ${b.forkPressure}psi / ${b.forkTokens} tokens
+Shock: ${b.shockSpringWeight} / ${b.shockPreload}
+Tyres: F ${b.tyreFrontPsi}psi (${b.insertFront}) | R ${b.tyreRearPsi}psi (${b.insertRear})
+Cockpit: ${b.stemLength}mm stem / ${b.barWidth}mm bar / ${b.barRoll}
+Other: ${b.notes}`;
+    $('sSnapshot').value = snap;
+  }
+
+  function createSession(){
+    const id = Date.now();
+    const date = $('sDate').value || todayStr();
+    const location = $('sLocation').value.trim() || 'Unnamed trail';
+    const conditions = $('sConditions').value.trim();
+    const snapshot = $('sSnapshot').value.trim();
+    const session = {
+      id, date, location, conditions, snapshot,
+      laps: [],
+      feelings: {comfort:5,frontFeel:5,rearFeel:5,climbing:5,descending:5,confidence:5,comments:''}
+    };
+    state.sessions.unshift(session);
+    $('sLocation').value=''; $('sConditions').value='';
+    renderSessions(); refreshLiveExport();
+  }
+  function removeSession(id){ state.sessions=state.sessions.filter(s=>s.id!==id); renderSessions(); refreshLiveExport(); }
+
+  function addLap(sessionId){
+    const s = state.sessions.find(x=>x.id===sessionId);
+    if(!s) return;
+    const timeInput = $(`lap-time-${sessionId}`).value.trim();
+    const notesInput = $(`lap-notes-${sessionId}`).value.trim();
+    if(!timeInput){ toast('Enter lap time'); return; }
+    s.laps.push({number: s.laps.length+1, time: timeInput, notes: notesInput});
+    $(`lap-time-${sessionId}`).value=''; $(`lap-notes-${sessionId}`).value='';
+    renderSessions(); refreshLiveExport();
+  }
+  function removeLap(sessionId, idx){ const s=state.sessions.find(x=>x.id===sessionId); if(s){ s.laps.splice(idx,1); s.laps.forEach((l,i)=>l.number=i+1); renderSessions(); refreshLiveExport(); } }
+  function feelingChange(sessionId,key,val){
+    const s=state.sessions.find(x=>x.id===sessionId);
+    if(s){ s.feelings[key]=val; const el=$(`feel-val-${sessionId}-${key}`); if(el) el.textContent=val; refreshLiveExport(); }
+  }
+
+  function parseTime(t){
+ if(!t) return null;
+    t=t.trim();
+    if(/^\d+(\.\d+)?$/.test(t)) return parseFloat(t);
+    const m = t.match(/^(?:(\d+):)?(\d+(?:\.\d+)?)$/);
+    if(!m) return null;
+    const min = parseFloat(m[1]||0);
+    const sec = parseFloat(m[2]||0);
+    return min*60 + sec;
+  }
+  function fmtTime(sec){ if(sec==null||isNaN(sec)) return '-'; const m=Math.floor(sec/60); const s=(sec%60).toFixed(1); return `${m}:${s.padStart(4,'0')}`; }
+  function avgLap(laps){
+    const times = laps.map(l=>parseTime(l.time)).filter(x=>x!=null);
+    if(!times.length) return null;
+    return times.reduce((a,b)=>a+b,0)/times.length;
+  }
+  function bestLap(laps){
+    const times = laps.map(l=>parseTime(l.time)).filter(x=>x!=null);
+    if(!times.length) return null;
+    return Math.min(...times);
+  }
+
+  function renderSessions(){
+    const container = $('sessionsList'); container.innerHTML='';
+    if(!state.sessions.length){ container.innerHTML='<div class="empty">No test sessions yet. Start one above.</div>'; return; }
+
+    state.sessions.forEach(s=>{
+      const card = document.createElement('div'); card.className='card';
+      const avg = avgLap(s.laps);
+      const best = bestLap(s.laps);
+      const feel = s.feelings;
+      let lapRows = '';
+      if(s.laps.length){
+        s.laps.forEach((l,i)=>{
+          lapRows += `<tr>
+            <td>${l.number}</td>
+            <td>${esc(l.time)}</td>
+            <td>${esc(l.notes)}</td>
+            <td><button class="small danger" onclick="removeLap(${s.id},${i})">×</button></td>
+          </tr>`;
+        });
+      } else {
+        lapRows = `<tr><td colspan="4" class="empty">No laps added yet.</td></tr>`;
+      }
+      card.innerHTML = `
+        <div style="display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap">
+          <h3>${esc(s.location)} — ${esc(s.date)}</h3>
+          <div>
+            <span class="badge">${esc(s.conditions)}</span>
+            <button class="small danger" style="margin-left:6px" onclick="removeSession(${s.id})">Delete Session</button>
+          </div>
+        </div>
+        <details style="margin:8px 0 12px">
+          <summary style="color:var(--muted);cursor:pointer">Setup snapshot</summary>
+          <pre style="white-space:pre-wrap;margin-top:6px;color:var(--text);background:var(--panel);padding:10px;border-radius:8px;font-size:.9rem">${esc(s.snapshot)}</pre>
+        </details>
+        <div class="stats">
+          <div class="stat"><div class="label">Laps</div><div class="value">${s.laps.length}</div></div>
+          <div class="stat"><div class="label">Best</div><div class="value">${fmtTime(best)}</div></div>
+          <div class="stat"><div class="label">Average</div><div class="value">${fmtTime(avg)}</div></div>
+        </div>
+
+        <h4 style="margin:16px 0 6px">⏱ Lap Times</h4>
+        <div class="row" style="margin-bottom:10px">
+          <div class="field">
+            <label>Lap Time (mm:ss or seconds)</label>
+            <input id="lap-time-${s.id}" placeholder="e.g. 3:24 or 204">
+          </div>
+          <div class="field">
+            <label>Notes</label>
+            <input id="lap-notes-${s.id}" placeholder="e.g. Sketchy entry, clean exit">
+          </div>
+          <div class="field" style="flex:0 0 auto">
+            <label>&nbsp;</label>
+            <button onclick="addLap(${s.id})">Add Lap</button>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>Lap #</th><th>Time</th><th>Notes</th><th></th></tr></thead>
+          <tbody>${lapRows}</tbody>
+        </table>
+
+        <h4 style="margin:16px 0 6px">🖐 Feelings & Rating (1–10)</h4>
+        <div class="grid">
+          <div class="field">
+            <label>Comfort</label>
+            <div class="slider-wrap">
+              <input type="range" min="1" max="10" value="${feel.comfort}" oninput="feelingChange(${s.id},'comfort',this.value)">
+              <span class="slider-val" id="feel-val-${s.id}-comfort">${feel.comfort}</span>
+            </div>
+          </div>
+          <div class="field">
+            <label>Front End Feel</label>
+            <div class="slider-wrap">
+              <input type="range" min="1" max="10" value="${feel.frontFeel}" oninput="feelingChange(${s.id},'frontFeel',this.value)">
+              <span class="slider-val" id="feel-val-${s.id}-frontFeel">${feel.frontFeel}</span>
+            </div>
+          </div>
+          <div class="field">
+            <label>Rear End Feel</label>
+            <div class="slider-wrap">
+              <input type="range" min="1" max="10" value="${feel.rearFeel}" oninput="feelingChange(${s.id},'rearFeel',this.value)">
+              <span class="slider-val" id="feel-val-${s.id}-rearFeel">${feel.rearFeel}</span>
+            </div>
+          </div>
+          <div class="field">
+            <label>Climbing</label>
+            <div class="slider-wrap">
+              <input type="range" min="1" max="10" value="${feel.climbing}" oninput="feelingChange(${s.id},'climbing',this.value)">
+              <span class="slider-val" id="feel-val-${s.id}-climbing">${feel.climbing}</span>
+            </div>
+          </div>
+          <div class="field">
+            <label>Descending</label>
+            <div class="slider-wrap">
+              <input type="range" min="1" max="10" value="${feel.descending}" oninput="feelingChange(${s.id},'descending',this.value)">
+ <span class="slider-val" id="feel-val-${s.id}-descending">${feel.descending}</span>
+            </div>
+          </div>
+ <div class="field">
+            <label>Overall Confidence</label>
+            <div class="slider-wrap">
+              <input type="range" min="1" max="10" value="${feel.confidence}" oninput="feelingChange(${s.id},'confidence',this.value)">
+              <span class="slider-val" id="feel-val-${s.id}-confidence">${feel.confidence}</span>
+            </div>
+          </div>
+        </div>
+        <div class="field" style="margin-top:10px">
+          <label>Session Comments / Observations</label>
+          <textarea id="feel-comment-${s.id}" onchange="state.sessions.find(x=>x.id===${s.id}).feelings.comments=this.value;refreshLiveExport()">${esc(feel.comments)}</textarea>
+        </div>
+      `;
+      container.appendChild(card);
+    });
+  }
+
+  function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+
+  // Init
+  seedBaseFields();
+  renderChanges();
+  renderSessions();
+  refreshLiveExport();
+</script>
+</body>
+</html>
+<script data-huggingchat-badge="script">
+(function () {
+	try {
+		if (document.querySelector("[data-huggingchat-badge]:not(script)")) return;
+		var host = document.createElement("div");
+		host.setAttribute("data-huggingchat-badge", "");
+		var styles = [["all","initial"],["position","fixed"],["right","12px"],["bottom","12px"],["z-index","2147483647"],["display","block"],["visibility","visible"],["opacity","1"],["pointer-events","auto"],["width","auto"],["height","auto"],["margin","0"],["padding","0"],["max-width","none"],["max-height","none"],["transform","none"],["filter","none"],["clip-path","none"],["color-scheme","light"]];
+		for (var i = 0; i < styles.length; i++) {
+			host.style.setProperty(styles[i][0], styles[i][1], "important");
+		}
+		host.attachShadow({ mode: "closed" }).innerHTML = "<style>\n:host { all: initial; }\na {\n  display: flex;\n  align-items: center;\n  gap: 5px;\n  box-sizing: border-box;\n  height: 26px;\n  padding: 0 9px 0 7px;\n  border-radius: 999px;\n  border: 1px solid rgba(0, 0, 0, 0.07);\n  background: rgba(255, 255, 255, 0.92);\n  -webkit-backdrop-filter: saturate(180%) blur(8px);\n  backdrop-filter: saturate(180%) blur(8px);\n  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 6px 16px rgba(0, 0, 0, 0.06);\n  color: #111827;\n  font: 500 11px/1 ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif;\n  letter-spacing: 0.01em;\n  text-decoration: none;\n  white-space: nowrap;\n  opacity: 0.72;\n  transition: opacity 0.15s ease, transform 0.15s ease;\n}\na:hover, a:focus-visible { opacity: 1; transform: translateY(-1px); }\nsvg { width: 14px; height: 14px; flex: none; }\n@media print { a { display: none; } }\n<\/style><a href=\"https://huggingface.co/chat\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\"><path d=\"M16.0006 25.9992C13.8266 25.999 11.7118 25.2901 9.97686 23.9799C8.2419 22.6698 6.98127 20.8298 6.38599 18.7388C5.79071 16.6478 5.89323 14.4198 6.678 12.3923C7.46278 10.3648 8.88705 8.64837 10.735 7.50308C12.5829 6.35779 14.7538 5.84606 16.9187 6.04544C19.0837 6.24481 21.1246 7.14442 22.7323 8.60795C24.34 10.0715 25.4268 12.0192 25.8281 14.1559C26.2293 16.2926 25.9232 18.5019 24.9561 20.449C24.7703 20.8042 24.7223 21.2155 24.8211 21.604L25.4211 23.8316C25.4803 24.0518 25.4805 24.2837 25.4216 24.5039C25.3627 24.7242 25.2468 24.925 25.0856 25.0862C24.9244 25.2474 24.7235 25.3633 24.5033 25.4222C24.283 25.4811 24.0512 25.4809 23.831 25.4217L21.6034 24.8217C21.2172 24.7248 20.809 24.7729 20.4558 24.9567C19.0683 25.6467 17.5457 26.0068 16.0006 26.0068V25.9992Z\" fill=\"currentColor\"/><path d=\"M9.62598 16.0013C9.62598 15.3799 10.1294 14.8765 10.7508 14.8765C11.3721 14.8765 11.8756 15.3799 11.8756 16.0013C11.8756 17.0953 12.3102 18.1448 13.0838 18.9184C13.8574 19.692 14.9069 20.1266 16.001 20.1267C17.095 20.1267 18.1445 19.692 18.9181 18.9184C19.6918 18.1448 20.1264 17.0953 20.1264 16.0013C20.1264 15.3799 20.6299 14.8765 21.2512 14.8765C21.8725 14.8765 22.3759 15.3799 22.3759 16.0013C22.3759 17.6921 21.7046 19.3137 20.509 20.5093C19.3134 21.7049 17.6918 22.3762 16.001 22.3762C14.3102 22.3762 12.6885 21.7049 11.4929 20.5093C10.2974 19.3137 9.62598 17.6921 9.62598 16.0013Z\" fill=\"#fff\"/><\/svg><span>Made with HuggingChat<\/span><\/a>";
+		function attach() {
+			var parent = document.body || document.documentElement;
+			if (parent && host.parentNode !== parent) parent.appendChild(host);
+		}
+		attach();
+		// Artifacts that rewrite document.body wholesale would drop the badge.
+		if (document.body && typeof MutationObserver === "function") {
+			new MutationObserver(attach).observe(document.body, { childList: true });
+		} else {
+			document.addEventListener("DOMContentLoaded", attach);
+		}
+	} catch (e) {}
+})();
+</script>

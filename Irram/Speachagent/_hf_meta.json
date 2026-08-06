@@ -1,0 +1,84 @@
+{
+ "captured_at": "2026-08-04T13:40:21Z",
+ "hf_metadata": {
+  "_id": "6a4a6eabe8a04309be95d81c",
+  "author": "Irram",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🚀",
+   "license": "mit",
+   "pinned": false,
+   "python_version": 3.11,
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Your Space Name"
+  },
+  "createdAt": "2026-07-05T14:48:11.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://irram-speachagent.hf.space",
+  "id": "Irram/Speachagent",
+  "lastModified": "2026-07-12T14:40:01.000Z",
+  "likes": 0,
+  "models": [
+   "facebook/musicgen-small",
+   "suno/bark-small"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "irram-speachagent.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "a930ccb3bd3519b5b201323725509789360b73a8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "irram-speachagent",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Irram/Speachagent",
+ "repo_type": "spaces",
+ "sha": "a930ccb3bd3519b5b201323725509789360b73a8",
+ "web_url": "https://huggingface.co/spaces/Irram/Speachagent"
+}

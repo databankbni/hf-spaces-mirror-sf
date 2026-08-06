@@ -1,0 +1,83 @@
+{
+ "captured_at": "2026-08-04T14:33:05Z",
+ "hf_metadata": {
+  "_id": "6a4c1dcf12e6815ffb9c9976",
+  "author": "Rithikashree",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "😻",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "Predict the estimated burned area of a forest fire ",
+   "title": "Forest Fire Predictor"
+  },
+  "createdAt": "2026-07-06T21:27:43.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://rithikashree-forest-fire-predictor.hf.space",
+  "id": "Rithikashree/forest-fire-predictor",
+  "lastModified": "2026-07-06T21:41:34.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "rithikashree-forest-fire-predictor.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "1d9999b10b184bfd66d0d47b68355da96b4243e9",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "forest_fire_random_forest.pkl"
+   },
+   {
+    "rfilename": "preprocessor.pkl"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "rithikashree-forest-fire-predictor",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 282048
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Rithikashree/forest-fire-predictor",
+ "repo_type": "spaces",
+ "sha": "1d9999b10b184bfd66d0d47b68355da96b4243e9",
+ "web_url": "https://huggingface.co/spaces/Rithikashree/forest-fire-predictor"
+}

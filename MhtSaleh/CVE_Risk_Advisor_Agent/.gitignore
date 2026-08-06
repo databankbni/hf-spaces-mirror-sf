@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.cve/
+**.env**
+app/tools/.env
+tools/.env
+.cache/
+logs/
+eval/eval_results.json
+.cache/

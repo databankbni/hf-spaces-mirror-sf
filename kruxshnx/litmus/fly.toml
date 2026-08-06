@@ -1,0 +1,33 @@
+# fly.toml — deploy Litmus (Next.js + Playwright) on Fly.io
+# Builds from the project Dockerfile (Chromium baked in). Scales to zero so an
+# idle demo costs ~nothing; wakes on the first request.
+
+app = "litmus-govind"
+primary_region = "bom"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  LITMUS_ALLOW_PRIVATE_HOSTS = "false"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+  [[http_service.checks]]
+    grace_period = "20s"
+    interval = "30s"
+    method = "get"
+    path = "/api/health"
+    timeout = "5s"
+
+# Chromium needs ~2 GB. shared-cpu-1x @ 2 GB is the cheap practical minimum.
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory = "2gb"

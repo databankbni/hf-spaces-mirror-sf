@@ -1,0 +1,86 @@
+{
+ "captured_at": "2026-08-04T14:32:20Z",
+ "hf_metadata": {
+  "_id": "6a0f01b979aa00cf9190338c",
+  "author": "Oyabb",
+  "cardData": {
+   "colorFrom": "yellow",
+   "colorTo": "yellow",
+   "emoji": "🐠",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Lms Pab Backend"
+  },
+  "createdAt": "2026-05-21T12:59:37.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://oyabb-lms-pab-backend.hf.space",
+  "id": "Oyabb/lms-pab-backend",
+  "lastModified": "2026-07-30T17:44:36.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "oyabb-lms-pab-backend.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "a564e38949259d9ca946c815a77623f1dc705c10",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "extensions.py"
+   },
+   {
+    "rfilename": "models.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "templates/RAPBS-Honorarium-Insentif Pembina 2023-2028.xlsx"
+   }
+  ],
+  "subdomain": "oyabb-lms-pab-backend",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Oyabb/lms-pab-backend",
+ "repo_type": "spaces",
+ "sha": "a564e38949259d9ca946c815a77623f1dc705c10",
+ "web_url": "https://huggingface.co/spaces/Oyabb/lms-pab-backend"
+}

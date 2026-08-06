@@ -1,0 +1,31 @@
+{
+ "captured_at": "2026-08-04T16:07:17Z",
+ "hf_metadata": {
+  "sha": "a7ee61dda4b250db8d91b7e81c42260967bf6061"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  },
+  {
+   "original": "frontend/.gitignore",
+   "stored_as": "frontend/_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "danielvia11/aerosearch-backend",
+ "repo_type": "spaces",
+ "sha": "a7ee61dda4b250db8d91b7e81c42260967bf6061",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/danielvia11/aerosearch-backend"
+}

@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:44:54Z",
+ "hf_metadata": {
+  "sha": "ac990830c391964c1f8c54f19c7cb9ebfea2fe17"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "oluinioluwa814/Fraud_detection",
+ "repo_type": "spaces",
+ "sha": "ac990830c391964c1f8c54f19c7cb9ebfea2fe17",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/oluinioluwa814/Fraud_detection"
+}

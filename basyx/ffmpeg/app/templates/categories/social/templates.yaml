@@ -1,0 +1,176 @@
+templates:
+  - id: youtube_shorts
+    name: YouTube Shorts
+    category: social
+    description: Convert a source video into a vertical, mobile-optimized YouTube Short.
+    author: Enterprise Media API
+    version: 1
+    tags: [youtube, shorts, vertical, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url, ytdlp]
+    supported_outputs: [mp4]
+    parameters:
+      crf:
+        type: integer
+        default: 23
+        minimum: 0
+        maximum: 51
+        description: H.264 constant rate factor.
+      max_duration:
+        type: number
+        default: 60
+        minimum: 1
+        maximum: 180
+    pipeline:
+      - operation: trim
+        start: 0
+        duration: "{{ max_duration }}"
+      - operation: resize
+        width: 1080
+        height: 1920
+        fit: cover
+      - operation: fps
+        fps: 30
+      - operation: compress
+        crf: "{{ crf }}"
+        preset: veryfast
+        format: mp4
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/source.mp4"}
+        parameters: {crf: 23, max_duration: 60}
+
+  - id: tiktok_hd
+    name: TikTok HD
+    category: social
+    description: Prepare a full-height HD video with TikTok-friendly dimensions and frame rate.
+    author: Enterprise Media API
+    version: 1
+    tags: [tiktok, vertical, hd, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url, ytdlp]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 22, minimum: 0, maximum: 51}
+      max_duration: {type: number, default: 180, minimum: 1, maximum: 600}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ max_duration }}"}
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - {operation: fps, fps: 30}
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/clip.mp4"}
+        parameters: {crf: 22}
+
+  - id: facebook_reel
+    name: Facebook Reel
+    category: social
+    description: Normalize and encode a vertical source for Facebook Reels playback.
+    author: Enterprise Media API
+    version: 1
+    tags: [facebook, reels, vertical, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - {operation: fps, fps: 30}
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/reel.mov"}
+        parameters: {crf: 23}
+
+  - id: instagram_reel
+    name: Instagram Reel
+    category: social
+    description: Optimize any video for a 1080 by 1920 Instagram Reel.
+    author: Enterprise Media API
+    version: 1
+    tags: [instagram, reels, vertical, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url, ytdlp]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 23, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1080, height: 1920, fit: cover}
+      - {operation: fps, value: 30}
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/video.mp4"}
+        parameters: {crf: 21}
+
+  - id: linkedin_video
+    name: LinkedIn Video
+    category: social
+    description: Produce a presentation-friendly landscape video for LinkedIn feeds.
+    author: Enterprise Media API
+    version: 1
+    tags: [linkedin, business, landscape, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 24, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: resize, width: 1920, height: 1080, fit: contain}
+      - {operation: fps, fps: 30}
+      - {operation: normalize_video}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/presentation.mp4"}
+        parameters: {crf: 24}
+
+  - id: twitter_video
+    name: X Twitter Video
+    category: social
+    description: Create a bandwidth-conscious landscape video for X and Twitter timelines.
+    author: Enterprise Media API
+    version: 1
+    tags: [twitter, x, landscape, social]
+    estimated_runtime: medium
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      crf: {type: integer, default: 25, minimum: 0, maximum: 51}
+      bitrate: {type: string, default: 2500k, min_length: 2, max_length: 12}
+    pipeline:
+      - {operation: resize, width: 1280, height: 720, fit: contain}
+      - {operation: fps, fps: 30}
+      - {operation: compress, crf: "{{ crf }}", bitrate: "{{ bitrate }}", preset: veryfast, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/news.mp4"}
+        parameters: {bitrate: 2000k}
+
+  - id: whatsapp_status
+    name: WhatsApp Status
+    category: social
+    description: Trim and compress a vertical video for quick WhatsApp Status delivery.
+    author: Enterprise Media API
+    version: 1
+    tags: [whatsapp, status, mobile, vertical]
+    estimated_runtime: fast
+    supported_inputs: [video, url]
+    supported_outputs: [mp4]
+    parameters:
+      duration: {type: number, default: 30, minimum: 1, maximum: 60}
+      crf: {type: integer, default: 28, minimum: 0, maximum: 51}
+    pipeline:
+      - {operation: trim, start: 0, duration: "{{ duration }}"}
+      - {operation: resize, width: 720, height: 1280, fit: cover}
+      - {operation: fps, fps: 30}
+      - {operation: compress, crf: "{{ crf }}", preset: veryfast, max_width: 720, format: mp4}
+    output: {format: mp4}
+    examples:
+      - input: {url: "https://example.com/status.mp4"}
+        parameters: {duration: 30, crf: 28}

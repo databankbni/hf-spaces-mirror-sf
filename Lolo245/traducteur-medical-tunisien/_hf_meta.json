@@ -1,0 +1,92 @@
+{
+ "captured_at": "2026-08-04T13:54:09Z",
+ "hf_metadata": {
+  "_id": "6a042975deaeb1383bc74795",
+  "author": "Lolo245",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "blue",
+   "colorTo": "green",
+   "emoji": "🏥",
+   "license": "mit",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.14.0",
+   "title": "Traduction Medicale Tunisien Francais"
+  },
+  "createdAt": "2026-05-13T07:34:13.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://lolo245-traducteur-medical-tunisien.hf.space",
+  "id": "Lolo245/traducteur-medical-tunisien",
+  "lastModified": "2026-08-03T18:53:39.000Z",
+  "likes": 0,
+  "models": [
+   "facebook/nllb-200-distilled-600M",
+   "Qwen/Qwen2.5-1.5B-Instruct"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "lolo245-traducteur-medical-tunisien.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "72982d6ea1e6cb4f0552348f19dabd722df14ce6",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "72982d6ea1e6cb4f0552348f19dabd722df14ce6",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".python-version"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "corpus.csv"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "results/scores.json"
+   }
+  ],
+  "subdomain": "lolo245-traducteur-medical-tunisien",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Lolo245/traducteur-medical-tunisien",
+ "repo_type": "spaces",
+ "sha": "72982d6ea1e6cb4f0552348f19dabd722df14ce6",
+ "web_url": "https://huggingface.co/spaces/Lolo245/traducteur-medical-tunisien"
+}

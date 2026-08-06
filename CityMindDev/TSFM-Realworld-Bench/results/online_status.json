@@ -1,0 +1,21 @@
+{
+    "status": "partial",
+    "started_at": "2026-08-04T19:54:06.311503+00:00",
+    "finished_at": "2026-08-04T20:45:34.834710+00:00",
+    "task_count": 5,
+    "data_source": "ts_bench",
+    "data_config": "configs/datasets/ts_bench.yaml",
+    "ts_bench_root": "/Users/zhouziyu/Desktop/TS-Bench",
+    "models": {},
+    "failed_models": [
+        "Chronos-Bolt-Tiny",
+        "Chronos-Bolt-Mini",
+        "Chronos-Bolt-Base",
+        "Chronos-2",
+        "TimesFM-2.5",
+        "Moirai-1.1-Small"
+    ],
+    "push_status": "ok",
+    "pushed_at": "2026-08-04T20:46:02.680663+00:00",
+    "push_detail": "HF Hub API"
+}

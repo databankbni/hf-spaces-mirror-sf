@@ -1,0 +1,116 @@
+{
+ "captured_at": "2026-08-06T02:53:35Z",
+ "hf_metadata": {
+  "_id": "693ddb0955b48554235ef006",
+  "author": "GrimSqueaker",
+  "cardData": {
+   "app_file": "app.py",
+   "emoji": "🦀",
+   "license": "mit",
+   "python_version": "3.10",
+   "sdk": "gradio",
+   "sdk_version": "6.13.0",
+   "short_description": "OTRec: prediction of druggable target–disease associations",
+   "title": "OTRec"
+  },
+  "createdAt": "2025-12-13T21:30:49.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://grimsqueaker-otrec.hf.space",
+  "id": "GrimSqueaker/OTRec",
+  "lastModified": "2026-08-05T21:27:03.000Z",
+  "likes": 1,
+  "models": [
+   "GrimSqueaker/OTRec"
+  ],
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "grimsqueaker-otrec.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "223e48bd3899f176cf0738c2e6c2478cf5f3df02",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "223e48bd3899f176cf0738c2e6c2478cf5f3df02",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": ".github/workflows/update_space.yml"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "data/proc/comparison_lookup.parquet"
+   },
+   {
+    "rfilename": "data/proc/df_learn_sub.parquet"
+   },
+   {
+    "rfilename": "data/proc/disease_df.parquet"
+   },
+   {
+    "rfilename": "data/proc/disease_metadata.csv"
+   },
+   {
+    "rfilename": "data/proc/target_df.parquet"
+   },
+   {
+    "rfilename": "dl_model_def.py"
+   },
+   {
+    "rfilename": "prepare_runtime_artifacts.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "runtime_data.py"
+   }
+  ],
+  "subdomain": "grimsqueaker-otrec",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 79747783
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "GrimSqueaker/OTRec",
+ "repo_type": "spaces",
+ "sha": "223e48bd3899f176cf0738c2e6c2478cf5f3df02",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/GrimSqueaker/OTRec"
+}

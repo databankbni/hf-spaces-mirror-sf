@@ -1,0 +1,37 @@
+# Render Blueprint — deploy Litmus as a Docker web service.
+#
+#   Render Dashboard → New → Blueprint → connect this repo → Apply.
+#   Then fill in the env vars marked `sync: false` (they are not stored in git).
+#
+# Why Docker instead of Render's native Node runtime: Litmus drives a real
+# Chromium via Playwright, which needs the browser binary + OS libraries baked
+# into the image. Render passes any service env var whose name matches a
+# Dockerfile `ARG` as a build argument, so the NEXT_PUBLIC_* values below are
+# available at BUILD time (when they get inlined into the client bundle) as well
+# as at runtime. SUPABASE_SERVICE_ROLE_KEY has no matching ARG, so it stays a
+# runtime-only secret and is never baked into a layer.
+#
+# See docs/DEPLOY.md for the full guide (and Fly.io / Railway alternatives).
+
+services:
+  - type: web
+    name: litmus
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    # Chromium is memory-hungry. 'free'/'starter' (512 MB) will OOM under a real
+    # browser session and free services also spin down when idle (cold starts).
+    # 'standard' is 2 GB — the practical minimum for a smooth live demo.
+    plan: standard
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false # e.g. https://litmus.onrender.com (your service URL)
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false # omit this + the two below for an anonymous-only deploy
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false # SERVER-ONLY secret — never prefix with NEXT_PUBLIC_
+      - key: LITMUS_ALLOW_PRIVATE_HOSTS
+        value: 'false' # keep the SSRF guard on in production

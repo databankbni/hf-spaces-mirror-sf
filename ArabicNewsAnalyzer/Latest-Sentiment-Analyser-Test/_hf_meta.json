@@ -1,0 +1,80 @@
+{
+ "captured_at": "2026-08-04T13:22:12Z",
+ "hf_metadata": {
+  "_id": "6a63f626e17ed435208f90be",
+  "author": "ArabicNewsAnalyzer",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "gray",
+   "colorTo": "yellow",
+   "emoji": "🚀",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.20.0",
+   "title": "Latest Sentiment Analyser Test"
+  },
+  "createdAt": "2026-07-24T23:32:54.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://arabicnewsanalyzer-latest-sentiment-analyser-test.hf.space",
+  "id": "ArabicNewsAnalyzer/Latest-Sentiment-Analyser-Test",
+  "lastModified": "2026-07-25T17:36:39.000Z",
+  "likes": 0,
+  "models": [
+   "ArabicNewsAnalyzer/MARBERTv2-Sentiment-ml128-bs32-error-fix-v6-aug",
+   "ArabicNewsAnalyzer/MARBERTv2-Sentiment-ml512-bs32"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "arabicnewsanalyzer-latest-sentiment-analyser-test.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "076b3f6ad80f318340ecf9d1717f6ee8350b7e62",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "arabicnewsanalyzer-latest-sentiment-analyser-test",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ArabicNewsAnalyzer/Latest-Sentiment-Analyser-Test",
+ "repo_type": "spaces",
+ "sha": "076b3f6ad80f318340ecf9d1717f6ee8350b7e62",
+ "web_url": "https://huggingface.co/spaces/ArabicNewsAnalyzer/Latest-Sentiment-Analyser-Test"
+}

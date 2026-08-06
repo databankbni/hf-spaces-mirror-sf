@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Config - Proxy Pool Manager{% endblock %}
+
+{% block content %}
+<div class="stats-row">
+    <div class="stats-item">
+        <div class="num">{{ stats.total }}</div>
+        <div class="label">Total Proxies</div>
+    </div>
+    <div class="stats-item">
+        <div class="num">{{ stats.active }}</div>
+        <div class="label">Active</div>
+    </div>
+</div>
+
+<div class="card">
+    <h2 class="card-title">Clash Configuration</h2>
+    <p class="text-muted" style="margin-bottom:4px;">Export proxy list in Clash configuration format for Clash clients.</p>
+
+    <div class="btn-grid">
+        <a href="/config/clash/download?count=50{{ token_qs }}" class="btn btn-primary">Download Clash (50)</a>
+        <a href="/config/clash/download?count=100{{ token_qs }}" class="btn btn-primary">Download Clash (100)</a>
+    </div>
+
+    <div class="section-title">Subscription Links</div>
+    <div class="btn-grid">
+        <a href="/config/clash/subscribe?count=50{{ token_qs }}" class="btn btn-outline">Clash Subscribe (50)</a>
+        <a href="/config/clash/subscribe?count=100{{ token_qs }}" class="btn btn-outline">Clash Subscribe (100)</a>
+    </div>
+
+    <div class="info-box">
+        <h3>How to use</h3>
+        <p>1. Download the YAML configuration file or copy the subscription link</p>
+        <p>2. Import it into your Clash client (ClashX, Clash for Windows, Clash Verge)</p>
+        <p>3. Select "auto" proxy group for automatic proxy selection</p>
+    </div>
+
+    <div class="section-title">Sample Preview</div>
+    <pre id="clash-preview">Loading...</pre>
+</div>
+
+<div class="card">
+    <h2 class="card-title">V2Ray Configuration</h2>
+    <p class="text-muted" style="margin-bottom:4px;">Export proxy list in V2Ray/Xray configuration format.</p>
+
+    <div class="btn-grid">
+        <a href="/config/v2ray{{ token_q }}" class="btn btn-success">Get V2Ray Config</a>
+    </div>
+
+    <div class="section-title">Subscription Links</div>
+    <div class="btn-grid">
+        <a href="/config/v2ray/subscribe?count=50{{ token_qs }}" class="btn btn-outline">V2Ray Subscribe (50)</a>
+        <a href="/config/v2ray/subscribe?count=100{{ token_qs }}" class="btn btn-outline">V2Ray Subscribe (100)</a>
+    </div>
+
+    <div class="info-box">
+        <h3>How to use</h3>
+        <p>1. Get the JSON configuration or use subscription link</p>
+        <p>2. Save as config.json or add subscription in client</p>
+        <p>3. Use with V2Ray/Xray core clients (Qv2ray, V2RayNG, etc.)</p>
+    </div>
+</div>
+
+<div class="card">
+    <h2 class="card-title">API Endpoints</h2>
+    <div class="info-box">
+        <h3>Programmatic Access</h3>
+        <p><code>GET /api/proxy/random</code> - Get a random active proxy</p>
+        <p><code>GET /api/proxy/list</code> - List all proxies with pagination</p>
+        <p><code>GET /api/stats</code> - Get proxy pool statistics</p>
+        <p><code>GET /config/clash</code> - Get Clash configuration JSON</p>
+        <p><code>GET /config/v2ray</code> - Get V2Ray configuration JSON</p>
+        <p><code>GET /config/clash/subscribe</code> - Get Clash subscription</p>
+        <p><code>GET /config/v2ray/subscribe</code> - Get V2Ray subscription</p>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+        async function loadClashPreview() {
+            try {
+                const res = await fetch('/config/clash?count=10{{ token_qs | safe }}');
+                const data = await res.json();
+                document.getElementById('clash-preview').textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                document.getElementById('clash-preview').textContent = 'Error: ' + e.message;
+            }
+        }
+        loadClashPreview();
+    </script>
+{% endblock %}

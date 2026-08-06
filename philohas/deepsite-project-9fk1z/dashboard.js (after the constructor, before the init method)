@@ -1,0 +1,10 @@
+hasPermission(perm) {
+        if (!this.isLoggedIn || !this.currentManager) return false;
+        // Master login (info@tourluxiasafaris.co.ke) always has full access
+        if (this.currentManager.email === 'info@tourluxiasafaris.co.ke' && this.currentManager.role === 'manager') return true;
+        return this.userPermissions.includes(perm);
+    }
+
+    init() {
+        ...
+    }

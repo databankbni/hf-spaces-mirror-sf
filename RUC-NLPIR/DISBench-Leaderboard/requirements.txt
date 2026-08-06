@@ -1,0 +1,5 @@
+flask
+pandas
+huggingface_hub
+python-dotenv
+gunicorn

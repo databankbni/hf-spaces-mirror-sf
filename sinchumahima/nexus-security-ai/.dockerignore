@@ -1,0 +1,9 @@
+.git
+.env
+.pytest_cache
+__pycache__
+security_audit.log
+*.pyc
+*.pyo
+*.pyd
+.DS_Store

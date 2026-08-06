@@ -1,0 +1,11 @@
+{
+    "model": "TimesFM-2.5",
+    "model_type": "zero-shot",
+    "model_dtype": "float32",
+    "model_link": "https://tsfm.ai/models/google/timesfm-2.5-200m-pytorch",
+    "code_link": "https://github.com/zhouziyu02/TSFM_Bench/blob/main/scripts/run_online_eval.py",
+    "org": "Google / TSFM.ai",
+    "testdata_leakage": "No",
+    "replication_code_available": "Yes",
+    "api_model_id": "google/timesfm-2.5-200m-pytorch"
+}

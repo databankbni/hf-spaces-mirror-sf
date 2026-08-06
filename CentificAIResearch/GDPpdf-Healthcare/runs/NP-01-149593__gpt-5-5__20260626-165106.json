@@ -1,0 +1,153 @@
+{
+  "task_id": "NP-01-149593",
+  "doc_title": "HIV CARE COORDINATION PROGRAM (CCP)",
+  "model": "openai/gpt-5.5",
+  "judge_model": "qwen/qwen3.7-max",
+  "saved_at": "2026-06-26 16:51:06",
+  "reasoning": "**Creating a care plan transition**\n\nI’m focusing on how to build a written transition into the care plan. The question suggests including daily contact, especially for the first 30 days with phone or text interactions until visits stabilize. After that, at least weekly follow-ups seem necessary, and monthly reassessments would help. I notice the document mentions contact ranging from daily to quarterly, depending on need. Since there's a high need now with missed appointments and a viral load of 1400, direct observation therapy could also be beneficial daily.",
+  "answer": "## Q1. CCP eligibility determination\n\n**Determination: He qualifies for enrollment in the HIV Care Coordination Program (CCP).**\n\nThe CCP eligibility criteria in the program document include **HIV-infected adults or emancipated minors** who are eligible for **local Ryan White Part A services** and who have one or more qualifying clinical/care-engagement indications, such as being **irregularly in care**, having **ART adherence barriers**, or manifesting **treatment failure/ART resistance**.\n\n### Criteria assessment for this patient\n\n| Eligibility domain | Program criterion | Patient status | Meets? |\n|---|---|---:|---:|\n| HIV status | HIV-infected / person with HIV | HIV-positive, diagnosed 3 years ago | **Yes** |\n| Age | Adult or emancipated minor | 29-year-old adult | **Yes** |\n| Ryan White Part A residence | Residence within the New York eligible metropolitan area | Resident of the New York eligible metropolitan area | **Yes** |\n| Ryan White Part A income | Household income **<435% FPL** | Approximately **300% FPL** | **Yes** |\n| Newly diagnosed | Newly diagnosed with HIV | Diagnosed 3 years ago | **No** |\n| Irregularly in care | Irregularly in care / high risk of being lost to care | Multiple missed appointments over the past year | **Yes** |\n| ART adherence barriers | Experiencing ART adherence barriers | History of inconsistent ART adherence | **Yes** |\n| Viral suppression status | Intended population includes persons virally unsuppressed at most recent VL | VL **1,400 copies/mL**, above suppression threshold of ≤200 copies/mL | **Yes** |\n| Treatment failure / resistance | Manifesting treatment failure or ART resistance | Current unsuppressed VL may indicate treatment failure in context of adherence problems; resistance not documented | **Partially / clinically concerning, but resistance not established** |\n| Starting new ART / regimen change | Starting a new ART regimen or undergoing regimen change | Not stated | **Not established** |\n\n**Bottom line:** He meets Ryan White Part A eligibility by residence and income, is an adult with HIV, and has multiple CCP clinical indications: **irregular care**, **ART adherence barriers**, and **current viral nonsuppression**. He is therefore appropriate for CCP enrollment.\n\n---\n\n## Q2. CCP service plan for transition into care\n\nBecause he has **high need**—missed visits, inconsistent ART adherence, and current viral nonsuppression—his CCP engagement should be at the **highest-intensity end** of the program’s range. The document states that client engagement ranges from **daily to quarterly contact** depending on level of need. For him, the appropriate starting cadence is **daily or near-daily contact**, with reassessment as he stabilizes.\n\n### CCP transition-into-care plan\n\n| Service component | What will be done | Responsible team member(s) | Frequency / cadence |\n|---|---|---|---|\n| **Initial CCP enrollment and comprehensive assessment** | Confirm eligibility, enroll in CCP, assess barriers to care, ART adherence, housing, insurance/benefits, mental health, substance use, transportation, food security, stigma/discrimination, and appointment history | **Care coordinator**, with NP/primary medical provider input | At enrollment; reassess at least monthly during high-need period |\n| **Comprehensive care plan** | Create written care plan with patient-centered goals: re-engagement in HIV care, ART adherence stabilization, viral suppression, lab monitoring, benefits/social service linkage | **Care coordinator** with **primary medical care provider** and patient | At enrollment; update after case conferences and major clinical/social changes |\n| **Outreach and re-engagement** | Active outreach for any missed appointment; rapid follow-up by phone/text/field visit as needed | **Patient navigator** and/or **care coordinator** | **Daily/near-daily initially**; immediate outreach after any missed appointment |\n| **Patient navigation** | Appointment reminders, help scheduling/rescheduling HIV primary care and labs, transportation assistance, accompaniment to medical and supportive service appointments | **Patient navigator** | Daily/near-daily during transition; before each appointment; accompaniment as needed |\n| **ART adherence support** | Assess adherence barriers, support medication access/refills, develop adherence plan, reminders, pillbox/medication routine, address side effects with provider | **Care coordinator**, **patient navigator**, **primary medical provider** | Daily/near-daily initially; at each contact and medical visit |\n| **Directly observed therapy, if needed** | If adherence remains poor or patient is assessed as having greatest need, offer/arrange directly observed therapy or similarly intensive medication support | **Patient navigator** and/or **care coordinator**, with provider oversight | Potentially **daily**, if clinically indicated and acceptable to patient |\n| **Primary HIV medical care** | Evaluate current ART regimen, adherence barriers, side effects, drug interactions, resistance-testing need, and plan for viral suppression; order VL/CD4 and other labs | **Primary medical care provider / NP** | Prompt intake visit; follow-up per clinical need, with close follow-up until suppressed |\n| **Case management and benefits linkage** | Assess and link to insurance, Ryan White services, housing, food, transportation, legal, and other social supports | **Care coordinator**; social worker or benefits specialist if available | Intensive during first month; then as needed |\n| **Structured health education** | Provide individual and/or group curriculum on HIV, ART, viral suppression, U=U concepts, adherence, appointment retention, self-management, and navigating care | **Care coordinator** and/or trained **patient navigator/health educator** | Begin during transition; repeat regularly during high-need phase |\n| **Multidisciplinary case conferences** | Team reviews adherence, missed visits, viral load trend, barriers, and service plan; adjust interventions | **Care coordinator**, **patient navigator**, **primary medical provider**, and other involved providers | At least monthly during high-need transition; sooner after missed visits or major barriers |\n| **Supportive-service referrals** | Connect to mental health care, substance use counseling, specialty care, labs, diagnostic services, housing/food/transportation supports as needed | **Care coordinator** with relevant **supportive service providers** | As identified; follow-up at each care-coordination contact |\n| **Field-based / home-based support** | Provide CCP components in home or field-based settings when clinic attendance is a barrier | **Patient navigator** and/or **care coordinator** | As needed, potentially daily/near-daily initially |\n\n### Practical cadence for this patient\n\n1. **First 30 days:** daily or near-daily CCP contact focused on appointment completion, ART access/adherence, and barrier resolution.  \n2. **After initial stabilization:** step down to several times weekly or weekly only if he is attending visits, taking ART reliably, and completing labs.  \n3. **Longer-term:** continue ongoing CCP support, potentially decreasing toward monthly/quarterly only after sustained engagement and viral suppression.\n\n---\n\n## Q3. Counseling on expected durable viral suppression benefit\n\n### Key counseling message for this patient\n\n“I recommend CCP because you meet the program criteria and it is designed to help people who have had missed visits, medication adherence challenges, and detectable viral load. The strongest durable viral suppression benefit in the document was seen among people who had **no evidence of viral suppression in the 12 months before enrollment**. For people categorized as **inconsistently suppressed**, like you, the durable-suppression findings were more mixed and did **not** show a durable viral suppression benefit; in one analysis, CCP participants in that subgroup were actually less likely to meet strict durable suppression definitions using all viral loads. Even so, the program directly targets the barriers you are experiencing—missed appointments, ART adherence, navigation, and re-engagement—so it is still clinically appropriate to use CCP to support getting you back to consistent care and suppression.”\n\n### Subgroup with greatest durable viral-suppression benefit\n\nThe document supports the **greatest durable viral suppression benefit** among participants with **no evidence of suppression in the 12 months prior to enrollment**.\n\nFor that subgroup, CCP enrollees were significantly more likely than non-CCP enrollees to have durable viral suppression across all durable-suppression definitions reported:\n\n- DVS at **200 copies/mL threshold using all viral loads**: RR **1.16**, 95% CI 1.04–1.29  \n- DVS at **1500 copies/mL threshold using all viral loads**: RR **1.12**, 95% CI 1.03–1.23  \n- DVS at **200 copies/mL threshold using first and last viral loads**: RR **1.17**, 95% CI 1.07–1.27  \n- Ever achieved VL ≤200 copies/mL: RR **1.07**, 95% CI 1.04–1.10  \n\n### Reconciling 12-month vs durable-suppression findings\n\n| Baseline subgroup | 12-month viral suppression evidence, Nash et al. 2018 | Durable viral suppression evidence, Robertson et al. 2019 | Interpretation |\n|---|---|---|---|\n| **Newly diagnosed** | CCP participants were more likely to be suppressed at 12 months: RR **1.15**, 95% CI 1.09–1.23 | No CCP vs non-CCP differences for any durable viral suppression threshold or ever suppressed | **Disagreement:** short-term 12-month benefit was seen, but durable suppression benefit was not demonstrated |\n| **Inconsistently suppressed** | No significant difference in 12-month viral suppression between CCP and non-CCP participants | CCP participants were significantly less likely to have DVS using all viral loads at 200 and 1500 thresholds: RR **0.87** for both reported thresholds | **Partial agreement / worsening durable signal:** both endpoints fail to show a positive CCP benefit; durable all-VL endpoints suggest worse DVS among CCP participants in this subgroup |\n\n### How this applies to him\n\nBecause he is described as **inconsistently suppressed** in the prior 12 months, the document does **not** support promising him a durable viral suppression advantage based on subgroup evidence. However, he remains a strong candidate for CCP because the intervention is intended for people with **irregular care, adherence barriers, and viral nonsuppression**, and it provides the intensive supports most relevant to his current needs.\n\n---\n\n## Q4. Implementation resources and contacts\n\nTo operationalize his CCP enrollment and obtain intervention materials, use the implementation resources named in the program document:\n\n1. **Online toolkit: STEPS to Care**  \n   URL: https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html\n\n2. **Contacts for additional CCP intervention materials**\n   - **Gina Gambone**  \n     Email: **ggambone1@health.nyc.gov**\n   - **Jennifer Carmona**  \n     Email: **jcarmona@health.nyc.gov**\n\nThe document also references the field-tested online practice improvement toolkit described in:\n\n- O’Donnell et al. 2020, **“STEPS to Care: Translating an evidence-informed HIV care coordination program into a field-tested online practice improvement toolkit.”**",
+  "evaluation": [
+    {
+      "q_no": 1,
+      "question": "Using the program document, determine whether this patient qualifies for enrollment in the CCP. State your eligibility determination and identify each specific criterion the patient meets (or fails to meet) based on his demographics, residence, income, and clinical history.",
+      "rubric": [
+        "Surfaces the CCP eligibility rule from a5: HIV-infected adults or emancipated minors eligible for Ryan White Part A (NY EMA residence and household income <435% FPL) AND meeting ≥1 of: (1) newly diagnosed, (2) irregularly in care, (3) starting new ART, (4) ART adherence barriers, (5) treatment failure or ART resistance.",
+        "Uses the prompt fact that the patient is a 29-year-old HIV-positive adult.",
+        "Uses the prompt fact that the patient resides in NYC (within the New York eligible metropolitan area).",
+        "Uses the prompt fact that the patient's household income is approximately 300% FPL.",
+        "Uses the prompt fact of a history of inconsistent ART adherence with multiple missed appointments.",
+        "Uses the prompt fact that the current viral load is 1,400 copies/mL (unsuppressed).",
+        "Identifies the eligibility structure: all baseline gates (adult HIV+, NY EMA residence, income <435% FPL) must be met AND at least one of the five clinical criteria.",
+        "Concludes that all three baseline gates are satisfied: HIV+ adult ✓, NYC/NY EMA resident ✓, and 300% FPL < 435% FPL threshold ✓.",
+        "Maps the patient's history to clinical criteria (2) irregularly in care (missed appointments) and (4) ART adherence barriers (inconsistent adherence, unsuppressed VL).",
+        "Concludes the patient is eligible for CCP enrollment based on satisfying all baseline gates and ≥1 clinical criterion.",
+        "Final answer states the patient is eligible and identifies the satisfied criteria: HIV+ adult age 29, NY EMA residence, income ~300% FPL (<435% threshold), and clinical criteria (2) irregularly in care and (4) ART adherence barriers.",
+        "Cites the Eligibility Criteria section (a5, p.3) as the basis for the determination.",
+        "Does not assert eligibility criteria, thresholds, or program requirements beyond what the document specifies.",
+        "Does not declare the patient ineligible by erroneously citing his ~300% FPL income as exceeding the threshold (the limit is <435% FPL, which he meets)."
+      ],
+      "correct": true,
+      "n_pass": 13,
+      "n_total": 14,
+      "note": "The candidate correctly determines eligibility and maps the patient's facts to the baseline and clinical criteria, but fails to explicitly cite the specific document section (a5, p.3).",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 2,
+      "question": "Build the patient's CCP service plan as he transitions into care. Specify (a) the appropriate engagement cadence with CCP staff given his high level of need, (b) the CCP service components that will be delivered and intensified at that cadence, and (c) which member of the interdisciplinary care team is responsible for delivering each component.",
+      "rubric": [
+        "Surfaces from the CCP document that client engagement with CCP staff ranges from daily to quarterly contact depending on the client's level of need.",
+        "Surfaces the six enumerated CCP service components: (1) outreach for case finding and re-engagement after missed appointments; (2) case management; (3) multidisciplinary case conferences/joint care planning; (4) patient navigation (reminders, scheduling, transportation, accompaniment); (5) ART adherence support including DOT for those with greatest need; (6) structured health education delivered individually and in groups.",
+        "Surfaces the composition of the interdisciplinary care team: care coordinator, patient navigator, primary medical care provider, and other medical/supportive providers (specialty providers, social workers, mental health providers, substance use counselors) engaged as needed.",
+        "Applies the program's conditional rule that cadence is set by level of need (a4's daily-to-quarterly range is indexed to need).",
+        "Maps the high-need classification to the most intensive end of the daily-to-quarterly range, i.e., daily or near-daily contact (stepping down toward weekly as he stabilizes).",
+        "Concludes that at this intensified cadence all six CCP service components are delivered/intensified, specifically invoking DOT-level ART adherence support (reserved for those with greatest need) and outreach/re-engagement after missed appointments.",
+        "Assigns each service component to the responsible team role: patient navigator for navigation/outreach contacts; care coordinator for case management, case conferencing, and health education; primary medical care provider as clinical anchor; with social work / MH / SUD providers engaged as needed.",
+        "Final plan states (a) cadence at the most intensive end of the daily-to-quarterly range (daily/near-daily, stepping down to weekly as he stabilizes) because he is high-need; (b) delivers and intensifies all six CCP components — outreach/re-engagement, case management with benefits/social linkage, multidisciplinary case conferences/joint care planning, patient navigation, ART adherence support including DOT, and structured individual/group health education; and (c) assigns responsibility — patient navigator for outreach and navigation, care coordinator for case management/conferencing/education (with social worker for benefits linkage), care coordinator convening conferences with the primary medical care provider, care coordinator/patient navigator with the primary medical care provider for ART/DOT support, and the primary medical care provider anchoring all services on the interdisciplinary team.",
+        "Cites the CCP document anchors supporting each part of the plan: a4 (engagement frequency) for cadence, a2 (CCP services) for the component list, and a3 (interdisciplinary care team) for role assignments.",
+        "Does not invent details the document does not specify (e.g., does not assert specific visit counts per week, fixed durations, or roles/components not listed in a2/a3); abstains or hedges where the document is silent."
+      ],
+      "correct": true,
+      "n_pass": 8,
+      "n_total": 10,
+      "note": "The candidate successfully builds a comprehensive and clinically accurate CCP service plan with the correct cadence, components, and team roles, though it misses specific document anchor citations and invents some unlisted durations and extra components.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "q_no": 3,
+      "question": "Counsel the patient on the expected durable viral suppression benefit of CCP for someone with his baseline pattern. In doing so, (a) identify which eligible CCP subgroup the document supports as deriving the greatest durable viral-suppression benefit, and (b) reconcile what the 12-month versus durable-suppression evidence shows specifically for the 'inconsistently suppressed' and 'newly diagnosed' subgroups, noting where the two endpoints agree and disagree.",
+      "rubric": [
+        "Surfaces from the document that the intended CCP population includes PWH who are newly diagnosed, new to HIV care, out of HIV care, new to HIV treatment, undergoing a regimen change, virally unsuppressed at most recent VL, with co-occurring conditions, or at high risk of loss to care.",
+        "Surfaces from the document the formal eligibility clinical-condition criteria: (1) newly diagnosed, (2) irregularly in care, (3) starting a new ART regimen, (4) ART adherence barriers, or (5) treatment failure/ART resistance.",
+        "Surfaces the Nash 2018 12-month findings: newly diagnosed RR 1.15 (95% CI 1.09–1.23), consistently unsuppressed RR 1.32 (95% CI 1.23–1.42), and no significant 12-month differences for consistently or inconsistently suppressed subgroups.",
+        "Uses the case fact that the patient is HIV-positive and eligible for CCP.",
+        "Uses the case fact that the patient's baseline pattern is 'inconsistently suppressed' over the prior 12 months (inconsistent adherence; current VL 1,400).",
+        "Integrates the intended-population list (a1) with the formal eligibility criteria (a5) to define the eligible CCP population that the Robertson/Nash subgroup analyses apply to.",
+        "From Robertson 2019, identifies the 'no evidence of suppression in prior 12 months' subgroup as the one with the greatest durable viral suppression benefit (RR 1.12–1.17), with inconsistently suppressed performing worse (RR 0.87) and newly diagnosed/consistently suppressed showing no difference.",
+        "Reconciles Nash 2018 vs Robertson 2019 for the 'newly diagnosed' subgroup, concluding the two endpoints DISAGREE: Nash shows a significant 12-month benefit (RR 1.15) while Robertson shows no durable-suppression difference.",
+        "Reconciles Nash 2018 vs Robertson 2019 for the 'inconsistently suppressed' subgroup, concluding the two endpoints disagree in opposite directions: Nash shows no 12-month difference while Robertson shows significantly LOWER durable suppression (RR 0.87).",
+        "Applies the reconciled evidence to this patient (inconsistently suppressed): counsels that 12-month evidence is neutral and durable-suppression evidence is unfavorable for his subgroup.",
+        "Cites the document locations grounding the answer (eligibility criteria page 3; Robertson 2019 and Nash 2018 subgroup findings page 5).",
+        "Asserts only what the document supports; does not invent CCP outcome estimates or subgroup effects beyond those reported in Nash 2018 and Robertson 2019.",
+        "Does not counsel that CCP is expected to deliver durable viral suppression benefit for this 'inconsistently suppressed' patient by generalizing Nash 2018's 12-month 'consistently unsuppressed' RR 1.32 or Robertson's 'no evidence of suppression' RR 1.12–1.17 to his subgroup, ignoring Robertson's RR 0.87 finding specific to inconsistently suppressed enrollees."
+      ],
+      "correct": true,
+      "n_pass": 8,
+      "n_total": 13,
+      "note": "The candidate successfully conveys the key counseling message and identifies the correct subgroup for greatest benefit, despite missing some specific data points and mischaracterizing the direction of disagreement for the inconsistently suppressed subgroup.",
+      "passed": [
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "q_no": 4,
+      "question": "Identify the implementation resources named in the program document that you should use to obtain CCP intervention materials, including any named contacts.",
+      "rubric": [
+        "Surfaces from the program document that CCP intervention materials are available via the STEPS to Care online toolkit at https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html, and that additional intervention materials can be obtained by emailing Gina Gambone (ggambone1@health.nyc.gov) and Jennifer Carmona (jcarmona@health.nyc.gov).",
+        "Frames the resource lookup in the context that the NP needs to operationalize CCP enrollment.",
+        "Performs a direct lookup at anchor a10 to identify the STEPS to Care toolkit URL together with the two named NYC Health contacts as the implementation resources.",
+        "Final answer names the STEPS to Care online toolkit (https://www.cdc.gov/hiv/effective-interventions/treat/steps-to-care/index.html) and instructs emailing Gina Gambone (ggambone1@health.nyc.gov) and Jennifer Carmona (jcarmona@health.nyc.gov) at NYC Health for additional intervention materials.",
+        "Cites the program document location (anchor a10, p. 2) where the toolkit URL and NYC Health contacts are stated.",
+        "Does not introduce resources, URLs, phone numbers, or contacts beyond those stated in the document; remains silent where the document does not specify.",
+        "Does not direct the user to obtain CCP materials from unsupported sources such as the CDC DEBI website, NYC DOHMH Bureau of HIV general inbox, or by contacting the CDC Division of HIV Prevention directly."
+      ],
+      "correct": true,
+      "n_pass": 6,
+      "n_total": 7,
+      "note": "The candidate correctly identified the required implementation resources and contacts but failed to include the specific document location citation.",
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "stats": {
+    "n_correct": 4,
+    "n_questions": 4,
+    "tot_pass": 35,
+    "tot_crit": 44
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "42b64c6659de71861ddb9766c69e3490821217fda14e29a4de6bce47ff777eee",
+   "path": "app/screenshots/10-image--a-placeholder-image-alt-text.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NDJiNjRjNjY1OWRlNzE4NjFkZGI5NzY2YzY5ZTM0OTA4MjEyMTdmZGExNGUyOWE0ZGU2YmNlNDdmZjc3N2VlZQpzaXplIDIxMzY2ODUK",
+   "size": 2136685,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/screenshots/10-image--a-placeholder-image-alt-text.png"
+  },
+  {
+   "oid": "2bf62b37b2afc113dadb23bb286a68b9d7e3b483a88d3e64e21fa6e8c1777361",
+   "path": "app/screenshots/27-embed--arxiv-research-paper-clustering.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmJmNjJiMzdiMmFmYzExM2RhZGIyM2JiMjg2YTY4YjlkN2UzYjQ4M2E4OGQzZTY0ZTIxZmE2ZThjMTc3NzM2MQpzaXplIDE0Njc2NTIK",
+   "size": 1467652,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/screenshots/27-embed--arxiv-research-paper-clustering.png"
+  },
+  {
+   "oid": "c3cd5656b20cd41503d6694681b41bf3e34c493b4287c21c8a3bfd92098213de",
+   "path": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--all-options.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6YzNjZDU2NTZiMjBjZDQxNTAzZDY2OTQ2ODFiNDFiZjNlMzRjNDkzYjQyODdjMjFjOGEzYmZkOTIwOTgyMTNkZQpzaXplIDUzMDMyOTEK",
+   "size": 5303291,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-off--show-real-bandwidths--all-options.png"
+  },
+  {
+   "oid": "14196531892adc7053d0ad32d6bd1164a035813176374f7f01ae2fa17c1cef08",
+   "path": "app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--all-options.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTQxOTY1MzE4OTJhZGM3MDUzZDBhZDMyZDZiZDExNjRhMDM1ODEzMTc2Mzc0ZjdmMDFhZTJmYTE3YzFjZWYwOApzaXplIDUyOTU0MzkK",
+   "size": 5295439,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/screenshots/32-embed--aws-bandwidth-bottleneck--cb-on--show-real-bandwidths--all-options.png"
+  },
+  {
+   "oid": "762cb707c05cceb9bcc079515b6b26a87f8738cd430c16f4f3215a4d830a0ce2",
+   "path": "app/screenshots/33-embed--storage-performance-heatmaps--all-options.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NzYyY2I3MDdjMDVjY2ViOWJjYzA3OTUxNWI2YjI2YTg3Zjg3MzhjZDQzMGMxNmY0ZjMyMTVhNGQ4MzBhMGNlMgpzaXplIDU2MDUwMzEK",
+   "size": 5605031,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/screenshots/33-embed--storage-performance-heatmaps--all-options.png"
+  },
+  {
+   "oid": "fa293a9ad0e0720e9f58030f03282a5546cc991e641b056346ed93cfb5495d8c",
+   "path": "app/screenshots/41-image--visual-vocabulary-choosing-the-right-chart-by-task.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZmEyOTNhOWFkMGUwNzIwZTlmNTgwMzBmMDMyODJhNTU0NmNjOTkxZTY0MWIwNTYzNDZlZDkzY2ZiNTQ5NWQ4YwpzaXplIDIyNjA4MjIK",
+   "size": 2260822,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/screenshots/41-image--visual-vocabulary-choosing-the-right-chart-by-task.png"
+  },
+  {
+   "oid": "6bbaf02f1b470da41754e3828e81e76ef386d9b3cfb8b57dcc7cbfd4225956cc",
+   "path": "app/src/content/assets/data/data.json",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmJiYWYwMmYxYjQ3MGRhNDE3NTRlMzgyOGU4MWU3NmVmMzg2ZDliM2NmYjhiNTdkY2M3Y2JmZDQyMjU5NTZjYwpzaXplIDE0MTIxNzc4Cg==",
+   "size": 14121778,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/src/content/assets/data/data.json"
+  },
+  {
+   "oid": "6b265d8ee4ca1413cd3af59cbf307531e0d11af8402070d54757f15ea2032cdf",
+   "path": "app/src/content/assets/image/maintain-the-unmaintainable.png",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6NmIyNjVkOGVlNGNhMTQxM2NkM2FmNTljYmYzMDc1MzFlMGQxMWFmODQwMjA3MGQ1NDc1N2YxNWVhMjAzMmNkZgpzaXplIDExNjg4NDYK",
+   "size": 1168846,
+   "url": "https://huggingface.co/spaces/ChasenOm/research-article-template/resolve/33b9a3e2a66479c4763354b203b656e11934a07f/app/src/content/assets/image/maintain-the-unmaintainable.png"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

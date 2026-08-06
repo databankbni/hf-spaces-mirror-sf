@@ -1,0 +1,98 @@
+{
+ "captured_at": "2026-08-04T15:34:51Z",
+ "hf_metadata": {
+  "_id": "69904c013a18b4874200e227",
+  "author": "adhyansh-verma",
+  "cardData": {
+   "colorFrom": "blue",
+   "colorTo": "gray",
+   "emoji": "👁",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Asurax"
+  },
+  "createdAt": "2026-02-14T10:18:41.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://adhyansh-verma-datagen.hf.space",
+  "id": "adhyansh-verma/datagen",
+  "lastModified": "2026-07-22T10:28:37.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "adhyansh-verma-datagen.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.0",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "eb8fdc8f5bdac04a403c709bc0031ea6059388e9",
+   "stage": "RUNNING",
+   "volumes": [
+    {
+     "configuredByUserId": "698fff90546b5825dcb22914",
+     "mountPath": "/data",
+     "readOnly": false,
+     "source": "adhyansh-verma/datagen-storage",
+     "type": "bucket"
+    }
+   ]
+  },
+  "sdk": "docker",
+  "sha": "eb8fdc8f5bdac04a403c709bc0031ea6059388e9",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "worker.py"
+   }
+  ],
+  "subdomain": "adhyansh-verma-datagen",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "adhyansh-verma/datagen",
+ "repo_type": "spaces",
+ "sha": "eb8fdc8f5bdac04a403c709bc0031ea6059388e9",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/adhyansh-verma/datagen"
+}

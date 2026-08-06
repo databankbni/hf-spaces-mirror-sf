@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-05-29T02:50:05.083862Z",
+  "output_dir": "data/sample_week",
+  "raw_snapshots": 13,
+  "entities": 12,
+  "variables": 31,
+  "observations": 9634,
+  "forecast_tasks": 7,
+  "quality_reports": 26,
+  "run_log": [
+    {
+      "source_id": "open_meteo_weather",
+      "dataset_id": "open_meteo_weather",
+      "status": "failed",
+      "started_at": "2026-05-29T02:49:53.070456Z",
+      "finished_at": "2026-05-29T02:49:53.473369Z",
+      "observation_count": 0,
+      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=31.2304&longitude=121.4737&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cprecipitation&past_days=7&forecast_days=1&timezone=UTC (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+    },
+    {
+      "source_id": "open_meteo_air_quality",
+      "dataset_id": "open_meteo_shanghai_air_quality_hourly",
+      "status": "ok",
+      "started_at": "2026-05-29T02:49:53.473444Z",
+      "finished_at": "2026-05-29T02:49:54.558383Z",
+      "observation_count": 684,
+      "error": ""
+    },
+    {
+      "source_id": "nasa_power",
+      "dataset_id": "nasa_power_shanghai_hourly",
+      "status": "ok",
+      "started_at": "2026-05-29T02:49:54.558427Z",
+      "finished_at": "2026-05-29T02:49:56.116259Z",
+      "observation_count": 372,
+      "error": ""
+    },
+    {
+      "source_id": "usgs_water",
+      "dataset_id": "usgs_potomac_iv",
+      "status": "ok",
+      "started_at": "2026-05-29T02:49:56.116312Z",
+      "finished_at": "2026-05-29T02:49:57.924366Z",
+      "observation_count": 4010,
+      "error": ""
+    },
+    {
+      "source_id": "noaa_coops",
+      "dataset_id": "noaa_coops_sf_water_level",
+      "status": "ok",
+      "started_at": "2026-05-29T02:49:57.924388Z",
+      "finished_at": "2026-05-29T02:49:59.347107Z",
+      "observation_count": 1679,
+      "error": ""
+    },
+    {
+      "source_id": "noaa_ndbc",
+      "dataset_id": "noaa_ndbc",
+      "status": "failed",
+      "started_at": "2026-05-29T02:49:59.347156Z",
+      "finished_at": "2026-05-29T02:49:59.636329Z",
+      "observation_count": 0,
+      "error": "HTTPSConnectionPool(host='www.ndbc.noaa.gov', port=443): Max retries exceeded with url: /data/realtime2/46013.txt (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+    },
+    {
+      "source_id": "gbfs_citibike",
+      "dataset_id": "gbfs_citibike",
+      "status": "failed",
+      "started_at": "2026-05-29T02:49:59.636413Z",
+      "finished_at": "2026-05-29T02:49:59.965970Z",
+      "observation_count": 0,
+      "error": "HTTPSConnectionPool(host='gbfs.citibikenyc.com', port=443): Max retries exceeded with url: /gbfs/en/station_information.json (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+    },
+    {
+      "source_id": "binance",
+      "dataset_id": "binance_btcusdt_1h",
+      "status": "ok",
+      "started_at": "2026-05-29T02:49:59.966045Z",
+      "finished_at": "2026-05-29T02:50:00.568711Z",
+      "observation_count": 840,
+      "error": ""
+    },
+    {
+      "source_id": "coingecko",
+      "dataset_id": "coingecko_bitcoin_7d",
+      "status": "ok",
+      "started_at": "2026-05-29T02:50:00.568761Z",
+      "finished_at": "2026-05-29T02:50:01.404809Z",
+      "observation_count": 507,
+      "error": ""
+    },
+    {
+      "source_id": "wikimedia_pageviews",
+      "dataset_id": "wikimedia_pageviews",
+      "status": "failed",
+      "started_at": "2026-05-29T02:50:01.404845Z",
+      "finished_at": "2026-05-29T02:50:01.662641Z",
+      "observation_count": 0,
+      "error": "HTTPSConnectionPool(host='wikimedia.org', port=443): Max retries exceeded with url: /api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Time_series/daily/2026052200/2026052923 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+    },
+    {
+      "source_id": "nws_observations",
+      "dataset_id": "nws_ksfo_observations",
+      "status": "ok",
+      "started_at": "2026-05-29T02:50:01.662724Z",
+      "finished_at": "2026-05-29T02:50:03.438131Z",
+      "observation_count": 1536,
+      "error": ""
+    },
+    {
+      "source_id": "usgs_earthquake",
+      "dataset_id": "usgs_earthquake",
+      "status": "failed",
+      "started_at": "2026-05-29T02:50:03.438151Z",
+      "finished_at": "2026-05-29T02:50:03.751086Z",
+      "observation_count": 0,
+      "error": "HTTPSConnectionPool(host='earthquake.usgs.gov', port=443): Max retries exceeded with url: /earthquakes/feed/v1.0/summary/all_week.geojson (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1002)')))"
+    },
+    {
+      "source_id": "noaa_ncei",
+      "dataset_id": "noaa_ncei_nyc_daily_summaries",
+      "status": "ok",
+      "started_at": "2026-05-29T02:50:03.751168Z",
+      "finished_at": "2026-05-29T02:50:04.998634Z",
+      "observation_count": 6,
+      "error": ""
+    }
+  ],
+  "notes": [
+    "CSV files are normalized storage artifacts for this minimal prototype.",
+    "For production, keep the same schema but prefer Parquet, DuckDB, or PostgreSQL.",
+    "Model-specific wide CSV files should be exported from observations + forecast_tasks."
+  ]
+}

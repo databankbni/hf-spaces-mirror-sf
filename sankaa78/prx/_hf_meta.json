@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:55:44Z",
+ "hf_metadata": {
+  "sha": "b5cda6aeeffd96e3a27940bfbf4a75b585c8c789"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "sankaa78/prx",
+ "repo_type": "spaces",
+ "sha": "b5cda6aeeffd96e3a27940bfbf4a75b585c8c789",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/sankaa78/prx"
+}

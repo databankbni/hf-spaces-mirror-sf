@@ -1,0 +1,81 @@
+{
+ "captured_at": "2026-08-04T14:32:51Z",
+ "hf_metadata": {
+  "_id": "6a020ca28ce1cd0c3869c0a6",
+  "author": "Priyanshu-i",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "purple",
+   "emoji": "📝",
+   "pinned": false,
+   "sdk": "gradio",
+   "startup_duration_timeout": "1h",
+   "title": "Notes Gravity Api"
+  },
+  "createdAt": "2026-05-11T17:06:42.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://priyanshu-i-notes-gravity-api.hf.space",
+  "id": "Priyanshu-i/notes-gravity-api",
+  "lastModified": "2026-07-15T16:45:17.000Z",
+  "likes": 0,
+  "models": [
+   "Priyanshu-i/NotesGravity-Merged"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "priyanshu-i-notes-gravity-api.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.0",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "9dfaaa13ca43b0fc7b231b2ce504b76d9d75f51e",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "9dfaaa13ca43b0fc7b231b2ce504b76d9d75f51e",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "priyanshu-i-notes-gravity-api",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "Priyanshu-i/notes-gravity-api",
+ "repo_type": "spaces",
+ "sha": "9dfaaa13ca43b0fc7b231b2ce504b76d9d75f51e",
+ "web_url": "https://huggingface.co/spaces/Priyanshu-i/notes-gravity-api"
+}

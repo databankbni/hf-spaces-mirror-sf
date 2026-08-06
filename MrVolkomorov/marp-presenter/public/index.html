@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎨 Marp Presenter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <h1 class="logo">🎨 Marp Presenter</h1>
+      <span class="badge">FREE</span>
+    </div>
+    <div class="header-controls">
+      <div class="theme-selector">
+        <label>Theme:</label>
+        <select id="ts">
+          <option value="gaia">Gaia</option>
+          <option value="default">Default</option>
+          <option value="uncover">Uncover</option>
+          <option value="corporate">Corporate</option>
+          <option value="gradient">Gradient</option>
+          <option value="dark-tech">Dark Tech</option>
+          <option value="minimal">Minimal</option>
+        </select>
+      </div>
+      <button class="btn btn-secondary" onclick="loadDemo()">📋 Demo</button>
+      <button class="btn btn-secondary" onclick="clearAll()">🗑️ Clear</button>
+      <div class="divider"></div>
+      <button class="btn btn-export" onclick="ex('pdf')">📄 PDF</button>
+      <button class="btn btn-export" onclick="ex('pptx')">📊 PPTX</button>
+      <button class="btn btn-export" onclick="ex('html')">🌐 HTML</button>
+    </div>
+  </header>
+  <div class="toolbar">
+    <span class="status" id="st">✅ Ready</span>
+    <span class="slide-count" id="sc">0 slides</span>
+  </div>
+  <main class="main">
+    <section class="editor-panel">
+      <div class="panel-header"><span>📝 Markdown</span></div>
+      <textarea id="ed" spellcheck="false" placeholder="Type Markdown here..."></textarea>
+    </section>
+    <section class="preview-panel">
+      <div class="panel-header">
+        <span>👁️ Preview</span>
+      </div>
+      <div class="preview-wrapper" id="pw">
+        <iframe id="pv" title="Preview"></iframe>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast"></div>
+  <div class="loading-overlay" id="ov">
+    <div class="spinner"></div>
+    <p id="olt">Exporting...</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

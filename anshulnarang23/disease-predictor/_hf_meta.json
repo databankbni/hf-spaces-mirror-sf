@@ -1,0 +1,103 @@
+{
+ "captured_at": "2026-08-04T15:51:48Z",
+ "hf_metadata": {
+  "_id": "69f315c7794c56f307894b56",
+  "author": "anshulnarang23",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "red",
+   "colorTo": "red",
+   "emoji": "🐠",
+   "pinned": false,
+   "sdk": "gradio",
+   "sdk_version": "6.13.0",
+   "title": "Disease Predictor"
+  },
+  "createdAt": "2026-04-30T08:41:43.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://anshulnarang23-disease-predictor.hf.space",
+  "id": "anshulnarang23/disease-predictor",
+  "lastModified": "2026-07-20T19:03:09.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "anshulnarang23-disease-predictor.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "cb851c2f100171768553de35d2306a64408656e0",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "anemia_model.pkl"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "diabetes_columns.pkl"
+   },
+   {
+    "rfilename": "diabetes_model.pkl"
+   },
+   {
+    "rfilename": "heart_columns.pkl"
+   },
+   {
+    "rfilename": "heart_model.pkl"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "scaler_diabetes.pkl"
+   },
+   {
+    "rfilename": "scaler_heart.pkl"
+   }
+  ],
+  "subdomain": "anshulnarang23-disease-predictor",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 671205
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "anshulnarang23/disease-predictor",
+ "repo_type": "spaces",
+ "sha": "cb851c2f100171768553de35d2306a64408656e0",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/anshulnarang23/disease-predictor"
+}

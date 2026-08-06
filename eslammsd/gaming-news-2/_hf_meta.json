@@ -1,0 +1,86 @@
+{
+ "captured_at": "2026-08-06T03:14:13Z",
+ "hf_metadata": {
+  "_id": "69f853b0e21926c1d6710a8a",
+  "author": "eslammsd",
+  "cardData": {
+   "colorFrom": "pink",
+   "colorTo": "purple",
+   "emoji": "🐢",
+   "pinned": false,
+   "sdk": "static",
+   "title": "Eg Gamers Hub"
+  },
+  "createdAt": "2026-05-04T08:07:12.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://eslammsd-gaming-news-2.static.hf.space",
+  "id": "eslammsd/gaming-news-2",
+  "lastModified": "2026-08-06T03:01:13.000Z",
+  "likes": 0,
+  "private": false,
+  "region": "us",
+  "runtime": {
+   "hardware": {
+    "current": null,
+    "requested": null
+   },
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "stage": "RUNNING"
+  },
+  "sdk": "static",
+  "sha": "8246ec7b5fba20797a770fc59a416448f065bce2",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "ads.txt"
+   },
+   {
+    "rfilename": "data.json"
+   },
+   {
+    "rfilename": "dmh3lni5nx286s72u.html"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "style.css"
+   },
+   {
+    "rfilename": "verify-admitad.txt"
+   }
+  ],
+  "subdomain": "eslammsd-gaming-news-2",
+  "tags": [
+   "static",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "eslammsd/gaming-news-2",
+ "repo_type": "spaces",
+ "sha": "8246ec7b5fba20797a770fc59a416448f065bce2",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/eslammsd/gaming-news-2"
+}

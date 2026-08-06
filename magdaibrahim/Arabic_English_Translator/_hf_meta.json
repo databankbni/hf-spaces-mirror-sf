@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:30:31Z",
+ "hf_metadata": {
+  "sha": "870d3ced79a6451dcde52ad1ec6fba1702c3ffe6"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "magdaibrahim/Arabic_English_Translator",
+ "repo_type": "spaces",
+ "sha": "870d3ced79a6451dcde52ad1ec6fba1702c3ffe6",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/magdaibrahim/Arabic_English_Translator"
+}

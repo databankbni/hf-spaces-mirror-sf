@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elemento Intelligence Hub - Login</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/login.css?v=4" rel="stylesheet">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            
+            <div class="login-brand">
+                <div class="brand-blobs">
+                    <div class="blob blob-1"></div>
+                    <div class="blob blob-2"></div>
+                </div>
+                <div class="brand-content">
+                    <img src="company_logo.png" alt="Elemento Sports Management" style="max-width: 200px; margin-bottom: 15px;">
+                    <h2>Intelligence Hub</h2>
+                    <p>Centralized platform for data-driven football scouting & analysis.</p>
+                </div>
+            </div>
+
+            <div class="login-form-container">
+                <div class="form-header">
+                    <h3>Welcome Back</h3>
+                    <p>Enter your credentials to access the hub.</p>
+                </div>
+                
+                <form id="login-form">
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" required autocomplete="username">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required autocomplete="current-password">
+                    </div>
+                    
+                    <div id="error-message" class="error-message" style="display: none;"></div>
+                    
+                    <button type="submit" class="login-btn" id="login-btn">
+                        <span id="btn-text">Sign In</span>
+                        <div id="btn-loader" class="loader" style="display: none;"></div>
+                    </button>
+                </form>
+                
+                <div class="footer-text">
+                    Powered by Elemento Sports Management (Analytics)
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("login-form").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            
+            const btn = document.getElementById("login-btn");
+            const btnText = document.getElementById("btn-text");
+            const btnLoader = document.getElementById("btn-loader");
+            const errorMsg = document.getElementById("error-message");
+            
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+            
+            btn.disabled = true;
+            btnText.style.display = "none";
+            btnLoader.style.display = "inline-block";
+            errorMsg.style.display = "none";
+            
+            try {
+                const response = await fetch("/api/auth/login", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username, password })
+                });
+                
+                if (response.ok) {
+                    window.location.href = "/";
+                } else {
+                    const data = await response.json().catch(() => ({}));
+                    errorMsg.textContent = data.detail || "Invalid username or password";
+                    errorMsg.style.display = "block";
+                    
+                    btn.disabled = false;
+                    btnText.style.display = "inline";
+                    btnLoader.style.display = "none";
+                }
+            } catch (err) {
+                errorMsg.textContent = "Connection error. Please try again.";
+                errorMsg.style.display = "block";
+                
+                btn.disabled = false;
+                btnText.style.display = "inline";
+                btnLoader.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+

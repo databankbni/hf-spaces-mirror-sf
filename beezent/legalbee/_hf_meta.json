@@ -1,0 +1,241 @@
+{
+ "captured_at": "2026-08-04T16:01:01Z",
+ "hf_metadata": {
+  "_id": "6a498e02e48400161b27d6ca",
+  "author": "beezent",
+  "cardData": {
+   "colorFrom": "indigo",
+   "colorTo": "purple",
+   "emoji": "⚖️",
+   "pinned": false,
+   "sdk": "docker",
+   "short_description": "A legal ai assistant",
+   "title": "Legal Bee"
+  },
+  "createdAt": "2026-07-04T22:49:38.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://beezent-legalbee.hf.space",
+  "id": "beezent/legalbee",
+  "lastModified": "2026-07-05T09:19:47.000Z",
+  "likes": 0,
+  "models": [
+   "BAAI/bge-m3",
+   "BAAI/bge-small-en-v1.5",
+   "openai/gpt-oss-120b",
+   "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "beezent-legalbee.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "4a278c130d0fc6148acc86bb83b22f1b6b00f253",
+  "siblings": [
+   {
+    "rfilename": ".dockerignore"
+   },
+   {
+    "rfilename": ".env.example"
+   },
+   {
+    "rfilename": ".gitignore"
+   },
+   {
+    "rfilename": ".python-version"
+   },
+   {
+    "rfilename": "AGENT.md"
+   },
+   {
+    "rfilename": "API_DOCUMENTATION.md"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "INGESTION.md"
+   },
+   {
+    "rfilename": "RAG_SETUP_VERIFIED.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "agent.py"
+   },
+   {
+    "rfilename": "app/__init__.py"
+   },
+   {
+    "rfilename": "app/agents/__init__.py"
+   },
+   {
+    "rfilename": "app/agents/legal_agent.py"
+   },
+   {
+    "rfilename": "app/agents/workflow.py"
+   },
+   {
+    "rfilename": "app/api/__init__.py"
+   },
+   {
+    "rfilename": "app/api/routes.py"
+   },
+   {
+    "rfilename": "app/config.py"
+   },
+   {
+    "rfilename": "app/main.py"
+   },
+   {
+    "rfilename": "app/models/__init__.py"
+   },
+   {
+    "rfilename": "app/models/schemas.py"
+   },
+   {
+    "rfilename": "app/prompts/__init__.py"
+   },
+   {
+    "rfilename": "app/prompts/answer_prompt.py"
+   },
+   {
+    "rfilename": "app/prompts/system_prompt.py"
+   },
+   {
+    "rfilename": "app/retrieval/__init__.py"
+   },
+   {
+    "rfilename": "app/retrieval/citation_builder.py"
+   },
+   {
+    "rfilename": "app/retrieval/intent_detector.py"
+   },
+   {
+    "rfilename": "app/retrieval/query_rewriter.py"
+   },
+   {
+    "rfilename": "app/retrieval/retriever.py"
+   },
+   {
+    "rfilename": "app/services/__init__.py"
+   },
+   {
+    "rfilename": "app/services/embedding_service.py"
+   },
+   {
+    "rfilename": "app/services/llm_service.py"
+   },
+   {
+    "rfilename": "app/services/qdrant_service.py"
+   },
+   {
+    "rfilename": "frontend.html"
+   },
+   {
+    "rfilename": "ingest.py"
+   },
+   {
+    "rfilename": "ingestion/__init__.py"
+   },
+   {
+    "rfilename": "ingestion/chunker.py"
+   },
+   {
+    "rfilename": "ingestion/cleaner.py"
+   },
+   {
+    "rfilename": "ingestion/doc.txt"
+   },
+   {
+    "rfilename": "ingestion/embeddings.py"
+   },
+   {
+    "rfilename": "ingestion/loader.py"
+   },
+   {
+    "rfilename": "ingestion/metadata.py"
+   },
+   {
+    "rfilename": "ingestion/pipeline.py"
+   },
+   {
+    "rfilename": "ingestion/qdrant_store.py"
+   },
+   {
+    "rfilename": "ingestion/structure_parser.py"
+   },
+   {
+    "rfilename": "ingestion/utils.py"
+   },
+   {
+    "rfilename": "legacy_app.py"
+   },
+   {
+    "rfilename": "logs/ingest_errors.log"
+   },
+   {
+    "rfilename": "logs/ingestion_state.db"
+   },
+   {
+    "rfilename": "main.py"
+   },
+   {
+    "rfilename": "pyproject.toml"
+   },
+   {
+    "rfilename": "qdrant_management/delete_old_data.py"
+   },
+   {
+    "rfilename": "scripts/ingest_laws.py"
+   },
+   {
+    "rfilename": "tests/test_agent.py"
+   },
+   {
+    "rfilename": "tests/test_ingestion.py"
+   },
+   {
+    "rfilename": "tools.py"
+   },
+   {
+    "rfilename": "uv.lock"
+   }
+  ],
+  "subdomain": "beezent-legalbee",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [],
+ "repo_id": "beezent/legalbee",
+ "repo_type": "spaces",
+ "sha": "4a278c130d0fc6148acc86bb83b22f1b6b00f253",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/beezent/legalbee"
+}

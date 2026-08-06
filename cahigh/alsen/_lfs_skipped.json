@@ -1,0 +1,13 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "ef2607598165a9718d93c17a60c31f08798b1f9b55d562309685c19568a6f06e",
+   "path": "lora_adapter/adapter_model.safetensors",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6ZWYyNjA3NTk4MTY1YTk3MThkOTNjMTdhNjBjMzFmMDg3OThiMWY5YjU1ZDU2MjMwOTY4NWMxOTU2OGE2ZjA2ZQpzaXplIDE4NDU0MTYK",
+   "size": 1845416,
+   "url": "https://huggingface.co/spaces/cahigh/alsen/resolve/2c9b25f87940609e8a9d7496261cbcdcc2f9b506/lora_adapter/adapter_model.safetensors"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

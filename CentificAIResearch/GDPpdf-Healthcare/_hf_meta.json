@@ -1,0 +1,135 @@
+{
+ "captured_at": "2026-08-04T13:23:49Z",
+ "hf_metadata": {
+  "_id": "6a3c19b0b5f3e7daaf70bc07",
+  "author": "CentificAIResearch",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "indigo",
+   "colorTo": "green",
+   "emoji": "📚",
+   "license": "mit",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "Document-work benchmark for healthcare persona",
+   "title": "Healthcare Document-Grounded QA Benchmark (Extending GDP.pdf)"
+  },
+  "createdAt": "2026-06-24T17:53:52.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://centificairesearch-gdppdf-healthcare.hf.space",
+  "id": "CentificAIResearch/GDPpdf-Healthcare",
+  "lastModified": "2026-07-24T22:31:07.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "centificairesearch-gdppdf-healthcare.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": "cpu-basic",
+    "requested": "cpu-basic"
+   },
+   "pySpacesVersion": "0.51.1",
+   "replicas": {
+    "current": 1,
+    "requested": 1
+   },
+   "sha": "79658ceee1e5c442bc38af8a4185a3e9e3fc7bed",
+   "stage": "RUNNING"
+  },
+  "sdk": "gradio",
+  "sha": "79658ceee1e5c442bc38af8a4185a3e9e3fc7bed",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "docs/149404.pdf"
+   },
+   {
+    "rfilename": "docs/149593.pdf"
+   },
+   {
+    "rfilename": "docs/149598.pdf"
+   },
+   {
+    "rfilename": "docs/78412.pdf"
+   },
+   {
+    "rfilename": "docs/79132.pdf"
+   },
+   {
+    "rfilename": "requirements.txt"
+   },
+   {
+    "rfilename": "runs/NP-01-149593__claude-opus-4-8__20260626-155943.json"
+   },
+   {
+    "rfilename": "runs/NP-01-149593__gemini-3-5-flash__20260626-163613.json"
+   },
+   {
+    "rfilename": "runs/NP-01-149593__gpt-5-5__20260626-165106.json"
+   },
+   {
+    "rfilename": "runs/NP-02-149598__claude-opus-4-8__20260626-162355.json"
+   },
+   {
+    "rfilename": "runs/NP-02-149598__gemini-3-5-flash__20260626-163903.json"
+   },
+   {
+    "rfilename": "runs/NP-02-149598__gpt-5-5__20260626-165428.json"
+   },
+   {
+    "rfilename": "runs/NP-06-149404__claude-opus-4-8__20260626-162720.json"
+   },
+   {
+    "rfilename": "runs/NP-06-149404__gemini-3-5-flash__20260626-164204.json"
+   },
+   {
+    "rfilename": "runs/NP-09-79132__claude-opus-4-8__20260626-163012.json"
+   },
+   {
+    "rfilename": "runs/NP-09-79132__gemini-3-5-flash__20260626-164529.json"
+   },
+   {
+    "rfilename": "runs/NP-10-78412__claude-opus-4-8__20260626-163259.json"
+   },
+   {
+    "rfilename": "runs/NP-10-78412__gemini-3-5-flash__20260626-164733.json"
+   },
+   {
+    "rfilename": "tasks.json"
+   }
+  ],
+  "subdomain": "centificairesearch-gdppdf-healthcare",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 4276224
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "CentificAIResearch/GDPpdf-Healthcare",
+ "repo_type": "spaces",
+ "sha": "79658ceee1e5c442bc38af8a4185a3e9e3fc7bed",
+ "web_url": "https://huggingface.co/spaces/CentificAIResearch/GDPpdf-Healthcare"
+}

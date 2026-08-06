@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:30:06Z",
+ "hf_metadata": {
+  "sha": "f466efe08f946420bab5ca4b0d89f0bd5a3182c7"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "krishna23ram/CiwicTwin_Space",
+ "repo_type": "spaces",
+ "sha": "f466efe08f946420bab5ca4b0d89f0bd5a3182c7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/krishna23ram/CiwicTwin_Space"
+}

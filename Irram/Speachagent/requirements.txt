@@ -1,0 +1,4 @@
+torch>=2.2.0
+transformers>=4.38.0
+scipy
+numpy<2.0.0

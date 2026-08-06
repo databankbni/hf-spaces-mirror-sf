@@ -1,0 +1,32 @@
+// If action equals get_roles, return roles
+    if ($action === 'get_roles') {
+        $roles = fetchTable($pdo, 'roles');
+        // Decode permissions JSON for each role
+        foreach ($roles as &$role) {
+            $role['permissions'] = json_decode($role['permissions'], true);
+        }
+        jsonResponse($roles);
+        return;
+    }
+
+    $data = [
+        'bookings' => fetchTable($pdo, 'bookings'),
+        'tours' => fetchTable($pdo, 'tours'),
+        'customers' => fetchTable($pdo, 'customers'),
+        'staff' => fetchTable($pdo, 'staff'),
+        'payments' => fetchTable($pdo, 'payments'),
+        'quotes' => fetchTable($pdo, 'quotes'),
+        'invoices' => fetchTable($pdo, 'invoices'),
+        'posters' => fetchTable($pdo, 'posters'),
+        'passwordVault' => fetchTable($pdo, 'password_vault'),
+        'companyExpenses' => fetchTable($pdo, 'company_expenses'),
+        'tasks' => fetchTable($pdo, 'tasks'),
+        'settings' => fetchSettings($pdo),
+        'roles' => fetchTable($pdo, 'roles'),  // include roles in standard data load
+        'lastBackup' => null
+    ];
+
+    // Decode permissions for roles (already in fetchTable we return raw data, so decode later if needed)
+    // We'll handle decoding in data-manager.js
+
+    jsonResponse($data);

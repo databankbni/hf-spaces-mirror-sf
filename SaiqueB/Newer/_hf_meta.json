@@ -1,0 +1,81 @@
+{
+ "captured_at": "2026-08-04T14:36:28Z",
+ "hf_metadata": {
+  "_id": "6a491ec1fe68e5aefc7172c2",
+  "author": "SaiqueB",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "gray",
+   "colorTo": "gray",
+   "emoji": "🌍",
+   "license": "apache-2.0",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "short_description": "Hi",
+   "title": "Newer"
+  },
+  "createdAt": "2026-07-04T14:54:57.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://saiqueb-newer.hf.space",
+  "id": "SaiqueB/Newer",
+  "lastModified": "2026-07-08T02:30:21.000Z",
+  "likes": 0,
+  "models": [
+   "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "saiqueb-newer.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "46aa2854bff2fab40e33bcab5d54e522b1a8888e",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "saiqueb-newer",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "SaiqueB/Newer",
+ "repo_type": "spaces",
+ "sha": "46aa2854bff2fab40e33bcab5d54e522b1a8888e",
+ "web_url": "https://huggingface.co/spaces/SaiqueB/Newer"
+}

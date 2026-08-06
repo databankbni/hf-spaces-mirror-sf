@@ -1,0 +1,152 @@
+/* Custom styles for Tourluxia Dashboard - Safari Olive & Khaki Theme */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #5c6b3e #f0f4e8;
+}
+
+*::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+    background: #f0f4e8;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: #5c6b3e;
+    border-radius: 3px;
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.dark .glass-effect {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Print styles for quotes and invoices */
+@media print {
+    @page {
+        margin: 0;
+        size: auto;
+    }
+    
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        margin: 0;
+        padding: 20px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    /* Prevent awkward breaks inside tables and grouped rows */
+    table, tr, td, th, tbody, thead, tfoot, .no-break {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+}
+
+/* Navy Blue Corporate Theme Utilities */
+.text-safari-600 {
+    color: #1d4ed8;
+}
+
+.bg-safari-600 {
+    background-color: #1d4ed8;
+}
+
+.bg-safari-800 {
+    background-color: #1e3a5f;
+}
+
+.bg-safari-900 {
+    background-color: #172554;
+}
+
+.bg-safari-50 {
+    background-color: #f0f5ff;
+}
+
+.bg-savanna-500 {
+    background-color: #f59e0b;
+}
+
+.text-savanna-500 {
+    color: #f59e0b;
+}
+
+.border-safari-600 {
+    border-color: #1d4ed8;
+}
+
+.border-savanna-500 {
+    border-color: #f59e0b;
+}
+
+.hover\:bg-safari-800:hover {
+    background-color: #1e3a5f;
+}
+
+.hover\:bg-safari-700:hover {
+    background-color: #1e40af;
+}
+
+/* Document preview styling */
+.document-preview {
+    background: white;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+    color: #1f2937;
+    font-family: 'Inter', sans-serif;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    /* Hide app chrome when printing from modal */
+    #app, #app > aside, #app > main > header, nav, button, .fixed, .absolute {
+        display: none !important;
+    }
+    
+    #quote-print-area, #invoice-print-area {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 20px !important;
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+        border: none !important;
+        max-width: none !important;
+    }
+    
+    /* Prevent awkward page breaks */
+    table, tr, td, th, tbody, thead, tfoot, .no-break {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+}

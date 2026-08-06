@@ -1,0 +1,27 @@
+{
+ "captured_at": "2026-08-04T16:46:54Z",
+ "hf_metadata": {
+  "sha": "b01cf0e07a3014273d0f8b5f5349d8604382da7a"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  },
+  {
+   "original": ".gitignore",
+   "stored_as": "_gitignore"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "qq1833411196/jianli",
+ "repo_type": "spaces",
+ "sha": "b01cf0e07a3014273d0f8b5f5349d8604382da7a",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/qq1833411196/jianli"
+}

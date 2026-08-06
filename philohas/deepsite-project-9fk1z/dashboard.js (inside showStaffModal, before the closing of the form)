@@ -1,0 +1,44 @@
+showStaffModal(staffId = null) {
+        const staffData = staffId ? db.getStaff().find(s => s.id === staffId) : null;
+        const roles = db.getRoles();
+        const modal = document.getElementById('modal-container');
+        modal.classList.remove('hidden');
+        modal.innerHTML = `
+            <div class="bg-white dark:bg-gray-800 rounded-xl shadow-2xl max-w-lg w-full m-4">
+                <div class="p-6 border-b border-gray-100 dark:border-gray-700 flex justify-between items-center">
+                    <h3 class="text-xl font-bold text-gray-800 dark:text-white">${staffData ? 'Edit' : 'Add'} Staff Member</h3>
+                    <button onclick="app.closeModal()" class="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg">
+                        <i data-lucide="x" class="w-6 h-6"></i>
+                    </button>
+                </div>
+                <form onsubmit="app.saveStaff(event, '${staffId || ''}')" class="p-6 space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">First Name</label>
+                            <input type="text" name="firstName" value="${staffData?.firstName || ''}" required
+                                class="w-full px-3 py-2 rounded-lg border ...">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Last Name</label>
+                            <input type="text" name="lastName" value="${staffData?.lastName || ''}" required
+                                class="w-full px-3 py-2 rounded-lg border ...">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Job Title (free text)</label>
+                        <input type="text" name="role" value="${staffData?.role || ''}" required placeholder="e.g. Tour Guide, Manager, Driver"
+                            class="w-full px-3 py-2 rounded-lg border ...">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Assign Role (permissions)</label>
+                        <select name="roleId" class="w-full px-3 py-2 rounded-lg border ...">
+                            <option value="">-- No role (no permissions) --</option>
+                            ${roles.map(r => `<option value="${r.id}" ${staffData?.roleId === r.id ? 'selected' : ''}>${this.safeStr(r.name)}</option>`).join('')}
+                        </select>
+                    </div>
+                    ...
+                </form>
+            </div>
+        `;
+        ...
+    }

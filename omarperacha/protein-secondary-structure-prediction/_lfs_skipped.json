@@ -1,0 +1,20 @@
+{
+ "lfs_not_stored": [
+  {
+   "oid": "2f111dae67ca7296e2463ccf12edde124293e6ddc4ac6e69db103e29137bc579",
+   "path": "ps4_models/Conv/PS4-Conv_epoch-5_loss-0.652_acc-77.905.pt",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MmYxMTFkYWU2N2NhNzI5NmUyNDYzY2NmMTJlZGRlMTI0MjkzZTZkZGM0YWM2ZTY5ZGIxMDNlMjkxMzdiYzU3OQpzaXplIDE5Mzk2NjE1Cg==",
+   "size": 19396615,
+   "url": "https://huggingface.co/spaces/omarperacha/protein-secondary-structure-prediction/resolve/9e23c5feb600f87a5a20923a21314bdb032bc2b9/ps4_models/Conv/PS4-Conv_epoch-5_loss-0.652_acc-77.905.pt"
+  },
+  {
+   "oid": "17b70fea89014bead5c6bf180a8ca3573a84eb336cf194d9c3c0fc1dd70f49cd",
+   "path": "ps4_models/Mega/PS4-Mega_loss-0.633_acc-78.176.pt",
+   "pointer_b64": "dmVyc2lvbiBodHRwczovL2dpdC1sZnMuZ2l0aHViLmNvbS9zcGVjL3YxCm9pZCBzaGEyNTY6MTdiNzBmZWE4OTAxNGJlYWQ1YzZiZjE4MGE4Y2EzNTczYTg0ZWIzMzZjZjE5NGQ5YzNjMGZjMWRkNzBmNDljZApzaXplIDMzNTM2NTA4Mwo=",
+   "size": 335365083,
+   "url": "https://huggingface.co/spaces/omarperacha/protein-secondary-structure-prediction/resolve/9e23c5feb600f87a5a20923a21314bdb032bc2b9/ps4_models/Mega/PS4-Mega_loss-0.633_acc-78.176.pt"
+  }
+ ],
+ "overflow_not_stored": [],
+ "oversize_not_stored": []
+}

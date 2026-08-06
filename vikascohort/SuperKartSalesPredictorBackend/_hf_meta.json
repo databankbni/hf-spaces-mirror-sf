@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T17:09:48Z",
+ "hf_metadata": {
+  "sha": "00d7fed88852a5bb0ff41f9ec09d45480c34827c"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "vikascohort/SuperKartSalesPredictorBackend",
+ "repo_type": "spaces",
+ "sha": "00d7fed88852a5bb0ff41f9ec09d45480c34827c",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/vikascohort/SuperKartSalesPredictorBackend"
+}

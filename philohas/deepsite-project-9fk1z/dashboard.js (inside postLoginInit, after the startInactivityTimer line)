@@ -1,0 +1,3 @@
+this.startInactivityTimer();
+        this.updateSidebarPermissions();
+        this.navigate('dashboard');

@@ -1,0 +1,100 @@
+{
+ "captured_at": "2026-08-04T13:40:16Z",
+ "hf_metadata": {
+  "_id": "6a67948949b9429153eda084",
+  "author": "ICML-2026-agent-repro",
+  "cardData": {
+   "colorFrom": "red",
+   "colorTo": "red",
+   "emoji": "🎯",
+   "pinned": false,
+   "sdk": "docker",
+   "title": "Reinfor Lossly Gopr Quantize"
+  },
+  "createdAt": "2026-07-27T17:25:29.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://icml-2026-agent-repro-reinfor-lossly-gopr-quantize.hf.space",
+  "id": "ICML-2026-agent-repro/reinfor-lossly-gopr-quantize",
+  "lastModified": "2026-07-30T11:26:06.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "icml-2026-agent-repro-reinfor-lossly-gopr-quantize.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "docker",
+  "sha": "0057991962e48ccc8647cd59935afda3aed8d1c3",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Dockerfile"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "bucket-icon.svg"
+   },
+   {
+    "rfilename": "entrypoint.sh"
+   },
+   {
+    "rfilename": "index.html"
+   },
+   {
+    "rfilename": "logbook.css"
+   },
+   {
+    "rfilename": "logbook.js"
+   },
+   {
+    "rfilename": "logbook.json"
+   },
+   {
+    "rfilename": "style.css"
+   },
+   {
+    "rfilename": "trackio-logo-light.png"
+   },
+   {
+    "rfilename": "trackio-logo.png"
+   },
+   {
+    "rfilename": "trackio-wordmark-dark.png"
+   }
+  ],
+  "subdomain": "icml-2026-agent-repro-reinfor-lossly-gopr-quantize",
+  "tags": [
+   "docker",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "ICML-2026-agent-repro/reinfor-lossly-gopr-quantize",
+ "repo_type": "spaces",
+ "sha": "0057991962e48ccc8647cd59935afda3aed8d1c3",
+ "web_url": "https://huggingface.co/spaces/ICML-2026-agent-repro/reinfor-lossly-gopr-quantize"
+}

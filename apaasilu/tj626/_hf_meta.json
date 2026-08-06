@@ -1,0 +1,86 @@
+{
+ "captured_at": "2026-08-04T15:51:44Z",
+ "hf_metadata": {
+  "_id": "6a3e429543cefd7ff9ddee11",
+  "author": "apaasilu",
+  "cardData": {
+   "app_file": "app.py",
+   "colorFrom": "green",
+   "colorTo": "purple",
+   "emoji": "🐨",
+   "pinned": false,
+   "python_version": "3.13",
+   "sdk": "gradio",
+   "sdk_version": "6.19.0",
+   "title": "Tj626"
+  },
+  "createdAt": "2026-06-26T09:12:53.000Z",
+  "disabled": false,
+  "gated": false,
+  "host": "https://apaasilu-tj626.hf.space",
+  "id": "apaasilu/tj626",
+  "lastModified": "2026-07-23T15:57:03.000Z",
+  "likes": 0,
+  "private": false,
+  "runtime": {
+   "devMode": false,
+   "domains": [
+    {
+     "domain": "apaasilu-tj626.hf.space",
+     "stage": "READY"
+    }
+   ],
+   "gcTimeout": 172800,
+   "hardware": {
+    "current": null,
+    "requested": "cpu-basic"
+   },
+   "replicas": {
+    "requested": 1
+   },
+   "stage": "SLEEPING"
+  },
+  "sdk": "gradio",
+  "sha": "0ebfaf5f617d59d3e103bdbee7ca54218f12d9c7",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "app.py"
+   },
+   {
+    "rfilename": "pl3_history.txt"
+   },
+   {
+    "rfilename": "requirements.txt"
+   }
+  ],
+  "subdomain": "apaasilu-tj626",
+  "tags": [
+   "gradio",
+   "region:us"
+  ],
+  "usedStorage": 0
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "apaasilu/tj626",
+ "repo_type": "spaces",
+ "sha": "0ebfaf5f617d59d3e103bdbee7ca54218f12d9c7",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/apaasilu/tj626"
+}

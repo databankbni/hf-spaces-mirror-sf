@@ -1,0 +1,23 @@
+case 'add_role':
+                // Store permissions as JSON
+                if (isset($data['permissions']) && is_array($data['permissions'])) {
+                    $data['permissions'] = json_encode($data['permissions']);
+                }
+                insertRecord($pdo, 'roles', $data);
+                break;
+            case 'update_role':
+                if (isset($data['permissions']) && is_array($data['permissions'])) {
+                    $data['permissions'] = json_encode($data['permissions']);
+                }
+                updateRecord($pdo, 'roles', $data, $data['id']);
+                break;
+            case 'delete_role':
+                deleteRecord($pdo, 'roles', $data['id']);
+                break;
+
+            case 'send_otp_email':
+                ...
+                break;
+
+            default:
+                jsonResponse(['error' => 'Unknown action'], 400);

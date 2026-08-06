@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+.artifacts/
+.git/
+.github/
+Artifacts/
+logs/
+prediction_output/
+mlflow.db
+.ipynb_checkpoints/

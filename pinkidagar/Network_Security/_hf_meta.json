@@ -1,0 +1,23 @@
+{
+ "captured_at": "2026-08-04T16:45:05Z",
+ "hf_metadata": {
+  "sha": "b5103bb3f570d9f2eb25fe1579e39c6f3212ae77"
+ },
+ "renamed_git_metadata": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "renamed_gitattributes": [
+  {
+   "original": ".gitattributes",
+   "stored_as": "_gitattributes"
+  }
+ ],
+ "repo_id": "pinkidagar/Network_Security",
+ "repo_type": "spaces",
+ "sha": "b5103bb3f570d9f2eb25fe1579e39c6f3212ae77",
+ "snapshot_format": 2,
+ "web_url": "https://huggingface.co/spaces/pinkidagar/Network_Security"
+}
